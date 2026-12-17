@@ -31,18 +31,22 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 push_tips_id = 8;</code>
+     * <code>uint32 push_tips_id = 1;</code>
      * @return The pushTipsId.
      */
     int getPushTipsId();
+
+    /**
+     * <code>int32 retcode = 10;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 24525
+   * </pre>
+   *
    * Protobuf type {@code PushTipsReadFinishRsp}
    */
   public static final class PushTipsReadFinishRsp extends
@@ -84,26 +88,26 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp.class, emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 8;
+    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 1;
     private int pushTipsId_ = 0;
     /**
-     * <code>uint32 push_tips_id = 8;</code>
+     * <code>uint32 push_tips_id = 1;</code>
      * @return The pushTipsId.
      */
     @java.lang.Override
     public int getPushTipsId() {
       return pushTipsId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 10;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 10;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pushTipsId_ != 0) {
-        output.writeUInt32(8, pushTipsId_);
+        output.writeUInt32(1, pushTipsId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(10, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       int size = 0;
       if (pushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, pushTipsId_);
+          .computeUInt32Size(1, pushTipsId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(10, retcode_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp other = (emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getPushTipsId()
           != other.getPushTipsId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + PUSH_TIPS_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPushTipsId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24525
+     * </pre>
+     *
      * Protobuf type {@code PushTipsReadFinishRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         pushTipsId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.pushTipsId_ = pushTipsId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pushTipsId_ = pushTipsId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp other) {
         if (other == emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getPushTipsId() != 0) {
           setPushTipsId(other.getPushTipsId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 8: {
                 pushTipsId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 88: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 8
+              case 80: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int pushTipsId_ ;
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>uint32 push_tips_id = 1;</code>
        * @return The pushTipsId.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
         return pushTipsId_;
       }
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>uint32 push_tips_id = 1;</code>
        * @param value The pushTipsId to set.
        * @return This builder for chaining.
        */
       public Builder setPushTipsId(int value) {
 
         pushTipsId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 push_tips_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPushTipsId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pushTipsId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 10;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 10;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>int32 retcode = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPushTipsId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pushTipsId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PushTipsReadFinishRsp.proto\">\n\025PushTip" +
-      "sReadFinishRsp\022\017\n\007retcode\030\013 \001(\005\022\024\n\014push_" +
-      "tips_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "sReadFinishRsp\022\024\n\014push_tips_id\030\001 \001(\r\022\017\n\007" +
+      "retcode\030\n \001(\005B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
     internal_static_PushTipsReadFinishRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PushTipsReadFinishRsp_descriptor,
-        new java.lang.String[] { "Retcode", "PushTipsId", });
+        new java.lang.String[] { "PushTipsId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

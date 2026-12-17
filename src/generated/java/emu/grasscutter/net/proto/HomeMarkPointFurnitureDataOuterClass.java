@@ -31,21 +31,6 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 4;</code>
-     * @return Whether the pos field is set.
-     */
-    boolean hasPos();
-    /**
-     * <code>.Vector pos = 4;</code>
-     * @return The pos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
-    /**
-     * <code>.Vector pos = 4;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
      * <code>uint32 guid = 1;</code>
      * @return The guid.
      */
@@ -62,6 +47,21 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
      * @return The furnitureType.
      */
     int getFurnitureType();
+
+    /**
+     * <code>.Vector pos = 4;</code>
+     * @return Whether the pos field is set.
+     */
+    boolean hasPos();
+    /**
+     * <code>.Vector pos = 4;</code>
+     * @return The pos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 4;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
      * <code>.HomeMarkPointNPCData npc_data = 6;</code>
@@ -180,32 +180,6 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
           extraCase_);
     }
 
-    public static final int POS_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-    /**
-     * <code>.Vector pos = 4;</code>
-     * @return Whether the pos field is set.
-     */
-    @java.lang.Override
-    public boolean hasPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector pos = 4;</code>
-     * @return The pos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-    /**
-     * <code>.Vector pos = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
     public static final int GUID_FIELD_NUMBER = 1;
     private int guid_ = 0;
     /**
@@ -237,6 +211,32 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
     @java.lang.Override
     public int getFurnitureType() {
       return furnitureType_;
+    }
+
+    public static final int POS_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+    /**
+     * <code>.Vector pos = 4;</code>
+     * @return Whether the pos field is set.
+     */
+    @java.lang.Override
+    public boolean hasPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector pos = 4;</code>
+     * @return The pos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+    /**
+     * <code>.Vector pos = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
     public static final int NPC_DATA_FIELD_NUMBER = 6;
@@ -385,17 +385,17 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData other = (emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData) obj;
 
-      if (hasPos() != other.hasPos()) return false;
-      if (hasPos()) {
-        if (!getPos()
-            .equals(other.getPos())) return false;
-      }
       if (getGuid()
           != other.getGuid()) return false;
       if (getFurnitureId()
           != other.getFurnitureId()) return false;
       if (getFurnitureType()
           != other.getFurnitureType()) return false;
+      if (hasPos() != other.hasPos()) return false;
+      if (hasPos()) {
+        if (!getPos()
+            .equals(other.getPos())) return false;
+      }
       if (!getExtraCase().equals(other.getExtraCase())) return false;
       switch (extraCase_) {
         case 6:
@@ -420,16 +420,16 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
-      }
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + getGuid();
       hash = (37 * hash) + FURNITURE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getFurnitureId();
       hash = (37 * hash) + FURNITURE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getFurnitureType();
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
+      }
       switch (extraCase_) {
         case 6:
           hash = (37 * hash) + NPC_DATA_FIELD_NUMBER;
@@ -579,14 +579,14 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        guid_ = 0;
+        furnitureId_ = 0;
+        furnitureType_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        guid_ = 0;
-        furnitureId_ = 0;
-        furnitureType_ = 0;
         if (npcDataBuilder_ != null) {
           npcDataBuilder_.clear();
         }
@@ -629,21 +629,21 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.guid_ = guid_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.furnitureId_ = furnitureId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.furnitureType_ = furnitureType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.guid_ = guid_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.furnitureId_ = furnitureId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.furnitureType_ = furnitureType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -673,9 +673,6 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData other) {
         if (other == emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
         if (other.getGuid() != 0) {
           setGuid(other.getGuid());
         }
@@ -684,6 +681,9 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         if (other.getFurnitureType() != 0) {
           setFurnitureType(other.getFurnitureType());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         switch (other.getExtraCase()) {
           case NPC_DATA: {
@@ -724,24 +724,24 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
                 break;
               case 8: {
                 guid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 furnitureId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 furnitureType_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 50: {
@@ -790,6 +790,102 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
 
       private int bitField0_;
 
+      private int guid_ ;
+      /**
+       * <code>uint32 guid = 1;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public int getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>uint32 guid = 1;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(int value) {
+
+        guid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 guid = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        guid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int furnitureId_ ;
+      /**
+       * <code>uint32 furniture_id = 2;</code>
+       * @return The furnitureId.
+       */
+      @java.lang.Override
+      public int getFurnitureId() {
+        return furnitureId_;
+      }
+      /**
+       * <code>uint32 furniture_id = 2;</code>
+       * @param value The furnitureId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFurnitureId(int value) {
+
+        furnitureId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 furniture_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFurnitureId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        furnitureId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int furnitureType_ ;
+      /**
+       * <code>uint32 furniture_type = 3;</code>
+       * @return The furnitureType.
+       */
+      @java.lang.Override
+      public int getFurnitureType() {
+        return furnitureType_;
+      }
+      /**
+       * <code>uint32 furniture_type = 3;</code>
+       * @param value The furnitureType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFurnitureType(int value) {
+
+        furnitureType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 furniture_type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFurnitureType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        furnitureType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -798,7 +894,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.Vector pos = 4;</code>
@@ -821,7 +917,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -835,7 +931,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -844,7 +940,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -855,7 +951,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -864,7 +960,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
        * <code>.Vector pos = 4;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -877,7 +973,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
        * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -907,102 +1003,6 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
           pos_ = null;
         }
         return posBuilder_;
-      }
-
-      private int guid_ ;
-      /**
-       * <code>uint32 guid = 1;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public int getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint32 guid = 1;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(int value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 guid = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        guid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int furnitureId_ ;
-      /**
-       * <code>uint32 furniture_id = 2;</code>
-       * @return The furnitureId.
-       */
-      @java.lang.Override
-      public int getFurnitureId() {
-        return furnitureId_;
-      }
-      /**
-       * <code>uint32 furniture_id = 2;</code>
-       * @param value The furnitureId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFurnitureId(int value) {
-
-        furnitureId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 furniture_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFurnitureId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        furnitureId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int furnitureType_ ;
-      /**
-       * <code>uint32 furniture_type = 3;</code>
-       * @return The furnitureType.
-       */
-      @java.lang.Override
-      public int getFurnitureType() {
-        return furnitureType_;
-      }
-      /**
-       * <code>uint32 furniture_type = 3;</code>
-       * @param value The furnitureType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFurnitureType(int value) {
-
-        furnitureType_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 furniture_type = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFurnitureType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        furnitureType_ = 0;
-        onChanged();
-        return this;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
@@ -1353,9 +1353,9 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
       "\n HomeMarkPointFurnitureData.proto\032\032Home" +
       "MarkPointNPCData.proto\032\034HomeMarkPointSui" +
       "teData.proto\032\014Vector.proto\"\321\001\n\032HomeMarkP" +
-      "ointFurnitureData\022\024\n\003pos\030\004 \001(\0132\007.Vector\022" +
-      "\014\n\004guid\030\001 \001(\r\022\024\n\014furniture_id\030\002 \001(\r\022\026\n\016f" +
-      "urniture_type\030\003 \001(\r\022)\n\010npc_data\030\006 \001(\0132\025." +
+      "ointFurnitureData\022\014\n\004guid\030\001 \001(\r\022\024\n\014furni" +
+      "ture_id\030\002 \001(\r\022\026\n\016furniture_type\030\003 \001(\r\022\024\n" +
+      "\003pos\030\004 \001(\0132\007.Vector\022)\n\010npc_data\030\006 \001(\0132\025." +
       "HomeMarkPointNPCDataH\000\022-\n\nsuite_data\030\007 \001" +
       "(\0132\027.HomeMarkPointSuiteDataH\000B\007\n\005extraB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
@@ -1372,7 +1372,7 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
     internal_static_HomeMarkPointFurnitureData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeMarkPointFurnitureData_descriptor,
-        new java.lang.String[] { "Pos", "Guid", "FurnitureId", "FurnitureType", "NpcData", "SuiteData", "Extra", });
+        new java.lang.String[] { "Guid", "FurnitureId", "FurnitureType", "Pos", "NpcData", "SuiteData", "Extra", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.getDescriptor();
     emu.grasscutter.net.proto.HomeMarkPointSuiteDataOuterClass.getDescriptor();

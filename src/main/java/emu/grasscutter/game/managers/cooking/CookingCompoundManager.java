@@ -71,7 +71,7 @@ public class CookingCompoundManager extends BasePlayerManager {
 
     /**
      * The client shows a queue as finished / (finished + waiting) and lets the player collect the
-     * finished part. output_time has no known 7.2 field number, so the client ignores it.
+     * finished part.
      */
     private static CompoundQueueData toQueueData(ActiveCookCompoundData item, int currentTime) {
         return CompoundQueueData.newBuilder()

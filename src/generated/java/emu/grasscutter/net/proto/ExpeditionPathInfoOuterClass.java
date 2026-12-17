@@ -31,6 +31,29 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 path_id = 1;</code>
+     * @return The pathId.
+     */
+    int getPathId();
+
+    /**
+     * <code>.ExpeditionState state = 2;</code>
+     * @return The enum numeric value on the wire for state.
+     */
+    int getStateValue();
+    /**
+     * <code>.ExpeditionState state = 2;</code>
+     * @return The state.
+     */
+    emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState();
+
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    int getStartTime();
+
+    /**
      * <code>repeated uint32 avatar_id_list = 4;</code>
      * @return A list containing the avatarIdList.
      */
@@ -48,16 +71,22 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     int getAvatarIdList(int index);
 
     /**
-     * <code>uint32 path_id = 1;</code>
-     * @return The pathId.
+     * <code>uint32 KBFCGCEBMKG = 5;</code>
+     * @return The kBFCGCEBMKG.
      */
-    int getPathId();
+    int getKBFCGCEBMKG();
 
     /**
-     * <code>uint32 DAEPBFLMGIA = 20000;</code>
-     * @return The dAEPBFLMGIA.
+     * <code>uint32 CHCJDFFOEDI = 6;</code>
+     * @return The cHCJDFFOEDI.
      */
-    int getDAEPBFLMGIA();
+    int getCHCJDFFOEDI();
+
+    /**
+     * <code>uint32 JCLHKKDGNCD = 7;</code>
+     * @return The jCLHKKDGNCD.
+     */
+    int getJCLHKKDGNCD();
 
     /**
      * <code>float bonus_probability = 8;</code>
@@ -66,45 +95,16 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     float getBonusProbability();
 
     /**
-     * <code>uint32 LGBBIHMBIOM = 20001;</code>
-     * @return The lGBBIHMBIOM.
-     */
-    int getLGBBIHMBIOM();
-
-    /**
      * <code>uint32 challenge_id = 9;</code>
      * @return The challengeId.
      */
     int getChallengeId();
 
     /**
-     * <code>uint32 IOOGDKCHEAM = 20002;</code>
-     * @return The iOOGDKCHEAM.
+     * <code>uint32 NLJLPBDDDDK = 10;</code>
+     * @return The nLJLPBDDDDK.
      */
-    int getIOOGDKCHEAM();
-
-    /**
-     * <code>.ExpeditionState state = 2;</code>
-     * @return The enum numeric value on the wire for state.
-     */
-    int getStateValue();
-    /**
-     * <code>.ExpeditionState state = 2;</code>
-     * @return The state.
-     */
-    emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState();
-
-    /**
-     * <code>uint32 HPIHFPPEGEB = 20003;</code>
-     * @return The hPIHFPPEGEB.
-     */
-    int getHPIHFPPEGEB();
-
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    int getStartTime();
+    int getNLJLPBDDDDK();
   }
   /**
    * Protobuf type {@code ExpeditionPathInfo}
@@ -128,8 +128,8 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private ExpeditionPathInfo() {
-      avatarIdList_ = emptyIntList();
       state_ = 0;
+      avatarIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,6 +148,46 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       return emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.internal_static_ExpeditionPathInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class, emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.Builder.class);
+    }
+
+    public static final int PATH_ID_FIELD_NUMBER = 1;
+    private int pathId_ = 0;
+    /**
+     * <code>uint32 path_id = 1;</code>
+     * @return The pathId.
+     */
+    @java.lang.Override
+    public int getPathId() {
+      return pathId_;
+    }
+
+    public static final int STATE_FIELD_NUMBER = 2;
+    private int state_ = 0;
+    /**
+     * <code>.ExpeditionState state = 2;</code>
+     * @return The enum numeric value on the wire for state.
+     */
+    @java.lang.Override public int getStateValue() {
+      return state_;
+    }
+    /**
+     * <code>.ExpeditionState state = 2;</code>
+     * @return The state.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState() {
+      emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState result = emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.forNumber(state_);
+      return result == null ? emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.UNRECOGNIZED : result;
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 3;
+    private int startTime_ = 0;
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public int getStartTime() {
+      return startTime_;
     }
 
     public static final int AVATAR_ID_LIST_FIELD_NUMBER = 4;
@@ -180,26 +220,37 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     }
     private int avatarIdListMemoizedSerializedSize = -1;
 
-    public static final int PATH_ID_FIELD_NUMBER = 1;
-    private int pathId_ = 0;
+    public static final int KBFCGCEBMKG_FIELD_NUMBER = 5;
+    private int kBFCGCEBMKG_ = 0;
     /**
-     * <code>uint32 path_id = 1;</code>
-     * @return The pathId.
+     * <code>uint32 KBFCGCEBMKG = 5;</code>
+     * @return The kBFCGCEBMKG.
      */
     @java.lang.Override
-    public int getPathId() {
-      return pathId_;
+    public int getKBFCGCEBMKG() {
+      return kBFCGCEBMKG_;
     }
 
-    public static final int DAEPBFLMGIA_FIELD_NUMBER = 20000;
-    private int dAEPBFLMGIA_ = 0;
+    public static final int CHCJDFFOEDI_FIELD_NUMBER = 6;
+    private int cHCJDFFOEDI_ = 0;
     /**
-     * <code>uint32 DAEPBFLMGIA = 20000;</code>
-     * @return The dAEPBFLMGIA.
+     * <code>uint32 CHCJDFFOEDI = 6;</code>
+     * @return The cHCJDFFOEDI.
      */
     @java.lang.Override
-    public int getDAEPBFLMGIA() {
-      return dAEPBFLMGIA_;
+    public int getCHCJDFFOEDI() {
+      return cHCJDFFOEDI_;
+    }
+
+    public static final int JCLHKKDGNCD_FIELD_NUMBER = 7;
+    private int jCLHKKDGNCD_ = 0;
+    /**
+     * <code>uint32 JCLHKKDGNCD = 7;</code>
+     * @return The jCLHKKDGNCD.
+     */
+    @java.lang.Override
+    public int getJCLHKKDGNCD() {
+      return jCLHKKDGNCD_;
     }
 
     public static final int BONUS_PROBABILITY_FIELD_NUMBER = 8;
@@ -213,17 +264,6 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       return bonusProbability_;
     }
 
-    public static final int LGBBIHMBIOM_FIELD_NUMBER = 20001;
-    private int lGBBIHMBIOM_ = 0;
-    /**
-     * <code>uint32 LGBBIHMBIOM = 20001;</code>
-     * @return The lGBBIHMBIOM.
-     */
-    @java.lang.Override
-    public int getLGBBIHMBIOM() {
-      return lGBBIHMBIOM_;
-    }
-
     public static final int CHALLENGE_ID_FIELD_NUMBER = 9;
     private int challengeId_ = 0;
     /**
@@ -235,55 +275,15 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       return challengeId_;
     }
 
-    public static final int IOOGDKCHEAM_FIELD_NUMBER = 20002;
-    private int iOOGDKCHEAM_ = 0;
+    public static final int NLJLPBDDDDK_FIELD_NUMBER = 10;
+    private int nLJLPBDDDDK_ = 0;
     /**
-     * <code>uint32 IOOGDKCHEAM = 20002;</code>
-     * @return The iOOGDKCHEAM.
+     * <code>uint32 NLJLPBDDDDK = 10;</code>
+     * @return The nLJLPBDDDDK.
      */
     @java.lang.Override
-    public int getIOOGDKCHEAM() {
-      return iOOGDKCHEAM_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 2;
-    private int state_ = 0;
-    /**
-     * <code>.ExpeditionState state = 2;</code>
-     * @return The enum numeric value on the wire for state.
-     */
-    @java.lang.Override public int getStateValue() {
-      return state_;
-    }
-    /**
-     * <code>.ExpeditionState state = 2;</code>
-     * @return The state.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState() {
-      emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState result = emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.forNumber(state_);
-      return result == null ? emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.UNRECOGNIZED : result;
-    }
-
-    public static final int HPIHFPPEGEB_FIELD_NUMBER = 20003;
-    private int hPIHFPPEGEB_ = 0;
-    /**
-     * <code>uint32 HPIHFPPEGEB = 20003;</code>
-     * @return The hPIHFPPEGEB.
-     */
-    @java.lang.Override
-    public int getHPIHFPPEGEB() {
-      return hPIHFPPEGEB_;
-    }
-
-    public static final int START_TIME_FIELD_NUMBER = 3;
-    private int startTime_ = 0;
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    @java.lang.Override
-    public int getStartTime() {
-      return startTime_;
+    public int getNLJLPBDDDDK() {
+      return nLJLPBDDDDK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -317,23 +317,23 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       for (int i = 0; i < avatarIdList_.size(); i++) {
         output.writeUInt32NoTag(avatarIdList_.getInt(i));
       }
+      if (kBFCGCEBMKG_ != 0) {
+        output.writeUInt32(5, kBFCGCEBMKG_);
+      }
+      if (cHCJDFFOEDI_ != 0) {
+        output.writeUInt32(6, cHCJDFFOEDI_);
+      }
+      if (jCLHKKDGNCD_ != 0) {
+        output.writeUInt32(7, jCLHKKDGNCD_);
+      }
       if (java.lang.Float.floatToRawIntBits(bonusProbability_) != 0) {
         output.writeFloat(8, bonusProbability_);
       }
       if (challengeId_ != 0) {
         output.writeUInt32(9, challengeId_);
       }
-      if (dAEPBFLMGIA_ != 0) {
-        output.writeUInt32(20000, dAEPBFLMGIA_);
-      }
-      if (lGBBIHMBIOM_ != 0) {
-        output.writeUInt32(20001, lGBBIHMBIOM_);
-      }
-      if (iOOGDKCHEAM_ != 0) {
-        output.writeUInt32(20002, iOOGDKCHEAM_);
-      }
-      if (hPIHFPPEGEB_ != 0) {
-        output.writeUInt32(20003, hPIHFPPEGEB_);
+      if (nLJLPBDDDDK_ != 0) {
+        output.writeUInt32(10, nLJLPBDDDDK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -365,6 +365,18 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
         }
         avatarIdListMemoizedSerializedSize = dataSize;
       }
+      if (kBFCGCEBMKG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, kBFCGCEBMKG_);
+      }
+      if (cHCJDFFOEDI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, cHCJDFFOEDI_);
+      }
+      if (jCLHKKDGNCD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, jCLHKKDGNCD_);
+      }
       if (java.lang.Float.floatToRawIntBits(bonusProbability_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(8, bonusProbability_);
@@ -373,21 +385,9 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, challengeId_);
       }
-      if (dAEPBFLMGIA_ != 0) {
+      if (nLJLPBDDDDK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dAEPBFLMGIA_);
-      }
-      if (lGBBIHMBIOM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lGBBIHMBIOM_);
-      }
-      if (iOOGDKCHEAM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, iOOGDKCHEAM_);
-      }
-      if (hPIHFPPEGEB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, hPIHFPPEGEB_);
+          .computeUInt32Size(10, nLJLPBDDDDK_);
       }
       return size;
     }
@@ -413,26 +413,26 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo other = (emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo) obj;
 
-      if (!getAvatarIdListList()
-          .equals(other.getAvatarIdListList())) return false;
       if (getPathId()
           != other.getPathId()) return false;
-      if (getDAEPBFLMGIA()
-          != other.getDAEPBFLMGIA()) return false;
+      if (state_ != other.state_) return false;
+      if (getStartTime()
+          != other.getStartTime()) return false;
+      if (!getAvatarIdListList()
+          .equals(other.getAvatarIdListList())) return false;
+      if (getKBFCGCEBMKG()
+          != other.getKBFCGCEBMKG()) return false;
+      if (getCHCJDFFOEDI()
+          != other.getCHCJDFFOEDI()) return false;
+      if (getJCLHKKDGNCD()
+          != other.getJCLHKKDGNCD()) return false;
       if (java.lang.Float.floatToIntBits(getBonusProbability())
           != java.lang.Float.floatToIntBits(
               other.getBonusProbability())) return false;
-      if (getLGBBIHMBIOM()
-          != other.getLGBBIHMBIOM()) return false;
       if (getChallengeId()
           != other.getChallengeId()) return false;
-      if (getIOOGDKCHEAM()
-          != other.getIOOGDKCHEAM()) return false;
-      if (state_ != other.state_) return false;
-      if (getHPIHFPPEGEB()
-          != other.getHPIHFPPEGEB()) return false;
-      if (getStartTime()
-          != other.getStartTime()) return false;
+      if (getNLJLPBDDDDK()
+          != other.getNLJLPBDDDDK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -444,29 +444,29 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATH_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPathId();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + state_;
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime();
       if (getAvatarIdListCount() > 0) {
         hash = (37 * hash) + AVATAR_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarIdListList().hashCode();
       }
-      hash = (37 * hash) + PATH_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPathId();
-      hash = (37 * hash) + DAEPBFLMGIA_FIELD_NUMBER;
-      hash = (53 * hash) + getDAEPBFLMGIA();
+      hash = (37 * hash) + KBFCGCEBMKG_FIELD_NUMBER;
+      hash = (53 * hash) + getKBFCGCEBMKG();
+      hash = (37 * hash) + CHCJDFFOEDI_FIELD_NUMBER;
+      hash = (53 * hash) + getCHCJDFFOEDI();
+      hash = (37 * hash) + JCLHKKDGNCD_FIELD_NUMBER;
+      hash = (53 * hash) + getJCLHKKDGNCD();
       hash = (37 * hash) + BONUS_PROBABILITY_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getBonusProbability());
-      hash = (37 * hash) + LGBBIHMBIOM_FIELD_NUMBER;
-      hash = (53 * hash) + getLGBBIHMBIOM();
       hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeId();
-      hash = (37 * hash) + IOOGDKCHEAM_FIELD_NUMBER;
-      hash = (53 * hash) + getIOOGDKCHEAM();
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + state_;
-      hash = (37 * hash) + HPIHFPPEGEB_FIELD_NUMBER;
-      hash = (53 * hash) + getHPIHFPPEGEB();
-      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartTime();
+      hash = (37 * hash) + NLJLPBDDDDK_FIELD_NUMBER;
+      hash = (53 * hash) + getNLJLPBDDDDK();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -598,16 +598,16 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarIdList_ = emptyIntList();
         pathId_ = 0;
-        dAEPBFLMGIA_ = 0;
-        bonusProbability_ = 0F;
-        lGBBIHMBIOM_ = 0;
-        challengeId_ = 0;
-        iOOGDKCHEAM_ = 0;
         state_ = 0;
-        hPIHFPPEGEB_ = 0;
         startTime_ = 0;
+        avatarIdList_ = emptyIntList();
+        kBFCGCEBMKG_ = 0;
+        cHCJDFFOEDI_ = 0;
+        jCLHKKDGNCD_ = 0;
+        bonusProbability_ = 0F;
+        challengeId_ = 0;
+        nLJLPBDDDDK_ = 0;
         return this;
       }
 
@@ -642,35 +642,35 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.pathId_ = pathId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.state_ = state_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           avatarIdList_.makeImmutable();
           result.avatarIdList_ = avatarIdList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pathId_ = pathId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dAEPBFLMGIA_ = dAEPBFLMGIA_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bonusProbability_ = bonusProbability_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.lGBBIHMBIOM_ = lGBBIHMBIOM_;
+          result.kBFCGCEBMKG_ = kBFCGCEBMKG_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.challengeId_ = challengeId_;
+          result.cHCJDFFOEDI_ = cHCJDFFOEDI_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.iOOGDKCHEAM_ = iOOGDKCHEAM_;
+          result.jCLHKKDGNCD_ = jCLHKKDGNCD_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.state_ = state_;
+          result.bonusProbability_ = bonusProbability_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.hPIHFPPEGEB_ = hPIHFPPEGEB_;
+          result.challengeId_ = challengeId_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.startTime_ = startTime_;
+          result.nLJLPBDDDDK_ = nLJLPBDDDDK_;
         }
       }
 
@@ -686,43 +686,43 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo other) {
         if (other == emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.getDefaultInstance()) return this;
+        if (other.getPathId() != 0) {
+          setPathId(other.getPathId());
+        }
+        if (other.state_ != 0) {
+          setStateValue(other.getStateValue());
+        }
+        if (other.getStartTime() != 0) {
+          setStartTime(other.getStartTime());
+        }
         if (!other.avatarIdList_.isEmpty()) {
           if (avatarIdList_.isEmpty()) {
             avatarIdList_ = other.avatarIdList_;
             avatarIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000008;
           } else {
             ensureAvatarIdListIsMutable();
             avatarIdList_.addAll(other.avatarIdList_);
           }
           onChanged();
         }
-        if (other.getPathId() != 0) {
-          setPathId(other.getPathId());
+        if (other.getKBFCGCEBMKG() != 0) {
+          setKBFCGCEBMKG(other.getKBFCGCEBMKG());
         }
-        if (other.getDAEPBFLMGIA() != 0) {
-          setDAEPBFLMGIA(other.getDAEPBFLMGIA());
+        if (other.getCHCJDFFOEDI() != 0) {
+          setCHCJDFFOEDI(other.getCHCJDFFOEDI());
+        }
+        if (other.getJCLHKKDGNCD() != 0) {
+          setJCLHKKDGNCD(other.getJCLHKKDGNCD());
         }
         if (java.lang.Float.floatToRawIntBits(other.getBonusProbability()) != 0) {
           setBonusProbability(other.getBonusProbability());
         }
-        if (other.getLGBBIHMBIOM() != 0) {
-          setLGBBIHMBIOM(other.getLGBBIHMBIOM());
-        }
         if (other.getChallengeId() != 0) {
           setChallengeId(other.getChallengeId());
         }
-        if (other.getIOOGDKCHEAM() != 0) {
-          setIOOGDKCHEAM(other.getIOOGDKCHEAM());
-        }
-        if (other.state_ != 0) {
-          setStateValue(other.getStateValue());
-        }
-        if (other.getHPIHFPPEGEB() != 0) {
-          setHPIHFPPEGEB(other.getHPIHFPPEGEB());
-        }
-        if (other.getStartTime() != 0) {
-          setStartTime(other.getStartTime());
+        if (other.getNLJLPBDDDDK() != 0) {
+          setNLJLPBDDDDK(other.getNLJLPBDDDDK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -750,17 +750,17 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 pathId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 state_ = input.readEnum();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -779,36 +779,36 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
                 input.popLimit(limit);
                 break;
               } // case 34
+              case 40: {
+                kBFCGCEBMKG_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                cHCJDFFOEDI_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                jCLHKKDGNCD_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               case 69: {
                 bonusProbability_ = input.readFloat();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 69
               case 72: {
                 challengeId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
-              case 160000: {
-                dAEPBFLMGIA_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                lGBBIHMBIOM_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
-              case 160016: {
-                iOOGDKCHEAM_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160016
-              case 160024: {
-                hPIHFPPEGEB_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160024
+              } // case 72
+              case 80: {
+                nLJLPBDDDDK_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -826,12 +826,128 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int pathId_ ;
+      /**
+       * <code>uint32 path_id = 1;</code>
+       * @return The pathId.
+       */
+      @java.lang.Override
+      public int getPathId() {
+        return pathId_;
+      }
+      /**
+       * <code>uint32 path_id = 1;</code>
+       * @param value The pathId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPathId(int value) {
+
+        pathId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 path_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPathId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pathId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ = 0;
+      /**
+       * <code>.ExpeditionState state = 2;</code>
+       * @return The enum numeric value on the wire for state.
+       */
+      @java.lang.Override public int getStateValue() {
+        return state_;
+      }
+      /**
+       * <code>.ExpeditionState state = 2;</code>
+       * @param value The enum numeric value on the wire for state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStateValue(int value) {
+        state_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ExpeditionState state = 2;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState() {
+        emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState result = emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.forNumber(state_);
+        return result == null ? emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ExpeditionState state = 2;</code>
+       * @param value The state to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setState(emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        state_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ExpeditionState state = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int startTime_ ;
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return The startTime.
+       */
+      @java.lang.Override
+      public int getStartTime() {
+        return startTime_;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(int value) {
+
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        startTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
       private void ensureAvatarIdListIsMutable() {
         if (!avatarIdList_.isModifiable()) {
           avatarIdList_ = makeMutableCopy(avatarIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
       }
       /**
        * <code>repeated uint32 avatar_id_list = 4;</code>
@@ -868,7 +984,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -881,7 +997,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -895,7 +1011,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
         ensureAvatarIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, avatarIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -905,71 +1021,103 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearAvatarIdList() {
         avatarIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private int pathId_ ;
+      private int kBFCGCEBMKG_ ;
       /**
-       * <code>uint32 path_id = 1;</code>
-       * @return The pathId.
+       * <code>uint32 KBFCGCEBMKG = 5;</code>
+       * @return The kBFCGCEBMKG.
        */
       @java.lang.Override
-      public int getPathId() {
-        return pathId_;
+      public int getKBFCGCEBMKG() {
+        return kBFCGCEBMKG_;
       }
       /**
-       * <code>uint32 path_id = 1;</code>
-       * @param value The pathId to set.
+       * <code>uint32 KBFCGCEBMKG = 5;</code>
+       * @param value The kBFCGCEBMKG to set.
        * @return This builder for chaining.
        */
-      public Builder setPathId(int value) {
+      public Builder setKBFCGCEBMKG(int value) {
 
-        pathId_ = value;
-        bitField0_ |= 0x00000002;
+        kBFCGCEBMKG_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 path_id = 1;</code>
+       * <code>uint32 KBFCGCEBMKG = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPathId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        pathId_ = 0;
+      public Builder clearKBFCGCEBMKG() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        kBFCGCEBMKG_ = 0;
         onChanged();
         return this;
       }
 
-      private int dAEPBFLMGIA_ ;
+      private int cHCJDFFOEDI_ ;
       /**
-       * <code>uint32 DAEPBFLMGIA = 20000;</code>
-       * @return The dAEPBFLMGIA.
+       * <code>uint32 CHCJDFFOEDI = 6;</code>
+       * @return The cHCJDFFOEDI.
        */
       @java.lang.Override
-      public int getDAEPBFLMGIA() {
-        return dAEPBFLMGIA_;
+      public int getCHCJDFFOEDI() {
+        return cHCJDFFOEDI_;
       }
       /**
-       * <code>uint32 DAEPBFLMGIA = 20000;</code>
-       * @param value The dAEPBFLMGIA to set.
+       * <code>uint32 CHCJDFFOEDI = 6;</code>
+       * @param value The cHCJDFFOEDI to set.
        * @return This builder for chaining.
        */
-      public Builder setDAEPBFLMGIA(int value) {
+      public Builder setCHCJDFFOEDI(int value) {
 
-        dAEPBFLMGIA_ = value;
-        bitField0_ |= 0x00000004;
+        cHCJDFFOEDI_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DAEPBFLMGIA = 20000;</code>
+       * <code>uint32 CHCJDFFOEDI = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDAEPBFLMGIA() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        dAEPBFLMGIA_ = 0;
+      public Builder clearCHCJDFFOEDI() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        cHCJDFFOEDI_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jCLHKKDGNCD_ ;
+      /**
+       * <code>uint32 JCLHKKDGNCD = 7;</code>
+       * @return The jCLHKKDGNCD.
+       */
+      @java.lang.Override
+      public int getJCLHKKDGNCD() {
+        return jCLHKKDGNCD_;
+      }
+      /**
+       * <code>uint32 JCLHKKDGNCD = 7;</code>
+       * @param value The jCLHKKDGNCD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJCLHKKDGNCD(int value) {
+
+        jCLHKKDGNCD_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JCLHKKDGNCD = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJCLHKKDGNCD() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        jCLHKKDGNCD_ = 0;
         onChanged();
         return this;
       }
@@ -991,7 +1139,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       public Builder setBonusProbability(float value) {
 
         bonusProbability_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1000,40 +1148,8 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearBonusProbability() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000080);
         bonusProbability_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int lGBBIHMBIOM_ ;
-      /**
-       * <code>uint32 LGBBIHMBIOM = 20001;</code>
-       * @return The lGBBIHMBIOM.
-       */
-      @java.lang.Override
-      public int getLGBBIHMBIOM() {
-        return lGBBIHMBIOM_;
-      }
-      /**
-       * <code>uint32 LGBBIHMBIOM = 20001;</code>
-       * @param value The lGBBIHMBIOM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLGBBIHMBIOM(int value) {
-
-        lGBBIHMBIOM_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LGBBIHMBIOM = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLGBBIHMBIOM() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        lGBBIHMBIOM_ = 0;
         onChanged();
         return this;
       }
@@ -1055,7 +1171,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
       public Builder setChallengeId(int value) {
 
         challengeId_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1064,156 +1180,40 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearChallengeId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000100);
         challengeId_ = 0;
         onChanged();
         return this;
       }
 
-      private int iOOGDKCHEAM_ ;
+      private int nLJLPBDDDDK_ ;
       /**
-       * <code>uint32 IOOGDKCHEAM = 20002;</code>
-       * @return The iOOGDKCHEAM.
+       * <code>uint32 NLJLPBDDDDK = 10;</code>
+       * @return The nLJLPBDDDDK.
        */
       @java.lang.Override
-      public int getIOOGDKCHEAM() {
-        return iOOGDKCHEAM_;
+      public int getNLJLPBDDDDK() {
+        return nLJLPBDDDDK_;
       }
       /**
-       * <code>uint32 IOOGDKCHEAM = 20002;</code>
-       * @param value The iOOGDKCHEAM to set.
+       * <code>uint32 NLJLPBDDDDK = 10;</code>
+       * @param value The nLJLPBDDDDK to set.
        * @return This builder for chaining.
        */
-      public Builder setIOOGDKCHEAM(int value) {
+      public Builder setNLJLPBDDDDK(int value) {
 
-        iOOGDKCHEAM_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 IOOGDKCHEAM = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIOOGDKCHEAM() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        iOOGDKCHEAM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int state_ = 0;
-      /**
-       * <code>.ExpeditionState state = 2;</code>
-       * @return The enum numeric value on the wire for state.
-       */
-      @java.lang.Override public int getStateValue() {
-        return state_;
-      }
-      /**
-       * <code>.ExpeditionState state = 2;</code>
-       * @param value The enum numeric value on the wire for state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStateValue(int value) {
-        state_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ExpeditionState state = 2;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState getState() {
-        emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState result = emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.forNumber(state_);
-        return result == null ? emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.ExpeditionState state = 2;</code>
-       * @param value The state to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setState(emu.grasscutter.net.proto.ExpeditionStateOuterClass.ExpeditionState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000080;
-        state_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ExpeditionState state = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hPIHFPPEGEB_ ;
-      /**
-       * <code>uint32 HPIHFPPEGEB = 20003;</code>
-       * @return The hPIHFPPEGEB.
-       */
-      @java.lang.Override
-      public int getHPIHFPPEGEB() {
-        return hPIHFPPEGEB_;
-      }
-      /**
-       * <code>uint32 HPIHFPPEGEB = 20003;</code>
-       * @param value The hPIHFPPEGEB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHPIHFPPEGEB(int value) {
-
-        hPIHFPPEGEB_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 HPIHFPPEGEB = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHPIHFPPEGEB() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        hPIHFPPEGEB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int startTime_ ;
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @return The startTime.
-       */
-      @java.lang.Override
-      public int getStartTime() {
-        return startTime_;
-      }
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @param value The startTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStartTime(int value) {
-
-        startTime_ = value;
+        nLJLPBDDDDK_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 start_time = 3;</code>
+       * <code>uint32 NLJLPBDDDDK = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStartTime() {
+      public Builder clearNLJLPBDDDDK() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        startTime_ = 0;
+        nLJLPBDDDDK_ = 0;
         onChanged();
         return this;
       }
@@ -1284,14 +1284,14 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030ExpeditionPathInfo.proto\032\025ExpeditionSt" +
-      "ate.proto\"\377\001\n\022ExpeditionPathInfo\022\026\n\016avat" +
-      "ar_id_list\030\004 \003(\r\022\017\n\007path_id\030\001 \001(\r\022\025\n\013DAE" +
-      "PBFLMGIA\030\240\234\001 \001(\r\022\031\n\021bonus_probability\030\010 " +
-      "\001(\002\022\025\n\013LGBBIHMBIOM\030\241\234\001 \001(\r\022\024\n\014challenge_" +
-      "id\030\t \001(\r\022\025\n\013IOOGDKCHEAM\030\242\234\001 \001(\r\022\037\n\005state" +
-      "\030\002 \001(\0162\020.ExpeditionState\022\025\n\013HPIHFPPEGEB\030" +
-      "\243\234\001 \001(\r\022\022\n\nstart_time\030\003 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "ate.proto\"\367\001\n\022ExpeditionPathInfo\022\017\n\007path" +
+      "_id\030\001 \001(\r\022\037\n\005state\030\002 \001(\0162\020.ExpeditionSta" +
+      "te\022\022\n\nstart_time\030\003 \001(\r\022\026\n\016avatar_id_list" +
+      "\030\004 \003(\r\022\023\n\013KBFCGCEBMKG\030\005 \001(\r\022\023\n\013CHCJDFFOE" +
+      "DI\030\006 \001(\r\022\023\n\013JCLHKKDGNCD\030\007 \001(\r\022\031\n\021bonus_p" +
+      "robability\030\010 \001(\002\022\024\n\014challenge_id\030\t \001(\r\022\023" +
+      "\n\013NLJLPBDDDDK\030\n \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1303,7 +1303,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     internal_static_ExpeditionPathInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ExpeditionPathInfo_descriptor,
-        new java.lang.String[] { "AvatarIdList", "PathId", "DAEPBFLMGIA", "BonusProbability", "LGBBIHMBIOM", "ChallengeId", "IOOGDKCHEAM", "State", "HPIHFPPEGEB", "StartTime", });
+        new java.lang.String[] { "PathId", "State", "StartTime", "AvatarIdList", "KBFCGCEBMKG", "CHCJDFFOEDI", "JCLHKKDGNCD", "BonusProbability", "ChallengeId", "NLJLPBDDDDK", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ExpeditionStateOuterClass.getDescriptor();
   }

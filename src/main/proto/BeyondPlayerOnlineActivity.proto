@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondPlayerOnlineActivity {
+  BeyondPlayerOnlineActivity_NONE = 0;
+  BeyondPlayerOnlineActivity_HALL = 1;
+  BeyondPlayerOnlineActivity_DUNGEON = 2;
+  BeyondPlayerOnlineActivity_EDIT = 3;
+}

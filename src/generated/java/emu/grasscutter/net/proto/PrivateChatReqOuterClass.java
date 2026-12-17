@@ -31,72 +31,76 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 3;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return Whether the text field is set.
      */
     boolean hasText();
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return The text.
      */
     java.lang.String getText();
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return The bytes for text.
      */
     com.google.protobuf.ByteString
         getTextBytes();
 
     /**
-     * <code>uint32 icon = 7;</code>
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     * @return Whether the beyondCostumeShareCode field is set.
+     */
+    boolean hasBeyondCostumeShareCode();
+    /**
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     * @return The beyondCostumeShareCode.
+     */
+    emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode getBeyondCostumeShareCode();
+    /**
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     */
+    emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder();
+
+    /**
+     * <code>uint32 icon = 13;</code>
      * @return Whether the icon field is set.
      */
     boolean hasIcon();
     /**
-     * <code>uint32 icon = 7;</code>
+     * <code>uint32 icon = 13;</code>
      * @return The icon.
      */
     int getIcon();
 
     /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     * @return Whether the beyondCostumeShareCode field is set.
-     */
-    boolean hasBeyondCostumeShareCode();
-    /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     * @return The beyondCostumeShareCode.
-     */
-    emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode getBeyondCostumeShareCode();
-    /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     */
-    emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder();
-
-    /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      * @return Whether the beyondLevelShare field is set.
      */
     boolean hasBeyondLevelShare();
     /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      * @return The beyondLevelShare.
      */
     emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare getBeyondLevelShare();
     /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      */
     emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder();
 
     emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq.ContentCase getContentCase();
   }
   /**
+   * <pre>
+   * CmdId: 27434
+   * </pre>
+   *
    * Protobuf type {@code PrivateChatReq}
    */
   public static final class PrivateChatReq extends
@@ -143,10 +147,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>bytes FEPAFANMNLK = 1;</code>
-       * @return The fEPAFANMNLK.
+       * <code>bytes share_code_data = 8;</code>
+       * @return The shareCodeData.
        */
-      com.google.protobuf.ByteString getFEPAFANMNLK();
+      com.google.protobuf.ByteString getShareCodeData();
     }
     /**
      * Protobuf type {@code PrivateChatReq._BeyondCostumeShareCode}
@@ -170,7 +174,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         super(builder);
       }
       private _BeyondCostumeShareCode() {
-        fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
+        shareCodeData_ = com.google.protobuf.ByteString.EMPTY;
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -191,15 +195,15 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                 emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.class, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.Builder.class);
       }
 
-      public static final int FEPAFANMNLK_FIELD_NUMBER = 1;
-      private com.google.protobuf.ByteString fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
+      public static final int SHARE_CODE_DATA_FIELD_NUMBER = 8;
+      private com.google.protobuf.ByteString shareCodeData_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes FEPAFANMNLK = 1;</code>
-       * @return The fEPAFANMNLK.
+       * <code>bytes share_code_data = 8;</code>
+       * @return The shareCodeData.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getFEPAFANMNLK() {
-        return fEPAFANMNLK_;
+      public com.google.protobuf.ByteString getShareCodeData() {
+        return shareCodeData_;
       }
 
       private byte memoizedIsInitialized = -1;
@@ -216,16 +220,16 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (!fEPAFANMNLK_.isEmpty()) {
-          output.writeBytes(1, fEPAFANMNLK_);
+        if (!shareCodeData_.isEmpty()) {
+          output.writeBytes(8, shareCodeData_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (!fEPAFANMNLK_.isEmpty()) {
+        if (!shareCodeData_.isEmpty()) {
           size += com.google.protobuf.CodedOutputStream
-            .computeBytesSize(1, fEPAFANMNLK_);
+            .computeBytesSize(8, shareCodeData_);
         }
         return size;
       }
@@ -251,8 +255,8 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode other = (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) obj;
 
-        if (!getFEPAFANMNLK()
-            .equals(other.getFEPAFANMNLK())) return false;
+        if (!getShareCodeData()
+            .equals(other.getShareCodeData())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -264,8 +268,8 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
-        hash = (37 * hash) + FEPAFANMNLK_FIELD_NUMBER;
-        hash = (53 * hash) + getFEPAFANMNLK().hashCode();
+        hash = (37 * hash) + SHARE_CODE_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getShareCodeData().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -397,7 +401,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
+          shareCodeData_ = com.google.protobuf.ByteString.EMPTY;
           return this;
         }
 
@@ -432,7 +436,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         private void buildPartial0(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.fEPAFANMNLK_ = fEPAFANMNLK_;
+            result.shareCodeData_ = shareCodeData_;
           }
         }
 
@@ -448,8 +452,8 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
 
         public Builder mergeFrom(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode other) {
           if (other == emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance()) return this;
-          if (!other.getFEPAFANMNLK().isEmpty()) {
-            setFEPAFANMNLK(other.getFEPAFANMNLK());
+          if (!other.getShareCodeData().isEmpty()) {
+            setShareCodeData(other.getShareCodeData());
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -475,11 +479,11 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                 case 0:
                   done = true;
                   break;
-                case 10: {
-                  fEPAFANMNLK_ = input.readBytes();
+                case 66: {
+                  shareCodeData_ = input.readBytes();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 10
+                } // case 66
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -497,34 +501,34 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         private int bitField0_;
 
-        private com.google.protobuf.ByteString fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
+        private com.google.protobuf.ByteString shareCodeData_ = com.google.protobuf.ByteString.EMPTY;
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
-         * @return The fEPAFANMNLK.
+         * <code>bytes share_code_data = 8;</code>
+         * @return The shareCodeData.
          */
         @java.lang.Override
-        public com.google.protobuf.ByteString getFEPAFANMNLK() {
-          return fEPAFANMNLK_;
+        public com.google.protobuf.ByteString getShareCodeData() {
+          return shareCodeData_;
         }
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
-         * @param value The fEPAFANMNLK to set.
+         * <code>bytes share_code_data = 8;</code>
+         * @param value The shareCodeData to set.
          * @return This builder for chaining.
          */
-        public Builder setFEPAFANMNLK(com.google.protobuf.ByteString value) {
+        public Builder setShareCodeData(com.google.protobuf.ByteString value) {
           java.util.Objects.requireNonNull(value);
-          fEPAFANMNLK_ = value;
+          shareCodeData_ = value;
           bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
+         * <code>bytes share_code_data = 8;</code>
          * @return This builder for chaining.
          */
-        public Builder clearFEPAFANMNLK() {
+        public Builder clearShareCodeData() {
           bitField0_ = (bitField0_ & ~0x00000001);
-          fEPAFANMNLK_ = getDefaultInstance().getFEPAFANMNLK();
+          shareCodeData_ = getDefaultInstance().getShareCodeData();
           onChanged();
           return this;
         }
@@ -585,22 +589,22 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
-       * @return The iENEGFFPHHO.
-       */
-      java.lang.String getIENEGFFPHHO();
-      /**
-       * <code>string IENEGFFPHHO = 7;</code>
-       * @return The bytes for iENEGFFPHHO.
-       */
-      com.google.protobuf.ByteString
-          getIENEGFFPHHOBytes();
-
-      /**
-       * <code>uint64 dungeon_guid = 10;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @return The dungeonGuid.
        */
       long getDungeonGuid();
+
+      /**
+       * <code>string NNBCKPEFHGF = 4;</code>
+       * @return The nNBCKPEFHGF.
+       */
+      java.lang.String getNNBCKPEFHGF();
+      /**
+       * <code>string NNBCKPEFHGF = 4;</code>
+       * @return The bytes for nNBCKPEFHGF.
+       */
+      com.google.protobuf.ByteString
+          getNNBCKPEFHGFBytes();
     }
     /**
      * Protobuf type {@code PrivateChatReq._BeyondLevelShare}
@@ -624,7 +628,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         super(builder);
       }
       private _BeyondLevelShare() {
-        iENEGFFPHHO_ = "";
+        nNBCKPEFHGF_ = "";
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -645,54 +649,54 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                 emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.class, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.Builder.class);
       }
 
-      public static final int IENEGFFPHHO_FIELD_NUMBER = 7;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object iENEGFFPHHO_ = "";
+      public static final int DUNGEON_GUID_FIELD_NUMBER = 2;
+      private long dungeonGuid_ = 0L;
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
-       * @return The iENEGFFPHHO.
+       * <code>uint64 dungeon_guid = 2;</code>
+       * @return The dungeonGuid.
        */
       @java.lang.Override
-      public java.lang.String getIENEGFFPHHO() {
-        java.lang.Object ref = iENEGFFPHHO_;
+      public long getDungeonGuid() {
+        return dungeonGuid_;
+      }
+
+      public static final int NNBCKPEFHGF_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object nNBCKPEFHGF_ = "";
+      /**
+       * <code>string NNBCKPEFHGF = 4;</code>
+       * @return The nNBCKPEFHGF.
+       */
+      @java.lang.Override
+      public java.lang.String getNNBCKPEFHGF() {
+        java.lang.Object ref = nNBCKPEFHGF_;
         if (ref instanceof java.lang.String) {
           return (java.lang.String) ref;
         } else {
           com.google.protobuf.ByteString bs = 
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          iENEGFFPHHO_ = s;
+          nNBCKPEFHGF_ = s;
           return s;
         }
       }
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
-       * @return The bytes for iENEGFFPHHO.
+       * <code>string NNBCKPEFHGF = 4;</code>
+       * @return The bytes for nNBCKPEFHGF.
        */
       @java.lang.Override
       public com.google.protobuf.ByteString
-          getIENEGFFPHHOBytes() {
-        java.lang.Object ref = iENEGFFPHHO_;
+          getNNBCKPEFHGFBytes() {
+        java.lang.Object ref = nNBCKPEFHGF_;
         if (ref instanceof java.lang.String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          iENEGFFPHHO_ = b;
+          nNBCKPEFHGF_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
-      }
-
-      public static final int DUNGEON_GUID_FIELD_NUMBER = 10;
-      private long dungeonGuid_ = 0L;
-      /**
-       * <code>uint64 dungeon_guid = 10;</code>
-       * @return The dungeonGuid.
-       */
-      @java.lang.Override
-      public long getDungeonGuid() {
-        return dungeonGuid_;
       }
 
       private byte memoizedIsInitialized = -1;
@@ -709,22 +713,22 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 7, iENEGFFPHHO_);
-        }
         if (dungeonGuid_ != 0L) {
-          output.writeUInt64(10, dungeonGuid_);
+          output.writeUInt64(2, dungeonGuid_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nNBCKPEFHGF_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 4, nNBCKPEFHGF_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(7, iENEGFFPHHO_);
-        }
         if (dungeonGuid_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(10, dungeonGuid_);
+            .computeUInt64Size(2, dungeonGuid_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nNBCKPEFHGF_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(4, nNBCKPEFHGF_);
         }
         return size;
       }
@@ -750,10 +754,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare other = (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) obj;
 
-        if (!getIENEGFFPHHO()
-            .equals(other.getIENEGFFPHHO())) return false;
         if (getDungeonGuid()
             != other.getDungeonGuid()) return false;
+        if (!getNNBCKPEFHGF()
+            .equals(other.getNNBCKPEFHGF())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -765,11 +769,11 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
-        hash = (37 * hash) + IENEGFFPHHO_FIELD_NUMBER;
-        hash = (53 * hash) + getIENEGFFPHHO().hashCode();
         hash = (37 * hash) + DUNGEON_GUID_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getDungeonGuid());
+        hash = (37 * hash) + NNBCKPEFHGF_FIELD_NUMBER;
+        hash = (53 * hash) + getNNBCKPEFHGF().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -901,8 +905,8 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          iENEGFFPHHO_ = "";
           dungeonGuid_ = 0L;
+          nNBCKPEFHGF_ = "";
           return this;
         }
 
@@ -937,10 +941,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         private void buildPartial0(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.iENEGFFPHHO_ = iENEGFFPHHO_;
+            result.dungeonGuid_ = dungeonGuid_;
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
-            result.dungeonGuid_ = dungeonGuid_;
+            result.nNBCKPEFHGF_ = nNBCKPEFHGF_;
           }
         }
 
@@ -956,13 +960,13 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
 
         public Builder mergeFrom(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare other) {
           if (other == emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance()) return this;
-          if (!other.getIENEGFFPHHO().isEmpty()) {
-            iENEGFFPHHO_ = other.iENEGFFPHHO_;
-            bitField0_ |= 0x00000001;
-            onChanged();
-          }
           if (other.getDungeonGuid() != 0L) {
             setDungeonGuid(other.getDungeonGuid());
+          }
+          if (!other.getNNBCKPEFHGF().isEmpty()) {
+            nNBCKPEFHGF_ = other.nNBCKPEFHGF_;
+            bitField0_ |= 0x00000002;
+            onChanged();
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -988,16 +992,16 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                 case 0:
                   done = true;
                   break;
-                case 58: {
-                  iENEGFFPHHO_ = input.readStringRequireUtf8();
+                case 16: {
+                  dungeonGuid_ = input.readUInt64();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 58
-                case 80: {
-                  dungeonGuid_ = input.readUInt64();
+                } // case 16
+                case 34: {
+                  nNBCKPEFHGF_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 80
+                } // case 34
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -1015,81 +1019,9 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         private int bitField0_;
 
-        private java.lang.Object iENEGFFPHHO_ = "";
-        /**
-         * <code>string IENEGFFPHHO = 7;</code>
-         * @return The iENEGFFPHHO.
-         */
-        public java.lang.String getIENEGFFPHHO() {
-          java.lang.Object ref = iENEGFFPHHO_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            iENEGFFPHHO_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <code>string IENEGFFPHHO = 7;</code>
-         * @return The bytes for iENEGFFPHHO.
-         */
-        public com.google.protobuf.ByteString
-            getIENEGFFPHHOBytes() {
-          java.lang.Object ref = iENEGFFPHHO_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            iENEGFFPHHO_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <code>string IENEGFFPHHO = 7;</code>
-         * @param value The iENEGFFPHHO to set.
-         * @return This builder for chaining.
-         */
-        public Builder setIENEGFFPHHO(
-            java.lang.String value) {
-          java.util.Objects.requireNonNull(value);
-          iENEGFFPHHO_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string IENEGFFPHHO = 7;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearIENEGFFPHHO() {
-          iENEGFFPHHO_ = getDefaultInstance().getIENEGFFPHHO();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string IENEGFFPHHO = 7;</code>
-         * @param value The bytes for iENEGFFPHHO to set.
-         * @return This builder for chaining.
-         */
-        public Builder setIENEGFFPHHOBytes(
-            com.google.protobuf.ByteString value) {
-          java.util.Objects.requireNonNull(value);
-          checkByteStringIsUtf8(value);
-          iENEGFFPHHO_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-
         private long dungeonGuid_ ;
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>uint64 dungeon_guid = 2;</code>
          * @return The dungeonGuid.
          */
         @java.lang.Override
@@ -1097,24 +1029,96 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           return dungeonGuid_;
         }
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>uint64 dungeon_guid = 2;</code>
          * @param value The dungeonGuid to set.
          * @return This builder for chaining.
          */
         public Builder setDungeonGuid(long value) {
 
           dungeonGuid_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint64 dungeon_guid = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearDungeonGuid() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          dungeonGuid_ = 0L;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object nNBCKPEFHGF_ = "";
+        /**
+         * <code>string NNBCKPEFHGF = 4;</code>
+         * @return The nNBCKPEFHGF.
+         */
+        public java.lang.String getNNBCKPEFHGF() {
+          java.lang.Object ref = nNBCKPEFHGF_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            nNBCKPEFHGF_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string NNBCKPEFHGF = 4;</code>
+         * @return The bytes for nNBCKPEFHGF.
+         */
+        public com.google.protobuf.ByteString
+            getNNBCKPEFHGFBytes() {
+          java.lang.Object ref = nNBCKPEFHGF_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            nNBCKPEFHGF_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string NNBCKPEFHGF = 4;</code>
+         * @param value The nNBCKPEFHGF to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNNBCKPEFHGF(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          nNBCKPEFHGF_ = value;
           bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>string NNBCKPEFHGF = 4;</code>
          * @return This builder for chaining.
          */
-        public Builder clearDungeonGuid() {
+        public Builder clearNNBCKPEFHGF() {
+          nNBCKPEFHGF_ = getDefaultInstance().getNNBCKPEFHGF();
           bitField0_ = (bitField0_ & ~0x00000002);
-          dungeonGuid_ = 0L;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string NNBCKPEFHGF = 4;</code>
+         * @param value The bytes for nNBCKPEFHGF to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNNBCKPEFHGFBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          nNBCKPEFHGF_ = value;
+          bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
@@ -1176,10 +1180,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
     public enum ContentCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      TEXT(5),
-      ICON(7),
-      BEYOND_COSTUME_SHARE_CODE(13),
-      BEYOND_LEVEL_SHARE(11),
+      TEXT(4),
+      BEYOND_COSTUME_SHARE_CODE(5),
+      ICON(13),
+      BEYOND_LEVEL_SHARE(14),
       CONTENT_NOT_SET(0);
       private final int value;
       private ContentCase(int value) {
@@ -1197,10 +1201,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
 
       public static ContentCase forNumber(int value) {
         switch (value) {
-          case 5: return TEXT;
-          case 7: return ICON;
-          case 13: return BEYOND_COSTUME_SHARE_CODE;
-          case 11: return BEYOND_LEVEL_SHARE;
+          case 4: return TEXT;
+          case 5: return BEYOND_COSTUME_SHARE_CODE;
+          case 13: return ICON;
+          case 14: return BEYOND_LEVEL_SHARE;
           case 0: return CONTENT_NOT_SET;
           default: return null;
         }
@@ -1216,10 +1220,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           contentCase_);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    public static final int TARGET_UID_FIELD_NUMBER = 3;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 3;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -1227,20 +1231,20 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       return targetUid_;
     }
 
-    public static final int TEXT_FIELD_NUMBER = 5;
+    public static final int TEXT_FIELD_NUMBER = 4;
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return Whether the text field is set.
      */
     public boolean hasText() {
-      return contentCase_ == 5;
+      return contentCase_ == 4;
     }
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return The text.
      */
     public java.lang.String getText() {
-      if (contentCase_ != 5) {
+      if (contentCase_ != 4) {
         return "";
       }
       java.lang.Object ref = content_;
@@ -1255,12 +1259,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       }
     }
     /**
-     * <code>string text = 5;</code>
+     * <code>string text = 4;</code>
      * @return The bytes for text.
      */
     public com.google.protobuf.ByteString
         getTextBytes() {
-      if (contentCase_ != 5) {
+      if (contentCase_ != 4) {
         return com.google.protobuf.ByteString.copyFromUtf8("");
       }
       java.lang.Object ref = content_;
@@ -1275,84 +1279,84 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       }
     }
 
-    public static final int ICON_FIELD_NUMBER = 7;
+    public static final int BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER = 5;
     /**
-     * <code>uint32 icon = 7;</code>
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     * @return Whether the beyondCostumeShareCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondCostumeShareCode() {
+      return contentCase_ == 5;
+    }
+    /**
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     * @return The beyondCostumeShareCode.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode getBeyondCostumeShareCode() {
+      if (contentCase_ == 5) {
+         return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
+      }
+      return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
+    }
+    /**
+     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder() {
+      if (contentCase_ == 5) {
+         return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
+      }
+      return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
+    }
+
+    public static final int ICON_FIELD_NUMBER = 13;
+    /**
+     * <code>uint32 icon = 13;</code>
      * @return Whether the icon field is set.
      */
     @java.lang.Override
     public boolean hasIcon() {
-      return contentCase_ == 7;
+      return contentCase_ == 13;
     }
     /**
-     * <code>uint32 icon = 7;</code>
+     * <code>uint32 icon = 13;</code>
      * @return The icon.
      */
     @java.lang.Override
     public int getIcon() {
-      if (contentCase_ == 7) {
+      if (contentCase_ == 13) {
         return (java.lang.Integer) content_;
       }
       return 0;
     }
 
-    public static final int BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER = 13;
+    public static final int BEYOND_LEVEL_SHARE_FIELD_NUMBER = 14;
     /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     * @return Whether the beyondCostumeShareCode field is set.
-     */
-    @java.lang.Override
-    public boolean hasBeyondCostumeShareCode() {
-      return contentCase_ == 13;
-    }
-    /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     * @return The beyondCostumeShareCode.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode getBeyondCostumeShareCode() {
-      if (contentCase_ == 13) {
-         return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
-      }
-      return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
-    }
-    /**
-     * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder() {
-      if (contentCase_ == 13) {
-         return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
-      }
-      return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
-    }
-
-    public static final int BEYOND_LEVEL_SHARE_FIELD_NUMBER = 11;
-    /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      * @return Whether the beyondLevelShare field is set.
      */
     @java.lang.Override
     public boolean hasBeyondLevelShare() {
-      return contentCase_ == 11;
+      return contentCase_ == 14;
     }
     /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      * @return The beyondLevelShare.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare getBeyondLevelShare() {
-      if (contentCase_ == 11) {
+      if (contentCase_ == 14) {
          return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_;
       }
       return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
     }
     /**
-     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+     * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder() {
-      if (contentCase_ == 11) {
+      if (contentCase_ == 14) {
          return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_;
       }
       return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
@@ -1372,45 +1376,45 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (contentCase_ == 5) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, content_);
-      }
       if (targetUid_ != 0) {
-        output.writeUInt32(6, targetUid_);
+        output.writeUInt32(3, targetUid_);
       }
-      if (contentCase_ == 7) {
-        output.writeUInt32(
-            7, (int)((java.lang.Integer) content_));
+      if (contentCase_ == 4) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, content_);
       }
-      if (contentCase_ == 11) {
-        output.writeMessage(11, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_);
+      if (contentCase_ == 5) {
+        output.writeMessage(5, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_);
       }
       if (contentCase_ == 13) {
-        output.writeMessage(13, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_);
+        output.writeUInt32(
+            13, (int)((java.lang.Integer) content_));
+      }
+      if (contentCase_ == 14) {
+        output.writeMessage(14, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (contentCase_ == 5) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, content_);
-      }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, targetUid_);
+          .computeUInt32Size(3, targetUid_);
       }
-      if (contentCase_ == 7) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              7, (int)((java.lang.Integer) content_));
+      if (contentCase_ == 4) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, content_);
       }
-      if (contentCase_ == 11) {
+      if (contentCase_ == 5) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_);
+          .computeMessageSize(5, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_);
       }
       if (contentCase_ == 13) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_);
+          .computeUInt32Size(
+              13, (int)((java.lang.Integer) content_));
+      }
+      if (contentCase_ == 14) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_);
       }
       return size;
     }
@@ -1440,19 +1444,19 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           != other.getTargetUid()) return false;
       if (!getContentCase().equals(other.getContentCase())) return false;
       switch (contentCase_) {
-        case 5:
+        case 4:
           if (!getText()
               .equals(other.getText())) return false;
           break;
-        case 7:
-          if (getIcon()
-              != other.getIcon()) return false;
-          break;
-        case 13:
+        case 5:
           if (!getBeyondCostumeShareCode()
               .equals(other.getBeyondCostumeShareCode())) return false;
           break;
-        case 11:
+        case 13:
+          if (getIcon()
+              != other.getIcon()) return false;
+          break;
+        case 14:
           if (!getBeyondLevelShare()
               .equals(other.getBeyondLevelShare())) return false;
           break;
@@ -1473,19 +1477,19 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
       hash = (53 * hash) + getTargetUid();
       switch (contentCase_) {
-        case 5:
+        case 4:
           hash = (37 * hash) + TEXT_FIELD_NUMBER;
           hash = (53 * hash) + getText().hashCode();
           break;
-        case 7:
-          hash = (37 * hash) + ICON_FIELD_NUMBER;
-          hash = (53 * hash) + getIcon();
-          break;
-        case 13:
+        case 5:
           hash = (37 * hash) + BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondCostumeShareCode().hashCode();
           break;
-        case 11:
+        case 13:
+          hash = (37 * hash) + ICON_FIELD_NUMBER;
+          hash = (53 * hash) + getIcon();
+          break;
+        case 14:
           hash = (37 * hash) + BEYOND_LEVEL_SHARE_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondLevelShare().hashCode();
           break;
@@ -1590,6 +1594,10 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27434
+     * </pre>
+     *
      * Protobuf type {@code PrivateChatReq}
      */
     public static final class Builder extends
@@ -1674,11 +1682,11 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       private void buildPartialOneofs(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq result) {
         result.contentCase_ = contentCase_;
         result.content_ = this.content_;
-        if (contentCase_ == 13 &&
+        if (contentCase_ == 5 &&
             beyondCostumeShareCodeBuilder_ != null) {
           result.content_ = beyondCostumeShareCodeBuilder_.build();
         }
-        if (contentCase_ == 11 &&
+        if (contentCase_ == 14 &&
             beyondLevelShareBuilder_ != null) {
           result.content_ = beyondLevelShareBuilder_.build();
         }
@@ -1701,17 +1709,17 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (other.getContentCase()) {
           case TEXT: {
-            contentCase_ = 5;
+            contentCase_ = 4;
             content_ = other.content_;
             onChanged();
             break;
           }
-          case ICON: {
-            setIcon(other.getIcon());
-            break;
-          }
           case BEYOND_COSTUME_SHARE_CODE: {
             mergeBeyondCostumeShareCode(other.getBeyondCostumeShareCode());
+            break;
+          }
+          case ICON: {
+            setIcon(other.getIcon());
             break;
           }
           case BEYOND_LEVEL_SHARE: {
@@ -1746,35 +1754,35 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 42: {
-                contentCase_ = 5;
-                content_ = input.readStringRequireUtf8();
-                break;
-              } // case 42
-              case 48: {
+              case 24: {
                 targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
-                content_ = input.readUInt32();
-                contentCase_ = 7;
+              } // case 24
+              case 34: {
+                contentCase_ = 4;
+                content_ = input.readStringRequireUtf8();
                 break;
-              } // case 56
-              case 90: {
-                input.readMessage(
-                    internalGetBeyondLevelShareFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 11;
-                break;
-              } // case 90
-              case 106: {
+              } // case 34
+              case 42: {
                 input.readMessage(
                     internalGetBeyondCostumeShareCodeFieldBuilder().getBuilder(),
                     extensionRegistry);
+                contentCase_ = 5;
+                break;
+              } // case 42
+              case 104: {
+                content_ = input.readUInt32();
                 contentCase_ = 13;
                 break;
-              } // case 106
+              } // case 104
+              case 114: {
+                input.readMessage(
+                    internalGetBeyondLevelShareFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 14;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1809,7 +1817,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -1817,7 +1825,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -1829,7 +1837,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -1840,20 +1848,20 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       }
 
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @return Whether the text field is set.
        */
       @java.lang.Override
       public boolean hasText() {
-        return contentCase_ == 5;
+        return contentCase_ == 4;
       }
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @return The text.
        */
       @java.lang.Override
       public java.lang.String getText() {
-        if (contentCase_ != 5) {
+        if (contentCase_ != 4) {
           return "";
         }
         java.lang.Object ref = content_;
@@ -1868,13 +1876,13 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @return The bytes for text.
        */
       @java.lang.Override
       public com.google.protobuf.ByteString
           getTextBytes() {
-        if (contentCase_ != 5) {
+        if (contentCase_ != 4) {
           return com.google.protobuf.ByteString.copyFromUtf8(        "");
         }
         java.lang.Object ref = content_;
@@ -1889,24 +1897,24 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @param value The text to set.
        * @return This builder for chaining.
        */
       public Builder setText(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        contentCase_ = 5;
+        contentCase_ = 4;
         content_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearText() {
-        if (contentCase_ == 5) {
+        if (contentCase_ == 4) {
           contentCase_ = 0;
           content_ = null;
           onChanged();
@@ -1914,7 +1922,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>string text = 5;</code>
+       * <code>string text = 4;</code>
        * @param value The bytes for text to set.
        * @return This builder for chaining.
        */
@@ -1922,84 +1930,42 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        contentCase_ = 5;
+        contentCase_ = 4;
         content_ = value;
         onChanged();
-        return this;
-      }
-
-      /**
-       * <code>uint32 icon = 7;</code>
-       * @return Whether the icon field is set.
-       */
-      public boolean hasIcon() {
-        return contentCase_ == 7;
-      }
-      /**
-       * <code>uint32 icon = 7;</code>
-       * @return The icon.
-       */
-      public int getIcon() {
-        if (contentCase_ == 7) {
-          return (java.lang.Integer) content_;
-        }
-        return 0;
-      }
-      /**
-       * <code>uint32 icon = 7;</code>
-       * @param value The icon to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIcon(int value) {
-
-        contentCase_ = 7;
-        content_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 icon = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIcon() {
-        if (contentCase_ == 7) {
-          contentCase_ = 0;
-          content_ = null;
-          onChanged();
-        }
         return this;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.Builder, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder> beyondCostumeShareCodeBuilder_;
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        * @return Whether the beyondCostumeShareCode field is set.
        */
       @java.lang.Override
       public boolean hasBeyondCostumeShareCode() {
-        return contentCase_ == 13;
+        return contentCase_ == 5;
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        * @return The beyondCostumeShareCode.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode getBeyondCostumeShareCode() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
         } else {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             return beyondCostumeShareCodeBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
         }
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       public Builder setBeyondCostumeShareCode(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode value) {
         if (beyondCostumeShareCodeBuilder_ == null) {
@@ -2009,11 +1975,11 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         } else {
           beyondCostumeShareCodeBuilder_.setMessage(value);
         }
-        contentCase_ = 13;
+        contentCase_ = 5;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       public Builder setBeyondCostumeShareCode(
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.Builder builderForValue) {
@@ -2023,15 +1989,15 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         } else {
           beyondCostumeShareCodeBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 13;
+        contentCase_ = 5;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       public Builder mergeBeyondCostumeShareCode(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode value) {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 13 &&
+          if (contentCase_ == 5 &&
               content_ != emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.newBuilder((emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_)
                 .mergeFrom(value).buildPartial();
@@ -2040,27 +2006,27 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           }
           onChanged();
         } else {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             beyondCostumeShareCodeBuilder_.mergeFrom(value);
           } else {
             beyondCostumeShareCodeBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 13;
+        contentCase_ = 5;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       public Builder clearBeyondCostumeShareCode() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -2069,33 +2035,33 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.Builder getBeyondCostumeShareCodeBuilder() {
         return internalGetBeyondCostumeShareCodeFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder() {
-        if ((contentCase_ == 13) && (beyondCostumeShareCodeBuilder_ != null)) {
+        if ((contentCase_ == 5) && (beyondCostumeShareCodeBuilder_ != null)) {
           return beyondCostumeShareCodeBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 13) {
+          if (contentCase_ == 5) {
             return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode) content_;
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
         }
       }
       /**
-       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 13;</code>
+       * <code>.PrivateChatReq._BeyondCostumeShareCode beyond_costume_share_code = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.Builder, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCodeOrBuilder> 
           internalGetBeyondCostumeShareCodeFieldBuilder() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (!(contentCase_ == 13)) {
+          if (!(contentCase_ == 5)) {
             content_ = emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondCostumeShareCode.getDefaultInstance();
           }
           beyondCostumeShareCodeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2105,41 +2071,83 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                   isClean());
           content_ = null;
         }
-        contentCase_ = 13;
+        contentCase_ = 5;
         onChanged();
         return beyondCostumeShareCodeBuilder_;
+      }
+
+      /**
+       * <code>uint32 icon = 13;</code>
+       * @return Whether the icon field is set.
+       */
+      public boolean hasIcon() {
+        return contentCase_ == 13;
+      }
+      /**
+       * <code>uint32 icon = 13;</code>
+       * @return The icon.
+       */
+      public int getIcon() {
+        if (contentCase_ == 13) {
+          return (java.lang.Integer) content_;
+        }
+        return 0;
+      }
+      /**
+       * <code>uint32 icon = 13;</code>
+       * @param value The icon to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIcon(int value) {
+
+        contentCase_ = 13;
+        content_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 icon = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIcon() {
+        if (contentCase_ == 13) {
+          contentCase_ = 0;
+          content_ = null;
+          onChanged();
+        }
+        return this;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.Builder, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShareOrBuilder> beyondLevelShareBuilder_;
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        * @return Whether the beyondLevelShare field is set.
        */
       @java.lang.Override
       public boolean hasBeyondLevelShare() {
-        return contentCase_ == 11;
+        return contentCase_ == 14;
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        * @return The beyondLevelShare.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare getBeyondLevelShare() {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_;
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
         } else {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             return beyondLevelShareBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
         }
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       public Builder setBeyondLevelShare(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare value) {
         if (beyondLevelShareBuilder_ == null) {
@@ -2149,11 +2157,11 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         } else {
           beyondLevelShareBuilder_.setMessage(value);
         }
-        contentCase_ = 11;
+        contentCase_ = 14;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       public Builder setBeyondLevelShare(
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.Builder builderForValue) {
@@ -2163,15 +2171,15 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         } else {
           beyondLevelShareBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 11;
+        contentCase_ = 14;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       public Builder mergeBeyondLevelShare(emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare value) {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 11 &&
+          if (contentCase_ == 14 &&
               content_ != emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.newBuilder((emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_)
                 .mergeFrom(value).buildPartial();
@@ -2180,27 +2188,27 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           }
           onChanged();
         } else {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             beyondLevelShareBuilder_.mergeFrom(value);
           } else {
             beyondLevelShareBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 11;
+        contentCase_ = 14;
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       public Builder clearBeyondLevelShare() {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -2209,33 +2217,33 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.Builder getBeyondLevelShareBuilder() {
         return internalGetBeyondLevelShareFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder() {
-        if ((contentCase_ == 11) && (beyondLevelShareBuilder_ != null)) {
+        if ((contentCase_ == 14) && (beyondLevelShareBuilder_ != null)) {
           return beyondLevelShareBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 11) {
+          if (contentCase_ == 14) {
             return (emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare) content_;
           }
           return emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
         }
       }
       /**
-       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 11;</code>
+       * <code>.PrivateChatReq._BeyondLevelShare beyond_level_share = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.Builder, emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShareOrBuilder> 
           internalGetBeyondLevelShareFieldBuilder() {
         if (beyondLevelShareBuilder_ == null) {
-          if (!(contentCase_ == 11)) {
+          if (!(contentCase_ == 14)) {
             content_ = emu.grasscutter.net.proto.PrivateChatReqOuterClass.PrivateChatReq._BeyondLevelShare.getDefaultInstance();
           }
           beyondLevelShareBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2245,7 +2253,7 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
                   isClean());
           content_ = null;
         }
-        contentCase_ = 11;
+        contentCase_ = 14;
         onChanged();
         return beyondLevelShareBuilder_;
       }
@@ -2325,16 +2333,16 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024PrivateChatReq.proto\"\316\002\n\016PrivateChatRe" +
-      "q\022\022\n\ntarget_uid\030\006 \001(\r\022\016\n\004text\030\005 \001(\tH\000\022\016\n" +
-      "\004icon\030\007 \001(\rH\000\022L\n\031beyond_costume_share_co" +
-      "de\030\r \001(\0132\'.PrivateChatReq._BeyondCostume" +
-      "ShareCodeH\000\022?\n\022beyond_level_share\030\013 \001(\0132" +
-      "!.PrivateChatReq._BeyondLevelShareH\000\032.\n\027" +
-      "_BeyondCostumeShareCode\022\023\n\013FEPAFANMNLK\030\001" +
-      " \001(\014\032>\n\021_BeyondLevelShare\022\023\n\013IENEGFFPHHO" +
-      "\030\007 \001(\t\022\024\n\014dungeon_guid\030\n \001(\004B\t\n\007contentB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\024PrivateChatReq.proto\"\322\002\n\016PrivateChatRe" +
+      "q\022\022\n\ntarget_uid\030\003 \001(\r\022\016\n\004text\030\004 \001(\tH\000\022L\n" +
+      "\031beyond_costume_share_code\030\005 \001(\0132\'.Priva" +
+      "teChatReq._BeyondCostumeShareCodeH\000\022\016\n\004i" +
+      "con\030\r \001(\rH\000\022?\n\022beyond_level_share\030\016 \001(\0132" +
+      "!.PrivateChatReq._BeyondLevelShareH\000\0322\n\027" +
+      "_BeyondCostumeShareCode\022\027\n\017share_code_da" +
+      "ta\030\010 \001(\014\032>\n\021_BeyondLevelShare\022\024\n\014dungeon" +
+      "_guid\030\002 \001(\004\022\023\n\013NNBCKPEFHGF\030\004 \001(\tB\t\n\007cont" +
+      "entB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2345,19 +2353,19 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
     internal_static_PrivateChatReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PrivateChatReq_descriptor,
-        new java.lang.String[] { "TargetUid", "Text", "Icon", "BeyondCostumeShareCode", "BeyondLevelShare", "Content", });
+        new java.lang.String[] { "TargetUid", "Text", "BeyondCostumeShareCode", "Icon", "BeyondLevelShare", "Content", });
     internal_static_PrivateChatReq__BeyondCostumeShareCode_descriptor =
       internal_static_PrivateChatReq_descriptor.getNestedType(0);
     internal_static_PrivateChatReq__BeyondCostumeShareCode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PrivateChatReq__BeyondCostumeShareCode_descriptor,
-        new java.lang.String[] { "FEPAFANMNLK", });
+        new java.lang.String[] { "ShareCodeData", });
     internal_static_PrivateChatReq__BeyondLevelShare_descriptor =
       internal_static_PrivateChatReq_descriptor.getNestedType(1);
     internal_static_PrivateChatReq__BeyondLevelShare_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PrivateChatReq__BeyondLevelShare_descriptor,
-        new java.lang.String[] { "IENEGFFPHHO", "DungeonGuid", });
+        new java.lang.String[] { "DungeonGuid", "NNBCKPEFHGF", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

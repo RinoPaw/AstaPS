@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AutoSaveDataTagType {
+  AutoSaveDataTagType_NONE = 0;
+  AutoSaveDataTagType_AUTO_SAVE_DATA = 1;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientFrogprintConfigTemplateNode.proto";
+import "BeyondClientFrogprintExecutionType.proto";
+
+message _BeyondClientFrogprintConfigTemplate {
+  uint32 OODDPOGAJII = 1;
+  repeated BeyondClientFrogprintConfigTemplateNode node_list = 2;
+  repeated BeyondClientFrogprintConfigTemplateNode LJJABDPBFKM = 3;
+  float MPNBLFBDDFH = 4;
+  BeyondClientFrogprintExecutionType type = 5;
+}

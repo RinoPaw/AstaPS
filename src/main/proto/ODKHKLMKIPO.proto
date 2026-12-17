@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message ODKHKLMKIPO {
+  bool color_enabled = 1;
+  int32 KEOFBEEECEC = 2;
+  float CLPGGLPLBGD = 3;
+  BeyondEnumType blend_mode = 4;
+  bool material_enabled = 5;
+  BeyondEnumType fill_material = 6;
+  float AIKBANBHCAJ = 7;
+  float PIENFFFFBJC = 8;
+  bool OAFKBNJCNDC = 9;
+  BeyondEnumType NGDJMLHPCJE = 10;
+}

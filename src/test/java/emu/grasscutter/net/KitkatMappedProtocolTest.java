@@ -9,29 +9,29 @@ import emu.grasscutter.net.proto.SceneEntityDrownReqOuterClass.SceneEntityDrownR
 import java.util.HexFormat;
 import org.junit.jupiter.api.Test;
 
-/** Previously mapped messages, with current 7.2 bindings and the remaining unbound routes. */
+/** Previously mapped messages, with current 7.3 bindings and the remaining unbound routes. */
 final class KitkatMappedProtocolTest {
     @Test
     void opcodesAreMapped() {
-        assertEquals(1724, PacketOpcodes.SceneEntityDrownReq);
+        assertEquals(5203, PacketOpcodes.SceneEntityDrownReq);
         assertEquals(0, PacketOpcodes.SceneEntityDrownRsp);
-        assertEquals(21369, PacketOpcodes.WorldPlayerReviveReq);
+        assertEquals(343, PacketOpcodes.WorldPlayerReviveReq);
         assertEquals(0, PacketOpcodes.WorldPlayerReviveRsp);
-        assertEquals(27218, PacketOpcodes.DungeonWayPointActivateReq);
-        assertEquals(25477, PacketOpcodes.HomeSceneJumpReq);
-        // Verified 7.2 portrait/frame Use-button requests; keep these enabled on migration.
-        assertEquals(22526, PacketOpcodes.SetPlayerHeadImageReq);
-        assertEquals(29096, PacketOpcodes.SetPlayerProfileFrameReq);
+        assertEquals(28706, PacketOpcodes.DungeonWayPointActivateReq);
+        assertEquals(1686, PacketOpcodes.HomeSceneJumpReq);
+        // Verified 7.3 portrait/frame Use-button requests; keep these enabled on migration.
+        assertEquals(6541, PacketOpcodes.SetPlayerHeadImageReq);
+        assertEquals(9867, PacketOpcodes.SetPlayerProfileFrameReq);
     }
 
     @Test
     void requestsUseCurrentFieldsAndRetainTheUnboundDrownDescriptor() throws Exception {
         // entity_id 5 on field 4, way_point_id 7 on field 14, is_enter_room_scene on field 9.
         assertEquals(
-                5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("2005")).getEntityId());
+                5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("0805")).getEntityId());
         assertEquals(
                 7,
-                DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("7007"))
+                DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("5007"))
                         .getWayPointId());
         assertTrue(
                 HomeSceneJumpReq.parseFrom(HexFormat.of().parseHex("4801")).getIsEnterRoomScene());
@@ -39,8 +39,8 @@ final class KitkatMappedProtocolTest {
 
     @Test
     void onlyVerifiedCurrentEmptyQueriesAreEnabled() {
-        // 这两条空请求均已核对 7.2 原生发包链。
-        assertEquals(3966, PacketOpcodes.GetWorldMpInfoReq);
-        assertEquals(20856, PacketOpcodes.GetMapMarkTipsReq);
+        // 这两条空请求均已核对 7.3 原生发包链。
+        assertEquals(5999, PacketOpcodes.GetWorldMpInfoReq);
+        assertEquals(9526, PacketOpcodes.GetMapMarkTipsReq);
     }
 }

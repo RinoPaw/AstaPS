@@ -6,14 +6,15 @@ import "ForwardType.proto";
 import "HitColliderType.proto";
 import "Vector.proto";
 
+// CmdId: 690
 message EvtBulletHitNotify {
-  Vector hit_point = 14;
-  Vector hit_normal = 5;
-  HitColliderType hit_collider_type = 3;
-  ForwardType forward_type = 2;
-  int32 hit_box_index = 4;
-  uint32 forward_peer = 9;
-  uint32 single_bullet_id = 20000;
-  uint32 entity_id = 12;
-  uint32 hit_entity_id = 20001;
+  ForwardType forward_type = 1;
+  Vector hit_point = 5;
+  uint32 hit_entity_id = 6;
+  HitColliderType hit_collider_type = 9;
+  uint32 entity_id = 10;
+  Vector hit_normal = 11;
+  uint32 single_bullet_id = 12;
+  uint32 forward_peer = 13;
+  int32 hit_box_index = 14;
 }

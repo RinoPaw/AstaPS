@@ -31,19 +31,19 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      * @return Whether the value field is set.
      */
     boolean hasValue();
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      * @return The value.
      */
-    emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP getValue();
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getValue();
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      */
-    emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder getValueOrBuilder();
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getValueOrBuilder();
   }
   /**
    * Protobuf type {@code BeyondParamValueConfigReference}
@@ -89,9 +89,9 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
 
     private int bitField0_;
     public static final int VALUE_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP value_;
+    private emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value_;
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      * @return Whether the value field is set.
      */
     @java.lang.Override
@@ -99,19 +99,19 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      * @return The value.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP getValue() {
-      return value_ == null ? emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.getDefaultInstance() : value_;
+    public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getValue() {
+      return value_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : value_;
     }
     /**
-     * <code>.EBADNHGKAAP value = 1;</code>
+     * <code>.BeyondLocalConfigReferenceData value = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder getValueOrBuilder() {
-      return value_ == null ? emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.getDefaultInstance() : value_;
+    public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getValueOrBuilder() {
+      return value_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -431,31 +431,31 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP value_;
+      private emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.Builder, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder> valueBuilder_;
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder> valueBuilder_;
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        * @return Whether the value field is set.
        */
       public boolean hasValue() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        * @return The value.
        */
-      public emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP getValue() {
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getValue() {
         if (valueBuilder_ == null) {
-          return value_ == null ? emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.getDefaultInstance() : value_;
+          return value_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : value_;
         } else {
           return valueBuilder_.getMessage();
         }
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
-      public Builder setValue(emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP value) {
+      public Builder setValue(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value) {
         if (valueBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           value_ = value;
@@ -467,10 +467,10 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
       public Builder setValue(
-          emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder builderForValue) {
         if (valueBuilder_ == null) {
           value_ = builderForValue.build();
         } else {
@@ -481,13 +481,13 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
-      public Builder mergeValue(emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP value) {
+      public Builder mergeValue(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value) {
         if (valueBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
             value_ != null &&
-            value_ != emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.getDefaultInstance()) {
+            value_ != emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance()) {
             getValueBuilder().mergeFrom(value);
           } else {
             value_ = value;
@@ -502,7 +502,7 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
       public Builder clearValue() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,33 +515,33 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
-      public emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.Builder getValueBuilder() {
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder getValueBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
         return internalGetValueFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
-      public emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder getValueOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getValueOrBuilder() {
         if (valueBuilder_ != null) {
           return valueBuilder_.getMessageOrBuilder();
         } else {
           return value_ == null ?
-              emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.getDefaultInstance() : value_;
+              emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : value_;
         }
       }
       /**
-       * <code>.EBADNHGKAAP value = 1;</code>
+       * <code>.BeyondLocalConfigReferenceData value = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.Builder, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder> 
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder> 
           internalGetValueFieldBuilder() {
         if (valueBuilder_ == null) {
           valueBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAP.Builder, emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.EBADNHGKAAPOrBuilder>(
+              emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder>(
                   getValue(),
                   getParentForChildren(),
                   isClean());
@@ -616,14 +616,15 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
   static {
     java.lang.String[] descriptorData = {
       "\n%BeyondParamValueConfigReference.proto\032" +
-      "\021EBADNHGKAAP.proto\">\n\037BeyondParamValueCo" +
-      "nfigReference\022\033\n\005value\030\001 \001(\0132\014.EBADNHGKA" +
-      "APB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "$BeyondLocalConfigReferenceData.proto\"Q\n" +
+      "\037BeyondParamValueConfigReference\022.\n\005valu" +
+      "e\030\001 \001(\0132\037.BeyondLocalConfigReferenceData" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.getDescriptor(),
         });
     internal_static_BeyondParamValueConfigReference_descriptor =
       getDescriptor().getMessageType(0);
@@ -632,7 +633,7 @@ public final class BeyondParamValueConfigReferenceOuterClass extends com.google.
         internal_static_BeyondParamValueConfigReference_descriptor,
         new java.lang.String[] { "Value", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.EBADNHGKAAPOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

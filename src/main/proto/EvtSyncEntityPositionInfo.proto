@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtSyncEntityPositionInfo {
+  uint32 normalized_time_compact = 1;
+  uint32 entity_id = 2;
+  Vector pos = 13;
+  uint32 state_hash = 14;
+  int32 face_angle_compact = 15;
+}

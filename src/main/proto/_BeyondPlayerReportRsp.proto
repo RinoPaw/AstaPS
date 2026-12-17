@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReportReasonType.proto";
+import "_ReportReasonSubtype.proto";
+
+// CmdId: 7804
+message _BeyondPlayerReportRsp {
+  int32 retcode = 1;
+  ReportReasonType report_type = 6;
+  _ReportReasonSubtype _report_subtype = 9;
+  uint32 GMLINAAICOB = 14;
+}

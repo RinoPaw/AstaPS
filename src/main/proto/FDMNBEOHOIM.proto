@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FDMNBEOHOIM {
+  int32 ADBNDDEDFLM = 501;
+  string custom_value_key = 502;
+  int32 property_type = 503;
+}

@@ -31,6 +31,48 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 NHOOKNNDFAG = 1;</code>
+     * @return The nHOOKNNDFAG.
+     */
+    int getNHOOKNNDFAG();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
+
+    /**
+     * <code>uint32 NFBNCJJEHKK = 4;</code>
+     * @return The nFBNCJJEHKK.
+     */
+    int getNFBNCJJEHKK();
+
+    /**
+     * <code>uint32 NBAFCHCPFGJ = 5;</code>
+     * @return The nBAFCHCPFGJ.
+     */
+    int getNBAFCHCPFGJ();
+
+    /**
+     * <code>uint32 region_id = 6;</code>
+     * @return The regionId.
+     */
+    int getRegionId();
+
+    /**
+     * <code>bool is_done = 7;</code>
+     * @return The isDone.
+     */
+    boolean getIsDone();
+
+    /**
      * <code>.Vector region_center_pos = 8;</code>
      * @return Whether the regionCenterPos field is set.
      */
@@ -46,58 +88,16 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRegionCenterPosOrBuilder();
 
     /**
-     * <code>uint32 scene_id = 10;</code>
-     * @return The sceneId.
-     */
-    int getSceneId();
-
-    /**
-     * <code>uint32 OKGPCPGPPMG = 20000;</code>
-     * @return The oKGPCPGPPMG.
-     */
-    int getOKGPCPGPPMG();
-
-    /**
-     * <code>uint32 LPGPONIONFK = 20001;</code>
-     * @return The lPGPONIONFK.
-     */
-    int getLPGPONIONFK();
-
-    /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>float region_radius = 9;</code>
      * @return The regionRadius.
      */
     float getRegionRadius();
 
     /**
-     * <code>uint32 NPNNLOKOKFD = 20002;</code>
-     * @return The nPNNLOKOKFD.
+     * <code>uint32 scene_id = 10;</code>
+     * @return The sceneId.
      */
-    int getNPNNLOKOKFD();
-
-    /**
-     * <code>bool is_done = 7;</code>
-     * @return The isDone.
-     */
-    boolean getIsDone();
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>uint32 region_id = 6;</code>
-     * @return The regionId.
-     */
-    int getRegionId();
+    int getSceneId();
   }
   /**
    * Protobuf type {@code TreasureSeelieRegionData}
@@ -142,6 +142,83 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
+    public static final int NHOOKNNDFAG_FIELD_NUMBER = 1;
+    private int nHOOKNNDFAG_ = 0;
+    /**
+     * <code>uint32 NHOOKNNDFAG = 1;</code>
+     * @return The nHOOKNNDFAG.
+     */
+    @java.lang.Override
+    public int getNHOOKNNDFAG() {
+      return nHOOKNNDFAG_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
+    }
+
+    public static final int NFBNCJJEHKK_FIELD_NUMBER = 4;
+    private int nFBNCJJEHKK_ = 0;
+    /**
+     * <code>uint32 NFBNCJJEHKK = 4;</code>
+     * @return The nFBNCJJEHKK.
+     */
+    @java.lang.Override
+    public int getNFBNCJJEHKK() {
+      return nFBNCJJEHKK_;
+    }
+
+    public static final int NBAFCHCPFGJ_FIELD_NUMBER = 5;
+    private int nBAFCHCPFGJ_ = 0;
+    /**
+     * <code>uint32 NBAFCHCPFGJ = 5;</code>
+     * @return The nBAFCHCPFGJ.
+     */
+    @java.lang.Override
+    public int getNBAFCHCPFGJ() {
+      return nBAFCHCPFGJ_;
+    }
+
+    public static final int REGION_ID_FIELD_NUMBER = 6;
+    private int regionId_ = 0;
+    /**
+     * <code>uint32 region_id = 6;</code>
+     * @return The regionId.
+     */
+    @java.lang.Override
+    public int getRegionId() {
+      return regionId_;
+    }
+
+    public static final int IS_DONE_FIELD_NUMBER = 7;
+    private boolean isDone_ = false;
+    /**
+     * <code>bool is_done = 7;</code>
+     * @return The isDone.
+     */
+    @java.lang.Override
+    public boolean getIsDone() {
+      return isDone_;
+    }
+
     public static final int REGION_CENTER_POS_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector regionCenterPos_;
     /**
@@ -168,50 +245,6 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       return regionCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : regionCenterPos_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 10;
-    private int sceneId_ = 0;
-    /**
-     * <code>uint32 scene_id = 10;</code>
-     * @return The sceneId.
-     */
-    @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
-    }
-
-    public static final int OKGPCPGPPMG_FIELD_NUMBER = 20000;
-    private int oKGPCPGPPMG_ = 0;
-    /**
-     * <code>uint32 OKGPCPGPPMG = 20000;</code>
-     * @return The oKGPCPGPPMG.
-     */
-    @java.lang.Override
-    public int getOKGPCPGPPMG() {
-      return oKGPCPGPPMG_;
-    }
-
-    public static final int LPGPONIONFK_FIELD_NUMBER = 20001;
-    private int lPGPONIONFK_ = 0;
-    /**
-     * <code>uint32 LPGPONIONFK = 20001;</code>
-     * @return The lPGPONIONFK.
-     */
-    @java.lang.Override
-    public int getLPGPONIONFK() {
-      return lPGPONIONFK_;
-    }
-
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int REGION_RADIUS_FIELD_NUMBER = 9;
     private float regionRadius_ = 0F;
     /**
@@ -223,48 +256,15 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       return regionRadius_;
     }
 
-    public static final int NPNNLOKOKFD_FIELD_NUMBER = 20002;
-    private int nPNNLOKOKFD_ = 0;
+    public static final int SCENE_ID_FIELD_NUMBER = 10;
+    private int sceneId_ = 0;
     /**
-     * <code>uint32 NPNNLOKOKFD = 20002;</code>
-     * @return The nPNNLOKOKFD.
+     * <code>uint32 scene_id = 10;</code>
+     * @return The sceneId.
      */
     @java.lang.Override
-    public int getNPNNLOKOKFD() {
-      return nPNNLOKOKFD_;
-    }
-
-    public static final int IS_DONE_FIELD_NUMBER = 7;
-    private boolean isDone_ = false;
-    /**
-     * <code>bool is_done = 7;</code>
-     * @return The isDone.
-     */
-    @java.lang.Override
-    public boolean getIsDone() {
-      return isDone_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int REGION_ID_FIELD_NUMBER = 6;
-    private int regionId_ = 0;
-    /**
-     * <code>uint32 region_id = 6;</code>
-     * @return The regionId.
-     */
-    @java.lang.Override
-    public int getRegionId() {
-      return regionId_;
+    public int getSceneId() {
+      return sceneId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -281,11 +281,20 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (nHOOKNNDFAG_ != 0) {
+        output.writeUInt32(1, nHOOKNNDFAG_);
+      }
       if (isOpen_ != false) {
         output.writeBool(2, isOpen_);
       }
       if (openTime_ != 0) {
         output.writeUInt32(3, openTime_);
+      }
+      if (nFBNCJJEHKK_ != 0) {
+        output.writeUInt32(4, nFBNCJJEHKK_);
+      }
+      if (nBAFCHCPFGJ_ != 0) {
+        output.writeUInt32(5, nBAFCHCPFGJ_);
       }
       if (regionId_ != 0) {
         output.writeUInt32(6, regionId_);
@@ -302,19 +311,14 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       if (sceneId_ != 0) {
         output.writeUInt32(10, sceneId_);
       }
-      if (oKGPCPGPPMG_ != 0) {
-        output.writeUInt32(20000, oKGPCPGPPMG_);
-      }
-      if (lPGPONIONFK_ != 0) {
-        output.writeUInt32(20001, lPGPONIONFK_);
-      }
-      if (nPNNLOKOKFD_ != 0) {
-        output.writeUInt32(20002, nPNNLOKOKFD_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (nHOOKNNDFAG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, nHOOKNNDFAG_);
+      }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isOpen_);
@@ -322,6 +326,14 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       if (openTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, openTime_);
+      }
+      if (nFBNCJJEHKK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, nFBNCJJEHKK_);
+      }
+      if (nBAFCHCPFGJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, nBAFCHCPFGJ_);
       }
       if (regionId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -342,18 +354,6 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, sceneId_);
-      }
-      if (oKGPCPGPPMG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oKGPCPGPPMG_);
-      }
-      if (lPGPONIONFK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lPGPONIONFK_);
-      }
-      if (nPNNLOKOKFD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, nPNNLOKOKFD_);
       }
       return size;
     }
@@ -379,30 +379,30 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.TreasureSeelieRegionDataOuterClass.TreasureSeelieRegionData other = (emu.grasscutter.net.proto.TreasureSeelieRegionDataOuterClass.TreasureSeelieRegionData) obj;
 
+      if (getNHOOKNNDFAG()
+          != other.getNHOOKNNDFAG()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
+      if (getNFBNCJJEHKK()
+          != other.getNFBNCJJEHKK()) return false;
+      if (getNBAFCHCPFGJ()
+          != other.getNBAFCHCPFGJ()) return false;
+      if (getRegionId()
+          != other.getRegionId()) return false;
+      if (getIsDone()
+          != other.getIsDone()) return false;
       if (hasRegionCenterPos() != other.hasRegionCenterPos()) return false;
       if (hasRegionCenterPos()) {
         if (!getRegionCenterPos()
             .equals(other.getRegionCenterPos())) return false;
       }
-      if (getSceneId()
-          != other.getSceneId()) return false;
-      if (getOKGPCPGPPMG()
-          != other.getOKGPCPGPPMG()) return false;
-      if (getLPGPONIONFK()
-          != other.getLPGPONIONFK()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (java.lang.Float.floatToIntBits(getRegionRadius())
           != java.lang.Float.floatToIntBits(
               other.getRegionRadius())) return false;
-      if (getNPNNLOKOKFD()
-          != other.getNPNNLOKOKFD()) return false;
-      if (getIsDone()
-          != other.getIsDone()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getRegionId()
-          != other.getRegionId()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -414,31 +414,31 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NHOOKNNDFAG_FIELD_NUMBER;
+      hash = (53 * hash) + getNHOOKNNDFAG();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
+      hash = (37 * hash) + NFBNCJJEHKK_FIELD_NUMBER;
+      hash = (53 * hash) + getNFBNCJJEHKK();
+      hash = (37 * hash) + NBAFCHCPFGJ_FIELD_NUMBER;
+      hash = (53 * hash) + getNBAFCHCPFGJ();
+      hash = (37 * hash) + REGION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionId();
+      hash = (37 * hash) + IS_DONE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsDone());
       if (hasRegionCenterPos()) {
         hash = (37 * hash) + REGION_CENTER_POS_FIELD_NUMBER;
         hash = (53 * hash) + getRegionCenterPos().hashCode();
       }
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + OKGPCPGPPMG_FIELD_NUMBER;
-      hash = (53 * hash) + getOKGPCPGPPMG();
-      hash = (37 * hash) + LPGPONIONFK_FIELD_NUMBER;
-      hash = (53 * hash) + getLPGPONIONFK();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + REGION_RADIUS_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getRegionRadius());
-      hash = (37 * hash) + NPNNLOKOKFD_FIELD_NUMBER;
-      hash = (53 * hash) + getNPNNLOKOKFD();
-      hash = (37 * hash) + IS_DONE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsDone());
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
-      hash = (37 * hash) + REGION_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionId();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -576,20 +576,20 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        nHOOKNNDFAG_ = 0;
+        isOpen_ = false;
+        openTime_ = 0;
+        nFBNCJJEHKK_ = 0;
+        nBAFCHCPFGJ_ = 0;
+        regionId_ = 0;
+        isDone_ = false;
         regionCenterPos_ = null;
         if (regionCenterPosBuilder_ != null) {
           regionCenterPosBuilder_.dispose();
           regionCenterPosBuilder_ = null;
         }
-        sceneId_ = 0;
-        oKGPCPGPPMG_ = 0;
-        lPGPONIONFK_ = 0;
-        openTime_ = 0;
         regionRadius_ = 0F;
-        nPNNLOKOKFD_ = 0;
-        isDone_ = false;
-        isOpen_ = false;
-        regionId_ = 0;
+        sceneId_ = 0;
         return this;
       }
 
@@ -623,39 +623,39 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
 
       private void buildPartial0(emu.grasscutter.net.proto.TreasureSeelieRegionDataOuterClass.TreasureSeelieRegionData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.nHOOKNNDFAG_ = nHOOKNNDFAG_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.openTime_ = openTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.nFBNCJJEHKK_ = nFBNCJJEHKK_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.nBAFCHCPFGJ_ = nBAFCHCPFGJ_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.regionId_ = regionId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.isDone_ = isDone_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.regionCenterPos_ = regionCenterPosBuilder_ == null
               ? regionCenterPos_
               : regionCenterPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.sceneId_ = sceneId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oKGPCPGPPMG_ = oKGPCPGPPMG_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.lPGPONIONFK_ = lPGPONIONFK_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.openTime_ = openTime_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.regionRadius_ = regionRadius_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.nPNNLOKOKFD_ = nPNNLOKOKFD_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isDone_ = isDone_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.isOpen_ = isOpen_;
-        }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.regionId_ = regionId_;
+          result.sceneId_ = sceneId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -672,35 +672,35 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TreasureSeelieRegionDataOuterClass.TreasureSeelieRegionData other) {
         if (other == emu.grasscutter.net.proto.TreasureSeelieRegionDataOuterClass.TreasureSeelieRegionData.getDefaultInstance()) return this;
-        if (other.hasRegionCenterPos()) {
-          mergeRegionCenterPos(other.getRegionCenterPos());
-        }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
-        }
-        if (other.getOKGPCPGPPMG() != 0) {
-          setOKGPCPGPPMG(other.getOKGPCPGPPMG());
-        }
-        if (other.getLPGPONIONFK() != 0) {
-          setLPGPONIONFK(other.getLPGPONIONFK());
-        }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getRegionRadius()) != 0) {
-          setRegionRadius(other.getRegionRadius());
-        }
-        if (other.getNPNNLOKOKFD() != 0) {
-          setNPNNLOKOKFD(other.getNPNNLOKOKFD());
-        }
-        if (other.getIsDone() != false) {
-          setIsDone(other.getIsDone());
+        if (other.getNHOOKNNDFAG() != 0) {
+          setNHOOKNNDFAG(other.getNHOOKNNDFAG());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
+        }
+        if (other.getNFBNCJJEHKK() != 0) {
+          setNFBNCJJEHKK(other.getNFBNCJJEHKK());
+        }
+        if (other.getNBAFCHCPFGJ() != 0) {
+          setNBAFCHCPFGJ(other.getNBAFCHCPFGJ());
+        }
         if (other.getRegionId() != 0) {
           setRegionId(other.getRegionId());
+        }
+        if (other.getIsDone() != false) {
+          setIsDone(other.getIsDone());
+        }
+        if (other.hasRegionCenterPos()) {
+          mergeRegionCenterPos(other.getRegionCenterPos());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getRegionRadius()) != 0) {
+          setRegionRadius(other.getRegionRadius());
+        }
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -726,58 +726,58 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
+              case 8: {
+                nHOOKNNDFAG_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 32: {
+                nFBNCJJEHKK_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                nBAFCHCPFGJ_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 48: {
                 regionId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 isDone_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 66: {
                 input.readMessage(
                     internalGetRegionCenterPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 77: {
                 regionRadius_ = input.readFloat();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 77
               case 80: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
-              case 160000: {
-                oKGPCPGPPMG_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                lPGPONIONFK_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
-              case 160016: {
-                nPNNLOKOKFD_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -795,6 +795,230 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
+      private int nHOOKNNDFAG_ ;
+      /**
+       * <code>uint32 NHOOKNNDFAG = 1;</code>
+       * @return The nHOOKNNDFAG.
+       */
+      @java.lang.Override
+      public int getNHOOKNNDFAG() {
+        return nHOOKNNDFAG_;
+      }
+      /**
+       * <code>uint32 NHOOKNNDFAG = 1;</code>
+       * @param value The nHOOKNNDFAG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNHOOKNNDFAG(int value) {
+
+        nHOOKNNDFAG_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 NHOOKNNDFAG = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNHOOKNNDFAG() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nHOOKNNDFAG_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        openTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int nFBNCJJEHKK_ ;
+      /**
+       * <code>uint32 NFBNCJJEHKK = 4;</code>
+       * @return The nFBNCJJEHKK.
+       */
+      @java.lang.Override
+      public int getNFBNCJJEHKK() {
+        return nFBNCJJEHKK_;
+      }
+      /**
+       * <code>uint32 NFBNCJJEHKK = 4;</code>
+       * @param value The nFBNCJJEHKK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNFBNCJJEHKK(int value) {
+
+        nFBNCJJEHKK_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 NFBNCJJEHKK = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNFBNCJJEHKK() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        nFBNCJJEHKK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int nBAFCHCPFGJ_ ;
+      /**
+       * <code>uint32 NBAFCHCPFGJ = 5;</code>
+       * @return The nBAFCHCPFGJ.
+       */
+      @java.lang.Override
+      public int getNBAFCHCPFGJ() {
+        return nBAFCHCPFGJ_;
+      }
+      /**
+       * <code>uint32 NBAFCHCPFGJ = 5;</code>
+       * @param value The nBAFCHCPFGJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNBAFCHCPFGJ(int value) {
+
+        nBAFCHCPFGJ_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 NBAFCHCPFGJ = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNBAFCHCPFGJ() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        nBAFCHCPFGJ_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int regionId_ ;
+      /**
+       * <code>uint32 region_id = 6;</code>
+       * @return The regionId.
+       */
+      @java.lang.Override
+      public int getRegionId() {
+        return regionId_;
+      }
+      /**
+       * <code>uint32 region_id = 6;</code>
+       * @param value The regionId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionId(int value) {
+
+        regionId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 region_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        regionId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isDone_ ;
+      /**
+       * <code>bool is_done = 7;</code>
+       * @return The isDone.
+       */
+      @java.lang.Override
+      public boolean getIsDone() {
+        return isDone_;
+      }
+      /**
+       * <code>bool is_done = 7;</code>
+       * @param value The isDone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsDone(boolean value) {
+
+        isDone_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_done = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsDone() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        isDone_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector regionCenterPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> regionCenterPosBuilder_;
@@ -803,7 +1027,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
        * @return Whether the regionCenterPos field is set.
        */
       public boolean hasRegionCenterPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000080) != 0);
       }
       /**
        * <code>.Vector region_center_pos = 8;</code>
@@ -826,7 +1050,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
         } else {
           regionCenterPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -840,7 +1064,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
         } else {
           regionCenterPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -849,7 +1073,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
        */
       public Builder mergeRegionCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (regionCenterPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000080) != 0) &&
             regionCenterPos_ != null &&
             regionCenterPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getRegionCenterPosBuilder().mergeFrom(value);
@@ -860,7 +1084,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
           regionCenterPosBuilder_.mergeFrom(value);
         }
         if (regionCenterPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         return this;
@@ -869,7 +1093,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
        * <code>.Vector region_center_pos = 8;</code>
        */
       public Builder clearRegionCenterPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000080);
         regionCenterPos_ = null;
         if (regionCenterPosBuilder_ != null) {
           regionCenterPosBuilder_.dispose();
@@ -882,7 +1106,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
        * <code>.Vector region_center_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRegionCenterPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return internalGetRegionCenterPosFieldBuilder().getBuilder();
       }
@@ -914,134 +1138,6 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
         return regionCenterPosBuilder_;
       }
 
-      private int sceneId_ ;
-      /**
-       * <code>uint32 scene_id = 10;</code>
-       * @return The sceneId.
-       */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
-      }
-      /**
-       * <code>uint32 scene_id = 10;</code>
-       * @param value The sceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneId(int value) {
-
-        sceneId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int oKGPCPGPPMG_ ;
-      /**
-       * <code>uint32 OKGPCPGPPMG = 20000;</code>
-       * @return The oKGPCPGPPMG.
-       */
-      @java.lang.Override
-      public int getOKGPCPGPPMG() {
-        return oKGPCPGPPMG_;
-      }
-      /**
-       * <code>uint32 OKGPCPGPPMG = 20000;</code>
-       * @param value The oKGPCPGPPMG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOKGPCPGPPMG(int value) {
-
-        oKGPCPGPPMG_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 OKGPCPGPPMG = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOKGPCPGPPMG() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        oKGPCPGPPMG_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lPGPONIONFK_ ;
-      /**
-       * <code>uint32 LPGPONIONFK = 20001;</code>
-       * @return The lPGPONIONFK.
-       */
-      @java.lang.Override
-      public int getLPGPONIONFK() {
-        return lPGPONIONFK_;
-      }
-      /**
-       * <code>uint32 LPGPONIONFK = 20001;</code>
-       * @param value The lPGPONIONFK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLPGPONIONFK(int value) {
-
-        lPGPONIONFK_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LPGPONIONFK = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLPGPONIONFK() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        lPGPONIONFK_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private float regionRadius_ ;
       /**
        * <code>float region_radius = 9;</code>
@@ -1059,7 +1155,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
       public Builder setRegionRadius(float value) {
 
         regionRadius_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1068,136 +1164,40 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearRegionRadius() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000100);
         regionRadius_ = 0F;
         onChanged();
         return this;
       }
 
-      private int nPNNLOKOKFD_ ;
+      private int sceneId_ ;
       /**
-       * <code>uint32 NPNNLOKOKFD = 20002;</code>
-       * @return The nPNNLOKOKFD.
+       * <code>uint32 scene_id = 10;</code>
+       * @return The sceneId.
        */
       @java.lang.Override
-      public int getNPNNLOKOKFD() {
-        return nPNNLOKOKFD_;
+      public int getSceneId() {
+        return sceneId_;
       }
       /**
-       * <code>uint32 NPNNLOKOKFD = 20002;</code>
-       * @param value The nPNNLOKOKFD to set.
+       * <code>uint32 scene_id = 10;</code>
+       * @param value The sceneId to set.
        * @return This builder for chaining.
        */
-      public Builder setNPNNLOKOKFD(int value) {
+      public Builder setSceneId(int value) {
 
-        nPNNLOKOKFD_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NPNNLOKOKFD = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNPNNLOKOKFD() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        nPNNLOKOKFD_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isDone_ ;
-      /**
-       * <code>bool is_done = 7;</code>
-       * @return The isDone.
-       */
-      @java.lang.Override
-      public boolean getIsDone() {
-        return isDone_;
-      }
-      /**
-       * <code>bool is_done = 7;</code>
-       * @param value The isDone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsDone(boolean value) {
-
-        isDone_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_done = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsDone() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isDone_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int regionId_ ;
-      /**
-       * <code>uint32 region_id = 6;</code>
-       * @return The regionId.
-       */
-      @java.lang.Override
-      public int getRegionId() {
-        return regionId_;
-      }
-      /**
-       * <code>uint32 region_id = 6;</code>
-       * @param value The regionId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionId(int value) {
-
-        regionId_ = value;
+        sceneId_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 region_id = 6;</code>
+       * <code>uint32 scene_id = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRegionId() {
+      public Builder clearSceneId() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        regionId_ = 0;
+        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -1268,14 +1268,14 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036TreasureSeelieRegionData.proto\032\014Vector" +
-      ".proto\"\364\001\n\030TreasureSeelieRegionData\022\"\n\021r" +
-      "egion_center_pos\030\010 \001(\0132\007.Vector\022\020\n\010scene" +
-      "_id\030\n \001(\r\022\025\n\013OKGPCPGPPMG\030\240\234\001 \001(\r\022\025\n\013LPGP" +
-      "ONIONFK\030\241\234\001 \001(\r\022\021\n\topen_time\030\003 \001(\r\022\025\n\rre" +
-      "gion_radius\030\t \001(\002\022\025\n\013NPNNLOKOKFD\030\242\234\001 \001(\r" +
-      "\022\017\n\007is_done\030\007 \001(\010\022\017\n\007is_open\030\002 \001(\010\022\021\n\tre" +
-      "gion_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      ".proto\"\356\001\n\030TreasureSeelieRegionData\022\023\n\013N" +
+      "HOOKNNDFAG\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\tope" +
+      "n_time\030\003 \001(\r\022\023\n\013NFBNCJJEHKK\030\004 \001(\r\022\023\n\013NBA" +
+      "FCHCPFGJ\030\005 \001(\r\022\021\n\tregion_id\030\006 \001(\r\022\017\n\007is_" +
+      "done\030\007 \001(\010\022\"\n\021region_center_pos\030\010 \001(\0132\007." +
+      "Vector\022\025\n\rregion_radius\030\t \001(\002\022\020\n\010scene_i" +
+      "d\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1287,7 +1287,7 @@ public final class TreasureSeelieRegionDataOuterClass extends com.google.protobu
     internal_static_TreasureSeelieRegionData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TreasureSeelieRegionData_descriptor,
-        new java.lang.String[] { "RegionCenterPos", "SceneId", "OKGPCPGPPMG", "LPGPONIONFK", "OpenTime", "RegionRadius", "NPNNLOKOKFD", "IsDone", "IsOpen", "RegionId", });
+        new java.lang.String[] { "NHOOKNNDFAG", "IsOpen", "OpenTime", "NFBNCJJEHKK", "NBAFCHCPFGJ", "RegionId", "IsDone", "RegionCenterPos", "RegionRadius", "SceneId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

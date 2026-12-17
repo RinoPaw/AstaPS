@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ClientBeyondAbsoluteRouteEditData__LocalOuterClass";
+
+import "BeyondLocalAbsoluteRoutePointData.proto";
+
+message ClientBeyondAbsoluteRouteEditData__Local {
+  int32 absolute_route_id = 1;
+  repeated BeyondLocalAbsoluteRoutePointData absolute_point_list = 3;
+  bool is_visible_in_scene = 501;
+  bool PBCLOHBGOKD = 502;
+}

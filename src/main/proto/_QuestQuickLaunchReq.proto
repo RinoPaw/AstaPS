@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24880
 message _QuestQuickLaunchReq {
   bool _is_enter_focus_mode = 5;
   uint32 quest_id = 12;

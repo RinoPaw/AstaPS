@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "ProfilePicture.proto";
 
 message FurnitureMakeBeHelpedData {
-  ProfilePicture profile_picture = 8;
-  string player_name = 6;
-  uint32 uid = 7;
-  uint32 icon = 2;
-  fixed32 time = 11;
+  uint32 icon = 1;
+  uint32 uid = 11;
+  string player_name = 12;
+  fixed32 time = 14;
+  ProfilePicture profile_picture = 15;
 }

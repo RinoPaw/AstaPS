@@ -31,69 +31,69 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector hit_point = 9;</code>
-     * @return Whether the hitPoint field is set.
+     * <code>int32 hit_box_index = 2;</code>
+     * @return The hitBoxIndex.
      */
-    boolean hasHitPoint();
-    /**
-     * <code>.Vector hit_point = 9;</code>
-     * @return The hitPoint.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint();
-    /**
-     * <code>.Vector hit_point = 9;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder();
+    int getHitBoxIndex();
 
     /**
-     * <code>.Vector hit_dir = 10;</code>
-     * @return Whether the hitDir field is set.
-     */
-    boolean hasHitDir();
-    /**
-     * <code>.Vector hit_dir = 10;</code>
-     * @return The hitDir.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitDir();
-    /**
-     * <code>.Vector hit_dir = 10;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitDirOrBuilder();
-
-    /**
-     * <code>float OMEMJMGDNPP = 20000;</code>
-     * @return The oMEMJMGDNPP.
-     */
-    float getOMEMJMGDNPP();
-
-    /**
-     * <code>float EGIAGADINML = 20001;</code>
-     * @return The eGIAGADINML.
-     */
-    float getEGIAGADINML();
-
-    /**
-     * <code>.HitColliderType hit_collider_type = 12;</code>
+     * <code>.HitColliderType hit_collider_type = 3;</code>
      * @return The enum numeric value on the wire for hitColliderType.
      */
     int getHitColliderTypeValue();
     /**
-     * <code>.HitColliderType hit_collider_type = 12;</code>
+     * <code>.HitColliderType hit_collider_type = 3;</code>
      * @return The hitColliderType.
      */
     emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType();
 
     /**
-     * <code>float PFLEHLDGODB = 20002;</code>
-     * @return The pFLEHLDGODB.
+     * <code>.Vector hit_point = 7;</code>
+     * @return Whether the hitPoint field is set.
      */
-    float getPFLEHLDGODB();
+    boolean hasHitPoint();
+    /**
+     * <code>.Vector hit_point = 7;</code>
+     * @return The hitPoint.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint();
+    /**
+     * <code>.Vector hit_point = 7;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder();
 
     /**
-     * <code>int32 hit_box_index = 3;</code>
-     * @return The hitBoxIndex.
+     * <code>.Vector hit_dir = 8;</code>
+     * @return Whether the hitDir field is set.
      */
-    int getHitBoxIndex();
+    boolean hasHitDir();
+    /**
+     * <code>.Vector hit_dir = 8;</code>
+     * @return The hitDir.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitDir();
+    /**
+     * <code>.Vector hit_dir = 8;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitDirOrBuilder();
+
+    /**
+     * <code>float BMKDOHNGMCC = 9;</code>
+     * @return The bMKDOHNGMCC.
+     */
+    float getBMKDOHNGMCC();
+
+    /**
+     * <code>float DFFIIDAPDBB = 12;</code>
+     * @return The dFFIIDAPDBB.
+     */
+    float getDFFIIDAPDBB();
+
+    /**
+     * <code>float EBOLOKLEKBC = 15;</code>
+     * @return The eBOLOKLEKBC.
+     */
+    float getEBOLOKLEKBC();
   }
   /**
    * Protobuf type {@code HitCollision}
@@ -139,91 +139,28 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int HIT_POINT_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
+    public static final int HIT_BOX_INDEX_FIELD_NUMBER = 2;
+    private int hitBoxIndex_ = 0;
     /**
-     * <code>.Vector hit_point = 9;</code>
-     * @return Whether the hitPoint field is set.
+     * <code>int32 hit_box_index = 2;</code>
+     * @return The hitBoxIndex.
      */
     @java.lang.Override
-    public boolean hasHitPoint() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector hit_point = 9;</code>
-     * @return The hitPoint.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
-      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
-    }
-    /**
-     * <code>.Vector hit_point = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
-      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
+    public int getHitBoxIndex() {
+      return hitBoxIndex_;
     }
 
-    public static final int HIT_DIR_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitDir_;
-    /**
-     * <code>.Vector hit_dir = 10;</code>
-     * @return Whether the hitDir field is set.
-     */
-    @java.lang.Override
-    public boolean hasHitDir() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector hit_dir = 10;</code>
-     * @return The hitDir.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitDir() {
-      return hitDir_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitDir_;
-    }
-    /**
-     * <code>.Vector hit_dir = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitDirOrBuilder() {
-      return hitDir_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitDir_;
-    }
-
-    public static final int OMEMJMGDNPP_FIELD_NUMBER = 20000;
-    private float oMEMJMGDNPP_ = 0F;
-    /**
-     * <code>float OMEMJMGDNPP = 20000;</code>
-     * @return The oMEMJMGDNPP.
-     */
-    @java.lang.Override
-    public float getOMEMJMGDNPP() {
-      return oMEMJMGDNPP_;
-    }
-
-    public static final int EGIAGADINML_FIELD_NUMBER = 20001;
-    private float eGIAGADINML_ = 0F;
-    /**
-     * <code>float EGIAGADINML = 20001;</code>
-     * @return The eGIAGADINML.
-     */
-    @java.lang.Override
-    public float getEGIAGADINML() {
-      return eGIAGADINML_;
-    }
-
-    public static final int HIT_COLLIDER_TYPE_FIELD_NUMBER = 12;
+    public static final int HIT_COLLIDER_TYPE_FIELD_NUMBER = 3;
     private int hitColliderType_ = 0;
     /**
-     * <code>.HitColliderType hit_collider_type = 12;</code>
+     * <code>.HitColliderType hit_collider_type = 3;</code>
      * @return The enum numeric value on the wire for hitColliderType.
      */
     @java.lang.Override public int getHitColliderTypeValue() {
       return hitColliderType_;
     }
     /**
-     * <code>.HitColliderType hit_collider_type = 12;</code>
+     * <code>.HitColliderType hit_collider_type = 3;</code>
      * @return The hitColliderType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
@@ -231,26 +168,89 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
     }
 
-    public static final int PFLEHLDGODB_FIELD_NUMBER = 20002;
-    private float pFLEHLDGODB_ = 0F;
+    public static final int HIT_POINT_FIELD_NUMBER = 7;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
     /**
-     * <code>float PFLEHLDGODB = 20002;</code>
-     * @return The pFLEHLDGODB.
+     * <code>.Vector hit_point = 7;</code>
+     * @return Whether the hitPoint field is set.
      */
     @java.lang.Override
-    public float getPFLEHLDGODB() {
-      return pFLEHLDGODB_;
+    public boolean hasHitPoint() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector hit_point = 7;</code>
+     * @return The hitPoint.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
+      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
+    }
+    /**
+     * <code>.Vector hit_point = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
+      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
     }
 
-    public static final int HIT_BOX_INDEX_FIELD_NUMBER = 3;
-    private int hitBoxIndex_ = 0;
+    public static final int HIT_DIR_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitDir_;
     /**
-     * <code>int32 hit_box_index = 3;</code>
-     * @return The hitBoxIndex.
+     * <code>.Vector hit_dir = 8;</code>
+     * @return Whether the hitDir field is set.
      */
     @java.lang.Override
-    public int getHitBoxIndex() {
-      return hitBoxIndex_;
+    public boolean hasHitDir() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector hit_dir = 8;</code>
+     * @return The hitDir.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitDir() {
+      return hitDir_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitDir_;
+    }
+    /**
+     * <code>.Vector hit_dir = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitDirOrBuilder() {
+      return hitDir_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitDir_;
+    }
+
+    public static final int BMKDOHNGMCC_FIELD_NUMBER = 9;
+    private float bMKDOHNGMCC_ = 0F;
+    /**
+     * <code>float BMKDOHNGMCC = 9;</code>
+     * @return The bMKDOHNGMCC.
+     */
+    @java.lang.Override
+    public float getBMKDOHNGMCC() {
+      return bMKDOHNGMCC_;
+    }
+
+    public static final int DFFIIDAPDBB_FIELD_NUMBER = 12;
+    private float dFFIIDAPDBB_ = 0F;
+    /**
+     * <code>float DFFIIDAPDBB = 12;</code>
+     * @return The dFFIIDAPDBB.
+     */
+    @java.lang.Override
+    public float getDFFIIDAPDBB() {
+      return dFFIIDAPDBB_;
+    }
+
+    public static final int EBOLOKLEKBC_FIELD_NUMBER = 15;
+    private float eBOLOKLEKBC_ = 0F;
+    /**
+     * <code>float EBOLOKLEKBC = 15;</code>
+     * @return The eBOLOKLEKBC.
+     */
+    @java.lang.Override
+    public float getEBOLOKLEKBC() {
+      return eBOLOKLEKBC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -268,25 +268,25 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (hitBoxIndex_ != 0) {
-        output.writeInt32(3, hitBoxIndex_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getHitPoint());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(10, getHitDir());
+        output.writeInt32(2, hitBoxIndex_);
       }
       if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
-        output.writeEnum(12, hitColliderType_);
+        output.writeEnum(3, hitColliderType_);
       }
-      if (java.lang.Float.floatToRawIntBits(oMEMJMGDNPP_) != 0) {
-        output.writeFloat(20000, oMEMJMGDNPP_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(7, getHitPoint());
       }
-      if (java.lang.Float.floatToRawIntBits(eGIAGADINML_) != 0) {
-        output.writeFloat(20001, eGIAGADINML_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(8, getHitDir());
       }
-      if (java.lang.Float.floatToRawIntBits(pFLEHLDGODB_) != 0) {
-        output.writeFloat(20002, pFLEHLDGODB_);
+      if (java.lang.Float.floatToRawIntBits(bMKDOHNGMCC_) != 0) {
+        output.writeFloat(9, bMKDOHNGMCC_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dFFIIDAPDBB_) != 0) {
+        output.writeFloat(12, dFFIIDAPDBB_);
+      }
+      if (java.lang.Float.floatToRawIntBits(eBOLOKLEKBC_) != 0) {
+        output.writeFloat(15, eBOLOKLEKBC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -294,31 +294,31 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (hitBoxIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, hitBoxIndex_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getHitPoint());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getHitDir());
+          .computeInt32Size(2, hitBoxIndex_);
       }
       if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, hitColliderType_);
+          .computeEnumSize(3, hitColliderType_);
       }
-      if (java.lang.Float.floatToRawIntBits(oMEMJMGDNPP_) != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20000, oMEMJMGDNPP_);
+          .computeMessageSize(7, getHitPoint());
       }
-      if (java.lang.Float.floatToRawIntBits(eGIAGADINML_) != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20001, eGIAGADINML_);
+          .computeMessageSize(8, getHitDir());
       }
-      if (java.lang.Float.floatToRawIntBits(pFLEHLDGODB_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(bMKDOHNGMCC_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20002, pFLEHLDGODB_);
+          .computeFloatSize(9, bMKDOHNGMCC_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dFFIIDAPDBB_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(12, dFFIIDAPDBB_);
+      }
+      if (java.lang.Float.floatToRawIntBits(eBOLOKLEKBC_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(15, eBOLOKLEKBC_);
       }
       return size;
     }
@@ -344,6 +344,9 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision other = (emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision) obj;
 
+      if (getHitBoxIndex()
+          != other.getHitBoxIndex()) return false;
+      if (hitColliderType_ != other.hitColliderType_) return false;
       if (hasHitPoint() != other.hasHitPoint()) return false;
       if (hasHitPoint()) {
         if (!getHitPoint()
@@ -354,18 +357,15 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         if (!getHitDir()
             .equals(other.getHitDir())) return false;
       }
-      if (java.lang.Float.floatToIntBits(getOMEMJMGDNPP())
+      if (java.lang.Float.floatToIntBits(getBMKDOHNGMCC())
           != java.lang.Float.floatToIntBits(
-              other.getOMEMJMGDNPP())) return false;
-      if (java.lang.Float.floatToIntBits(getEGIAGADINML())
+              other.getBMKDOHNGMCC())) return false;
+      if (java.lang.Float.floatToIntBits(getDFFIIDAPDBB())
           != java.lang.Float.floatToIntBits(
-              other.getEGIAGADINML())) return false;
-      if (hitColliderType_ != other.hitColliderType_) return false;
-      if (java.lang.Float.floatToIntBits(getPFLEHLDGODB())
+              other.getDFFIIDAPDBB())) return false;
+      if (java.lang.Float.floatToIntBits(getEBOLOKLEKBC())
           != java.lang.Float.floatToIntBits(
-              other.getPFLEHLDGODB())) return false;
-      if (getHitBoxIndex()
-          != other.getHitBoxIndex()) return false;
+              other.getEBOLOKLEKBC())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -377,6 +377,10 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + HIT_BOX_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getHitBoxIndex();
+      hash = (37 * hash) + HIT_COLLIDER_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + hitColliderType_;
       if (hasHitPoint()) {
         hash = (37 * hash) + HIT_POINT_FIELD_NUMBER;
         hash = (53 * hash) + getHitPoint().hashCode();
@@ -385,19 +389,15 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         hash = (37 * hash) + HIT_DIR_FIELD_NUMBER;
         hash = (53 * hash) + getHitDir().hashCode();
       }
-      hash = (37 * hash) + OMEMJMGDNPP_FIELD_NUMBER;
+      hash = (37 * hash) + BMKDOHNGMCC_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getOMEMJMGDNPP());
-      hash = (37 * hash) + EGIAGADINML_FIELD_NUMBER;
+          getBMKDOHNGMCC());
+      hash = (37 * hash) + DFFIIDAPDBB_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getEGIAGADINML());
-      hash = (37 * hash) + HIT_COLLIDER_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + hitColliderType_;
-      hash = (37 * hash) + PFLEHLDGODB_FIELD_NUMBER;
+          getDFFIIDAPDBB());
+      hash = (37 * hash) + EBOLOKLEKBC_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getPFLEHLDGODB());
-      hash = (37 * hash) + HIT_BOX_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getHitBoxIndex();
+          getEBOLOKLEKBC());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -536,6 +536,8 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        hitBoxIndex_ = 0;
+        hitColliderType_ = 0;
         hitPoint_ = null;
         if (hitPointBuilder_ != null) {
           hitPointBuilder_.dispose();
@@ -546,11 +548,9 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
           hitDirBuilder_.dispose();
           hitDirBuilder_ = null;
         }
-        oMEMJMGDNPP_ = 0F;
-        eGIAGADINML_ = 0F;
-        hitColliderType_ = 0;
-        pFLEHLDGODB_ = 0F;
-        hitBoxIndex_ = 0;
+        bMKDOHNGMCC_ = 0F;
+        dFFIIDAPDBB_ = 0F;
+        eBOLOKLEKBC_ = 0F;
         return this;
       }
 
@@ -584,33 +584,33 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartial0(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.hitBoxIndex_ = hitBoxIndex_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.hitColliderType_ = hitColliderType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.hitPoint_ = hitPointBuilder_ == null
               ? hitPoint_
               : hitPointBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.hitDir_ = hitDirBuilder_ == null
               ? hitDir_
               : hitDirBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oMEMJMGDNPP_ = oMEMJMGDNPP_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.eGIAGADINML_ = eGIAGADINML_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.hitColliderType_ = hitColliderType_;
+          result.bMKDOHNGMCC_ = bMKDOHNGMCC_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.pFLEHLDGODB_ = pFLEHLDGODB_;
+          result.dFFIIDAPDBB_ = dFFIIDAPDBB_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.hitBoxIndex_ = hitBoxIndex_;
+          result.eBOLOKLEKBC_ = eBOLOKLEKBC_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -627,26 +627,26 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision other) {
         if (other == emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.getDefaultInstance()) return this;
+        if (other.getHitBoxIndex() != 0) {
+          setHitBoxIndex(other.getHitBoxIndex());
+        }
+        if (other.hitColliderType_ != 0) {
+          setHitColliderTypeValue(other.getHitColliderTypeValue());
+        }
         if (other.hasHitPoint()) {
           mergeHitPoint(other.getHitPoint());
         }
         if (other.hasHitDir()) {
           mergeHitDir(other.getHitDir());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getOMEMJMGDNPP()) != 0) {
-          setOMEMJMGDNPP(other.getOMEMJMGDNPP());
+        if (java.lang.Float.floatToRawIntBits(other.getBMKDOHNGMCC()) != 0) {
+          setBMKDOHNGMCC(other.getBMKDOHNGMCC());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getEGIAGADINML()) != 0) {
-          setEGIAGADINML(other.getEGIAGADINML());
+        if (java.lang.Float.floatToRawIntBits(other.getDFFIIDAPDBB()) != 0) {
+          setDFFIIDAPDBB(other.getDFFIIDAPDBB());
         }
-        if (other.hitColliderType_ != 0) {
-          setHitColliderTypeValue(other.getHitColliderTypeValue());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getPFLEHLDGODB()) != 0) {
-          setPFLEHLDGODB(other.getPFLEHLDGODB());
-        }
-        if (other.getHitBoxIndex() != 0) {
-          setHitBoxIndex(other.getHitBoxIndex());
+        if (java.lang.Float.floatToRawIntBits(other.getEBOLOKLEKBC()) != 0) {
+          setEBOLOKLEKBC(other.getEBOLOKLEKBC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -672,45 +672,45 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 16: {
                 hitBoxIndex_ = input.readInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 24: {
+                hitColliderType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 74: {
+              case 58: {
                 input.readMessage(
                     internalGetHitPointFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 74
-              case 82: {
+              } // case 58
+              case 66: {
                 input.readMessage(
                     internalGetHitDirFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 82
-              case 96: {
-                hitColliderType_ = input.readEnum();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 160005: {
-                oMEMJMGDNPP_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160005
-              case 160013: {
-                eGIAGADINML_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160013
-              case 160021: {
-                pFLEHLDGODB_ = input.readFloat();
+              } // case 66
+              case 77: {
+                bMKDOHNGMCC_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 77
+              case 101: {
+                dFFIIDAPDBB_ = input.readFloat();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160021
+              } // case 101
+              case 125: {
+                eBOLOKLEKBC_ = input.readFloat();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 125
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -728,18 +728,102 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
+      private int hitBoxIndex_ ;
+      /**
+       * <code>int32 hit_box_index = 2;</code>
+       * @return The hitBoxIndex.
+       */
+      @java.lang.Override
+      public int getHitBoxIndex() {
+        return hitBoxIndex_;
+      }
+      /**
+       * <code>int32 hit_box_index = 2;</code>
+       * @param value The hitBoxIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitBoxIndex(int value) {
+
+        hitBoxIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 hit_box_index = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitBoxIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        hitBoxIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hitColliderType_ = 0;
+      /**
+       * <code>.HitColliderType hit_collider_type = 3;</code>
+       * @return The enum numeric value on the wire for hitColliderType.
+       */
+      @java.lang.Override public int getHitColliderTypeValue() {
+        return hitColliderType_;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 3;</code>
+       * @param value The enum numeric value on the wire for hitColliderType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitColliderTypeValue(int value) {
+        hitColliderType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 3;</code>
+       * @return The hitColliderType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
+        emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
+        return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 3;</code>
+       * @param value The hitColliderType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setHitColliderType(emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        hitColliderType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitColliderType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        hitColliderType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hitPointBuilder_;
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        * @return Whether the hitPoint field is set.
        */
       public boolean hasHitPoint() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        * @return The hitPoint.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
@@ -750,7 +834,7 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public Builder setHitPoint(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitPointBuilder_ == null) {
@@ -759,12 +843,12 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         } else {
           hitPointBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public Builder setHitPoint(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -773,16 +857,16 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         } else {
           hitPointBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public Builder mergeHitPoint(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitPointBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             hitPoint_ != null &&
             hitPoint_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getHitPointBuilder().mergeFrom(value);
@@ -793,16 +877,16 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
           hitPointBuilder_.mergeFrom(value);
         }
         if (hitPoint_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public Builder clearHitPoint() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         hitPoint_ = null;
         if (hitPointBuilder_ != null) {
           hitPointBuilder_.dispose();
@@ -812,15 +896,15 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHitPointBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetHitPointFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
         if (hitPointBuilder_ != null) {
@@ -831,7 +915,7 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector hit_point = 9;</code>
+       * <code>.Vector hit_point = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -851,14 +935,14 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hitDirBuilder_;
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        * @return Whether the hitDir field is set.
        */
       public boolean hasHitDir() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        * @return The hitDir.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitDir() {
@@ -869,7 +953,7 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public Builder setHitDir(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitDirBuilder_ == null) {
@@ -878,12 +962,12 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         } else {
           hitDirBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public Builder setHitDir(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -892,16 +976,16 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         } else {
           hitDirBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public Builder mergeHitDir(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitDirBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             hitDir_ != null &&
             hitDir_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getHitDirBuilder().mergeFrom(value);
@@ -912,16 +996,16 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
           hitDirBuilder_.mergeFrom(value);
         }
         if (hitDir_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public Builder clearHitDir() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         hitDir_ = null;
         if (hitDirBuilder_ != null) {
           hitDirBuilder_.dispose();
@@ -931,15 +1015,15 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHitDirBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetHitDirFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitDirOrBuilder() {
         if (hitDirBuilder_ != null) {
@@ -950,7 +1034,7 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector hit_dir = 10;</code>
+       * <code>.Vector hit_dir = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -966,182 +1050,98 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
         return hitDirBuilder_;
       }
 
-      private float oMEMJMGDNPP_ ;
+      private float bMKDOHNGMCC_ ;
       /**
-       * <code>float OMEMJMGDNPP = 20000;</code>
-       * @return The oMEMJMGDNPP.
+       * <code>float BMKDOHNGMCC = 9;</code>
+       * @return The bMKDOHNGMCC.
        */
       @java.lang.Override
-      public float getOMEMJMGDNPP() {
-        return oMEMJMGDNPP_;
+      public float getBMKDOHNGMCC() {
+        return bMKDOHNGMCC_;
       }
       /**
-       * <code>float OMEMJMGDNPP = 20000;</code>
-       * @param value The oMEMJMGDNPP to set.
+       * <code>float BMKDOHNGMCC = 9;</code>
+       * @param value The bMKDOHNGMCC to set.
        * @return This builder for chaining.
        */
-      public Builder setOMEMJMGDNPP(float value) {
+      public Builder setBMKDOHNGMCC(float value) {
 
-        oMEMJMGDNPP_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float OMEMJMGDNPP = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOMEMJMGDNPP() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        oMEMJMGDNPP_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private float eGIAGADINML_ ;
-      /**
-       * <code>float EGIAGADINML = 20001;</code>
-       * @return The eGIAGADINML.
-       */
-      @java.lang.Override
-      public float getEGIAGADINML() {
-        return eGIAGADINML_;
-      }
-      /**
-       * <code>float EGIAGADINML = 20001;</code>
-       * @param value The eGIAGADINML to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEGIAGADINML(float value) {
-
-        eGIAGADINML_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float EGIAGADINML = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEGIAGADINML() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        eGIAGADINML_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int hitColliderType_ = 0;
-      /**
-       * <code>.HitColliderType hit_collider_type = 12;</code>
-       * @return The enum numeric value on the wire for hitColliderType.
-       */
-      @java.lang.Override public int getHitColliderTypeValue() {
-        return hitColliderType_;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 12;</code>
-       * @param value The enum numeric value on the wire for hitColliderType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHitColliderTypeValue(int value) {
-        hitColliderType_ = value;
+        bMKDOHNGMCC_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.HitColliderType hit_collider_type = 12;</code>
-       * @return The hitColliderType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
-        emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
-        return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 12;</code>
-       * @param value The hitColliderType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>float BMKDOHNGMCC = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder setHitColliderType(emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000010;
-        hitColliderType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHitColliderType() {
+      public Builder clearBMKDOHNGMCC() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        hitColliderType_ = 0;
+        bMKDOHNGMCC_ = 0F;
         onChanged();
         return this;
       }
 
-      private float pFLEHLDGODB_ ;
+      private float dFFIIDAPDBB_ ;
       /**
-       * <code>float PFLEHLDGODB = 20002;</code>
-       * @return The pFLEHLDGODB.
+       * <code>float DFFIIDAPDBB = 12;</code>
+       * @return The dFFIIDAPDBB.
        */
       @java.lang.Override
-      public float getPFLEHLDGODB() {
-        return pFLEHLDGODB_;
+      public float getDFFIIDAPDBB() {
+        return dFFIIDAPDBB_;
       }
       /**
-       * <code>float PFLEHLDGODB = 20002;</code>
-       * @param value The pFLEHLDGODB to set.
+       * <code>float DFFIIDAPDBB = 12;</code>
+       * @param value The dFFIIDAPDBB to set.
        * @return This builder for chaining.
        */
-      public Builder setPFLEHLDGODB(float value) {
+      public Builder setDFFIIDAPDBB(float value) {
 
-        pFLEHLDGODB_ = value;
+        dFFIIDAPDBB_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>float PFLEHLDGODB = 20002;</code>
+       * <code>float DFFIIDAPDBB = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPFLEHLDGODB() {
+      public Builder clearDFFIIDAPDBB() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        pFLEHLDGODB_ = 0F;
+        dFFIIDAPDBB_ = 0F;
         onChanged();
         return this;
       }
 
-      private int hitBoxIndex_ ;
+      private float eBOLOKLEKBC_ ;
       /**
-       * <code>int32 hit_box_index = 3;</code>
-       * @return The hitBoxIndex.
+       * <code>float EBOLOKLEKBC = 15;</code>
+       * @return The eBOLOKLEKBC.
        */
       @java.lang.Override
-      public int getHitBoxIndex() {
-        return hitBoxIndex_;
+      public float getEBOLOKLEKBC() {
+        return eBOLOKLEKBC_;
       }
       /**
-       * <code>int32 hit_box_index = 3;</code>
-       * @param value The hitBoxIndex to set.
+       * <code>float EBOLOKLEKBC = 15;</code>
+       * @param value The eBOLOKLEKBC to set.
        * @return This builder for chaining.
        */
-      public Builder setHitBoxIndex(int value) {
+      public Builder setEBOLOKLEKBC(float value) {
 
-        hitBoxIndex_ = value;
+        eBOLOKLEKBC_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 hit_box_index = 3;</code>
+       * <code>float EBOLOKLEKBC = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHitBoxIndex() {
+      public Builder clearEBOLOKLEKBC() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        hitBoxIndex_ = 0;
+        eBOLOKLEKBC_ = 0F;
         onChanged();
         return this;
       }
@@ -1212,13 +1212,13 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022HitCollision.proto\032\025HitColliderType.pr" +
-      "oto\032\014Vector.proto\"\315\001\n\014HitCollision\022\032\n\thi" +
-      "t_point\030\t \001(\0132\007.Vector\022\030\n\007hit_dir\030\n \001(\0132" +
-      "\007.Vector\022\025\n\013OMEMJMGDNPP\030\240\234\001 \001(\002\022\025\n\013EGIAG" +
-      "ADINML\030\241\234\001 \001(\002\022+\n\021hit_collider_type\030\014 \001(" +
-      "\0162\020.HitColliderType\022\025\n\013PFLEHLDGODB\030\242\234\001 \001" +
-      "(\002\022\025\n\rhit_box_index\030\003 \001(\005B\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "oto\032\014Vector.proto\"\307\001\n\014HitCollision\022\025\n\rhi" +
+      "t_box_index\030\002 \001(\005\022+\n\021hit_collider_type\030\003" +
+      " \001(\0162\020.HitColliderType\022\032\n\thit_point\030\007 \001(" +
+      "\0132\007.Vector\022\030\n\007hit_dir\030\010 \001(\0132\007.Vector\022\023\n\013" +
+      "BMKDOHNGMCC\030\t \001(\002\022\023\n\013DFFIIDAPDBB\030\014 \001(\002\022\023" +
+      "\n\013EBOLOKLEKBC\030\017 \001(\002B\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1231,7 +1231,7 @@ public final class HitCollisionOuterClass extends com.google.protobuf.GeneratedF
     internal_static_HitCollision_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HitCollision_descriptor,
-        new java.lang.String[] { "HitPoint", "HitDir", "OMEMJMGDNPP", "EGIAGADINML", "HitColliderType", "PFLEHLDGODB", "HitBoxIndex", });
+        new java.lang.String[] { "HitBoxIndex", "HitColliderType", "HitPoint", "HitDir", "BMKDOHNGMCC", "DFFIIDAPDBB", "EBOLOKLEKBC", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HitColliderTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

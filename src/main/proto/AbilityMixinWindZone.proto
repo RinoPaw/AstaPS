@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinWindZone {
+  repeated uint32 KKBFLHAKECO = 7;
+  repeated uint32 BGADKAKNEKJ = 11;
+}

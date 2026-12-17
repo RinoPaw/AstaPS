@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "BlossomBriefInfo.proto";
 
+// CmdId: 614
 message BlossomBriefInfoNotify {
-  repeated BlossomBriefInfo brief_info_list = 5;
+  repeated BlossomBriefInfo brief_info_list = 12;
 }

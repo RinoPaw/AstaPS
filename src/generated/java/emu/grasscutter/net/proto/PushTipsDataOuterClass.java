@@ -31,16 +31,16 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 state = 11;</code>
-     * @return The state.
-     */
-    int getState();
-
-    /**
-     * <code>uint32 push_tips_id = 10;</code>
+     * <code>uint32 push_tips_id = 8;</code>
      * @return The pushTipsId.
      */
     int getPushTipsId();
+
+    /**
+     * <code>uint32 state = 13;</code>
+     * @return The state.
+     */
+    int getState();
   }
   /**
    * Protobuf type {@code PushTipsData}
@@ -84,26 +84,26 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder.class);
     }
 
-    public static final int STATE_FIELD_NUMBER = 11;
-    private int state_ = 0;
-    /**
-     * <code>uint32 state = 11;</code>
-     * @return The state.
-     */
-    @java.lang.Override
-    public int getState() {
-      return state_;
-    }
-
-    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 10;
+    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 8;
     private int pushTipsId_ = 0;
     /**
-     * <code>uint32 push_tips_id = 10;</code>
+     * <code>uint32 push_tips_id = 8;</code>
      * @return The pushTipsId.
      */
     @java.lang.Override
     public int getPushTipsId() {
       return pushTipsId_;
+    }
+
+    public static final int STATE_FIELD_NUMBER = 13;
+    private int state_ = 0;
+    /**
+     * <code>uint32 state = 13;</code>
+     * @return The state.
+     */
+    @java.lang.Override
+    public int getState() {
+      return state_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +121,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pushTipsId_ != 0) {
-        output.writeUInt32(10, pushTipsId_);
+        output.writeUInt32(8, pushTipsId_);
       }
       if (state_ != 0) {
-        output.writeUInt32(11, state_);
+        output.writeUInt32(13, state_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (pushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, pushTipsId_);
+          .computeUInt32Size(8, pushTipsId_);
       }
       if (state_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, state_);
+          .computeUInt32Size(13, state_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData other = (emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData) obj;
 
-      if (getState()
-          != other.getState()) return false;
       if (getPushTipsId()
           != other.getPushTipsId()) return false;
+      if (getState()
+          != other.getState()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getState();
       hash = (37 * hash) + PUSH_TIPS_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPushTipsId();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getState();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        state_ = 0;
         pushTipsId_ = 0;
+        state_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.state_ = state_;
+          result.pushTipsId_ = pushTipsId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pushTipsId_ = pushTipsId_;
+          result.state_ = state_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData other) {
         if (other == emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.getDefaultInstance()) return this;
-        if (other.getState() != 0) {
-          setState(other.getState());
-        }
         if (other.getPushTipsId() != 0) {
           setPushTipsId(other.getPushTipsId());
+        }
+        if (other.getState() != 0) {
+          setState(other.getState());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 64: {
                 pushTipsId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 80
-              case 88: {
-                state_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 64
+              case 104: {
+                state_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +424,9 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private int state_ ;
-      /**
-       * <code>uint32 state = 11;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public int getState() {
-        return state_;
-      }
-      /**
-       * <code>uint32 state = 11;</code>
-       * @param value The state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setState(int value) {
-
-        state_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 state = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int pushTipsId_ ;
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 push_tips_id = 8;</code>
        * @return The pushTipsId.
        */
       @java.lang.Override
@@ -466,24 +434,56 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
         return pushTipsId_;
       }
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 push_tips_id = 8;</code>
        * @param value The pushTipsId to set.
        * @return This builder for chaining.
        */
       public Builder setPushTipsId(int value) {
 
         pushTipsId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 push_tips_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPushTipsId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pushTipsId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ ;
+      /**
+       * <code>uint32 state = 13;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public int getState() {
+        return state_;
+      }
+      /**
+       * <code>uint32 state = 13;</code>
+       * @param value The state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setState(int value) {
+
+        state_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 state = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPushTipsId() {
+      public Builder clearState() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pushTipsId_ = 0;
+        state_ = 0;
         onChanged();
         return this;
       }
@@ -553,8 +553,8 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022PushTipsData.proto\"3\n\014PushTipsData\022\r\n\005" +
-      "state\030\013 \001(\r\022\024\n\014push_tips_id\030\n \001(\rB\033\n\031emu" +
+      "\n\022PushTipsData.proto\"3\n\014PushTipsData\022\024\n\014" +
+      "push_tips_id\030\010 \001(\r\022\r\n\005state\030\r \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -566,7 +566,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
     internal_static_PushTipsData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PushTipsData_descriptor,
-        new java.lang.String[] { "State", "PushTipsId", });
+        new java.lang.String[] { "PushTipsId", "State", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

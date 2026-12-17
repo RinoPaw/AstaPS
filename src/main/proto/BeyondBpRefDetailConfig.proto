@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBlueprintReferenceConfig.proto";
+import "BeyondBlueprintVariableConfig.proto";
+
+message BeyondBpRefDetailConfig {
+  BeyondBlueprintReferenceConfig blueprint_reference = 1;
+  repeated BeyondBlueprintVariableConfig NDFMJBBAGOG = 2;
+}

@@ -31,16 +31,16 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 dungeon_index = 1;</code>
+     * @return The dungeonIndex.
+     */
+    int getDungeonIndex();
+
+    /**
      * <code>bool is_success = 2;</code>
      * @return The isSuccess.
      */
     boolean getIsSuccess();
-
-    /**
-     * <code>bool is_in_time_limit = 5;</code>
-     * @return The isInTimeLimit.
-     */
-    boolean getIsInTimeLimit();
 
     /**
      * <code>uint32 challenge_score = 3;</code>
@@ -55,10 +55,10 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
     int getChallengeMaxScore();
 
     /**
-     * <code>uint32 dungeon_index = 1;</code>
-     * @return The dungeonIndex.
+     * <code>bool is_in_time_limit = 5;</code>
+     * @return The isInTimeLimit.
      */
-    int getDungeonIndex();
+    boolean getIsInTimeLimit();
   }
   /**
    * Protobuf type {@code ChannellerSlabLoopDungeonResultInfo}
@@ -102,6 +102,17 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
               emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.class, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.Builder.class);
     }
 
+    public static final int DUNGEON_INDEX_FIELD_NUMBER = 1;
+    private int dungeonIndex_ = 0;
+    /**
+     * <code>uint32 dungeon_index = 1;</code>
+     * @return The dungeonIndex.
+     */
+    @java.lang.Override
+    public int getDungeonIndex() {
+      return dungeonIndex_;
+    }
+
     public static final int IS_SUCCESS_FIELD_NUMBER = 2;
     private boolean isSuccess_ = false;
     /**
@@ -111,17 +122,6 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
     @java.lang.Override
     public boolean getIsSuccess() {
       return isSuccess_;
-    }
-
-    public static final int IS_IN_TIME_LIMIT_FIELD_NUMBER = 5;
-    private boolean isInTimeLimit_ = false;
-    /**
-     * <code>bool is_in_time_limit = 5;</code>
-     * @return The isInTimeLimit.
-     */
-    @java.lang.Override
-    public boolean getIsInTimeLimit() {
-      return isInTimeLimit_;
     }
 
     public static final int CHALLENGE_SCORE_FIELD_NUMBER = 3;
@@ -146,15 +146,15 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       return challengeMaxScore_;
     }
 
-    public static final int DUNGEON_INDEX_FIELD_NUMBER = 1;
-    private int dungeonIndex_ = 0;
+    public static final int IS_IN_TIME_LIMIT_FIELD_NUMBER = 5;
+    private boolean isInTimeLimit_ = false;
     /**
-     * <code>uint32 dungeon_index = 1;</code>
-     * @return The dungeonIndex.
+     * <code>bool is_in_time_limit = 5;</code>
+     * @return The isInTimeLimit.
      */
     @java.lang.Override
-    public int getDungeonIndex() {
-      return dungeonIndex_;
+    public boolean getIsInTimeLimit() {
+      return isInTimeLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -234,16 +234,16 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       }
       emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo other = (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) obj;
 
+      if (getDungeonIndex()
+          != other.getDungeonIndex()) return false;
       if (getIsSuccess()
           != other.getIsSuccess()) return false;
-      if (getIsInTimeLimit()
-          != other.getIsInTimeLimit()) return false;
       if (getChallengeScore()
           != other.getChallengeScore()) return false;
       if (getChallengeMaxScore()
           != other.getChallengeMaxScore()) return false;
-      if (getDungeonIndex()
-          != other.getDungeonIndex()) return false;
+      if (getIsInTimeLimit()
+          != other.getIsInTimeLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,18 +255,18 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DUNGEON_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonIndex();
       hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSuccess());
-      hash = (37 * hash) + IS_IN_TIME_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInTimeLimit());
       hash = (37 * hash) + CHALLENGE_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeScore();
       hash = (37 * hash) + CHALLENGE_MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeMaxScore();
-      hash = (37 * hash) + DUNGEON_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonIndex();
+      hash = (37 * hash) + IS_IN_TIME_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsInTimeLimit());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,11 +398,11 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        dungeonIndex_ = 0;
         isSuccess_ = false;
-        isInTimeLimit_ = false;
         challengeScore_ = 0;
         challengeMaxScore_ = 0;
-        dungeonIndex_ = 0;
+        isInTimeLimit_ = false;
         return this;
       }
 
@@ -437,10 +437,10 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       private void buildPartial0(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isSuccess_ = isSuccess_;
+          result.dungeonIndex_ = dungeonIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isInTimeLimit_ = isInTimeLimit_;
+          result.isSuccess_ = isSuccess_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.challengeScore_ = challengeScore_;
@@ -449,7 +449,7 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
           result.challengeMaxScore_ = challengeMaxScore_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dungeonIndex_ = dungeonIndex_;
+          result.isInTimeLimit_ = isInTimeLimit_;
         }
       }
 
@@ -465,11 +465,11 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo other) {
         if (other == emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance()) return this;
+        if (other.getDungeonIndex() != 0) {
+          setDungeonIndex(other.getDungeonIndex());
+        }
         if (other.getIsSuccess() != false) {
           setIsSuccess(other.getIsSuccess());
-        }
-        if (other.getIsInTimeLimit() != false) {
-          setIsInTimeLimit(other.getIsInTimeLimit());
         }
         if (other.getChallengeScore() != 0) {
           setChallengeScore(other.getChallengeScore());
@@ -477,8 +477,8 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
         if (other.getChallengeMaxScore() != 0) {
           setChallengeMaxScore(other.getChallengeMaxScore());
         }
-        if (other.getDungeonIndex() != 0) {
-          setDungeonIndex(other.getDungeonIndex());
+        if (other.getIsInTimeLimit() != false) {
+          setIsInTimeLimit(other.getIsInTimeLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -506,12 +506,12 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
                 break;
               case 8: {
                 dungeonIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -526,7 +526,7 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
               } // case 32
               case 40: {
                 isInTimeLimit_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -546,6 +546,38 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       }
       private int bitField0_;
 
+      private int dungeonIndex_ ;
+      /**
+       * <code>uint32 dungeon_index = 1;</code>
+       * @return The dungeonIndex.
+       */
+      @java.lang.Override
+      public int getDungeonIndex() {
+        return dungeonIndex_;
+      }
+      /**
+       * <code>uint32 dungeon_index = 1;</code>
+       * @param value The dungeonIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDungeonIndex(int value) {
+
+        dungeonIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dungeon_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDungeonIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dungeonIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isSuccess_ ;
       /**
        * <code>bool is_success = 2;</code>
@@ -563,7 +595,7 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
       public Builder setIsSuccess(boolean value) {
 
         isSuccess_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -572,40 +604,8 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearIsSuccess() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isSuccess_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isInTimeLimit_ ;
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @return The isInTimeLimit.
-       */
-      @java.lang.Override
-      public boolean getIsInTimeLimit() {
-        return isInTimeLimit_;
-      }
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @param value The isInTimeLimit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInTimeLimit(boolean value) {
-
-        isInTimeLimit_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsInTimeLimit() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isInTimeLimit_ = false;
+        isSuccess_ = false;
         onChanged();
         return this;
       }
@@ -674,34 +674,34 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
         return this;
       }
 
-      private int dungeonIndex_ ;
+      private boolean isInTimeLimit_ ;
       /**
-       * <code>uint32 dungeon_index = 1;</code>
-       * @return The dungeonIndex.
+       * <code>bool is_in_time_limit = 5;</code>
+       * @return The isInTimeLimit.
        */
       @java.lang.Override
-      public int getDungeonIndex() {
-        return dungeonIndex_;
+      public boolean getIsInTimeLimit() {
+        return isInTimeLimit_;
       }
       /**
-       * <code>uint32 dungeon_index = 1;</code>
-       * @param value The dungeonIndex to set.
+       * <code>bool is_in_time_limit = 5;</code>
+       * @param value The isInTimeLimit to set.
        * @return This builder for chaining.
        */
-      public Builder setDungeonIndex(int value) {
+      public Builder setIsInTimeLimit(boolean value) {
 
-        dungeonIndex_ = value;
+        isInTimeLimit_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 dungeon_index = 1;</code>
+       * <code>bool is_in_time_limit = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDungeonIndex() {
+      public Builder clearIsInTimeLimit() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        dungeonIndex_ = 0;
+        isInTimeLimit_ = false;
         onChanged();
         return this;
       }
@@ -773,10 +773,10 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
     java.lang.String[] descriptorData = {
       "\n)ChannellerSlabLoopDungeonResultInfo.pr" +
       "oto\"\240\001\n#ChannellerSlabLoopDungeonResultI" +
-      "nfo\022\022\n\nis_success\030\002 \001(\010\022\030\n\020is_in_time_li" +
-      "mit\030\005 \001(\010\022\027\n\017challenge_score\030\003 \001(\r\022\033\n\023ch" +
-      "allenge_max_score\030\004 \001(\r\022\025\n\rdungeon_index" +
-      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "nfo\022\025\n\rdungeon_index\030\001 \001(\r\022\022\n\nis_success" +
+      "\030\002 \001(\010\022\027\n\017challenge_score\030\003 \001(\r\022\033\n\023chall" +
+      "enge_max_score\030\004 \001(\r\022\030\n\020is_in_time_limit" +
+      "\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -788,7 +788,7 @@ public final class ChannellerSlabLoopDungeonResultInfoOuterClass extends com.goo
     internal_static_ChannellerSlabLoopDungeonResultInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannellerSlabLoopDungeonResultInfo_descriptor,
-        new java.lang.String[] { "IsSuccess", "IsInTimeLimit", "ChallengeScore", "ChallengeMaxScore", "DungeonIndex", });
+        new java.lang.String[] { "DungeonIndex", "IsSuccess", "ChallengeScore", "ChallengeMaxScore", "IsInTimeLimit", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

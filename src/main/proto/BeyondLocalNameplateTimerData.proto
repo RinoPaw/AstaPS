@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalVector2Data.proto";
+
+message BeyondLocalNameplateTimerData {
+  int32 timer_type = 501;
+  float warn_time = 502;
+  string timer_key = 503;
+  int32 timer_source = 504;
+  string name = 505;
+  BeyondLocalVector2Data offset = 506;
+}

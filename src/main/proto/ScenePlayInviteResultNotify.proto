@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24986
+message ScenePlayInviteResultNotify {
+  bool is_all_argee = 11;
+  uint32 play_id = 14;
+}

@@ -31,33 +31,37 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector reborn_pos = 10;</code>
-     * @return Whether the rebornPos field is set.
+     * <code>uint32 skill_id = 8;</code>
+     * @return The skillId.
      */
-    boolean hasRebornPos();
-    /**
-     * <code>.Vector reborn_pos = 10;</code>
-     * @return The rebornPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getRebornPos();
-    /**
-     * <code>.Vector reborn_pos = 10;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRebornPosOrBuilder();
+    int getSkillId();
 
     /**
-     * <code>uint64 die_guid = 6;</code>
+     * <code>uint64 die_guid = 12;</code>
      * @return The dieGuid.
      */
     long getDieGuid();
 
     /**
-     * <code>uint32 skill_id = 14;</code>
-     * @return The skillId.
+     * <code>.Vector reborn_pos = 13;</code>
+     * @return Whether the rebornPos field is set.
      */
-    int getSkillId();
+    boolean hasRebornPos();
+    /**
+     * <code>.Vector reborn_pos = 13;</code>
+     * @return The rebornPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getRebornPos();
+    /**
+     * <code>.Vector reborn_pos = 13;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRebornPosOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 2527
+   * </pre>
+   *
    * Protobuf type {@code AvatarDieAnimationEndReq}
    */
   public static final class AvatarDieAnimationEndReq extends
@@ -100,36 +104,21 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int REBORN_POS_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector rebornPos_;
+    public static final int SKILL_ID_FIELD_NUMBER = 8;
+    private int skillId_ = 0;
     /**
-     * <code>.Vector reborn_pos = 10;</code>
-     * @return Whether the rebornPos field is set.
+     * <code>uint32 skill_id = 8;</code>
+     * @return The skillId.
      */
     @java.lang.Override
-    public boolean hasRebornPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector reborn_pos = 10;</code>
-     * @return The rebornPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRebornPos() {
-      return rebornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rebornPos_;
-    }
-    /**
-     * <code>.Vector reborn_pos = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRebornPosOrBuilder() {
-      return rebornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rebornPos_;
+    public int getSkillId() {
+      return skillId_;
     }
 
-    public static final int DIE_GUID_FIELD_NUMBER = 6;
+    public static final int DIE_GUID_FIELD_NUMBER = 12;
     private long dieGuid_ = 0L;
     /**
-     * <code>uint64 die_guid = 6;</code>
+     * <code>uint64 die_guid = 12;</code>
      * @return The dieGuid.
      */
     @java.lang.Override
@@ -137,15 +126,30 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       return dieGuid_;
     }
 
-    public static final int SKILL_ID_FIELD_NUMBER = 14;
-    private int skillId_ = 0;
+    public static final int REBORN_POS_FIELD_NUMBER = 13;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector rebornPos_;
     /**
-     * <code>uint32 skill_id = 14;</code>
-     * @return The skillId.
+     * <code>.Vector reborn_pos = 13;</code>
+     * @return Whether the rebornPos field is set.
      */
     @java.lang.Override
-    public int getSkillId() {
-      return skillId_;
+    public boolean hasRebornPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector reborn_pos = 13;</code>
+     * @return The rebornPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRebornPos() {
+      return rebornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rebornPos_;
+    }
+    /**
+     * <code>.Vector reborn_pos = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRebornPosOrBuilder() {
+      return rebornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rebornPos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,30 +166,30 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (skillId_ != 0) {
+        output.writeUInt32(8, skillId_);
+      }
       if (dieGuid_ != 0L) {
-        output.writeUInt64(6, dieGuid_);
+        output.writeUInt64(12, dieGuid_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getRebornPos());
-      }
-      if (skillId_ != 0) {
-        output.writeUInt32(14, skillId_);
+        output.writeMessage(13, getRebornPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (skillId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, skillId_);
+      }
       if (dieGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, dieGuid_);
+          .computeUInt64Size(12, dieGuid_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getRebornPos());
-      }
-      if (skillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, skillId_);
+          .computeMessageSize(13, getRebornPos());
       }
       return size;
     }
@@ -211,15 +215,15 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.AvatarDieAnimationEndReqOuterClass.AvatarDieAnimationEndReq other = (emu.grasscutter.net.proto.AvatarDieAnimationEndReqOuterClass.AvatarDieAnimationEndReq) obj;
 
+      if (getSkillId()
+          != other.getSkillId()) return false;
+      if (getDieGuid()
+          != other.getDieGuid()) return false;
       if (hasRebornPos() != other.hasRebornPos()) return false;
       if (hasRebornPos()) {
         if (!getRebornPos()
             .equals(other.getRebornPos())) return false;
       }
-      if (getDieGuid()
-          != other.getDieGuid()) return false;
-      if (getSkillId()
-          != other.getSkillId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,15 +235,15 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillId();
+      hash = (37 * hash) + DIE_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDieGuid());
       if (hasRebornPos()) {
         hash = (37 * hash) + REBORN_POS_FIELD_NUMBER;
         hash = (53 * hash) + getRebornPos().hashCode();
       }
-      hash = (37 * hash) + DIE_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDieGuid());
-      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -338,6 +342,10 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2527
+     * </pre>
+     *
      * Protobuf type {@code AvatarDieAnimationEndReq}
      */
     public static final class Builder extends
@@ -377,13 +385,13 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        skillId_ = 0;
+        dieGuid_ = 0L;
         rebornPos_ = null;
         if (rebornPosBuilder_ != null) {
           rebornPosBuilder_.dispose();
           rebornPosBuilder_ = null;
         }
-        dieGuid_ = 0L;
-        skillId_ = 0;
         return this;
       }
 
@@ -417,18 +425,18 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
 
       private void buildPartial0(emu.grasscutter.net.proto.AvatarDieAnimationEndReqOuterClass.AvatarDieAnimationEndReq result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.rebornPos_ = rebornPosBuilder_ == null
-              ? rebornPos_
-              : rebornPosBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.skillId_ = skillId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dieGuid_ = dieGuid_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.skillId_ = skillId_;
+          result.rebornPos_ = rebornPosBuilder_ == null
+              ? rebornPos_
+              : rebornPosBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -445,14 +453,14 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarDieAnimationEndReqOuterClass.AvatarDieAnimationEndReq other) {
         if (other == emu.grasscutter.net.proto.AvatarDieAnimationEndReqOuterClass.AvatarDieAnimationEndReq.getDefaultInstance()) return this;
-        if (other.hasRebornPos()) {
-          mergeRebornPos(other.getRebornPos());
+        if (other.getSkillId() != 0) {
+          setSkillId(other.getSkillId());
         }
         if (other.getDieGuid() != 0L) {
           setDieGuid(other.getDieGuid());
         }
-        if (other.getSkillId() != 0) {
-          setSkillId(other.getSkillId());
+        if (other.hasRebornPos()) {
+          mergeRebornPos(other.getRebornPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -478,23 +486,23 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 64: {
+                skillId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
+              case 96: {
                 dieGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 82: {
+              } // case 96
+              case 106: {
                 input.readMessage(
                     internalGetRebornPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 82
-              case 112: {
-                skillId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -512,18 +520,82 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
+      private int skillId_ ;
+      /**
+       * <code>uint32 skill_id = 8;</code>
+       * @return The skillId.
+       */
+      @java.lang.Override
+      public int getSkillId() {
+        return skillId_;
+      }
+      /**
+       * <code>uint32 skill_id = 8;</code>
+       * @param value The skillId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillId(int value) {
+
+        skillId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        skillId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long dieGuid_ ;
+      /**
+       * <code>uint64 die_guid = 12;</code>
+       * @return The dieGuid.
+       */
+      @java.lang.Override
+      public long getDieGuid() {
+        return dieGuid_;
+      }
+      /**
+       * <code>uint64 die_guid = 12;</code>
+       * @param value The dieGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDieGuid(long value) {
+
+        dieGuid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 die_guid = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDieGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        dieGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector rebornPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rebornPosBuilder_;
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        * @return Whether the rebornPos field is set.
        */
       public boolean hasRebornPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        * @return The rebornPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRebornPos() {
@@ -534,7 +606,7 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public Builder setRebornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rebornPosBuilder_ == null) {
@@ -543,12 +615,12 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
         } else {
           rebornPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public Builder setRebornPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -557,16 +629,16 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
         } else {
           rebornPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public Builder mergeRebornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rebornPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             rebornPos_ != null &&
             rebornPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getRebornPosBuilder().mergeFrom(value);
@@ -577,16 +649,16 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
           rebornPosBuilder_.mergeFrom(value);
         }
         if (rebornPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public Builder clearRebornPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         rebornPos_ = null;
         if (rebornPosBuilder_ != null) {
           rebornPosBuilder_.dispose();
@@ -596,15 +668,15 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRebornPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetRebornPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRebornPosOrBuilder() {
         if (rebornPosBuilder_ != null) {
@@ -615,7 +687,7 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector reborn_pos = 10;</code>
+       * <code>.Vector reborn_pos = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -629,70 +701,6 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
           rebornPos_ = null;
         }
         return rebornPosBuilder_;
-      }
-
-      private long dieGuid_ ;
-      /**
-       * <code>uint64 die_guid = 6;</code>
-       * @return The dieGuid.
-       */
-      @java.lang.Override
-      public long getDieGuid() {
-        return dieGuid_;
-      }
-      /**
-       * <code>uint64 die_guid = 6;</code>
-       * @param value The dieGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDieGuid(long value) {
-
-        dieGuid_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 die_guid = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDieGuid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        dieGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int skillId_ ;
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @return The skillId.
-       */
-      @java.lang.Override
-      public int getSkillId() {
-        return skillId_;
-      }
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @param value The skillId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillId(int value) {
-
-        skillId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        skillId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:AvatarDieAnimationEndReq)
@@ -761,9 +769,9 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036AvatarDieAnimationEndReq.proto\032\014Vector" +
-      ".proto\"[\n\030AvatarDieAnimationEndReq\022\033\n\nre" +
-      "born_pos\030\n \001(\0132\007.Vector\022\020\n\010die_guid\030\006 \001(" +
-      "\004\022\020\n\010skill_id\030\016 \001(\rB\033\n\031emu.grasscutter.n" +
+      ".proto\"[\n\030AvatarDieAnimationEndReq\022\020\n\010sk" +
+      "ill_id\030\010 \001(\r\022\020\n\010die_guid\030\014 \001(\004\022\033\n\nreborn" +
+      "_pos\030\r \001(\0132\007.VectorB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -776,7 +784,7 @@ public final class AvatarDieAnimationEndReqOuterClass extends com.google.protobu
     internal_static_AvatarDieAnimationEndReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarDieAnimationEndReq_descriptor,
-        new java.lang.String[] { "RebornPos", "DieGuid", "SkillId", });
+        new java.lang.String[] { "SkillId", "DieGuid", "RebornPos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

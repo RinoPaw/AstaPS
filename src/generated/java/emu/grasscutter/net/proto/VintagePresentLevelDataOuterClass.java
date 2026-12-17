@@ -31,6 +31,18 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 present_id = 1;</code>
+     * @return The presentId.
+     */
+    int getPresentId();
+
+    /**
+     * <code>uint32 stage_id = 2;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
      * <code>bool is_open = 3;</code>
      * @return The isOpen.
      */
@@ -41,18 +53,6 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
      * @return The isFinish.
      */
     boolean getIsFinish();
-
-    /**
-     * <code>uint32 stage_id = 2;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>uint32 present_id = 1;</code>
-     * @return The presentId.
-     */
-    int getPresentId();
   }
   /**
    * Protobuf type {@code VintagePresentLevelData}
@@ -96,6 +96,28 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData.class, emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData.Builder.class);
     }
 
+    public static final int PRESENT_ID_FIELD_NUMBER = 1;
+    private int presentId_ = 0;
+    /**
+     * <code>uint32 present_id = 1;</code>
+     * @return The presentId.
+     */
+    @java.lang.Override
+    public int getPresentId() {
+      return presentId_;
+    }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 2;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 2;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
     public static final int IS_OPEN_FIELD_NUMBER = 3;
     private boolean isOpen_ = false;
     /**
@@ -116,28 +138,6 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
     @java.lang.Override
     public boolean getIsFinish() {
       return isFinish_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 2;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 2;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int PRESENT_ID_FIELD_NUMBER = 1;
-    private int presentId_ = 0;
-    /**
-     * <code>uint32 present_id = 1;</code>
-     * @return The presentId.
-     */
-    @java.lang.Override
-    public int getPresentId() {
-      return presentId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData other = (emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData) obj;
 
+      if (getPresentId()
+          != other.getPresentId()) return false;
+      if (getStageId()
+          != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
-      if (getPresentId()
-          != other.getPresentId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,16 +229,16 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PRESENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPresentId();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + PRESENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPresentId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        presentId_ = 0;
+        stageId_ = 0;
         isOpen_ = false;
         isFinish_ = false;
-        stageId_ = 0;
-        presentId_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.presentId_ = presentId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinish_ = isFinish_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.stageId_ = stageId_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.presentId_ = presentId_;
+          result.isFinish_ = isFinish_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData other) {
         if (other == emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData.getDefaultInstance()) return this;
+        if (other.getPresentId() != 0) {
+          setPresentId(other.getPresentId());
+        }
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
-        }
-        if (other.getPresentId() != 0) {
-          setPresentId(other.getPresentId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,22 +471,22 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 presentId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,6 +506,70 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int presentId_ ;
+      /**
+       * <code>uint32 present_id = 1;</code>
+       * @return The presentId.
+       */
+      @java.lang.Override
+      public int getPresentId() {
+        return presentId_;
+      }
+      /**
+       * <code>uint32 present_id = 1;</code>
+       * @param value The presentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPresentId(int value) {
+
+        presentId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 present_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPresentId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        presentId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 2;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 2;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isOpen_ ;
       /**
        * <code>bool is_open = 3;</code>
@@ -523,7 +587,7 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -532,7 +596,7 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isOpen_ = false;
         onChanged();
         return this;
@@ -555,7 +619,7 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -564,72 +628,8 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFinish_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 2;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 2;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int presentId_ ;
-      /**
-       * <code>uint32 present_id = 1;</code>
-       * @return The presentId.
-       */
-      @java.lang.Override
-      public int getPresentId() {
-        return presentId_;
-      }
-      /**
-       * <code>uint32 present_id = 1;</code>
-       * @param value The presentId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPresentId(int value) {
-
-        presentId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 present_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPresentId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        presentId_ = 0;
+        isFinish_ = false;
         onChanged();
         return this;
       }
@@ -700,9 +700,9 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035VintagePresentLevelData.proto\"c\n\027Vinta" +
-      "gePresentLevelData\022\017\n\007is_open\030\003 \001(\010\022\021\n\ti" +
-      "s_finish\030\004 \001(\010\022\020\n\010stage_id\030\002 \001(\r\022\022\n\npres" +
-      "ent_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "gePresentLevelData\022\022\n\npresent_id\030\001 \001(\r\022\020" +
+      "\n\010stage_id\030\002 \001(\r\022\017\n\007is_open\030\003 \001(\010\022\021\n\tis_" +
+      "finish\030\004 \001(\010B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -714,7 +714,7 @@ public final class VintagePresentLevelDataOuterClass extends com.google.protobuf
     internal_static_VintagePresentLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintagePresentLevelData_descriptor,
-        new java.lang.String[] { "IsOpen", "IsFinish", "StageId", "PresentId", });
+        new java.lang.String[] { "PresentId", "StageId", "IsOpen", "IsFinish", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

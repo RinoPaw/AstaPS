@@ -31,6 +31,36 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 world_level = 1;</code>
+     * @return The worldLevel.
+     */
+    int getWorldLevel();
+
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> 
+        getLevelListList();
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel getLevelList(int index);
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    int getLevelListCount();
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder> 
+        getLevelListOrBuilderList();
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder getLevelListOrBuilder(
+        int index);
+
+    /**
      * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
      */
     int getLevelOpenTimeMapCount();
@@ -63,40 +93,10 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
         int key);
 
     /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> 
-        getLevelListList();
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel getLevelList(int index);
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    int getLevelListCount();
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder> 
-        getLevelListOrBuilderList();
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder getLevelListOrBuilder(
-        int index);
-
-    /**
      * <code>bool is_finish_any_level = 4;</code>
      * @return The isFinishAnyLevel.
      */
     boolean getIsFinishAnyLevel();
-
-    /**
-     * <code>uint32 world_level = 1;</code>
-     * @return The worldLevel.
-     */
-    int getWorldLevel();
   }
   /**
    * Protobuf type {@code ArenaChallengeActivityDetailInfo}
@@ -151,6 +151,58 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       return emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.internal_static_ArenaChallengeActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo.class, emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo.Builder.class);
+    }
+
+    public static final int WORLD_LEVEL_FIELD_NUMBER = 1;
+    private int worldLevel_ = 0;
+    /**
+     * <code>uint32 world_level = 1;</code>
+     * @return The worldLevel.
+     */
+    @java.lang.Override
+    public int getWorldLevel() {
+      return worldLevel_;
+    }
+
+    public static final int LEVEL_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_;
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> getLevelListList() {
+      return levelList_;
+    }
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder> 
+        getLevelListOrBuilderList() {
+      return levelList_;
+    }
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    @java.lang.Override
+    public int getLevelListCount() {
+      return levelList_.size();
+    }
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel getLevelList(int index) {
+      return levelList_.get(index);
+    }
+    /**
+     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder getLevelListOrBuilder(
+        int index) {
+      return levelList_.get(index);
     }
 
     public static final int LEVEL_OPEN_TIME_MAP_FIELD_NUMBER = 3;
@@ -230,47 +282,6 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       return map.get(key);
     }
 
-    public static final int LEVEL_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_;
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> getLevelListList() {
-      return levelList_;
-    }
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder> 
-        getLevelListOrBuilderList() {
-      return levelList_;
-    }
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    @java.lang.Override
-    public int getLevelListCount() {
-      return levelList_.size();
-    }
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel getLevelList(int index) {
-      return levelList_.get(index);
-    }
-    /**
-     * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevelOrBuilder getLevelListOrBuilder(
-        int index) {
-      return levelList_.get(index);
-    }
-
     public static final int IS_FINISH_ANY_LEVEL_FIELD_NUMBER = 4;
     private boolean isFinishAnyLevel_ = false;
     /**
@@ -280,17 +291,6 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
     @java.lang.Override
     public boolean getIsFinishAnyLevel() {
       return isFinishAnyLevel_;
-    }
-
-    public static final int WORLD_LEVEL_FIELD_NUMBER = 1;
-    private int worldLevel_ = 0;
-    /**
-     * <code>uint32 world_level = 1;</code>
-     * @return The worldLevel.
-     */
-    @java.lang.Override
-    public int getWorldLevel() {
-      return worldLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -377,14 +377,14 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       }
       emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo other = (emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo) obj;
 
-      if (!internalGetLevelOpenTimeMap().equals(
-          other.internalGetLevelOpenTimeMap())) return false;
-      if (!getLevelListList()
-          .equals(other.getLevelListList())) return false;
-      if (getIsFinishAnyLevel()
-          != other.getIsFinishAnyLevel()) return false;
       if (getWorldLevel()
           != other.getWorldLevel()) return false;
+      if (!getLevelListList()
+          .equals(other.getLevelListList())) return false;
+      if (!internalGetLevelOpenTimeMap().equals(
+          other.internalGetLevelOpenTimeMap())) return false;
+      if (getIsFinishAnyLevel()
+          != other.getIsFinishAnyLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -396,19 +396,19 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetLevelOpenTimeMap().getMap().isEmpty()) {
-        hash = (37 * hash) + LEVEL_OPEN_TIME_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetLevelOpenTimeMap().hashCode();
-      }
+      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getWorldLevel();
       if (getLevelListCount() > 0) {
         hash = (37 * hash) + LEVEL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelListList().hashCode();
       }
+      if (!internalGetLevelOpenTimeMap().getMap().isEmpty()) {
+        hash = (37 * hash) + LEVEL_OPEN_TIME_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetLevelOpenTimeMap().hashCode();
+      }
       hash = (37 * hash) + IS_FINISH_ANY_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinishAnyLevel());
-      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getWorldLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -562,7 +562,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableLevelOpenTimeMap().clear();
+        worldLevel_ = 0;
         if (levelListBuilder_ == null) {
           levelList_ = java.util.Collections.emptyList();
         } else {
@@ -570,8 +570,8 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
           levelListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
+        internalGetMutableLevelOpenTimeMap().clear();
         isFinishAnyLevel_ = false;
-        worldLevel_ = 0;
         return this;
       }
 
@@ -619,14 +619,14 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       private void buildPartial0(emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.worldLevel_ = worldLevel_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelOpenTimeMap_ = internalGetLevelOpenTimeMap();
           result.levelOpenTimeMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isFinishAnyLevel_ = isFinishAnyLevel_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.worldLevel_ = worldLevel_;
+          result.isFinishAnyLevel_ = isFinishAnyLevel_;
         }
       }
 
@@ -642,9 +642,9 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.ArenaChallengeActivityDetailInfoOuterClass.ArenaChallengeActivityDetailInfo.getDefaultInstance()) return this;
-        internalGetMutableLevelOpenTimeMap().mergeFrom(
-            other.internalGetLevelOpenTimeMap());
-        bitField0_ |= 0x00000001;
+        if (other.getWorldLevel() != 0) {
+          setWorldLevel(other.getWorldLevel());
+        }
         if (levelListBuilder_ == null) {
           if (!other.levelList_.isEmpty()) {
             if (levelList_.isEmpty()) {
@@ -671,11 +671,11 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
             }
           }
         }
+        internalGetMutableLevelOpenTimeMap().mergeFrom(
+            other.internalGetLevelOpenTimeMap());
+        bitField0_ |= 0x00000004;
         if (other.getIsFinishAnyLevel() != false) {
           setIsFinishAnyLevel(other.getIsFinishAnyLevel());
-        }
-        if (other.getWorldLevel() != 0) {
-          setWorldLevel(other.getWorldLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -703,7 +703,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
                 break;
               case 8: {
                 worldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -725,12 +725,12 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
                     LevelOpenTimeMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableLevelOpenTimeMap().getMutableMap().put(
                     levelOpenTimeMap__.getKey(), levelOpenTimeMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
                 isFinishAnyLevel_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -750,128 +750,35 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> levelOpenTimeMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetLevelOpenTimeMap() {
-        if (levelOpenTimeMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              LevelOpenTimeMapDefaultEntryHolder.defaultEntry);
-        }
-        return levelOpenTimeMap_;
+      private int worldLevel_ ;
+      /**
+       * <code>uint32 world_level = 1;</code>
+       * @return The worldLevel.
+       */
+      @java.lang.Override
+      public int getWorldLevel() {
+        return worldLevel_;
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableLevelOpenTimeMap() {
-        if (levelOpenTimeMap_ == null) {
-          levelOpenTimeMap_ = com.google.protobuf.MapField.newMapField(
-              LevelOpenTimeMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!levelOpenTimeMap_.isMutable()) {
-          levelOpenTimeMap_ = levelOpenTimeMap_.copy();
-        }
+      /**
+       * <code>uint32 world_level = 1;</code>
+       * @param value The worldLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWorldLevel(int value) {
+
+        worldLevel_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
-        return levelOpenTimeMap_;
-      }
-      public int getLevelOpenTimeMapCount() {
-        return internalGetLevelOpenTimeMap().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       * <code>uint32 world_level = 1;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsLevelOpenTimeMap(
-          int key) {
-
-        return internalGetLevelOpenTimeMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getLevelOpenTimeMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getLevelOpenTimeMap() {
-        return getLevelOpenTimeMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getLevelOpenTimeMapMap() {
-        return internalGetLevelOpenTimeMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      @java.lang.Override
-      public int getLevelOpenTimeMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetLevelOpenTimeMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      @java.lang.Override
-      public int getLevelOpenTimeMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetLevelOpenTimeMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearLevelOpenTimeMap() {
+      public Builder clearWorldLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableLevelOpenTimeMap().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      public Builder removeLevelOpenTimeMap(
-          int key) {
-
-        internalGetMutableLevelOpenTimeMap().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableLevelOpenTimeMap() {
-        bitField0_ |= 0x00000001;
-        return internalGetMutableLevelOpenTimeMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      public Builder putLevelOpenTimeMap(
-          int key,
-          int value) {
-
-
-        internalGetMutableLevelOpenTimeMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
-       */
-      public Builder putAllLevelOpenTimeMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableLevelOpenTimeMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000001;
+        worldLevel_ = 0;
+        onChanged();
         return this;
       }
 
@@ -1109,6 +1016,131 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
         return levelListBuilder_;
       }
 
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> levelOpenTimeMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetLevelOpenTimeMap() {
+        if (levelOpenTimeMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              LevelOpenTimeMapDefaultEntryHolder.defaultEntry);
+        }
+        return levelOpenTimeMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableLevelOpenTimeMap() {
+        if (levelOpenTimeMap_ == null) {
+          levelOpenTimeMap_ = com.google.protobuf.MapField.newMapField(
+              LevelOpenTimeMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!levelOpenTimeMap_.isMutable()) {
+          levelOpenTimeMap_ = levelOpenTimeMap_.copy();
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return levelOpenTimeMap_;
+      }
+      public int getLevelOpenTimeMapCount() {
+        return internalGetLevelOpenTimeMap().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      @java.lang.Override
+      public boolean containsLevelOpenTimeMap(
+          int key) {
+
+        return internalGetLevelOpenTimeMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getLevelOpenTimeMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getLevelOpenTimeMap() {
+        return getLevelOpenTimeMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getLevelOpenTimeMapMap() {
+        return internalGetLevelOpenTimeMap().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      @java.lang.Override
+      public int getLevelOpenTimeMapOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetLevelOpenTimeMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      @java.lang.Override
+      public int getLevelOpenTimeMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetLevelOpenTimeMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearLevelOpenTimeMap() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        internalGetMutableLevelOpenTimeMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      public Builder removeLevelOpenTimeMap(
+          int key) {
+
+        internalGetMutableLevelOpenTimeMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableLevelOpenTimeMap() {
+        bitField0_ |= 0x00000004;
+        return internalGetMutableLevelOpenTimeMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      public Builder putLevelOpenTimeMap(
+          int key,
+          int value) {
+
+
+        internalGetMutableLevelOpenTimeMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000004;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; level_open_time_map = 3;</code>
+       */
+      public Builder putAllLevelOpenTimeMap(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableLevelOpenTimeMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000004;
+        return this;
+      }
+
       private boolean isFinishAnyLevel_ ;
       /**
        * <code>bool is_finish_any_level = 4;</code>
@@ -1126,7 +1158,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       public Builder setIsFinishAnyLevel(boolean value) {
 
         isFinishAnyLevel_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1135,40 +1167,8 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearIsFinishAnyLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isFinishAnyLevel_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int worldLevel_ ;
-      /**
-       * <code>uint32 world_level = 1;</code>
-       * @return The worldLevel.
-       */
-      @java.lang.Override
-      public int getWorldLevel() {
-        return worldLevel_;
-      }
-      /**
-       * <code>uint32 world_level = 1;</code>
-       * @param value The worldLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWorldLevel(int value) {
-
-        worldLevel_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 world_level = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWorldLevel() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        worldLevel_ = 0;
+        isFinishAnyLevel_ = false;
         onChanged();
         return this;
       }
@@ -1245,12 +1245,12 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&ArenaChallengeActivityDetailInfo.proto" +
       "\032 ArenaChallengeMonsterLevel.proto\"\224\002\n A" +
-      "renaChallengeActivityDetailInfo\022T\n\023level" +
-      "_open_time_map\030\003 \003(\01327.ArenaChallengeAct" +
-      "ivityDetailInfo.LevelOpenTimeMapEntry\022/\n" +
-      "\nlevel_list\030\002 \003(\0132\033.ArenaChallengeMonste" +
-      "rLevel\022\033\n\023is_finish_any_level\030\004 \001(\010\022\023\n\013w" +
-      "orld_level\030\001 \001(\r\0327\n\025LevelOpenTimeMapEntr" +
+      "renaChallengeActivityDetailInfo\022\023\n\013world" +
+      "_level\030\001 \001(\r\022/\n\nlevel_list\030\002 \003(\0132\033.Arena" +
+      "ChallengeMonsterLevel\022T\n\023level_open_time" +
+      "_map\030\003 \003(\01327.ArenaChallengeActivityDetai" +
+      "lInfo.LevelOpenTimeMapEntry\022\033\n\023is_finish" +
+      "_any_level\030\004 \001(\010\0327\n\025LevelOpenTimeMapEntr" +
       "y\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
@@ -1264,7 +1264,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
     internal_static_ArenaChallengeActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ArenaChallengeActivityDetailInfo_descriptor,
-        new java.lang.String[] { "LevelOpenTimeMap", "LevelList", "IsFinishAnyLevel", "WorldLevel", });
+        new java.lang.String[] { "WorldLevel", "LevelList", "LevelOpenTimeMap", "IsFinishAnyLevel", });
     internal_static_ArenaChallengeActivityDetailInfo_LevelOpenTimeMapEntry_descriptor =
       internal_static_ArenaChallengeActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_ArenaChallengeActivityDetailInfo_LevelOpenTimeMapEntry_fieldAccessorTable = new

@@ -31,30 +31,34 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> 
         getMaterialListList();
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo getMaterialList(int index);
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     int getMaterialListCount();
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder> 
         getMaterialListOrBuilderList();
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder getMaterialListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 3980
+   * </pre>
+   *
    * Protobuf type {@code DestroyMaterialReq}
    */
   public static final class DestroyMaterialReq extends
@@ -97,18 +101,18 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.DestroyMaterialReqOuterClass.DestroyMaterialReq.class, emu.grasscutter.net.proto.DestroyMaterialReqOuterClass.DestroyMaterialReq.Builder.class);
     }
 
-    public static final int MATERIAL_LIST_FIELD_NUMBER = 14;
+    public static final int MATERIAL_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> materialList_;
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> getMaterialListList() {
       return materialList_;
     }
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder> 
@@ -116,21 +120,21 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       return materialList_;
     }
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     @java.lang.Override
     public int getMaterialListCount() {
       return materialList_.size();
     }
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo getMaterialList(int index) {
       return materialList_.get(index);
     }
     /**
-     * <code>repeated .MaterilaInfo material_list = 14;</code>
+     * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder getMaterialListOrBuilder(
@@ -153,7 +157,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < materialList_.size(); i++) {
-        output.writeMessage(14, materialList_.get(i));
+        output.writeMessage(10, materialList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3980
+     * </pre>
+     *
      * Protobuf type {@code DestroyMaterialReq}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 82: {
                 emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.parser(),
@@ -469,7 +477,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
                   materialListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder> materialListBuilder_;
 
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> getMaterialListList() {
         if (materialListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public int getMaterialListCount() {
         if (materialListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo getMaterialList(int index) {
         if (materialListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder setMaterialList(
           int index, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo value) {
@@ -545,7 +553,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder setMaterialList(
           int index, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder addMaterialList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo value) {
         if (materialListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder addMaterialList(
           int index, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo value) {
@@ -588,7 +596,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder addMaterialList(
           emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder addMaterialList(
           int index, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder addAllMaterialList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> values) {
@@ -631,7 +639,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder clearMaterialList() {
         if (materialListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public Builder removeMaterialList(int index) {
         if (materialListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder getMaterialListBuilder(
           int index) {
         return internalGetMaterialListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder getMaterialListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfoOrBuilder> 
            getMaterialListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder addMaterialListBuilder() {
         return internalGetMaterialListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder addMaterialListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MaterilaInfo material_list = 14;</code>
+       * <code>repeated .MaterilaInfo material_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder> 
            getMaterialListBuilderList() {
@@ -788,7 +796,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030DestroyMaterialReq.proto\032\022MaterilaInfo" +
       ".proto\":\n\022DestroyMaterialReq\022$\n\rmaterial" +
-      "_list\030\016 \003(\0132\r.MaterilaInfoB\033\n\031emu.grassc" +
+      "_list\030\n \003(\0132\r.MaterilaInfoB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

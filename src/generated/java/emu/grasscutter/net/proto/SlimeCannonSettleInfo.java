@@ -31,40 +31,40 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 life_num = 7;</code>
+     * <code>uint32 BEMFODBMIDE = 2;</code>
+     * @return The bEMFODBMIDE.
+     */
+    int getBEMFODBMIDE();
+
+    /**
+     * <code>uint32 life_num = 3;</code>
      * @return The lifeNum.
      */
     int getLifeNum();
 
     /**
-     * <code>uint32 DDEJMMAOCJG = 20000;</code>
-     * @return The dDEJMMAOCJG.
+     * <code>uint32 KBEGNCFPEKD = 4;</code>
+     * @return The kBEGNCFPEKD.
      */
-    int getDDEJMMAOCJG();
+    int getKBEGNCFPEKD();
 
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 APFOBIKLNME = 10;</code>
+     * @return The aPFOBIKLNME.
+     */
+    int getAPFOBIKLNME();
+
+    /**
+     * <code>uint32 level_id = 14;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 GANHHPBJJIK = 20001;</code>
-     * @return The gANHHPBJJIK.
-     */
-    int getGANHHPBJJIK();
-
-    /**
-     * <code>uint32 kill_num = 12;</code>
+     * <code>uint32 kill_num = 15;</code>
      * @return The killNum.
      */
     int getKillNum();
-
-    /**
-     * <code>uint32 HFDJKLDGLML = 20002;</code>
-     * @return The hFDJKLDGLML.
-     */
-    int getHFDJKLDGLML();
   }
   /**
    * Protobuf type {@code _SlimeCannonSettleInfo}
@@ -108,10 +108,21 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo.class, emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo.Builder.class);
     }
 
-    public static final int LIFE_NUM_FIELD_NUMBER = 7;
+    public static final int BEMFODBMIDE_FIELD_NUMBER = 2;
+    private int bEMFODBMIDE_ = 0;
+    /**
+     * <code>uint32 BEMFODBMIDE = 2;</code>
+     * @return The bEMFODBMIDE.
+     */
+    @java.lang.Override
+    public int getBEMFODBMIDE() {
+      return bEMFODBMIDE_;
+    }
+
+    public static final int LIFE_NUM_FIELD_NUMBER = 3;
     private int lifeNum_ = 0;
     /**
-     * <code>uint32 life_num = 7;</code>
+     * <code>uint32 life_num = 3;</code>
      * @return The lifeNum.
      */
     @java.lang.Override
@@ -119,21 +130,32 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       return lifeNum_;
     }
 
-    public static final int DDEJMMAOCJG_FIELD_NUMBER = 20000;
-    private int dDEJMMAOCJG_ = 0;
+    public static final int KBEGNCFPEKD_FIELD_NUMBER = 4;
+    private int kBEGNCFPEKD_ = 0;
     /**
-     * <code>uint32 DDEJMMAOCJG = 20000;</code>
-     * @return The dDEJMMAOCJG.
+     * <code>uint32 KBEGNCFPEKD = 4;</code>
+     * @return The kBEGNCFPEKD.
      */
     @java.lang.Override
-    public int getDDEJMMAOCJG() {
-      return dDEJMMAOCJG_;
+    public int getKBEGNCFPEKD() {
+      return kBEGNCFPEKD_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    public static final int APFOBIKLNME_FIELD_NUMBER = 10;
+    private int aPFOBIKLNME_ = 0;
+    /**
+     * <code>uint32 APFOBIKLNME = 10;</code>
+     * @return The aPFOBIKLNME.
+     */
+    @java.lang.Override
+    public int getAPFOBIKLNME() {
+      return aPFOBIKLNME_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 14;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 14;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -141,37 +163,15 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int GANHHPBJJIK_FIELD_NUMBER = 20001;
-    private int gANHHPBJJIK_ = 0;
-    /**
-     * <code>uint32 GANHHPBJJIK = 20001;</code>
-     * @return The gANHHPBJJIK.
-     */
-    @java.lang.Override
-    public int getGANHHPBJJIK() {
-      return gANHHPBJJIK_;
-    }
-
-    public static final int KILL_NUM_FIELD_NUMBER = 12;
+    public static final int KILL_NUM_FIELD_NUMBER = 15;
     private int killNum_ = 0;
     /**
-     * <code>uint32 kill_num = 12;</code>
+     * <code>uint32 kill_num = 15;</code>
      * @return The killNum.
      */
     @java.lang.Override
     public int getKillNum() {
       return killNum_;
-    }
-
-    public static final int HFDJKLDGLML_FIELD_NUMBER = 20002;
-    private int hFDJKLDGLML_ = 0;
-    /**
-     * <code>uint32 HFDJKLDGLML = 20002;</code>
-     * @return The hFDJKLDGLML.
-     */
-    @java.lang.Override
-    public int getHFDJKLDGLML() {
-      return hFDJKLDGLML_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +188,51 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (bEMFODBMIDE_ != 0) {
+        output.writeUInt32(2, bEMFODBMIDE_);
+      }
       if (lifeNum_ != 0) {
-        output.writeUInt32(7, lifeNum_);
+        output.writeUInt32(3, lifeNum_);
+      }
+      if (kBEGNCFPEKD_ != 0) {
+        output.writeUInt32(4, kBEGNCFPEKD_);
+      }
+      if (aPFOBIKLNME_ != 0) {
+        output.writeUInt32(10, aPFOBIKLNME_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(9, levelId_);
+        output.writeUInt32(14, levelId_);
       }
       if (killNum_ != 0) {
-        output.writeUInt32(12, killNum_);
-      }
-      if (dDEJMMAOCJG_ != 0) {
-        output.writeUInt32(20000, dDEJMMAOCJG_);
-      }
-      if (gANHHPBJJIK_ != 0) {
-        output.writeUInt32(20001, gANHHPBJJIK_);
-      }
-      if (hFDJKLDGLML_ != 0) {
-        output.writeUInt32(20002, hFDJKLDGLML_);
+        output.writeUInt32(15, killNum_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (bEMFODBMIDE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, bEMFODBMIDE_);
+      }
       if (lifeNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, lifeNum_);
+          .computeUInt32Size(3, lifeNum_);
+      }
+      if (kBEGNCFPEKD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, kBEGNCFPEKD_);
+      }
+      if (aPFOBIKLNME_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, aPFOBIKLNME_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, levelId_);
+          .computeUInt32Size(14, levelId_);
       }
       if (killNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, killNum_);
-      }
-      if (dDEJMMAOCJG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dDEJMMAOCJG_);
-      }
-      if (gANHHPBJJIK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, gANHHPBJJIK_);
-      }
-      if (hFDJKLDGLML_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, hFDJKLDGLML_);
+          .computeUInt32Size(15, killNum_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo other = (emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo) obj;
 
+      if (getBEMFODBMIDE()
+          != other.getBEMFODBMIDE()) return false;
       if (getLifeNum()
           != other.getLifeNum()) return false;
-      if (getDDEJMMAOCJG()
-          != other.getDDEJMMAOCJG()) return false;
+      if (getKBEGNCFPEKD()
+          != other.getKBEGNCFPEKD()) return false;
+      if (getAPFOBIKLNME()
+          != other.getAPFOBIKLNME()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getGANHHPBJJIK()
-          != other.getGANHHPBJJIK()) return false;
       if (getKillNum()
           != other.getKillNum()) return false;
-      if (getHFDJKLDGLML()
-          != other.getHFDJKLDGLML()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,18 +281,18 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BEMFODBMIDE_FIELD_NUMBER;
+      hash = (53 * hash) + getBEMFODBMIDE();
       hash = (37 * hash) + LIFE_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getLifeNum();
-      hash = (37 * hash) + DDEJMMAOCJG_FIELD_NUMBER;
-      hash = (53 * hash) + getDDEJMMAOCJG();
+      hash = (37 * hash) + KBEGNCFPEKD_FIELD_NUMBER;
+      hash = (53 * hash) + getKBEGNCFPEKD();
+      hash = (37 * hash) + APFOBIKLNME_FIELD_NUMBER;
+      hash = (53 * hash) + getAPFOBIKLNME();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + GANHHPBJJIK_FIELD_NUMBER;
-      hash = (53 * hash) + getGANHHPBJJIK();
       hash = (37 * hash) + KILL_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getKillNum();
-      hash = (37 * hash) + HFDJKLDGLML_FIELD_NUMBER;
-      hash = (53 * hash) + getHFDJKLDGLML();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -424,12 +424,12 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bEMFODBMIDE_ = 0;
         lifeNum_ = 0;
-        dDEJMMAOCJG_ = 0;
+        kBEGNCFPEKD_ = 0;
+        aPFOBIKLNME_ = 0;
         levelId_ = 0;
-        gANHHPBJJIK_ = 0;
         killNum_ = 0;
-        hFDJKLDGLML_ = 0;
         return this;
       }
 
@@ -464,22 +464,22 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.lifeNum_ = lifeNum_;
+          result.bEMFODBMIDE_ = bEMFODBMIDE_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dDEJMMAOCJG_ = dDEJMMAOCJG_;
+          result.lifeNum_ = lifeNum_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.levelId_ = levelId_;
+          result.kBEGNCFPEKD_ = kBEGNCFPEKD_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gANHHPBJJIK_ = gANHHPBJJIK_;
+          result.aPFOBIKLNME_ = aPFOBIKLNME_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.killNum_ = killNum_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.hFDJKLDGLML_ = hFDJKLDGLML_;
+          result.killNum_ = killNum_;
         }
       }
 
@@ -495,23 +495,23 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.SlimeCannonSettleInfo._SlimeCannonSettleInfo.getDefaultInstance()) return this;
+        if (other.getBEMFODBMIDE() != 0) {
+          setBEMFODBMIDE(other.getBEMFODBMIDE());
+        }
         if (other.getLifeNum() != 0) {
           setLifeNum(other.getLifeNum());
         }
-        if (other.getDDEJMMAOCJG() != 0) {
-          setDDEJMMAOCJG(other.getDDEJMMAOCJG());
+        if (other.getKBEGNCFPEKD() != 0) {
+          setKBEGNCFPEKD(other.getKBEGNCFPEKD());
+        }
+        if (other.getAPFOBIKLNME() != 0) {
+          setAPFOBIKLNME(other.getAPFOBIKLNME());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getGANHHPBJJIK() != 0) {
-          setGANHHPBJJIK(other.getGANHHPBJJIK());
-        }
         if (other.getKillNum() != 0) {
           setKillNum(other.getKillNum());
-        }
-        if (other.getHFDJKLDGLML() != 0) {
-          setHFDJKLDGLML(other.getHFDJKLDGLML());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -537,36 +537,36 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 56: {
-                lifeNum_ = input.readUInt32();
+              case 16: {
+                bEMFODBMIDE_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 72: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 96: {
-                killNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 160000: {
-                dDEJMMAOCJG_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                lifeNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                gANHHPBJJIK_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                kBEGNCFPEKD_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 80: {
+                aPFOBIKLNME_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
-              case 160016: {
-                hFDJKLDGLML_ = input.readUInt32();
+              } // case 80
+              case 112: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
+              case 120: {
+                killNum_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160016
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -584,9 +584,41 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
+      private int bEMFODBMIDE_ ;
+      /**
+       * <code>uint32 BEMFODBMIDE = 2;</code>
+       * @return The bEMFODBMIDE.
+       */
+      @java.lang.Override
+      public int getBEMFODBMIDE() {
+        return bEMFODBMIDE_;
+      }
+      /**
+       * <code>uint32 BEMFODBMIDE = 2;</code>
+       * @param value The bEMFODBMIDE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBEMFODBMIDE(int value) {
+
+        bEMFODBMIDE_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BEMFODBMIDE = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBEMFODBMIDE() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bEMFODBMIDE_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int lifeNum_ ;
       /**
-       * <code>uint32 life_num = 7;</code>
+       * <code>uint32 life_num = 3;</code>
        * @return The lifeNum.
        */
       @java.lang.Override
@@ -594,63 +626,95 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
         return lifeNum_;
       }
       /**
-       * <code>uint32 life_num = 7;</code>
+       * <code>uint32 life_num = 3;</code>
        * @param value The lifeNum to set.
        * @return This builder for chaining.
        */
       public Builder setLifeNum(int value) {
 
         lifeNum_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 life_num = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLifeNum() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        lifeNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dDEJMMAOCJG_ ;
-      /**
-       * <code>uint32 DDEJMMAOCJG = 20000;</code>
-       * @return The dDEJMMAOCJG.
-       */
-      @java.lang.Override
-      public int getDDEJMMAOCJG() {
-        return dDEJMMAOCJG_;
-      }
-      /**
-       * <code>uint32 DDEJMMAOCJG = 20000;</code>
-       * @param value The dDEJMMAOCJG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDDEJMMAOCJG(int value) {
-
-        dDEJMMAOCJG_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DDEJMMAOCJG = 20000;</code>
+       * <code>uint32 life_num = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDDEJMMAOCJG() {
+      public Builder clearLifeNum() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dDEJMMAOCJG_ = 0;
+        lifeNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int kBEGNCFPEKD_ ;
+      /**
+       * <code>uint32 KBEGNCFPEKD = 4;</code>
+       * @return The kBEGNCFPEKD.
+       */
+      @java.lang.Override
+      public int getKBEGNCFPEKD() {
+        return kBEGNCFPEKD_;
+      }
+      /**
+       * <code>uint32 KBEGNCFPEKD = 4;</code>
+       * @param value The kBEGNCFPEKD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKBEGNCFPEKD(int value) {
+
+        kBEGNCFPEKD_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 KBEGNCFPEKD = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKBEGNCFPEKD() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        kBEGNCFPEKD_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aPFOBIKLNME_ ;
+      /**
+       * <code>uint32 APFOBIKLNME = 10;</code>
+       * @return The aPFOBIKLNME.
+       */
+      @java.lang.Override
+      public int getAPFOBIKLNME() {
+        return aPFOBIKLNME_;
+      }
+      /**
+       * <code>uint32 APFOBIKLNME = 10;</code>
+       * @param value The aPFOBIKLNME to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAPFOBIKLNME(int value) {
+
+        aPFOBIKLNME_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 APFOBIKLNME = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAPFOBIKLNME() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        aPFOBIKLNME_ = 0;
         onChanged();
         return this;
       }
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 14;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -658,63 +722,31 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 14;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gANHHPBJJIK_ ;
-      /**
-       * <code>uint32 GANHHPBJJIK = 20001;</code>
-       * @return The gANHHPBJJIK.
-       */
-      @java.lang.Override
-      public int getGANHHPBJJIK() {
-        return gANHHPBJJIK_;
-      }
-      /**
-       * <code>uint32 GANHHPBJJIK = 20001;</code>
-       * @param value The gANHHPBJJIK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGANHHPBJJIK(int value) {
-
-        gANHHPBJJIK_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GANHHPBJJIK = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGANHHPBJJIK() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gANHHPBJJIK_ = 0;
         onChanged();
         return this;
       }
 
       private int killNum_ ;
       /**
-       * <code>uint32 kill_num = 12;</code>
+       * <code>uint32 kill_num = 15;</code>
        * @return The killNum.
        */
       @java.lang.Override
@@ -722,56 +754,24 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
         return killNum_;
       }
       /**
-       * <code>uint32 kill_num = 12;</code>
+       * <code>uint32 kill_num = 15;</code>
        * @param value The killNum to set.
        * @return This builder for chaining.
        */
       public Builder setKillNum(int value) {
 
         killNum_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 kill_num = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKillNum() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        killNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hFDJKLDGLML_ ;
-      /**
-       * <code>uint32 HFDJKLDGLML = 20002;</code>
-       * @return The hFDJKLDGLML.
-       */
-      @java.lang.Override
-      public int getHFDJKLDGLML() {
-        return hFDJKLDGLML_;
-      }
-      /**
-       * <code>uint32 HFDJKLDGLML = 20002;</code>
-       * @param value The hFDJKLDGLML to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHFDJKLDGLML(int value) {
-
-        hFDJKLDGLML_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HFDJKLDGLML = 20002;</code>
+       * <code>uint32 kill_num = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHFDJKLDGLML() {
+      public Builder clearKillNum() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        hFDJKLDGLML_ = 0;
+        killNum_ = 0;
         onChanged();
         return this;
       }
@@ -841,12 +841,12 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_SlimeCannonSettleInfo.proto\"\223\001\n\026_Slim" +
-      "eCannonSettleInfo\022\020\n\010life_num\030\007 \001(\r\022\025\n\013D" +
-      "DEJMMAOCJG\030\240\234\001 \001(\r\022\020\n\010level_id\030\t \001(\r\022\025\n\013" +
-      "GANHHPBJJIK\030\241\234\001 \001(\r\022\020\n\010kill_num\030\014 \001(\r\022\025\n" +
-      "\013HFDJKLDGLML\030\242\234\001 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\034_SlimeCannonSettleInfo.proto\"\215\001\n\026_Slim" +
+      "eCannonSettleInfo\022\023\n\013BEMFODBMIDE\030\002 \001(\r\022\020" +
+      "\n\010life_num\030\003 \001(\r\022\023\n\013KBEGNCFPEKD\030\004 \001(\r\022\023\n" +
+      "\013APFOBIKLNME\030\n \001(\r\022\020\n\010level_id\030\016 \001(\r\022\020\n\010" +
+      "kill_num\030\017 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -857,7 +857,7 @@ public final class SlimeCannonSettleInfo extends com.google.protobuf.GeneratedFi
     internal_static__SlimeCannonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SlimeCannonSettleInfo_descriptor,
-        new java.lang.String[] { "LifeNum", "DDEJMMAOCJG", "LevelId", "GANHHPBJJIK", "KillNum", "HFDJKLDGLML", });
+        new java.lang.String[] { "BEMFODBMIDE", "LifeNum", "KBEGNCFPEKD", "APFOBIKLNME", "LevelId", "KillNum", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReunionWatcherInfo.proto";
+
+message ReunionMissionInfo {
+  repeated ReunionWatcherInfo cur_day_watcher_list = 1;
+  bool is_finished = 2;
+  uint32 cur_score = 3;
+  bool is_taken_reward = 4;
+  repeated bool is_taken_reward_list = 5;
+  uint32 mission_id = 10;
+  repeated ReunionWatcherInfo watcher_list = 13;
+  uint32 next_refresh_time = 15;
+}

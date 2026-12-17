@@ -31,19 +31,19 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector extents = 5;</code>
-     * @return Whether the extents field is set.
+     * <code>.Vector center = 1;</code>
+     * @return Whether the center field is set.
      */
-    boolean hasExtents();
+    boolean hasCenter();
     /**
-     * <code>.Vector extents = 5;</code>
-     * @return The extents.
+     * <code>.Vector center = 1;</code>
+     * @return The center.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter();
     /**
-     * <code>.Vector extents = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder();
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
 
     /**
      * <code>.Vector axis0 = 2;</code>
@@ -59,21 +59,6 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
      * <code>.Vector axis0 = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getAxis0OrBuilder();
-
-    /**
-     * <code>.Vector center = 1;</code>
-     * @return Whether the center field is set.
-     */
-    boolean hasCenter();
-    /**
-     * <code>.Vector center = 1;</code>
-     * @return The center.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter();
-    /**
-     * <code>.Vector center = 1;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
 
     /**
      * <code>.Vector axis1 = 3;</code>
@@ -104,6 +89,21 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
      * <code>.Vector axis2 = 4;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getAxis2OrBuilder();
+
+    /**
+     * <code>.Vector extents = 5;</code>
+     * @return Whether the extents field is set.
+     */
+    boolean hasExtents();
+    /**
+     * <code>.Vector extents = 5;</code>
+     * @return The extents.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents();
+    /**
+     * <code>.Vector extents = 5;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder();
   }
   /**
    * Protobuf type {@code ShapeBox}
@@ -148,30 +148,30 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int EXTENTS_FIELD_NUMBER = 5;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector extents_;
+    public static final int CENTER_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
     /**
-     * <code>.Vector extents = 5;</code>
-     * @return Whether the extents field is set.
+     * <code>.Vector center = 1;</code>
+     * @return Whether the center field is set.
      */
     @java.lang.Override
-    public boolean hasExtents() {
+    public boolean hasCenter() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector extents = 5;</code>
-     * @return The extents.
+     * <code>.Vector center = 1;</code>
+     * @return The center.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents() {
-      return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
+      return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
     /**
-     * <code>.Vector extents = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder() {
-      return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
+      return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
 
     public static final int AXIS0_FIELD_NUMBER = 2;
@@ -200,32 +200,6 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       return axis0_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : axis0_;
     }
 
-    public static final int CENTER_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
-    /**
-     * <code>.Vector center = 1;</code>
-     * @return Whether the center field is set.
-     */
-    @java.lang.Override
-    public boolean hasCenter() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.Vector center = 1;</code>
-     * @return The center.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
-      return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
-    }
-    /**
-     * <code>.Vector center = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
-      return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
-    }
-
     public static final int AXIS1_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector axis1_;
     /**
@@ -234,7 +208,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
      */
     @java.lang.Override
     public boolean hasAxis1() {
-      return ((bitField0_ & 0x00000008) != 0);
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <code>.Vector axis1 = 3;</code>
@@ -260,7 +234,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
      */
     @java.lang.Override
     public boolean hasAxis2() {
-      return ((bitField0_ & 0x00000010) != 0);
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <code>.Vector axis2 = 4;</code>
@@ -278,6 +252,32 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       return axis2_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : axis2_;
     }
 
+    public static final int EXTENTS_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector extents_;
+    /**
+     * <code>.Vector extents = 5;</code>
+     * @return Whether the extents field is set.
+     */
+    @java.lang.Override
+    public boolean hasExtents() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>.Vector extents = 5;</code>
+     * @return The extents.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents() {
+      return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+    }
+    /**
+     * <code>.Vector extents = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder() {
+      return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -292,26 +292,26 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getCenter());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(2, getAxis0());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(3, getAxis1());
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(4, getAxis2());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(5, getExtents());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getCenter());
       }
@@ -319,15 +319,15 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getAxis0());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getAxis1());
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getAxis2());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getExtents());
       }
@@ -355,20 +355,15 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.ShapeBoxOuterClass.ShapeBox other = (emu.grasscutter.net.proto.ShapeBoxOuterClass.ShapeBox) obj;
 
-      if (hasExtents() != other.hasExtents()) return false;
-      if (hasExtents()) {
-        if (!getExtents()
-            .equals(other.getExtents())) return false;
+      if (hasCenter() != other.hasCenter()) return false;
+      if (hasCenter()) {
+        if (!getCenter()
+            .equals(other.getCenter())) return false;
       }
       if (hasAxis0() != other.hasAxis0()) return false;
       if (hasAxis0()) {
         if (!getAxis0()
             .equals(other.getAxis0())) return false;
-      }
-      if (hasCenter() != other.hasCenter()) return false;
-      if (hasCenter()) {
-        if (!getCenter()
-            .equals(other.getCenter())) return false;
       }
       if (hasAxis1() != other.hasAxis1()) return false;
       if (hasAxis1()) {
@@ -379,6 +374,11 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       if (hasAxis2()) {
         if (!getAxis2()
             .equals(other.getAxis2())) return false;
+      }
+      if (hasExtents() != other.hasExtents()) return false;
+      if (hasExtents()) {
+        if (!getExtents()
+            .equals(other.getExtents())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -391,17 +391,13 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasExtents()) {
-        hash = (37 * hash) + EXTENTS_FIELD_NUMBER;
-        hash = (53 * hash) + getExtents().hashCode();
+      if (hasCenter()) {
+        hash = (37 * hash) + CENTER_FIELD_NUMBER;
+        hash = (53 * hash) + getCenter().hashCode();
       }
       if (hasAxis0()) {
         hash = (37 * hash) + AXIS0_FIELD_NUMBER;
         hash = (53 * hash) + getAxis0().hashCode();
-      }
-      if (hasCenter()) {
-        hash = (37 * hash) + CENTER_FIELD_NUMBER;
-        hash = (53 * hash) + getCenter().hashCode();
       }
       if (hasAxis1()) {
         hash = (37 * hash) + AXIS1_FIELD_NUMBER;
@@ -410,6 +406,10 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       if (hasAxis2()) {
         hash = (37 * hash) + AXIS2_FIELD_NUMBER;
         hash = (53 * hash) + getAxis2().hashCode();
+      }
+      if (hasExtents()) {
+        hash = (37 * hash) + EXTENTS_FIELD_NUMBER;
+        hash = (53 * hash) + getExtents().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -541,31 +541,26 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetExtentsFieldBuilder();
-          internalGetAxis0FieldBuilder();
           internalGetCenterFieldBuilder();
+          internalGetAxis0FieldBuilder();
           internalGetAxis1FieldBuilder();
           internalGetAxis2FieldBuilder();
+          internalGetExtentsFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        extents_ = null;
-        if (extentsBuilder_ != null) {
-          extentsBuilder_.dispose();
-          extentsBuilder_ = null;
+        center_ = null;
+        if (centerBuilder_ != null) {
+          centerBuilder_.dispose();
+          centerBuilder_ = null;
         }
         axis0_ = null;
         if (axis0Builder_ != null) {
           axis0Builder_.dispose();
           axis0Builder_ = null;
-        }
-        center_ = null;
-        if (centerBuilder_ != null) {
-          centerBuilder_.dispose();
-          centerBuilder_ = null;
         }
         axis1_ = null;
         if (axis1Builder_ != null) {
@@ -576,6 +571,11 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         if (axis2Builder_ != null) {
           axis2Builder_.dispose();
           axis2Builder_ = null;
+        }
+        extents_ = null;
+        if (extentsBuilder_ != null) {
+          extentsBuilder_.dispose();
+          extentsBuilder_ = null;
         }
         return this;
       }
@@ -612,9 +612,9 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.extents_ = extentsBuilder_ == null
-              ? extents_
-              : extentsBuilder_.build();
+          result.center_ = centerBuilder_ == null
+              ? center_
+              : centerBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -624,21 +624,21 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.center_ = centerBuilder_ == null
-              ? center_
-              : centerBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.axis1_ = axis1Builder_ == null
               ? axis1_
               : axis1Builder_.build();
-          to_bitField0_ |= 0x00000008;
+          to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.axis2_ = axis2Builder_ == null
               ? axis2_
               : axis2Builder_.build();
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.extents_ = extentsBuilder_ == null
+              ? extents_
+              : extentsBuilder_.build();
           to_bitField0_ |= 0x00000010;
         }
         result.bitField0_ |= to_bitField0_;
@@ -656,20 +656,20 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShapeBoxOuterClass.ShapeBox other) {
         if (other == emu.grasscutter.net.proto.ShapeBoxOuterClass.ShapeBox.getDefaultInstance()) return this;
-        if (other.hasExtents()) {
-          mergeExtents(other.getExtents());
+        if (other.hasCenter()) {
+          mergeCenter(other.getCenter());
         }
         if (other.hasAxis0()) {
           mergeAxis0(other.getAxis0());
-        }
-        if (other.hasCenter()) {
-          mergeCenter(other.getCenter());
         }
         if (other.hasAxis1()) {
           mergeAxis1(other.getAxis1());
         }
         if (other.hasAxis2()) {
           mergeAxis2(other.getAxis2());
+        }
+        if (other.hasExtents()) {
+          mergeExtents(other.getExtents());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -699,7 +699,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
                 input.readMessage(
                     internalGetCenterFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
@@ -713,21 +713,21 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
                 input.readMessage(
                     internalGetAxis1FieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 input.readMessage(
                     internalGetAxis2FieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
                 input.readMessage(
                     internalGetExtentsFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               default: {
@@ -747,123 +747,123 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector extents_;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> extentsBuilder_;
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> centerBuilder_;
       /**
-       * <code>.Vector extents = 5;</code>
-       * @return Whether the extents field is set.
+       * <code>.Vector center = 1;</code>
+       * @return Whether the center field is set.
        */
-      public boolean hasExtents() {
+      public boolean hasCenter() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector extents = 5;</code>
-       * @return The extents.
+       * <code>.Vector center = 1;</code>
+       * @return The center.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents() {
-        if (extentsBuilder_ == null) {
-          return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
+        if (centerBuilder_ == null) {
+          return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
         } else {
-          return extentsBuilder_.getMessage();
+          return centerBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public Builder setExtents(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (extentsBuilder_ == null) {
+      public Builder setCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (centerBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          extents_ = value;
+          center_ = value;
         } else {
-          extentsBuilder_.setMessage(value);
+          centerBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public Builder setExtents(
+      public Builder setCenter(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (extentsBuilder_ == null) {
-          extents_ = builderForValue.build();
+        if (centerBuilder_ == null) {
+          center_ = builderForValue.build();
         } else {
-          extentsBuilder_.setMessage(builderForValue.build());
+          centerBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public Builder mergeExtents(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (extentsBuilder_ == null) {
+      public Builder mergeCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (centerBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            extents_ != null &&
-            extents_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getExtentsBuilder().mergeFrom(value);
+            center_ != null &&
+            center_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getCenterBuilder().mergeFrom(value);
           } else {
-            extents_ = value;
+            center_ = value;
           }
         } else {
-          extentsBuilder_.mergeFrom(value);
+          centerBuilder_.mergeFrom(value);
         }
-        if (extents_ != null) {
+        if (center_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public Builder clearExtents() {
+      public Builder clearCenter() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        extents_ = null;
-        if (extentsBuilder_ != null) {
-          extentsBuilder_.dispose();
-          extentsBuilder_ = null;
+        center_ = null;
+        if (centerBuilder_ != null) {
+          centerBuilder_.dispose();
+          centerBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getExtentsBuilder() {
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCenterBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetExtentsFieldBuilder().getBuilder();
+        return internalGetCenterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder() {
-        if (extentsBuilder_ != null) {
-          return extentsBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
+        if (centerBuilder_ != null) {
+          return centerBuilder_.getMessageOrBuilder();
         } else {
-          return extents_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+          return center_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
         }
       }
       /**
-       * <code>.Vector extents = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetExtentsFieldBuilder() {
-        if (extentsBuilder_ == null) {
-          extentsBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetCenterFieldBuilder() {
+        if (centerBuilder_ == null) {
+          centerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getExtents(),
+                  getCenter(),
                   getParentForChildren(),
                   isClean());
-          extents_ = null;
+          center_ = null;
         }
-        return extentsBuilder_;
+        return centerBuilder_;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector axis0_;
@@ -985,125 +985,6 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         return axis0Builder_;
       }
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> centerBuilder_;
-      /**
-       * <code>.Vector center = 1;</code>
-       * @return Whether the center field is set.
-       */
-      public boolean hasCenter() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       * @return The center.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
-        if (centerBuilder_ == null) {
-          return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
-        } else {
-          return centerBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public Builder setCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (centerBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          center_ = value;
-        } else {
-          centerBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public Builder setCenter(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (centerBuilder_ == null) {
-          center_ = builderForValue.build();
-        } else {
-          centerBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public Builder mergeCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (centerBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            center_ != null &&
-            center_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getCenterBuilder().mergeFrom(value);
-          } else {
-            center_ = value;
-          }
-        } else {
-          centerBuilder_.mergeFrom(value);
-        }
-        if (center_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public Builder clearCenter() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        center_ = null;
-        if (centerBuilder_ != null) {
-          centerBuilder_.dispose();
-          centerBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCenterBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetCenterFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
-        if (centerBuilder_ != null) {
-          return centerBuilder_.getMessageOrBuilder();
-        } else {
-          return center_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
-        }
-      }
-      /**
-       * <code>.Vector center = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetCenterFieldBuilder() {
-        if (centerBuilder_ == null) {
-          centerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getCenter(),
-                  getParentForChildren(),
-                  isClean());
-          center_ = null;
-        }
-        return centerBuilder_;
-      }
-
       private emu.grasscutter.net.proto.VectorOuterClass.Vector axis1_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> axis1Builder_;
@@ -1112,7 +993,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * @return Whether the axis1 field is set.
        */
       public boolean hasAxis1() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector axis1 = 3;</code>
@@ -1135,7 +1016,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           axis1Builder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1149,7 +1030,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           axis1Builder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1158,7 +1039,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder mergeAxis1(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (axis1Builder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             axis1_ != null &&
             axis1_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getAxis1Builder().mergeFrom(value);
@@ -1169,7 +1050,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
           axis1Builder_.mergeFrom(value);
         }
         if (axis1_ != null) {
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -1178,7 +1059,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.Vector axis1 = 3;</code>
        */
       public Builder clearAxis1() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         axis1_ = null;
         if (axis1Builder_ != null) {
           axis1Builder_.dispose();
@@ -1191,7 +1072,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.Vector axis1 = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getAxis1Builder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetAxis1FieldBuilder().getBuilder();
       }
@@ -1231,7 +1112,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * @return Whether the axis2 field is set.
        */
       public boolean hasAxis2() {
-        return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.Vector axis2 = 4;</code>
@@ -1254,7 +1135,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           axis2Builder_.setMessage(value);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1268,7 +1149,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           axis2Builder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1277,7 +1158,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder mergeAxis2(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (axis2Builder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             axis2_ != null &&
             axis2_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getAxis2Builder().mergeFrom(value);
@@ -1288,7 +1169,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
           axis2Builder_.mergeFrom(value);
         }
         if (axis2_ != null) {
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -1297,7 +1178,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.Vector axis2 = 4;</code>
        */
       public Builder clearAxis2() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         axis2_ = null;
         if (axis2Builder_ != null) {
           axis2Builder_.dispose();
@@ -1310,7 +1191,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.Vector axis2 = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getAxis2Builder() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetAxis2FieldBuilder().getBuilder();
       }
@@ -1340,6 +1221,125 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
           axis2_ = null;
         }
         return axis2Builder_;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector extents_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> extentsBuilder_;
+      /**
+       * <code>.Vector extents = 5;</code>
+       * @return Whether the extents field is set.
+       */
+      public boolean hasExtents() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       * @return The extents.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getExtents() {
+        if (extentsBuilder_ == null) {
+          return extents_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+        } else {
+          return extentsBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public Builder setExtents(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (extentsBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          extents_ = value;
+        } else {
+          extentsBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public Builder setExtents(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (extentsBuilder_ == null) {
+          extents_ = builderForValue.build();
+        } else {
+          extentsBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public Builder mergeExtents(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (extentsBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            extents_ != null &&
+            extents_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getExtentsBuilder().mergeFrom(value);
+          } else {
+            extents_ = value;
+          }
+        } else {
+          extentsBuilder_.mergeFrom(value);
+        }
+        if (extents_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public Builder clearExtents() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        extents_ = null;
+        if (extentsBuilder_ != null) {
+          extentsBuilder_.dispose();
+          extentsBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getExtentsBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetExtentsFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getExtentsOrBuilder() {
+        if (extentsBuilder_ != null) {
+          return extentsBuilder_.getMessageOrBuilder();
+        } else {
+          return extents_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : extents_;
+        }
+      }
+      /**
+       * <code>.Vector extents = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetExtentsFieldBuilder() {
+        if (extentsBuilder_ == null) {
+          extentsBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getExtents(),
+                  getParentForChildren(),
+                  isClean());
+          extents_ = null;
+        }
+        return extentsBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:ShapeBox)
@@ -1408,9 +1408,9 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\016ShapeBox.proto\032\014Vector.proto\"\205\001\n\010Shape" +
-      "Box\022\030\n\007extents\030\005 \001(\0132\007.Vector\022\026\n\005axis0\030\002" +
-      " \001(\0132\007.Vector\022\027\n\006center\030\001 \001(\0132\007.Vector\022\026" +
-      "\n\005axis1\030\003 \001(\0132\007.Vector\022\026\n\005axis2\030\004 \001(\0132\007." +
+      "Box\022\027\n\006center\030\001 \001(\0132\007.Vector\022\026\n\005axis0\030\002 " +
+      "\001(\0132\007.Vector\022\026\n\005axis1\030\003 \001(\0132\007.Vector\022\026\n\005" +
+      "axis2\030\004 \001(\0132\007.Vector\022\030\n\007extents\030\005 \001(\0132\007." +
       "VectorB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
@@ -1424,7 +1424,7 @@ public final class ShapeBoxOuterClass extends com.google.protobuf.GeneratedFile 
     internal_static_ShapeBox_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShapeBox_descriptor,
-        new java.lang.String[] { "Extents", "Axis0", "Center", "Axis1", "Axis2", });
+        new java.lang.String[] { "Center", "Axis0", "Axis1", "Axis2", "Extents", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

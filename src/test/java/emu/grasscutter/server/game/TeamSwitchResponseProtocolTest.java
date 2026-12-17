@@ -32,22 +32,22 @@ final class TeamSwitchResponseProtocolTest {
         session.send(acknowledgement);
 
         assertEquals(1, transport.writes.size(), "The first acknowledgement must not be dropped");
-        assertEquals(8831, acknowledgement.getOpcode());
-        assertEquals(8831, PacketOpcodes.ChooseCurAvatarTeamRsp);
-        assertArrayEquals(new byte[] {0x10, (byte) teamId}, acknowledgement.getData());
+        assertEquals(21023, acknowledgement.getOpcode());
+        assertEquals(21023, PacketOpcodes.ChooseCurAvatarTeamRsp);
+        assertArrayEquals(new byte[] {0x78, (byte) teamId}, acknowledgement.getData());
         assertEquals(
                 teamId, ChooseCurAvatarTeamRsp.parseFrom(acknowledgement.getData()).getCurTeamId());
         assertEquals(
-                2,
+                15,
                 ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("cur_team_id").getNumber());
     }
 
     @Test
-    void errorRetcodeUsesSignedInt32Field14() {
+    void errorRetcodeUsesSignedInt32Field4() {
         var error = ChooseCurAvatarTeamRsp.newBuilder().setRetcode(-1).build();
-        assertArrayEquals(HexFormat.of().parseHex("70ffffffffffffffffff01"), error.toByteArray());
+        assertArrayEquals(HexFormat.of().parseHex("20ffffffffffffffffff01"), error.toByteArray());
         assertEquals(
-                14, ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("retcode").getNumber());
+                4, ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("retcode").getNumber());
     }
 
     private static final class RecordingTransport implements GameSessionManager.KcpTunnel {

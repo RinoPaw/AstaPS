@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSettlementType.proto";
+
+message BeyondLevelConfigSettlementConfig {
+  bool PDHJEGLGCJL = 1;
+  BeyondSettlementType settle_type = 2;
+  bool NFJDENCNFJD = 3;
+  bool AOEJGPBACFD = 4;
+}

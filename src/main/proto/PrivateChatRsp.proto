@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22724
+message PrivateChatRsp {
+  int32 retcode = 9;
+  uint32 chat_forbidden_endtime = 10;
+}

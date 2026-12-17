@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CustomDungeonRoom.proto";
+import "CustomDungeonSetting.proto";
+
+message CustomDungeon {
+  uint32 dungeon_id = 2;
+  CustomDungeonSetting setting = 7;
+  uint64 dungeon_guid = 8;
+  repeated CustomDungeonRoom room_list = 12;
+}

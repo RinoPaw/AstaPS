@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalSkillPreTargetingData.proto";
+
+message BeyondLocalSkillEditCardPreTargetingConfig {
+  bool KEJDHEGAKPI = 501;
+  BeyondLocalSkillPreTargetingData AHCNBAJLHHI = 502;
+}

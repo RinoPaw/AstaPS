@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondSkillPreTargetingMaxRangeEffectConfig {
+  bool enable_max_range_effect_at_runtime = 1;
+  string mount_point_name = 2;
+  BeyondVector3Config offset = 3;
+  uint32 color = 4;
+  bool enable_semi_transparent_when_occluded = 6;
+  bool KPMFIJPHNMB = 7;
+}

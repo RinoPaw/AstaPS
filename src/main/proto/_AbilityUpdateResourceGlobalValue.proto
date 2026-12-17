@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AbilityUpdateResourceGlobalValue {
+  enum UpdateType {
+    UpdateType_INVALUE = 0;
+    UpdateType_SET = 1;
+  }
+  uint32 id = 11;
+  _AbilityUpdateResourceGlobalValue.UpdateType update_type = 12;
+  float value = 13;
+}

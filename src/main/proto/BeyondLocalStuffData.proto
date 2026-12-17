@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalStuffBasicInfoData.proto";
+import "BeyondLocalStuffDropInfoData.proto";
+import "BeyondLocalStuffEquipInfoData.proto";
+import "BeyondLocalStuffInterInfoData.proto";
+
+message BeyondLocalStuffData {
+  BeyondLocalStuffBasicInfoData basic_info = 1;
+  BeyondLocalStuffDropInfoData drop_info = 2;
+  BeyondLocalStuffInterInfoData inter_info = 3;
+  uint32 icon_id = 4;
+  int32 stuff_type = 5;
+  BeyondLocalStuffEquipInfoData equip_info = 11;
+}

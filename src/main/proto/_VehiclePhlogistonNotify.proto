@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3987
 message _VehiclePhlogistonNotify {
-  float _cur_phlogiston = 5;
-  uint32 entity_id = 4;
+  float _cur_phlogiston = 6;
+  uint32 entity_id = 13;
 }

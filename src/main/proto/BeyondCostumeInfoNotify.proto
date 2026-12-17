@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondOwnedCostumeInfo.proto";
+import "BeyondOwnedDrawingInfo.proto";
+import "BeyondOwnedEmojiInfo.proto";
+import "BeyondOwnedPoseInfo.proto";
+import "BeyondOwnedSuitInfo.proto";
+import "BeyondOwnedTransferEffectInfo.proto";
+import "ILGDOJDDLCN.proto";
+
+// CmdId: 1976
+message BeyondCostumeInfoNotify {
+  bool is_random = 1;
+  repeated BeyondOwnedSuitInfo suit_list = 2;
+  repeated BeyondOwnedDrawingInfo drawing_list = 3;
+  repeated BeyondOwnedEmojiInfo emoji_list = 4;
+  uint32 BGFIPBLGBGM = 8;
+  repeated ILGDOJDDLCN NGAAKFEPPDP = 10;
+  map<uint32, uint32> material_map = 11;
+  repeated BeyondOwnedCostumeInfo costume_list = 13;
+  uint32 transfer_effect_id = 14;
+  uint32 costume_post_id = 15;
+  repeated BeyondOwnedTransferEffectInfo transfer_effect_list = 444;
+  repeated BeyondOwnedPoseInfo pose_list = 1028;
+}

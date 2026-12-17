@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AreaPlayType.proto";
+
+// CmdId: 25424
+message AreaPlayInfoNotify {
+  uint32 detail_play_type = 4;
+  AreaPlayType area_play_type = 6;
+}

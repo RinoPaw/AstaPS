@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_DungeonTeamBuilderPlayerState.proto";
+import "_DungeonTeamBuilderTeamInfo.proto";
+
+message LeyLineChallengeTeamBuilderPlayer {
+  uint32 uid = 1;
+  repeated _DungeonTeamBuilderTeamInfo team_info_list = 2;
+  _DungeonTeamBuilderPlayerState state = 3;
+  uint32 DANLFAGDHGB = 4;
+}

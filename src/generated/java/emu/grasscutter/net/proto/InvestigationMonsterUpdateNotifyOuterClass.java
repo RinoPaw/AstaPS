@@ -31,27 +31,31 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>bool GALHIMDBFDA = 10;</code>
+     * @return The gALHIMDBFDA.
+     */
+    boolean getGALHIMDBFDA();
+
+    /**
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      * @return Whether the investigationMonster field is set.
      */
     boolean hasInvestigationMonster();
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      * @return The investigationMonster.
      */
     emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getInvestigationMonster();
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      */
     emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getInvestigationMonsterOrBuilder();
-
-    /**
-     * <code>bool JDEPBCMJPOP = 20000;</code>
-     * @return The jDEPBCMJPOP.
-     */
-    boolean getJDEPBCMJPOP();
   }
   /**
+   * <pre>
+   * CmdId: 24762
+   * </pre>
+   *
    * Protobuf type {@code InvestigationMonsterUpdateNotify}
    */
   public static final class InvestigationMonsterUpdateNotify extends
@@ -94,10 +98,21 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
     }
 
     private int bitField0_;
-    public static final int INVESTIGATION_MONSTER_FIELD_NUMBER = 12;
+    public static final int GALHIMDBFDA_FIELD_NUMBER = 10;
+    private boolean gALHIMDBFDA_ = false;
+    /**
+     * <code>bool GALHIMDBFDA = 10;</code>
+     * @return The gALHIMDBFDA.
+     */
+    @java.lang.Override
+    public boolean getGALHIMDBFDA() {
+      return gALHIMDBFDA_;
+    }
+
+    public static final int INVESTIGATION_MONSTER_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster investigationMonster_;
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      * @return Whether the investigationMonster field is set.
      */
     @java.lang.Override
@@ -105,7 +120,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      * @return The investigationMonster.
      */
     @java.lang.Override
@@ -113,22 +128,11 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       return investigationMonster_ == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance() : investigationMonster_;
     }
     /**
-     * <code>.InvestigationMonster investigation_monster = 12;</code>
+     * <code>.InvestigationMonster investigation_monster = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getInvestigationMonsterOrBuilder() {
       return investigationMonster_ == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance() : investigationMonster_;
-    }
-
-    public static final int JDEPBCMJPOP_FIELD_NUMBER = 20000;
-    private boolean jDEPBCMJPOP_ = false;
-    /**
-     * <code>bool JDEPBCMJPOP = 20000;</code>
-     * @return The jDEPBCMJPOP.
-     */
-    @java.lang.Override
-    public boolean getJDEPBCMJPOP() {
-      return jDEPBCMJPOP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +149,23 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getInvestigationMonster());
+      if (gALHIMDBFDA_ != false) {
+        output.writeBool(10, gALHIMDBFDA_);
       }
-      if (jDEPBCMJPOP_ != false) {
-        output.writeBool(20000, jDEPBCMJPOP_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(11, getInvestigationMonster());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gALHIMDBFDA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, gALHIMDBFDA_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getInvestigationMonster());
-      }
-      if (jDEPBCMJPOP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, jDEPBCMJPOP_);
+          .computeMessageSize(11, getInvestigationMonster());
       }
       return size;
     }
@@ -187,13 +191,13 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       }
       emu.grasscutter.net.proto.InvestigationMonsterUpdateNotifyOuterClass.InvestigationMonsterUpdateNotify other = (emu.grasscutter.net.proto.InvestigationMonsterUpdateNotifyOuterClass.InvestigationMonsterUpdateNotify) obj;
 
+      if (getGALHIMDBFDA()
+          != other.getGALHIMDBFDA()) return false;
       if (hasInvestigationMonster() != other.hasInvestigationMonster()) return false;
       if (hasInvestigationMonster()) {
         if (!getInvestigationMonster()
             .equals(other.getInvestigationMonster())) return false;
       }
-      if (getJDEPBCMJPOP()
-          != other.getJDEPBCMJPOP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,13 +209,13 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GALHIMDBFDA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getGALHIMDBFDA());
       if (hasInvestigationMonster()) {
         hash = (37 * hash) + INVESTIGATION_MONSTER_FIELD_NUMBER;
         hash = (53 * hash) + getInvestigationMonster().hashCode();
       }
-      hash = (37 * hash) + JDEPBCMJPOP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJDEPBCMJPOP());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -310,6 +314,10 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24762
+     * </pre>
+     *
      * Protobuf type {@code InvestigationMonsterUpdateNotify}
      */
     public static final class Builder extends
@@ -349,12 +357,12 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        gALHIMDBFDA_ = false;
         investigationMonster_ = null;
         if (investigationMonsterBuilder_ != null) {
           investigationMonsterBuilder_.dispose();
           investigationMonsterBuilder_ = null;
         }
-        jDEPBCMJPOP_ = false;
         return this;
       }
 
@@ -388,15 +396,15 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
 
       private void buildPartial0(emu.grasscutter.net.proto.InvestigationMonsterUpdateNotifyOuterClass.InvestigationMonsterUpdateNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.gALHIMDBFDA_ = gALHIMDBFDA_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.investigationMonster_ = investigationMonsterBuilder_ == null
               ? investigationMonster_
               : investigationMonsterBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jDEPBCMJPOP_ = jDEPBCMJPOP_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -413,11 +421,11 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InvestigationMonsterUpdateNotifyOuterClass.InvestigationMonsterUpdateNotify other) {
         if (other == emu.grasscutter.net.proto.InvestigationMonsterUpdateNotifyOuterClass.InvestigationMonsterUpdateNotify.getDefaultInstance()) return this;
+        if (other.getGALHIMDBFDA() != false) {
+          setGALHIMDBFDA(other.getGALHIMDBFDA());
+        }
         if (other.hasInvestigationMonster()) {
           mergeInvestigationMonster(other.getInvestigationMonster());
-        }
-        if (other.getJDEPBCMJPOP() != false) {
-          setJDEPBCMJPOP(other.getJDEPBCMJPOP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -443,18 +451,18 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 98: {
+              case 80: {
+                gALHIMDBFDA_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 80
+              case 90: {
                 input.readMessage(
                     internalGetInvestigationMonsterFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 98
-              case 160000: {
-                jDEPBCMJPOP_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -472,18 +480,50 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       }
       private int bitField0_;
 
+      private boolean gALHIMDBFDA_ ;
+      /**
+       * <code>bool GALHIMDBFDA = 10;</code>
+       * @return The gALHIMDBFDA.
+       */
+      @java.lang.Override
+      public boolean getGALHIMDBFDA() {
+        return gALHIMDBFDA_;
+      }
+      /**
+       * <code>bool GALHIMDBFDA = 10;</code>
+       * @param value The gALHIMDBFDA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGALHIMDBFDA(boolean value) {
+
+        gALHIMDBFDA_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool GALHIMDBFDA = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGALHIMDBFDA() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gALHIMDBFDA_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster investigationMonster_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> investigationMonsterBuilder_;
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        * @return Whether the investigationMonster field is set.
        */
       public boolean hasInvestigationMonster() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        * @return The investigationMonster.
        */
       public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getInvestigationMonster() {
@@ -494,7 +534,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public Builder setInvestigationMonster(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
         if (investigationMonsterBuilder_ == null) {
@@ -503,12 +543,12 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         } else {
           investigationMonsterBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public Builder setInvestigationMonster(
           emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
@@ -517,16 +557,16 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         } else {
           investigationMonsterBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public Builder mergeInvestigationMonster(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
         if (investigationMonsterBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             investigationMonster_ != null &&
             investigationMonster_ != emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance()) {
             getInvestigationMonsterBuilder().mergeFrom(value);
@@ -537,16 +577,16 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
           investigationMonsterBuilder_.mergeFrom(value);
         }
         if (investigationMonster_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public Builder clearInvestigationMonster() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         investigationMonster_ = null;
         if (investigationMonsterBuilder_ != null) {
           investigationMonsterBuilder_.dispose();
@@ -556,15 +596,15 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder getInvestigationMonsterBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetInvestigationMonsterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getInvestigationMonsterOrBuilder() {
         if (investigationMonsterBuilder_ != null) {
@@ -575,7 +615,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>.InvestigationMonster investigation_monster = 12;</code>
+       * <code>.InvestigationMonster investigation_monster = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
@@ -589,38 +629,6 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
           investigationMonster_ = null;
         }
         return investigationMonsterBuilder_;
-      }
-
-      private boolean jDEPBCMJPOP_ ;
-      /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
-       * @return The jDEPBCMJPOP.
-       */
-      @java.lang.Override
-      public boolean getJDEPBCMJPOP() {
-        return jDEPBCMJPOP_;
-      }
-      /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
-       * @param value The jDEPBCMJPOP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJDEPBCMJPOP(boolean value) {
-
-        jDEPBCMJPOP_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJDEPBCMJPOP() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        jDEPBCMJPOP_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:InvestigationMonsterUpdateNotify)
@@ -689,11 +697,11 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
   static {
     java.lang.String[] descriptorData = {
       "\n&InvestigationMonsterUpdateNotify.proto" +
-      "\032\032InvestigationMonster.proto\"o\n Investig" +
-      "ationMonsterUpdateNotify\0224\n\025investigatio" +
-      "n_monster\030\014 \001(\0132\025.InvestigationMonster\022\025" +
-      "\n\013JDEPBCMJPOP\030\240\234\001 \001(\010B\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\032\032InvestigationMonster.proto\"m\n Investig" +
+      "ationMonsterUpdateNotify\022\023\n\013GALHIMDBFDA\030" +
+      "\n \001(\010\0224\n\025investigation_monster\030\013 \001(\0132\025.I" +
+      "nvestigationMonsterB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -705,7 +713,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
     internal_static_InvestigationMonsterUpdateNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_InvestigationMonsterUpdateNotify_descriptor,
-        new java.lang.String[] { "InvestigationMonster", "JDEPBCMJPOP", });
+        new java.lang.String[] { "GALHIMDBFDA", "InvestigationMonster", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.InvestigationMonsterOuterClass.getDescriptor();
   }

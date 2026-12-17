@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiPanelData {
+  bool ECHFEILHAEI = 501;
+  bool EDGGBBDFBOC = 502;
+  bool LPNNDHPAAML = 503;
+  bool show_cursor = 504;
+}

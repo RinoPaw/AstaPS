@@ -31,16 +31,16 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float prop_value = 2;</code>
-     * @return The propValue.
-     */
-    float getPropValue();
-
-    /**
      * <code>uint32 prop_type = 1;</code>
      * @return The propType.
      */
     int getPropType();
+
+    /**
+     * <code>float prop_value = 2;</code>
+     * @return The propValue.
+     */
+    float getPropValue();
   }
   /**
    * Protobuf type {@code FightPropPair}
@@ -84,17 +84,6 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class, emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.Builder.class);
     }
 
-    public static final int PROP_VALUE_FIELD_NUMBER = 2;
-    private float propValue_ = 0F;
-    /**
-     * <code>float prop_value = 2;</code>
-     * @return The propValue.
-     */
-    @java.lang.Override
-    public float getPropValue() {
-      return propValue_;
-    }
-
     public static final int PROP_TYPE_FIELD_NUMBER = 1;
     private int propType_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public int getPropType() {
       return propType_;
+    }
+
+    public static final int PROP_VALUE_FIELD_NUMBER = 2;
+    private float propValue_ = 0F;
+    /**
+     * <code>float prop_value = 2;</code>
+     * @return The propValue.
+     */
+    @java.lang.Override
+    public float getPropValue() {
+      return propValue_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,11 +162,11 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair other = (emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair) obj;
 
+      if (getPropType()
+          != other.getPropType()) return false;
       if (java.lang.Float.floatToIntBits(getPropValue())
           != java.lang.Float.floatToIntBits(
               other.getPropValue())) return false;
-      if (getPropType()
-          != other.getPropType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -178,11 +178,11 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PROP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPropType();
       hash = (37 * hash) + PROP_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPropValue());
-      hash = (37 * hash) + PROP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPropType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,8 +314,8 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        propValue_ = 0F;
         propType_ = 0;
+        propValue_ = 0F;
         return this;
       }
 
@@ -350,10 +350,10 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.propValue_ = propValue_;
+          result.propType_ = propType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.propType_ = propType_;
+          result.propValue_ = propValue_;
         }
       }
 
@@ -369,11 +369,11 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair other) {
         if (other == emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.getDefaultInstance()) return this;
-        if (java.lang.Float.floatToRawIntBits(other.getPropValue()) != 0) {
-          setPropValue(other.getPropValue());
-        }
         if (other.getPropType() != 0) {
           setPropType(other.getPropType());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getPropValue()) != 0) {
+          setPropValue(other.getPropValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -401,12 +401,12 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
                 break;
               case 8: {
                 propType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 21: {
                 propValue_ = input.readFloat();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 21
               default: {
@@ -426,38 +426,6 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private float propValue_ ;
-      /**
-       * <code>float prop_value = 2;</code>
-       * @return The propValue.
-       */
-      @java.lang.Override
-      public float getPropValue() {
-        return propValue_;
-      }
-      /**
-       * <code>float prop_value = 2;</code>
-       * @param value The propValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPropValue(float value) {
-
-        propValue_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float prop_value = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPropValue() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        propValue_ = 0F;
-        onChanged();
-        return this;
-      }
-
       private int propType_ ;
       /**
        * <code>uint32 prop_type = 1;</code>
@@ -475,7 +443,7 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       public Builder setPropType(int value) {
 
         propType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -484,8 +452,40 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearPropType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         propType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float propValue_ ;
+      /**
+       * <code>float prop_value = 2;</code>
+       * @return The propValue.
+       */
+      @java.lang.Override
+      public float getPropValue() {
+        return propValue_;
+      }
+      /**
+       * <code>float prop_value = 2;</code>
+       * @param value The propValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPropValue(float value) {
+
+        propValue_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float prop_value = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPropValue() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        propValue_ = 0F;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023FightPropPair.proto\"6\n\rFightPropPair\022\022" +
-      "\n\nprop_value\030\002 \001(\002\022\021\n\tprop_type\030\001 \001(\rB\033\n" +
+      "\n\023FightPropPair.proto\"6\n\rFightPropPair\022\021" +
+      "\n\tprop_type\030\001 \001(\r\022\022\n\nprop_value\030\002 \001(\002B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +568,7 @@ public final class FightPropPairOuterClass extends com.google.protobuf.Generated
     internal_static_FightPropPair_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FightPropPair_descriptor,
-        new java.lang.String[] { "PropValue", "PropType", });
+        new java.lang.String[] { "PropType", "PropValue", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

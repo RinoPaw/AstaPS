@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum HHCAFKKKDLI {
+  HHCAFKKKDLI_UNSPECIFIED = 0;
+  HHCAFKKKDLI_TOP10_RATE = 1;
+  HHCAFKKKDLI__7_D_TOP100 = 2;
+  HHCAFKKKDLI__7_D_TOP10_RATE = 3;
+}

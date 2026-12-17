@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalEntityReferenceData.proto";
+import "BeyondStuffDropBehavior.proto";
+
+message BeyondLocalStuffDropConfigData {
+  BeyondStuffDropBehavior GDDNHEDAIHA = 1;
+  BeyondEnumType drop_stuff_output_type = 3;
+  BeyondLocalEntityReferenceData LLIHOGCDBMK = 4;
+  int32 show_case = 1001;
+}

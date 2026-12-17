@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalChipBriefTrialData.proto";
+import "BeyondLocalChipCustomTrialData.proto";
+
+message BeyondLocalChipTrialData {
+  uint64 AHCGBBGPDMG = 1;
+  BeyondLocalChipCustomTrialData custom_data = 2;
+  BeyondLocalChipBriefTrialData brief_data = 3;
+}

@@ -11,8 +11,7 @@ import java.io.ByteArrayOutputStream;
 import java.util.List;
 
 public class PacketTowerCurLevelRecordChangeNotify extends BasePacket {
-    // Written by hand to force default values onto the wire; the numbers are the generated 7.1
-    // ones.
+    // Preserve explicit defaults and use generated field numbers for every tag.
     private static final int CUR_LEVEL_RECORD =
             TowerCurLevelRecordChangeNotify.CUR_LEVEL_RECORD_FIELD_NUMBER;
 

@@ -31,30 +31,34 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 trial_avatar_index_id = 3;</code>
-     * @return The trialAvatarIndexId.
+     * <code>uint32 _enter_training_step = 5;</code>
+     * @return The enterTrainingStep.
      */
-    int getTrialAvatarIndexId();
+    int getEnterTrainingStep();
 
     /**
-     * <code>uint32 activity_id = 7;</code>
+     * <code>uint32 activity_id = 6;</code>
      * @return The activityId.
      */
     int getActivityId();
 
     /**
-     * <code>uint32 enter_point_id = 10;</code>
+     * <code>uint32 trial_avatar_index_id = 9;</code>
+     * @return The trialAvatarIndexId.
+     */
+    int getTrialAvatarIndexId();
+
+    /**
+     * <code>uint32 enter_point_id = 11;</code>
      * @return The enterPointId.
      */
     int getEnterPointId();
-
-    /**
-     * <code>uint32 _enter_training_step = 15;</code>
-     * @return The enterTrainingStep.
-     */
-    int getEnterTrainingStep();
   }
   /**
+   * <pre>
+   * CmdId: 20106
+   * </pre>
+   *
    * Protobuf type {@code EnterTrialAvatarActivityDungeonReq}
    */
   public static final class EnterTrialAvatarActivityDungeonReq extends
@@ -96,21 +100,21 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
               emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq.class, emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq.Builder.class);
     }
 
-    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 3;
-    private int trialAvatarIndexId_ = 0;
+    public static final int _ENTER_TRAINING_STEP_FIELD_NUMBER = 5;
+    private int EnterTrainingStep_ = 0;
     /**
-     * <code>uint32 trial_avatar_index_id = 3;</code>
-     * @return The trialAvatarIndexId.
+     * <code>uint32 _enter_training_step = 5;</code>
+     * @return The enterTrainingStep.
      */
     @java.lang.Override
-    public int getTrialAvatarIndexId() {
-      return trialAvatarIndexId_;
+    public int getEnterTrainingStep() {
+      return EnterTrainingStep_;
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 7;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 6;
     private int activityId_ = 0;
     /**
-     * <code>uint32 activity_id = 7;</code>
+     * <code>uint32 activity_id = 6;</code>
      * @return The activityId.
      */
     @java.lang.Override
@@ -118,26 +122,26 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       return activityId_;
     }
 
-    public static final int ENTER_POINT_ID_FIELD_NUMBER = 10;
+    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 9;
+    private int trialAvatarIndexId_ = 0;
+    /**
+     * <code>uint32 trial_avatar_index_id = 9;</code>
+     * @return The trialAvatarIndexId.
+     */
+    @java.lang.Override
+    public int getTrialAvatarIndexId() {
+      return trialAvatarIndexId_;
+    }
+
+    public static final int ENTER_POINT_ID_FIELD_NUMBER = 11;
     private int enterPointId_ = 0;
     /**
-     * <code>uint32 enter_point_id = 10;</code>
+     * <code>uint32 enter_point_id = 11;</code>
      * @return The enterPointId.
      */
     @java.lang.Override
     public int getEnterPointId() {
       return enterPointId_;
-    }
-
-    public static final int _ENTER_TRAINING_STEP_FIELD_NUMBER = 15;
-    private int EnterTrainingStep_ = 0;
-    /**
-     * <code>uint32 _enter_training_step = 15;</code>
-     * @return The enterTrainingStep.
-     */
-    @java.lang.Override
-    public int getEnterTrainingStep() {
-      return EnterTrainingStep_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (trialAvatarIndexId_ != 0) {
-        output.writeUInt32(3, trialAvatarIndexId_);
+      if (EnterTrainingStep_ != 0) {
+        output.writeUInt32(5, EnterTrainingStep_);
       }
       if (activityId_ != 0) {
-        output.writeUInt32(7, activityId_);
+        output.writeUInt32(6, activityId_);
+      }
+      if (trialAvatarIndexId_ != 0) {
+        output.writeUInt32(9, trialAvatarIndexId_);
       }
       if (enterPointId_ != 0) {
-        output.writeUInt32(10, enterPointId_);
-      }
-      if (EnterTrainingStep_ != 0) {
-        output.writeUInt32(15, EnterTrainingStep_);
+        output.writeUInt32(11, enterPointId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (trialAvatarIndexId_ != 0) {
+      if (EnterTrainingStep_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, trialAvatarIndexId_);
+          .computeUInt32Size(5, EnterTrainingStep_);
       }
       if (activityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, activityId_);
+          .computeUInt32Size(6, activityId_);
+      }
+      if (trialAvatarIndexId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, trialAvatarIndexId_);
       }
       if (enterPointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, enterPointId_);
-      }
-      if (EnterTrainingStep_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, EnterTrainingStep_);
+          .computeUInt32Size(11, enterPointId_);
       }
       return size;
     }
@@ -210,14 +214,14 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       }
       emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq other = (emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq) obj;
 
-      if (getTrialAvatarIndexId()
-          != other.getTrialAvatarIndexId()) return false;
-      if (getActivityId()
-          != other.getActivityId()) return false;
-      if (getEnterPointId()
-          != other.getEnterPointId()) return false;
       if (getEnterTrainingStep()
           != other.getEnterTrainingStep()) return false;
+      if (getActivityId()
+          != other.getActivityId()) return false;
+      if (getTrialAvatarIndexId()
+          != other.getTrialAvatarIndexId()) return false;
+      if (getEnterPointId()
+          != other.getEnterPointId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +233,14 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTrialAvatarIndexId();
-      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getActivityId();
-      hash = (37 * hash) + ENTER_POINT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEnterPointId();
       hash = (37 * hash) + _ENTER_TRAINING_STEP_FIELD_NUMBER;
       hash = (53 * hash) + getEnterTrainingStep();
+      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getActivityId();
+      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTrialAvatarIndexId();
+      hash = (37 * hash) + ENTER_POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEnterPointId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20106
+     * </pre>
+     *
      * Protobuf type {@code EnterTrialAvatarActivityDungeonReq}
      */
     public static final class Builder extends
@@ -368,10 +376,10 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        trialAvatarIndexId_ = 0;
-        activityId_ = 0;
-        enterPointId_ = 0;
         EnterTrainingStep_ = 0;
+        activityId_ = 0;
+        trialAvatarIndexId_ = 0;
+        enterPointId_ = 0;
         return this;
       }
 
@@ -406,16 +414,16 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       private void buildPartial0(emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.trialAvatarIndexId_ = trialAvatarIndexId_;
+          result.EnterTrainingStep_ = EnterTrainingStep_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.activityId_ = activityId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.enterPointId_ = enterPointId_;
+          result.trialAvatarIndexId_ = trialAvatarIndexId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.EnterTrainingStep_ = EnterTrainingStep_;
+          result.enterPointId_ = enterPointId_;
         }
       }
 
@@ -431,17 +439,17 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq other) {
         if (other == emu.grasscutter.net.proto.EnterTrialAvatarActivityDungeonReqOuterClass.EnterTrialAvatarActivityDungeonReq.getDefaultInstance()) return this;
-        if (other.getTrialAvatarIndexId() != 0) {
-          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
+        if (other.getEnterTrainingStep() != 0) {
+          setEnterTrainingStep(other.getEnterTrainingStep());
         }
         if (other.getActivityId() != 0) {
           setActivityId(other.getActivityId());
         }
+        if (other.getTrialAvatarIndexId() != 0) {
+          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
+        }
         if (other.getEnterPointId() != 0) {
           setEnterPointId(other.getEnterPointId());
-        }
-        if (other.getEnterTrainingStep() != 0) {
-          setEnterTrainingStep(other.getEnterTrainingStep());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +475,26 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
               case 0:
                 done = true;
                 break;
-              case 24: {
-                trialAvatarIndexId_ = input.readUInt32();
+              case 40: {
+                EnterTrainingStep_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 56: {
+              } // case 40
+              case 48: {
                 activityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 80: {
-                enterPointId_ = input.readUInt32();
+              } // case 48
+              case 72: {
+                trialAvatarIndexId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 120: {
-                EnterTrainingStep_ = input.readUInt32();
+              } // case 72
+              case 88: {
+                enterPointId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,41 +512,41 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private int trialAvatarIndexId_ ;
+      private int EnterTrainingStep_ ;
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
-       * @return The trialAvatarIndexId.
+       * <code>uint32 _enter_training_step = 5;</code>
+       * @return The enterTrainingStep.
        */
       @java.lang.Override
-      public int getTrialAvatarIndexId() {
-        return trialAvatarIndexId_;
+      public int getEnterTrainingStep() {
+        return EnterTrainingStep_;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
-       * @param value The trialAvatarIndexId to set.
+       * <code>uint32 _enter_training_step = 5;</code>
+       * @param value The enterTrainingStep to set.
        * @return This builder for chaining.
        */
-      public Builder setTrialAvatarIndexId(int value) {
+      public Builder setEnterTrainingStep(int value) {
 
-        trialAvatarIndexId_ = value;
+        EnterTrainingStep_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
+       * <code>uint32 _enter_training_step = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTrialAvatarIndexId() {
+      public Builder clearEnterTrainingStep() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        trialAvatarIndexId_ = 0;
+        EnterTrainingStep_ = 0;
         onChanged();
         return this;
       }
 
       private int activityId_ ;
       /**
-       * <code>uint32 activity_id = 7;</code>
+       * <code>uint32 activity_id = 6;</code>
        * @return The activityId.
        */
       @java.lang.Override
@@ -546,7 +554,7 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
         return activityId_;
       }
       /**
-       * <code>uint32 activity_id = 7;</code>
+       * <code>uint32 activity_id = 6;</code>
        * @param value The activityId to set.
        * @return This builder for chaining.
        */
@@ -558,7 +566,7 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>uint32 activity_id = 7;</code>
+       * <code>uint32 activity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivityId() {
@@ -568,9 +576,41 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
         return this;
       }
 
+      private int trialAvatarIndexId_ ;
+      /**
+       * <code>uint32 trial_avatar_index_id = 9;</code>
+       * @return The trialAvatarIndexId.
+       */
+      @java.lang.Override
+      public int getTrialAvatarIndexId() {
+        return trialAvatarIndexId_;
+      }
+      /**
+       * <code>uint32 trial_avatar_index_id = 9;</code>
+       * @param value The trialAvatarIndexId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTrialAvatarIndexId(int value) {
+
+        trialAvatarIndexId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 trial_avatar_index_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTrialAvatarIndexId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        trialAvatarIndexId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int enterPointId_ ;
       /**
-       * <code>uint32 enter_point_id = 10;</code>
+       * <code>uint32 enter_point_id = 11;</code>
        * @return The enterPointId.
        */
       @java.lang.Override
@@ -578,56 +618,24 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
         return enterPointId_;
       }
       /**
-       * <code>uint32 enter_point_id = 10;</code>
+       * <code>uint32 enter_point_id = 11;</code>
        * @param value The enterPointId to set.
        * @return This builder for chaining.
        */
       public Builder setEnterPointId(int value) {
 
         enterPointId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 enter_point_id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEnterPointId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        enterPointId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int EnterTrainingStep_ ;
-      /**
-       * <code>uint32 _enter_training_step = 15;</code>
-       * @return The enterTrainingStep.
-       */
-      @java.lang.Override
-      public int getEnterTrainingStep() {
-        return EnterTrainingStep_;
-      }
-      /**
-       * <code>uint32 _enter_training_step = 15;</code>
-       * @param value The enterTrainingStep to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEnterTrainingStep(int value) {
-
-        EnterTrainingStep_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _enter_training_step = 15;</code>
+       * <code>uint32 enter_point_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEnterTrainingStep() {
+      public Builder clearEnterPointId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        EnterTrainingStep_ = 0;
+        enterPointId_ = 0;
         onChanged();
         return this;
       }
@@ -699,9 +707,9 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(EnterTrialAvatarActivityDungeonReq.pro" +
       "to\"\216\001\n\"EnterTrialAvatarActivityDungeonRe" +
-      "q\022\035\n\025trial_avatar_index_id\030\003 \001(\r\022\023\n\013acti" +
-      "vity_id\030\007 \001(\r\022\026\n\016enter_point_id\030\n \001(\r\022\034\n" +
-      "\024_enter_training_step\030\017 \001(\rB\033\n\031emu.grass" +
+      "q\022\034\n\024_enter_training_step\030\005 \001(\r\022\023\n\013activ" +
+      "ity_id\030\006 \001(\r\022\035\n\025trial_avatar_index_id\030\t " +
+      "\001(\r\022\026\n\016enter_point_id\030\013 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +721,7 @@ public final class EnterTrialAvatarActivityDungeonReqOuterClass extends com.goog
     internal_static_EnterTrialAvatarActivityDungeonReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EnterTrialAvatarActivityDungeonReq_descriptor,
-        new java.lang.String[] { "TrialAvatarIndexId", "ActivityId", "EnterPointId", "EnterTrainingStep", });
+        new java.lang.String[] { "EnterTrainingStep", "ActivityId", "TrialAvatarIndexId", "EnterPointId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

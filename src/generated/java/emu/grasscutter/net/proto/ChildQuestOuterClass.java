@@ -31,22 +31,22 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 quest_config_id = 10;</code>
+     * <code>uint32 quest_id = 4;</code>
+     * @return The questId.
+     */
+    int getQuestId();
+
+    /**
+     * <code>uint32 quest_config_id = 11;</code>
      * @return The questConfigId.
      */
     int getQuestConfigId();
 
     /**
-     * <code>uint32 state = 11;</code>
+     * <code>uint32 state = 13;</code>
      * @return The state.
      */
     int getState();
-
-    /**
-     * <code>uint32 quest_id = 1;</code>
-     * @return The questId.
-     */
-    int getQuestId();
   }
   /**
    * Protobuf type {@code ChildQuest}
@@ -90,10 +90,21 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder.class);
     }
 
-    public static final int QUEST_CONFIG_ID_FIELD_NUMBER = 10;
+    public static final int QUEST_ID_FIELD_NUMBER = 4;
+    private int questId_ = 0;
+    /**
+     * <code>uint32 quest_id = 4;</code>
+     * @return The questId.
+     */
+    @java.lang.Override
+    public int getQuestId() {
+      return questId_;
+    }
+
+    public static final int QUEST_CONFIG_ID_FIELD_NUMBER = 11;
     private int questConfigId_ = 0;
     /**
-     * <code>uint32 quest_config_id = 10;</code>
+     * <code>uint32 quest_config_id = 11;</code>
      * @return The questConfigId.
      */
     @java.lang.Override
@@ -101,26 +112,15 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       return questConfigId_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 11;
+    public static final int STATE_FIELD_NUMBER = 13;
     private int state_ = 0;
     /**
-     * <code>uint32 state = 11;</code>
+     * <code>uint32 state = 13;</code>
      * @return The state.
      */
     @java.lang.Override
     public int getState() {
       return state_;
-    }
-
-    public static final int QUEST_ID_FIELD_NUMBER = 1;
-    private int questId_ = 0;
-    /**
-     * <code>uint32 quest_id = 1;</code>
-     * @return The questId.
-     */
-    @java.lang.Override
-    public int getQuestId() {
-      return questId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +138,13 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (questId_ != 0) {
-        output.writeUInt32(1, questId_);
+        output.writeUInt32(4, questId_);
       }
       if (questConfigId_ != 0) {
-        output.writeUInt32(10, questConfigId_);
+        output.writeUInt32(11, questConfigId_);
       }
       if (state_ != 0) {
-        output.writeUInt32(11, state_);
+        output.writeUInt32(13, state_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, questId_);
+          .computeUInt32Size(4, questId_);
       }
       if (questConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, questConfigId_);
+          .computeUInt32Size(11, questConfigId_);
       }
       if (state_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, state_);
+          .computeUInt32Size(13, state_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest other = (emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest) obj;
 
+      if (getQuestId()
+          != other.getQuestId()) return false;
       if (getQuestConfigId()
           != other.getQuestConfigId()) return false;
       if (getState()
           != other.getState()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestId();
       hash = (37 * hash) + QUEST_CONFIG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getQuestConfigId();
       hash = (37 * hash) + STATE_FIELD_NUMBER;
       hash = (53 * hash) + getState();
-      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        questId_ = 0;
         questConfigId_ = 0;
         state_ = 0;
-        questId_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.questConfigId_ = questConfigId_;
+          result.questId_ = questId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.state_ = state_;
+          result.questConfigId_ = questConfigId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.questId_ = questId_;
+          result.state_ = state_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest other) {
         if (other == emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.getDefaultInstance()) return this;
+        if (other.getQuestId() != 0) {
+          setQuestId(other.getQuestId());
+        }
         if (other.getQuestConfigId() != 0) {
           setQuestConfigId(other.getQuestConfigId());
         }
         if (other.getState() != 0) {
           setState(other.getState());
-        }
-        if (other.getQuestId() != 0) {
-          setQuestId(other.getQuestId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 32: {
                 questId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 80: {
-                questConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 32
               case 88: {
-                state_ = input.readUInt32();
+                questConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 88
+              case 104: {
+                state_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,73 +464,9 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int questConfigId_ ;
-      /**
-       * <code>uint32 quest_config_id = 10;</code>
-       * @return The questConfigId.
-       */
-      @java.lang.Override
-      public int getQuestConfigId() {
-        return questConfigId_;
-      }
-      /**
-       * <code>uint32 quest_config_id = 10;</code>
-       * @param value The questConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setQuestConfigId(int value) {
-
-        questConfigId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 quest_config_id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        questConfigId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int state_ ;
-      /**
-       * <code>uint32 state = 11;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public int getState() {
-        return state_;
-      }
-      /**
-       * <code>uint32 state = 11;</code>
-       * @param value The state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setState(int value) {
-
-        state_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 state = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 quest_id = 4;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -538,24 +474,88 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 quest_id = 4;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
       public Builder setQuestId(int value) {
 
         questId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int questConfigId_ ;
+      /**
+       * <code>uint32 quest_config_id = 11;</code>
+       * @return The questConfigId.
+       */
+      @java.lang.Override
+      public int getQuestConfigId() {
+        return questConfigId_;
+      }
+      /**
+       * <code>uint32 quest_config_id = 11;</code>
+       * @param value The questConfigId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestConfigId(int value) {
+
+        questConfigId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_config_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        questConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ ;
+      /**
+       * <code>uint32 state = 13;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public int getState() {
+        return state_;
+      }
+      /**
+       * <code>uint32 state = 13;</code>
+       * @param value The state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setState(int value) {
+
+        state_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 state = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearQuestId() {
+      public Builder clearState() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        questId_ = 0;
+        state_ = 0;
         onChanged();
         return this;
       }
@@ -625,9 +625,9 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020ChildQuest.proto\"F\n\nChildQuest\022\027\n\017ques" +
-      "t_config_id\030\n \001(\r\022\r\n\005state\030\013 \001(\r\022\020\n\010ques" +
-      "t_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "\n\020ChildQuest.proto\"F\n\nChildQuest\022\020\n\010ques" +
+      "t_id\030\004 \001(\r\022\027\n\017quest_config_id\030\013 \001(\r\022\r\n\005s" +
+      "tate\030\r \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class ChildQuestOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_ChildQuest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChildQuest_descriptor,
-        new java.lang.String[] { "QuestConfigId", "State", "QuestId", });
+        new java.lang.String[] { "QuestId", "QuestConfigId", "State", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

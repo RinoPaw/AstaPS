@@ -7,7 +7,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 
 /** ReliquaryOffer extract / progress submit. */
-@Opcodes(PacketOpcodes.ReliquaryOfferExtractReq)
+@Opcodes(PacketOpcodes.GetReliquaryOfferingReq)
 public class HandlerReliquaryOfferExtractReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {

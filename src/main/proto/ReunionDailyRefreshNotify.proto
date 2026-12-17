@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReunionBriefInfo.proto";
+
+// CmdId: 20145
+message ReunionDailyRefreshNotify {
+  ReunionBriefInfo reunion_brief_info = 7;
+}

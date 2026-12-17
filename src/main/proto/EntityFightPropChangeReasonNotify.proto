@@ -4,20 +4,21 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ChangHpReason.proto";
 import "ChangeEnergyReason.proto";
-import "DPICLKABIDC.proto";
+import "EntityFightPropChangeDetailInfo.proto";
 import "PropChangeReason.proto";
 import "_ChangeHpDebtsReason.proto";
 
+// CmdId: 28590
 message EntityFightPropChangeReasonNotify {
-  repeated uint32 param_list = 9;
-  DPICLKABIDC detail_info = 5;
-  uint32 EFIBMPKIJJH = 20000;
-  uint32 entity_id = 8;
-  uint32 prop_type = 15;
-  _ChangeHpDebtsReason _change_hp_debts_reason = 11;
+  uint32 prop_type = 1;
   ChangHpReason change_hp_reason = 2;
-  ChangeEnergyReason change_energy_reson = 13;
-  float _paid_hp_debts = 14;
-  PropChangeReason reason = 1;
-  float prop_delta = 10;
+  float _paid_hp_debts = 3;
+  uint32 CBINNKEEJKE = 4;
+  float prop_delta = 6;
+  EntityFightPropChangeDetailInfo detail_info = 8;
+  ChangeEnergyReason change_energy_reson = 9;
+  uint32 entity_id = 10;
+  PropChangeReason reason = 11;
+  _ChangeHpDebtsReason _change_hp_debts_reason = 13;
+  repeated uint32 param_list = 15;
 }

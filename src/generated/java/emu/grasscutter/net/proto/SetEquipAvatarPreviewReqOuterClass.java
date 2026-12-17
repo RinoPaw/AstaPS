@@ -31,35 +31,39 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 4;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @return A list containing the equipGuidList.
      */
     java.util.List<java.lang.Long> getEquipGuidListList();
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @return The count of equipGuidList.
      */
     int getEquipGuidListCount();
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
     long getEquipGuidList(int index);
 
     /**
-     * <code>uint32 index = 13;</code>
+     * <code>uint32 index = 15;</code>
      * @return The index.
      */
     int getIndex();
   }
   /**
+   * <pre>
+   * CmdId: 1613
+   * </pre>
+   *
    * Protobuf type {@code SetEquipAvatarPreviewReq}
    */
   public static final class SetEquipAvatarPreviewReq extends
@@ -102,10 +106,10 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.SetEquipAvatarPreviewReqOuterClass.SetEquipAvatarPreviewReq.class, emu.grasscutter.net.proto.SetEquipAvatarPreviewReqOuterClass.SetEquipAvatarPreviewReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 4;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -113,12 +117,12 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       return avatarGuid_;
     }
 
-    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 9;
+    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList equipGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @return A list containing the equipGuidList.
      */
     @java.lang.Override
@@ -127,14 +131,14 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       return equipGuidList_;
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @return The count of equipGuidList.
      */
     public int getEquipGuidListCount() {
       return equipGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 9;</code>
+     * <code>repeated uint64 equip_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -143,10 +147,10 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
     }
     private int equipGuidListMemoizedSerializedSize = -1;
 
-    public static final int INDEX_FIELD_NUMBER = 13;
+    public static final int INDEX_FIELD_NUMBER = 15;
     private int index_ = 0;
     /**
-     * <code>uint32 index = 13;</code>
+     * <code>uint32 index = 15;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -170,17 +174,17 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
                         throws java.io.IOException {
       getSerializedSize();
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
+        output.writeUInt64(4, avatarGuid_);
       }
       if (getEquipGuidListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(equipGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipGuidList_.size(); i++) {
         output.writeUInt64NoTag(equipGuidList_.getLong(i));
       }
       if (index_ != 0) {
-        output.writeUInt32(13, index_);
+        output.writeUInt32(15, index_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -188,7 +192,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
+          .computeUInt64Size(4, avatarGuid_);
       }
       {
         int dataSize = 0;
@@ -206,7 +210,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, index_);
+          .computeUInt32Size(15, index_);
       }
       return size;
     }
@@ -356,6 +360,10 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1613
+     * </pre>
+     *
      * Protobuf type {@code SetEquipAvatarPreviewReq}
      */
     public static final class Builder extends
@@ -490,18 +498,18 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 32: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 72: {
+              } // case 32
+              case 56: {
                 long v = input.readUInt64();
                 ensureEquipGuidListIsMutable();
                 equipGuidList_.addLong(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquipGuidListIsMutable();
@@ -510,12 +518,12 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 104: {
+              } // case 58
+              case 120: {
                 index_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -535,7 +543,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -543,7 +551,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -555,7 +563,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -573,7 +581,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @return A list containing the equipGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -582,14 +590,14 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return equipGuidList_;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @return The count of equipGuidList.
        */
       public int getEquipGuidListCount() {
         return equipGuidList_.size();
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @param index The index of the element to return.
        * @return The equipGuidList at the given index.
        */
@@ -597,7 +605,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return equipGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The equipGuidList to set.
        * @return This builder for chaining.
@@ -612,7 +620,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @param value The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -625,7 +633,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @param values The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -639,7 +647,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 9;</code>
+       * <code>repeated uint64 equip_guid_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipGuidList() {
@@ -651,7 +659,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
 
       private int index_ ;
       /**
-       * <code>uint32 index = 13;</code>
+       * <code>uint32 index = 15;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -659,7 +667,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return index_;
       }
       /**
-       * <code>uint32 index = 13;</code>
+       * <code>uint32 index = 15;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -671,7 +679,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 index = 13;</code>
+       * <code>uint32 index = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -747,8 +755,8 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036SetEquipAvatarPreviewReq.proto\"W\n\030SetE" +
-      "quipAvatarPreviewReq\022\023\n\013avatar_guid\030\005 \001(" +
-      "\004\022\027\n\017equip_guid_list\030\t \003(\004\022\r\n\005index\030\r \001(" +
+      "quipAvatarPreviewReq\022\023\n\013avatar_guid\030\004 \001(" +
+      "\004\022\027\n\017equip_guid_list\030\007 \003(\004\022\r\n\005index\030\017 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

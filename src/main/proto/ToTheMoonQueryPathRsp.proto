@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 6118
+message ToTheMoonQueryPathRsp {
+  enum PathStatusType {
+    PathStatusType_STATUS_FAIL = 0;
+    PathStatusType_STATUS_SUCC = 1;
+    PathStatusType_STATUS_PARTIAL = 2;
+  }
+  int32 query_id = 2;
+  repeated int64 index = 8;
+  repeated int32 level = 9;
+  repeated Vector corners = 12;
+  int32 retcode = 13;
+  ToTheMoonQueryPathRsp.PathStatusType query_status = 14;
+}

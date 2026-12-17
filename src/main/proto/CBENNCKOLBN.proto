@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EIOADNHKGIL.proto";
+
+message CBENNCKOLBN {
+  string MHFIIAGCOHD = 1;
+  uint32 EMAONCKEDHA = 2;
+  uint32 NECAPDBOGJJ = 3;
+  EIOADNHKGIL GAFLNCMLPML = 4;
+  string MIFNFBLOJFN = 5;
+}

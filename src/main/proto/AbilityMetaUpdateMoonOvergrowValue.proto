@@ -7,6 +7,6 @@ message AbilityMetaUpdateMoonOvergrowValue {
     _UpdateType_INVALUE = 0;
     _UpdateType_SET = 1;
   }
-  AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;
-  float FOMPMBNENPH = 20000;
+  float value = 2;
+  AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;
 }

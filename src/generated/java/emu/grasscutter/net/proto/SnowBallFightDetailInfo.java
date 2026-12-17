@@ -31,10 +31,10 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JNDFIILPEHL = 20000;</code>
-     * @return The jNDFIILPEHL.
+     * <code>uint32 _selected_avatar_id = 8;</code>
+     * @return The selectedAvatarId.
      */
-    int getJNDFIILPEHL();
+    int getSelectedAvatarId();
   }
   /**
    * Protobuf type {@code _SnowBallFightDetailInfo}
@@ -78,15 +78,15 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo.class, emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo.Builder.class);
     }
 
-    public static final int JNDFIILPEHL_FIELD_NUMBER = 20000;
-    private int jNDFIILPEHL_ = 0;
+    public static final int _SELECTED_AVATAR_ID_FIELD_NUMBER = 8;
+    private int SelectedAvatarId_ = 0;
     /**
-     * <code>uint32 JNDFIILPEHL = 20000;</code>
-     * @return The jNDFIILPEHL.
+     * <code>uint32 _selected_avatar_id = 8;</code>
+     * @return The selectedAvatarId.
      */
     @java.lang.Override
-    public int getJNDFIILPEHL() {
-      return jNDFIILPEHL_;
+    public int getSelectedAvatarId() {
+      return SelectedAvatarId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jNDFIILPEHL_ != 0) {
-        output.writeUInt32(20000, jNDFIILPEHL_);
+      if (SelectedAvatarId_ != 0) {
+        output.writeUInt32(8, SelectedAvatarId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jNDFIILPEHL_ != 0) {
+      if (SelectedAvatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, jNDFIILPEHL_);
+          .computeUInt32Size(8, SelectedAvatarId_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo other = (emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo) obj;
 
-      if (getJNDFIILPEHL()
-          != other.getJNDFIILPEHL()) return false;
+      if (getSelectedAvatarId()
+          != other.getSelectedAvatarId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JNDFIILPEHL_FIELD_NUMBER;
-      hash = (53 * hash) + getJNDFIILPEHL();
+      hash = (37 * hash) + _SELECTED_AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSelectedAvatarId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jNDFIILPEHL_ = 0;
+        SelectedAvatarId_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jNDFIILPEHL_ = jNDFIILPEHL_;
+          result.SelectedAvatarId_ = SelectedAvatarId_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SnowBallFightDetailInfo._SnowBallFightDetailInfo.getDefaultInstance()) return this;
-        if (other.getJNDFIILPEHL() != 0) {
-          setJNDFIILPEHL(other.getJNDFIILPEHL());
+        if (other.getSelectedAvatarId() != 0) {
+          setSelectedAvatarId(other.getSelectedAvatarId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                jNDFIILPEHL_ = input.readUInt32();
+              case 64: {
+                SelectedAvatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private int jNDFIILPEHL_ ;
+      private int SelectedAvatarId_ ;
       /**
-       * <code>uint32 JNDFIILPEHL = 20000;</code>
-       * @return The jNDFIILPEHL.
+       * <code>uint32 _selected_avatar_id = 8;</code>
+       * @return The selectedAvatarId.
        */
       @java.lang.Override
-      public int getJNDFIILPEHL() {
-        return jNDFIILPEHL_;
+      public int getSelectedAvatarId() {
+        return SelectedAvatarId_;
       }
       /**
-       * <code>uint32 JNDFIILPEHL = 20000;</code>
-       * @param value The jNDFIILPEHL to set.
+       * <code>uint32 _selected_avatar_id = 8;</code>
+       * @param value The selectedAvatarId to set.
        * @return This builder for chaining.
        */
-      public Builder setJNDFIILPEHL(int value) {
+      public Builder setSelectedAvatarId(int value) {
 
-        jNDFIILPEHL_ = value;
+        SelectedAvatarId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JNDFIILPEHL = 20000;</code>
+       * <code>uint32 _selected_avatar_id = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJNDFIILPEHL() {
+      public Builder clearSelectedAvatarId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jNDFIILPEHL_ = 0;
+        SelectedAvatarId_ = 0;
         onChanged();
         return this;
       }
@@ -481,9 +481,10 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_SnowBallFightDetailInfo.proto\"1\n\030_Sno" +
-      "wBallFightDetailInfo\022\025\n\013JNDFIILPEHL\030\240\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\036_SnowBallFightDetailInfo.proto\"7\n\030_Sno" +
+      "wBallFightDetailInfo\022\033\n\023_selected_avatar" +
+      "_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -494,7 +495,7 @@ public final class SnowBallFightDetailInfo extends com.google.protobuf.Generated
     internal_static__SnowBallFightDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SnowBallFightDetailInfo_descriptor,
-        new java.lang.String[] { "JNDFIILPEHL", });
+        new java.lang.String[] { "SelectedAvatarId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

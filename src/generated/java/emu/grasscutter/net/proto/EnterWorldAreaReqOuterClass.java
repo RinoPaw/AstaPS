@@ -31,18 +31,22 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 area_type = 12;</code>
+     * <code>uint32 area_type = 8;</code>
      * @return The areaType.
      */
     int getAreaType();
 
     /**
-     * <code>uint32 area_id = 2;</code>
+     * <code>uint32 area_id = 13;</code>
      * @return The areaId.
      */
     int getAreaId();
   }
   /**
+   * <pre>
+   * CmdId: 7583
+   * </pre>
+   *
    * Protobuf type {@code EnterWorldAreaReq}
    */
   public static final class EnterWorldAreaReq extends
@@ -84,10 +88,10 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EnterWorldAreaReqOuterClass.EnterWorldAreaReq.class, emu.grasscutter.net.proto.EnterWorldAreaReqOuterClass.EnterWorldAreaReq.Builder.class);
     }
 
-    public static final int AREA_TYPE_FIELD_NUMBER = 12;
+    public static final int AREA_TYPE_FIELD_NUMBER = 8;
     private int areaType_ = 0;
     /**
-     * <code>uint32 area_type = 12;</code>
+     * <code>uint32 area_type = 8;</code>
      * @return The areaType.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
       return areaType_;
     }
 
-    public static final int AREA_ID_FIELD_NUMBER = 2;
+    public static final int AREA_ID_FIELD_NUMBER = 13;
     private int areaId_ = 0;
     /**
-     * <code>uint32 area_id = 2;</code>
+     * <code>uint32 area_id = 13;</code>
      * @return The areaId.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (areaId_ != 0) {
-        output.writeUInt32(2, areaId_);
-      }
       if (areaType_ != 0) {
-        output.writeUInt32(12, areaType_);
+        output.writeUInt32(8, areaType_);
+      }
+      if (areaId_ != 0) {
+        output.writeUInt32(13, areaId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (areaId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, areaId_);
-      }
       if (areaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, areaType_);
+          .computeUInt32Size(8, areaType_);
+      }
+      if (areaId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, areaId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7583
+     * </pre>
+     *
      * Protobuf type {@code EnterWorldAreaReq}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
-                areaId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 96: {
+              case 64: {
                 areaType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 64
+              case 104: {
+                areaId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
 
       private int areaType_ ;
       /**
-       * <code>uint32 area_type = 12;</code>
+       * <code>uint32 area_type = 8;</code>
        * @return The areaType.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
         return areaType_;
       }
       /**
-       * <code>uint32 area_type = 12;</code>
+       * <code>uint32 area_type = 8;</code>
        * @param value The areaType to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 area_type = 12;</code>
+       * <code>uint32 area_type = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaType() {
@@ -458,7 +466,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
 
       private int areaId_ ;
       /**
-       * <code>uint32 area_id = 2;</code>
+       * <code>uint32 area_id = 13;</code>
        * @return The areaId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
         return areaId_;
       }
       /**
-       * <code>uint32 area_id = 2;</code>
+       * <code>uint32 area_id = 13;</code>
        * @param value The areaId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 area_id = 2;</code>
+       * <code>uint32 area_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaId() {
@@ -554,7 +562,7 @@ public final class EnterWorldAreaReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027EnterWorldAreaReq.proto\"7\n\021EnterWorldA" +
-      "reaReq\022\021\n\tarea_type\030\014 \001(\r\022\017\n\007area_id\030\002 \001" +
+      "reaReq\022\021\n\tarea_type\030\010 \001(\r\022\017\n\007area_id\030\r \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

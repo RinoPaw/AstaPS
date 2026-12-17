@@ -31,6 +31,18 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
+     */
+    int getDifficulty();
+
+    /**
      * <code>repeated uint32 score_list = 3;</code>
      * @return A list containing the scoreList.
      */
@@ -48,28 +60,16 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
     int getScoreList(int index);
 
     /**
-     * <code>bool is_new_record = 5;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
      * <code>uint32 total_score = 4;</code>
      * @return The totalScore.
      */
     int getTotalScore();
 
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>bool is_new_record = 5;</code>
+     * @return The isNewRecord.
      */
-    int getStageId();
-
-    /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code TeamChainSettleInfo}
@@ -114,6 +114,28 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo.class, emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo.Builder.class);
     }
 
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 2;
+    private int difficulty_ = 0;
+    /**
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
+     */
+    @java.lang.Override
+    public int getDifficulty() {
+      return difficulty_;
+    }
+
     public static final int SCORE_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList scoreList_ =
@@ -144,17 +166,6 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
     }
     private int scoreListMemoizedSerializedSize = -1;
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 5;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 5;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
     public static final int TOTAL_SCORE_FIELD_NUMBER = 4;
     private int totalScore_ = 0;
     /**
@@ -166,26 +177,15 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       return totalScore_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 5;
+    private boolean isNewRecord_ = false;
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>bool is_new_record = 5;</code>
+     * @return The isNewRecord.
      */
     @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 2;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -280,16 +280,16 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo other = (emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo) obj;
 
-      if (!getScoreListList()
-          .equals(other.getScoreListList())) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getTotalScore()
-          != other.getTotalScore()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (!getScoreListList()
+          .equals(other.getScoreListList())) return false;
+      if (getTotalScore()
+          != other.getTotalScore()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,19 +301,19 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getScoreListCount() > 0) {
-        hash = (37 * hash) + SCORE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getScoreListList().hashCode();
-      }
-      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsNewRecord());
-      hash = (37 * hash) + TOTAL_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalScore();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      if (getScoreListCount() > 0) {
+        hash = (37 * hash) + SCORE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getScoreListList().hashCode();
+      }
+      hash = (37 * hash) + TOTAL_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalScore();
+      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsNewRecord());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        scoreList_ = emptyIntList();
-        isNewRecord_ = false;
-        totalScore_ = 0;
         stageId_ = 0;
         difficulty_ = 0;
+        scoreList_ = emptyIntList();
+        totalScore_ = 0;
+        isNewRecord_ = false;
         return this;
       }
 
@@ -484,20 +484,20 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.stageId_ = stageId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.difficulty_ = difficulty_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.totalScore_ = totalScore_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.stageId_ = stageId_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -513,28 +513,28 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo other) {
         if (other == emu.grasscutter.net.proto.TeamChainSettleInfoOuterClass.TeamChainSettleInfo.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
+        }
         if (!other.scoreList_.isEmpty()) {
           if (scoreList_.isEmpty()) {
             scoreList_ = other.scoreList_;
             scoreList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureScoreListIsMutable();
             scoreList_.addAll(other.scoreList_);
           }
           onChanged();
         }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
         if (other.getTotalScore() != 0) {
           setTotalScore(other.getTotalScore());
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,12 +562,12 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -588,12 +588,12 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
               } // case 26
               case 32: {
                 totalScore_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -613,12 +613,76 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int difficulty_ ;
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @return The difficulty.
+       */
+      @java.lang.Override
+      public int getDifficulty() {
+        return difficulty_;
+      }
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @param value The difficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficulty(int value) {
+
+        difficulty_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDifficulty() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList scoreList_ = emptyIntList();
       private void ensureScoreListIsMutable() {
         if (!scoreList_.isModifiable()) {
           scoreList_ = makeMutableCopy(scoreList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 score_list = 3;</code>
@@ -655,7 +719,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
 
         ensureScoreListIsMutable();
         scoreList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -668,7 +732,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
 
         ensureScoreListIsMutable();
         scoreList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -682,7 +746,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
         ensureScoreListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, scoreList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -692,39 +756,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearScoreList() {
         scoreList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 5;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 5;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isNewRecord_ = false;
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -746,7 +778,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
       public Builder setTotalScore(int value) {
 
         totalScore_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -755,72 +787,40 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearTotalScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         totalScore_ = 0;
         onChanged();
         return this;
       }
 
-      private int stageId_ ;
+      private boolean isNewRecord_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
+       * <code>bool is_new_record = 5;</code>
+       * @return The isNewRecord.
        */
       @java.lang.Override
-      public int getStageId() {
-        return stageId_;
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
+       * <code>bool is_new_record = 5;</code>
+       * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
-      public Builder setStageId(int value) {
+      public Builder setIsNewRecord(boolean value) {
 
-        stageId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int difficulty_ ;
-      /**
-       * <code>uint32 difficulty = 2;</code>
-       * @return The difficulty.
-       */
-      @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
-      }
-      /**
-       * <code>uint32 difficulty = 2;</code>
-       * @param value The difficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficulty(int value) {
-
-        difficulty_ = value;
+        isNewRecord_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty = 2;</code>
+       * <code>bool is_new_record = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDifficulty() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        difficulty_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -891,9 +891,9 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031TeamChainSettleInfo.proto\"{\n\023TeamChain" +
-      "SettleInfo\022\022\n\nscore_list\030\003 \003(\r\022\025\n\ris_new" +
-      "_record\030\005 \001(\010\022\023\n\013total_score\030\004 \001(\r\022\020\n\010st" +
-      "age_id\030\001 \001(\r\022\022\n\ndifficulty\030\002 \001(\rB\033\n\031emu." +
+      "SettleInfo\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndifficul" +
+      "ty\030\002 \001(\r\022\022\n\nscore_list\030\003 \003(\r\022\023\n\013total_sc" +
+      "ore\030\004 \001(\r\022\025\n\ris_new_record\030\005 \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -905,7 +905,7 @@ public final class TeamChainSettleInfoOuterClass extends com.google.protobuf.Gen
     internal_static_TeamChainSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TeamChainSettleInfo_descriptor,
-        new java.lang.String[] { "ScoreList", "IsNewRecord", "TotalScore", "StageId", "Difficulty", });
+        new java.lang.String[] { "StageId", "Difficulty", "ScoreList", "TotalScore", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

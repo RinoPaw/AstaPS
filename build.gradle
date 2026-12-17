@@ -64,7 +64,7 @@ compileJava {
 compileTestJava.options.encoding = 'UTF-8'
 
 group = 'io.grasscutter'
-version = '7.2.0'
+version = '7.3.0'
 
 java {
     toolchain {
@@ -176,6 +176,8 @@ application {
 }
 
 jar {
+    // The 7.3 protocol classes and runtime dependencies exceed the ZIP entry limit.
+    zip64 = true
     exclude '*.proto'
 
     // Optional benchmark for local packaging speed; the default release JAR

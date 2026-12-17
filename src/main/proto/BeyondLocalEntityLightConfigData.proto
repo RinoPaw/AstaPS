@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalClientEntityLightConfigData.proto";
+
+message BeyondLocalEntityLightConfigData {
+  int32 id = 1;
+  bool is_active = 2;
+  int32 HIGCHAACIGE = 3;
+  BeyondLocalClientEntityLightConfigData KEHOCNDBNCN = 501;
+  bool EPODIPHNEKD = 502;
+}

@@ -43,16 +43,16 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
     int getDifficulty();
 
     /**
-     * <code>bool MEJIIKGGCOO = 20000;</code>
-     * @return The mEJIIKGGCOO.
-     */
-    boolean getMEJIIKGGCOO();
-
-    /**
      * <code>uint32 cost_time = 3;</code>
      * @return The costTime.
      */
     int getCostTime();
+
+    /**
+     * <code>bool IOPMNDBFFND = 4;</code>
+     * @return The iOPMNDBFFND.
+     */
+    boolean getIOPMNDBFFND();
   }
   /**
    * Protobuf type {@code _AcrobaticsBattleSettleInfo}
@@ -118,17 +118,6 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       return difficulty_;
     }
 
-    public static final int MEJIIKGGCOO_FIELD_NUMBER = 20000;
-    private boolean mEJIIKGGCOO_ = false;
-    /**
-     * <code>bool MEJIIKGGCOO = 20000;</code>
-     * @return The mEJIIKGGCOO.
-     */
-    @java.lang.Override
-    public boolean getMEJIIKGGCOO() {
-      return mEJIIKGGCOO_;
-    }
-
     public static final int COST_TIME_FIELD_NUMBER = 3;
     private int costTime_ = 0;
     /**
@@ -138,6 +127,17 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
     @java.lang.Override
     public int getCostTime() {
       return costTime_;
+    }
+
+    public static final int IOPMNDBFFND_FIELD_NUMBER = 4;
+    private boolean iOPMNDBFFND_ = false;
+    /**
+     * <code>bool IOPMNDBFFND = 4;</code>
+     * @return The iOPMNDBFFND.
+     */
+    @java.lang.Override
+    public boolean getIOPMNDBFFND() {
+      return iOPMNDBFFND_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -163,8 +163,8 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       if (costTime_ != 0) {
         output.writeUInt32(3, costTime_);
       }
-      if (mEJIIKGGCOO_ != false) {
-        output.writeBool(20000, mEJIIKGGCOO_);
+      if (iOPMNDBFFND_ != false) {
+        output.writeBool(4, iOPMNDBFFND_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -182,9 +182,9 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, costTime_);
       }
-      if (mEJIIKGGCOO_ != false) {
+      if (iOPMNDBFFND_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, mEJIIKGGCOO_);
+          .computeBoolSize(4, iOPMNDBFFND_);
       }
       return size;
     }
@@ -214,10 +214,10 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
           != other.getStageId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
-      if (getMEJIIKGGCOO()
-          != other.getMEJIIKGGCOO()) return false;
       if (getCostTime()
           != other.getCostTime()) return false;
+      if (getIOPMNDBFFND()
+          != other.getIOPMNDBFFND()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -233,11 +233,11 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + MEJIIKGGCOO_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMEJIIKGGCOO());
       hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCostTime();
+      hash = (37 * hash) + IOPMNDBFFND_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIOPMNDBFFND());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -371,8 +371,8 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         bitField0_ = 0;
         stageId_ = 0;
         difficulty_ = 0;
-        mEJIIKGGCOO_ = false;
         costTime_ = 0;
+        iOPMNDBFFND_ = false;
         return this;
       }
 
@@ -413,10 +413,10 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
           result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mEJIIKGGCOO_ = mEJIIKGGCOO_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.costTime_ = costTime_;
+          result.iOPMNDBFFND_ = iOPMNDBFFND_;
         }
       }
 
@@ -438,11 +438,11 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
         }
-        if (other.getMEJIIKGGCOO() != false) {
-          setMEJIIKGGCOO(other.getMEJIIKGGCOO());
-        }
         if (other.getCostTime() != 0) {
           setCostTime(other.getCostTime());
+        }
+        if (other.getIOPMNDBFFND() != false) {
+          setIOPMNDBFFND(other.getIOPMNDBFFND());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,14 +480,14 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
               } // case 16
               case 24: {
                 costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 160000: {
-                mEJIIKGGCOO_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 24
+              case 32: {
+                iOPMNDBFFND_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -569,38 +569,6 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         return this;
       }
 
-      private boolean mEJIIKGGCOO_ ;
-      /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
-       * @return The mEJIIKGGCOO.
-       */
-      @java.lang.Override
-      public boolean getMEJIIKGGCOO() {
-        return mEJIIKGGCOO_;
-      }
-      /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
-       * @param value The mEJIIKGGCOO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMEJIIKGGCOO(boolean value) {
-
-        mEJIIKGGCOO_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMEJIIKGGCOO() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mEJIIKGGCOO_ = false;
-        onChanged();
-        return this;
-      }
-
       private int costTime_ ;
       /**
        * <code>uint32 cost_time = 3;</code>
@@ -618,7 +586,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       public Builder setCostTime(int value) {
 
         costTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -627,8 +595,40 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         costTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean iOPMNDBFFND_ ;
+      /**
+       * <code>bool IOPMNDBFFND = 4;</code>
+       * @return The iOPMNDBFFND.
+       */
+      @java.lang.Override
+      public boolean getIOPMNDBFFND() {
+        return iOPMNDBFFND_;
+      }
+      /**
+       * <code>bool IOPMNDBFFND = 4;</code>
+       * @param value The iOPMNDBFFND to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIOPMNDBFFND(boolean value) {
+
+        iOPMNDBFFND_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool IOPMNDBFFND = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIOPMNDBFFND() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        iOPMNDBFFND_ = false;
         onChanged();
         return this;
       }
@@ -698,11 +698,11 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_AcrobaticsBattleSettleInfo.proto\"m\n\033_" +
+      "\n!_AcrobaticsBattleSettleInfo.proto\"k\n\033_" +
       "AcrobaticsBattleSettleInfo\022\020\n\010stage_id\030\001" +
-      " \001(\r\022\022\n\ndifficulty\030\002 \001(\r\022\025\n\013MEJIIKGGCOO\030" +
-      "\240\234\001 \001(\010\022\021\n\tcost_time\030\003 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      " \001(\r\022\022\n\ndifficulty\030\002 \001(\r\022\021\n\tcost_time\030\003 " +
+      "\001(\r\022\023\n\013IOPMNDBFFND\030\004 \001(\010B\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +713,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
     internal_static__AcrobaticsBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AcrobaticsBattleSettleInfo_descriptor,
-        new java.lang.String[] { "StageId", "Difficulty", "MEJIIKGGCOO", "CostTime", });
+        new java.lang.String[] { "StageId", "Difficulty", "CostTime", "IOPMNDBFFND", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

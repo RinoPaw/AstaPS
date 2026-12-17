@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+import "ECDHFEKKKON.proto";
+
+message MCDPNBDCIKB {
+  BeyondTypedGuid MAHBLGCBHKO = 1;
+  BeyondTypedGuid NPAPOEONBCK = 2;
+  string signal_name = 3;
+  repeated ECDHFEKKKON param_list = 4;
+  bool OFKMLDBECCN = 5;
+  uint32 version = 6;
+  BeyondTypedGuid HKFHEMGOFGO = 7;
+  BeyondTypedGuid AHGKFCAPNNJ = 8;
+  BeyondTypedGuid KNNKKIMPNJE = 9;
+  BeyondTypedGuid EEPAKKOPAIA = 10;
+}

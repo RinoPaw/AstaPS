@@ -31,24 +31,28 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 2;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 guid = 11;</code>
+     * <code>uint32 guid = 6;</code>
      * @return The guid.
      */
     int getGuid();
 
     /**
-     * <code>uint32 suit_id = 3;</code>
+     * <code>uint32 suit_id = 7;</code>
      * @return The suitId.
      */
     int getSuitId();
   }
   /**
+   * <pre>
+   * CmdId: 1418
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarSummonEventReq}
    */
   public static final class HomeAvatarSummonEventReq extends
@@ -90,10 +94,10 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.HomeAvatarSummonEventReqOuterClass.HomeAvatarSummonEventReq.class, emu.grasscutter.net.proto.HomeAvatarSummonEventReqOuterClass.HomeAvatarSummonEventReq.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 5;
+    public static final int AVATAR_ID_FIELD_NUMBER = 2;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 2;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -101,10 +105,10 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
       return avatarId_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 11;
+    public static final int GUID_FIELD_NUMBER = 6;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 11;</code>
+     * <code>uint32 guid = 6;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -112,10 +116,10 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
       return guid_;
     }
 
-    public static final int SUIT_ID_FIELD_NUMBER = 3;
+    public static final int SUIT_ID_FIELD_NUMBER = 7;
     private int suitId_ = 0;
     /**
-     * <code>uint32 suit_id = 3;</code>
+     * <code>uint32 suit_id = 7;</code>
      * @return The suitId.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (suitId_ != 0) {
-        output.writeUInt32(3, suitId_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(5, avatarId_);
+        output.writeUInt32(2, avatarId_);
       }
       if (guid_ != 0) {
-        output.writeUInt32(11, guid_);
+        output.writeUInt32(6, guid_);
+      }
+      if (suitId_ != 0) {
+        output.writeUInt32(7, suitId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (suitId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, suitId_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, avatarId_);
+          .computeUInt32Size(2, avatarId_);
       }
       if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, guid_);
+          .computeUInt32Size(6, guid_);
+      }
+      if (suitId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, suitId_);
       }
       return size;
     }
@@ -307,6 +311,10 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1418
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarSummonEventReq}
      */
     public static final class Builder extends
@@ -432,21 +440,21 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 24: {
-                suitId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 40: {
+              case 16: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 88: {
+              } // case 16
+              case 48: {
                 guid_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 48
+              case 56: {
+                suitId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +474,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +494,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -498,7 +506,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>uint32 guid = 6;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return guid_;
       }
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>uint32 guid = 6;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>uint32 guid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -530,7 +538,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
 
       private int suitId_ ;
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 7;</code>
        * @return The suitId.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return suitId_;
       }
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 7;</code>
        * @param value The suitId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuitId() {
@@ -626,8 +634,8 @@ public final class HomeAvatarSummonEventReqOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036HomeAvatarSummonEventReq.proto\"L\n\030Home" +
-      "AvatarSummonEventReq\022\021\n\tavatar_id\030\005 \001(\r\022" +
-      "\014\n\004guid\030\013 \001(\r\022\017\n\007suit_id\030\003 \001(\rB\033\n\031emu.gr" +
+      "AvatarSummonEventReq\022\021\n\tavatar_id\030\002 \001(\r\022" +
+      "\014\n\004guid\030\006 \001(\r\022\017\n\007suit_id\030\007 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

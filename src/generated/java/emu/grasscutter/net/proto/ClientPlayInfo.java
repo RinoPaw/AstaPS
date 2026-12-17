@@ -31,31 +31,31 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo> 
         getLevelInfoListList();
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo getLevelInfoList(int index);
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 play_type = 6;</code>
+     * <code>uint32 play_type = 11;</code>
      * @return The playType.
      */
     int getPlayType();
@@ -103,18 +103,18 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.class, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 3;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo> levelInfoList_;
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
       return levelInfoList_;
     }
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+     * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder getLevelInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
       return levelInfoList_.get(index);
     }
 
-    public static final int PLAY_TYPE_FIELD_NUMBER = 6;
+    public static final int PLAY_TYPE_FIELD_NUMBER = 11;
     private int playType_ = 0;
     /**
-     * <code>uint32 play_type = 6;</code>
+     * <code>uint32 play_type = 11;</code>
      * @return The playType.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(3, levelInfoList_.get(i));
+        output.writeMessage(7, levelInfoList_.get(i));
       }
       if (playType_ != 0) {
-        output.writeUInt32(6, playType_);
+        output.writeUInt32(11, playType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
           }
       if (playType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, playType_);
+          .computeUInt32Size(11, playType_);
       }
       return size;
     }
@@ -492,7 +492,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 58: {
                 emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.parser(),
@@ -504,12 +504,12 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 48: {
+              } // case 58
+              case 88: {
                 playType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo value) {
@@ -585,7 +585,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo value) {
         if (levelInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo value) {
@@ -628,7 +628,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo> values) {
@@ -671,7 +671,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfoOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder addLevelInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ClientPlayLevelInfo level_info_list = 3;</code>
+       * <code>repeated ._ClientPlayLevelInfo level_info_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientPlayLevelInfo._ClientPlayLevelInfo.Builder> 
            getLevelInfoListBuilderList() {
@@ -763,7 +763,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
 
       private int playType_ ;
       /**
-       * <code>uint32 play_type = 6;</code>
+       * <code>uint32 play_type = 11;</code>
        * @return The playType.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return playType_;
       }
       /**
-       * <code>uint32 play_type = 6;</code>
+       * <code>uint32 play_type = 11;</code>
        * @param value The playType to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 play_type = 6;</code>
+       * <code>uint32 play_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayType() {
@@ -860,8 +860,8 @@ public final class ClientPlayInfo extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\025_ClientPlayInfo.proto\032\032_ClientPlayLeve" +
       "lInfo.proto\"T\n\017_ClientPlayInfo\022.\n\017level_" +
-      "info_list\030\003 \003(\0132\025._ClientPlayLevelInfo\022\021" +
-      "\n\tplay_type\030\006 \001(\rB\033\n\031emu.grasscutter.net" +
+      "info_list\030\007 \003(\0132\025._ClientPlayLevelInfo\022\021" +
+      "\n\tplay_type\030\013 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

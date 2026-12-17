@@ -26,22 +26,30 @@ public final class BeyondHallAuthMode extends com.google.protobuf.GeneratedFile 
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface _BeyondHallAuthModeOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:_BeyondHallAuthMode)
-      com.google.protobuf.MessageOrBuilder {
-  }
   /**
-   * <pre>
-   * Pinned author 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
-   * Protobuf type {@code _BeyondHallAuthMode}
+   * Protobuf enum {@code _BeyondHallAuthMode}
    */
-  public static final class _BeyondHallAuthMode extends
-      com.google.protobuf.GeneratedMessage implements
-      // @@protoc_insertion_point(message_implements:_BeyondHallAuthMode)
-      _BeyondHallAuthModeOrBuilder {
-  private static final long serialVersionUID = 0L;
+  public enum _BeyondHallAuthMode
+      implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_NONE = 0;</code>
+     */
+    _BeyondHallAuthMode_HALL_AUTH_MODE_NONE(0),
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE = 1;</code>
+     */
+    _BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE(1),
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE = 2;</code>
+     */
+    _BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE(2),
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM = 3;</code>
+     */
+    _BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM(3),
+    UNRECOGNIZED(-1),
+    ;
+
     static {
       com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
         com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
@@ -51,486 +59,108 @@ public final class BeyondHallAuthMode extends com.google.protobuf.GeneratedFile 
         /* suffix= */ "",
         "_BeyondHallAuthMode");
     }
-    // Use _BeyondHallAuthMode.newBuilder() to construct.
-    private _BeyondHallAuthMode(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-      super(builder);
-    }
-    private _BeyondHallAuthMode() {
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_NONE = 0;</code>
+     */
+    public static final int _BeyondHallAuthMode_HALL_AUTH_MODE_NONE_VALUE = 0;
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE = 1;</code>
+     */
+    public static final int _BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE_VALUE = 1;
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE = 2;</code>
+     */
+    public static final int _BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE_VALUE = 2;
+    /**
+     * <code>_BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM = 3;</code>
+     */
+    public static final int _BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM_VALUE = 3;
+
+
+    public final int getNumber() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalArgumentException(
+            "Can't get the number of an unknown enum value.");
+      }
+      return value;
     }
 
-    public static final com.google.protobuf.Descriptors.Descriptor
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static _BeyondHallAuthMode valueOf(int value) {
+      return forNumber(value);
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static _BeyondHallAuthMode forNumber(int value) {
+      switch (value) {
+        case 0: return _BeyondHallAuthMode_HALL_AUTH_MODE_NONE;
+        case 1: return _BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE;
+        case 2: return _BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE;
+        case 3: return _BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM;
+        default: return null;
+      }
+    }
+
+    public static com.google.protobuf.Internal.EnumLiteMap<_BeyondHallAuthMode>
+        internalGetValueMap() {
+      return internalValueMap;
+    }
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+        _BeyondHallAuthMode> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<_BeyondHallAuthMode>() {
+            public _BeyondHallAuthMode findValueByNumber(int number) {
+              return _BeyondHallAuthMode.forNumber(number);
+            }
+          };
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+        getValueDescriptor() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalStateException(
+            "Can't get the descriptor of an unrecognized enum value.");
+      }
+      return getDescriptor().getValue(ordinal());
+    }
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptorForType() {
+      return getDescriptor();
+    }
+    public static com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_descriptor;
+      return emu.grasscutter.net.proto.BeyondHallAuthMode.getDescriptor().getEnumType(0);
     }
 
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-      return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_descriptor;
-    }
+    private static final _BeyondHallAuthMode[] VALUES = values();
 
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.class, emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Builder.class);
-    }
-
-    /**
-     * Protobuf enum {@code _BeyondHallAuthMode.Value}
-     */
-    public enum Value
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>HallAuthModeNone = 0;</code>
-       */
-      HallAuthModeNone(0),
-      /**
-       * <code>HallAuthModeOnlyInvite = 1;</code>
-       */
-      HallAuthModeOnlyInvite(1),
-      /**
-       * <code>HallAuthModeNeedPasscode = 2;</code>
-       */
-      HallAuthModeNeedPasscode(2),
-      /**
-       * <code>HallAuthModeFreedom = 3;</code>
-       */
-      HallAuthModeFreedom(3),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "Value");
+    public static _BeyondHallAuthMode valueOf(
+        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+      if (desc.getType() != getDescriptor()) {
+        throw new java.lang.IllegalArgumentException(
+          "EnumValueDescriptor is not for this type.");
       }
-      /**
-       * <code>HallAuthModeNone = 0;</code>
-       */
-      public static final int HallAuthModeNone_VALUE = 0;
-      /**
-       * <code>HallAuthModeOnlyInvite = 1;</code>
-       */
-      public static final int HallAuthModeOnlyInvite_VALUE = 1;
-      /**
-       * <code>HallAuthModeNeedPasscode = 2;</code>
-       */
-      public static final int HallAuthModeNeedPasscode_VALUE = 2;
-      /**
-       * <code>HallAuthModeFreedom = 3;</code>
-       */
-      public static final int HallAuthModeFreedom_VALUE = 3;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
+      if (desc.getIndex() == -1) {
+        return UNRECOGNIZED;
       }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static Value valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static Value forNumber(int value) {
-        switch (value) {
-          case 0: return HallAuthModeNone;
-          case 1: return HallAuthModeOnlyInvite;
-          case 2: return HallAuthModeNeedPasscode;
-          case 3: return HallAuthModeFreedom;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<Value>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          Value> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<Value>() {
-              public Value findValueByNumber(int number) {
-                return Value.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.getDescriptor().getEnumType(0);
-      }
-
-      private static final Value[] VALUES = values();
-
-      public static Value valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private Value(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_BeyondHallAuthMode.Value)
+      return VALUES[desc.getIndex()];
     }
 
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
+    private final int value;
 
-      memoizedIsInitialized = 1;
-      return true;
+    private _BeyondHallAuthMode(int value) {
+      this.value = value;
     }
 
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      getUnknownFields().writeTo(output);
-    }
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode)) {
-        return super.equals(obj);
-      }
-      emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode other = (emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode) obj;
-
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * <pre>
-     * Pinned author 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
-     * Protobuf type {@code _BeyondHallAuthMode}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:_BeyondHallAuthMode)
-        emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthModeOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.class, emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Builder.class);
-      }
-
-      // Construct using emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return emu.grasscutter.net.proto.BeyondHallAuthMode.internal_static__BeyondHallAuthMode_descriptor;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode getDefaultInstanceForType() {
-        return emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode build() {
-        emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode buildPartial() {
-        emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode result = new emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode(this);
-        onBuilt();
-        return result;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode) {
-          return mergeFrom((emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode other) {
-        if (other == emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.getDefaultInstance()) return this;
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        java.util.Objects.requireNonNull(extensionRegistry);
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-
-      // @@protoc_insertion_point(builder_scope:_BeyondHallAuthMode)
-    }
-
-    // @@protoc_insertion_point(class_scope:_BeyondHallAuthMode)
-    private static final emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode();
-    }
-
-    public static emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<_BeyondHallAuthMode>
-        PARSER = new com.google.protobuf.AbstractParser<_BeyondHallAuthMode>() {
-      @java.lang.Override
-      public _BeyondHallAuthMode parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<_BeyondHallAuthMode> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<_BeyondHallAuthMode> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
+    // @@protoc_insertion_point(enum_scope:_BeyondHallAuthMode)
   }
 
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__BeyondHallAuthMode_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__BeyondHallAuthMode_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -540,23 +170,19 @@ public final class BeyondHallAuthMode extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031_BeyondHallAuthMode.proto\"\207\001\n\023_BeyondH" +
-      "allAuthMode\"p\n\005Value\022\024\n\020HallAuthModeNone" +
-      "\020\000\022\032\n\026HallAuthModeOnlyInvite\020\001\022\034\n\030HallAu" +
-      "thModeNeedPasscode\020\002\022\027\n\023HallAuthModeFree" +
-      "dom\020\003B\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\n\031_BeyondHallAuthMode.proto*\334\001\n\023_BeyondH" +
+      "allAuthMode\022+\n\'_BeyondHallAuthMode_HALL_" +
+      "AUTH_MODE_NONE\020\000\0222\n._BeyondHallAuthMode_" +
+      "HALL_AUTH_MODE_ONLY_INVITE\020\001\0224\n0_BeyondH" +
+      "allAuthMode_HALL_AUTH_MODE_NEED_PASSCODE" +
+      "\020\002\022.\n*_BeyondHallAuthMode_HALL_AUTH_MODE" +
+      "_FREEDOM\020\003B\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static__BeyondHallAuthMode_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static__BeyondHallAuthMode_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__BeyondHallAuthMode_descriptor,
-        new java.lang.String[] { });
     descriptor.resolveAllFeaturesImmutable();
   }
 

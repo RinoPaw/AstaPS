@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28872
 message BargainTerminateNotify {
-  uint32 bargain_id = 11;
+  uint32 bargain_id = 5;
 }

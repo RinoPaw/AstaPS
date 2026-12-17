@@ -31,21 +31,52 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @return A list containing the mutualPlaceList.
+     * <code>uint32 quest_id = 1;</code>
+     * @return The questId.
      */
-    java.util.List<java.lang.Integer> getMutualPlaceListList();
+    int getQuestId();
+
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @return The count of mutualPlaceList.
+     * <code>uint32 state = 2;</code>
+     * @return The state.
      */
-    int getMutualPlaceListCount();
+    int getState();
+
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @param index The index of the element to return.
-     * @return The mutualPlaceList at the given index.
+     * <code>uint32 start_time = 4;</code>
+     * @return The startTime.
      */
-    int getMutualPlaceList(int index);
+    int getStartTime();
+
+    /**
+     * <code>bool is_random = 5;</code>
+     * @return The isRandom.
+     */
+    boolean getIsRandom();
+
+    /**
+     * <code>uint32 parent_quest_id = 6;</code>
+     * @return The parentQuestId.
+     */
+    int getParentQuestId();
+
+    /**
+     * <code>uint32 quest_config_id = 7;</code>
+     * @return The questConfigId.
+     */
+    int getQuestConfigId();
+
+    /**
+     * <code>uint32 start_game_time = 8;</code>
+     * @return The startGameTime.
+     */
+    int getStartGameTime();
+
+    /**
+     * <code>uint32 accept_time = 9;</code>
+     * @return The acceptTime.
+     */
+    int getAcceptTime();
 
     /**
      * <code>repeated uint32 finish_progress_list = 10;</code>
@@ -82,6 +113,23 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     int getFailProgressList(int index);
 
     /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @return A list containing the mutualPlaceList.
+     */
+    java.util.List<java.lang.Integer> getMutualPlaceListList();
+    /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @return The count of mutualPlaceList.
+     */
+    int getMutualPlaceListCount();
+    /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @param index The index of the element to return.
+     * @return The mutualPlaceList at the given index.
+     */
+    int getMutualPlaceList(int index);
+
+    /**
      * <code>._LackingResourceInfo _lacking_resource_info = 13;</code>
      * @return Whether the lackingResourceInfo field is set.
      */
@@ -97,58 +145,10 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfoOrBuilder getLackingResourceInfoOrBuilder();
 
     /**
-     * <code>uint32 start_game_time = 8;</code>
-     * @return The startGameTime.
-     */
-    int getStartGameTime();
-
-    /**
-     * <code>uint32 quest_id = 1;</code>
-     * @return The questId.
-     */
-    int getQuestId();
-
-    /**
      * <code>uint32 unlock_time = 14;</code>
      * @return The unlockTime.
      */
     int getUnlockTime();
-
-    /**
-     * <code>uint32 quest_config_id = 7;</code>
-     * @return The questConfigId.
-     */
-    int getQuestConfigId();
-
-    /**
-     * <code>uint32 parent_quest_id = 6;</code>
-     * @return The parentQuestId.
-     */
-    int getParentQuestId();
-
-    /**
-     * <code>uint32 accept_time = 9;</code>
-     * @return The acceptTime.
-     */
-    int getAcceptTime();
-
-    /**
-     * <code>uint32 start_time = 4;</code>
-     * @return The startTime.
-     */
-    int getStartTime();
-
-    /**
-     * <code>uint32 state = 2;</code>
-     * @return The state.
-     */
-    int getState();
-
-    /**
-     * <code>bool is_random = 5;</code>
-     * @return The isRandom.
-     */
-    boolean getIsRandom();
   }
   /**
    * Protobuf type {@code Quest}
@@ -172,9 +172,9 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private Quest() {
-      MutualPlaceList_ = emptyIntList();
       finishProgressList_ = emptyIntList();
       failProgressList_ = emptyIntList();
+      MutualPlaceList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -196,35 +196,93 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int _MUTUAL_PLACE_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList MutualPlaceList_ =
-        emptyIntList();
+    public static final int QUEST_ID_FIELD_NUMBER = 1;
+    private int questId_ = 0;
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @return A list containing the mutualPlaceList.
+     * <code>uint32 quest_id = 1;</code>
+     * @return The questId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMutualPlaceListList() {
-      return MutualPlaceList_;
+    public int getQuestId() {
+      return questId_;
     }
+
+    public static final int STATE_FIELD_NUMBER = 2;
+    private int state_ = 0;
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @return The count of mutualPlaceList.
+     * <code>uint32 state = 2;</code>
+     * @return The state.
      */
-    public int getMutualPlaceListCount() {
-      return MutualPlaceList_.size();
+    @java.lang.Override
+    public int getState() {
+      return state_;
     }
+
+    public static final int START_TIME_FIELD_NUMBER = 4;
+    private int startTime_ = 0;
     /**
-     * <code>repeated uint32 _mutual_place_list = 12;</code>
-     * @param index The index of the element to return.
-     * @return The mutualPlaceList at the given index.
+     * <code>uint32 start_time = 4;</code>
+     * @return The startTime.
      */
-    public int getMutualPlaceList(int index) {
-      return MutualPlaceList_.getInt(index);
+    @java.lang.Override
+    public int getStartTime() {
+      return startTime_;
     }
-    private int MutualPlaceListMemoizedSerializedSize = -1;
+
+    public static final int IS_RANDOM_FIELD_NUMBER = 5;
+    private boolean isRandom_ = false;
+    /**
+     * <code>bool is_random = 5;</code>
+     * @return The isRandom.
+     */
+    @java.lang.Override
+    public boolean getIsRandom() {
+      return isRandom_;
+    }
+
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 6;
+    private int parentQuestId_ = 0;
+    /**
+     * <code>uint32 parent_quest_id = 6;</code>
+     * @return The parentQuestId.
+     */
+    @java.lang.Override
+    public int getParentQuestId() {
+      return parentQuestId_;
+    }
+
+    public static final int QUEST_CONFIG_ID_FIELD_NUMBER = 7;
+    private int questConfigId_ = 0;
+    /**
+     * <code>uint32 quest_config_id = 7;</code>
+     * @return The questConfigId.
+     */
+    @java.lang.Override
+    public int getQuestConfigId() {
+      return questConfigId_;
+    }
+
+    public static final int START_GAME_TIME_FIELD_NUMBER = 8;
+    private int startGameTime_ = 0;
+    /**
+     * <code>uint32 start_game_time = 8;</code>
+     * @return The startGameTime.
+     */
+    @java.lang.Override
+    public int getStartGameTime() {
+      return startGameTime_;
+    }
+
+    public static final int ACCEPT_TIME_FIELD_NUMBER = 9;
+    private int acceptTime_ = 0;
+    /**
+     * <code>uint32 accept_time = 9;</code>
+     * @return The acceptTime.
+     */
+    @java.lang.Override
+    public int getAcceptTime() {
+      return acceptTime_;
+    }
 
     public static final int FINISH_PROGRESS_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
@@ -286,6 +344,36 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     }
     private int failProgressListMemoizedSerializedSize = -1;
 
+    public static final int _MUTUAL_PLACE_LIST_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList MutualPlaceList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @return A list containing the mutualPlaceList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getMutualPlaceListList() {
+      return MutualPlaceList_;
+    }
+    /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @return The count of mutualPlaceList.
+     */
+    public int getMutualPlaceListCount() {
+      return MutualPlaceList_.size();
+    }
+    /**
+     * <code>repeated uint32 _mutual_place_list = 12;</code>
+     * @param index The index of the element to return.
+     * @return The mutualPlaceList at the given index.
+     */
+    public int getMutualPlaceList(int index) {
+      return MutualPlaceList_.getInt(index);
+    }
+    private int MutualPlaceListMemoizedSerializedSize = -1;
+
     public static final int _LACKING_RESOURCE_INFO_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo LackingResourceInfo_;
     /**
@@ -312,28 +400,6 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       return LackingResourceInfo_ == null ? emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo.getDefaultInstance() : LackingResourceInfo_;
     }
 
-    public static final int START_GAME_TIME_FIELD_NUMBER = 8;
-    private int startGameTime_ = 0;
-    /**
-     * <code>uint32 start_game_time = 8;</code>
-     * @return The startGameTime.
-     */
-    @java.lang.Override
-    public int getStartGameTime() {
-      return startGameTime_;
-    }
-
-    public static final int QUEST_ID_FIELD_NUMBER = 1;
-    private int questId_ = 0;
-    /**
-     * <code>uint32 quest_id = 1;</code>
-     * @return The questId.
-     */
-    @java.lang.Override
-    public int getQuestId() {
-      return questId_;
-    }
-
     public static final int UNLOCK_TIME_FIELD_NUMBER = 14;
     private int unlockTime_ = 0;
     /**
@@ -343,72 +409,6 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getUnlockTime() {
       return unlockTime_;
-    }
-
-    public static final int QUEST_CONFIG_ID_FIELD_NUMBER = 7;
-    private int questConfigId_ = 0;
-    /**
-     * <code>uint32 quest_config_id = 7;</code>
-     * @return The questConfigId.
-     */
-    @java.lang.Override
-    public int getQuestConfigId() {
-      return questConfigId_;
-    }
-
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 6;
-    private int parentQuestId_ = 0;
-    /**
-     * <code>uint32 parent_quest_id = 6;</code>
-     * @return The parentQuestId.
-     */
-    @java.lang.Override
-    public int getParentQuestId() {
-      return parentQuestId_;
-    }
-
-    public static final int ACCEPT_TIME_FIELD_NUMBER = 9;
-    private int acceptTime_ = 0;
-    /**
-     * <code>uint32 accept_time = 9;</code>
-     * @return The acceptTime.
-     */
-    @java.lang.Override
-    public int getAcceptTime() {
-      return acceptTime_;
-    }
-
-    public static final int START_TIME_FIELD_NUMBER = 4;
-    private int startTime_ = 0;
-    /**
-     * <code>uint32 start_time = 4;</code>
-     * @return The startTime.
-     */
-    @java.lang.Override
-    public int getStartTime() {
-      return startTime_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 2;
-    private int state_ = 0;
-    /**
-     * <code>uint32 state = 2;</code>
-     * @return The state.
-     */
-    @java.lang.Override
-    public int getState() {
-      return state_;
-    }
-
-    public static final int IS_RANDOM_FIELD_NUMBER = 5;
-    private boolean isRandom_ = false;
-    /**
-     * <code>bool is_random = 5;</code>
-     * @return The isRandom.
-     */
-    @java.lang.Override
-    public boolean getIsRandom() {
-      return isRandom_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -587,35 +587,35 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.QuestOuterClass.Quest other = (emu.grasscutter.net.proto.QuestOuterClass.Quest) obj;
 
-      if (!getMutualPlaceListList()
-          .equals(other.getMutualPlaceListList())) return false;
+      if (getQuestId()
+          != other.getQuestId()) return false;
+      if (getState()
+          != other.getState()) return false;
+      if (getStartTime()
+          != other.getStartTime()) return false;
+      if (getIsRandom()
+          != other.getIsRandom()) return false;
+      if (getParentQuestId()
+          != other.getParentQuestId()) return false;
+      if (getQuestConfigId()
+          != other.getQuestConfigId()) return false;
+      if (getStartGameTime()
+          != other.getStartGameTime()) return false;
+      if (getAcceptTime()
+          != other.getAcceptTime()) return false;
       if (!getFinishProgressListList()
           .equals(other.getFinishProgressListList())) return false;
       if (!getFailProgressListList()
           .equals(other.getFailProgressListList())) return false;
+      if (!getMutualPlaceListList()
+          .equals(other.getMutualPlaceListList())) return false;
       if (hasLackingResourceInfo() != other.hasLackingResourceInfo()) return false;
       if (hasLackingResourceInfo()) {
         if (!getLackingResourceInfo()
             .equals(other.getLackingResourceInfo())) return false;
       }
-      if (getStartGameTime()
-          != other.getStartGameTime()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
       if (getUnlockTime()
           != other.getUnlockTime()) return false;
-      if (getQuestConfigId()
-          != other.getQuestConfigId()) return false;
-      if (getParentQuestId()
-          != other.getParentQuestId()) return false;
-      if (getAcceptTime()
-          != other.getAcceptTime()) return false;
-      if (getStartTime()
-          != other.getStartTime()) return false;
-      if (getState()
-          != other.getState()) return false;
-      if (getIsRandom()
-          != other.getIsRandom()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -627,10 +627,23 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getMutualPlaceListCount() > 0) {
-        hash = (37 * hash) + _MUTUAL_PLACE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getMutualPlaceListList().hashCode();
-      }
+      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestId();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getState();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime();
+      hash = (37 * hash) + IS_RANDOM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsRandom());
+      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getParentQuestId();
+      hash = (37 * hash) + QUEST_CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestConfigId();
+      hash = (37 * hash) + START_GAME_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartGameTime();
+      hash = (37 * hash) + ACCEPT_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getAcceptTime();
       if (getFinishProgressListCount() > 0) {
         hash = (37 * hash) + FINISH_PROGRESS_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFinishProgressListList().hashCode();
@@ -639,29 +652,16 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         hash = (37 * hash) + FAIL_PROGRESS_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFailProgressListList().hashCode();
       }
+      if (getMutualPlaceListCount() > 0) {
+        hash = (37 * hash) + _MUTUAL_PLACE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getMutualPlaceListList().hashCode();
+      }
       if (hasLackingResourceInfo()) {
         hash = (37 * hash) + _LACKING_RESOURCE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getLackingResourceInfo().hashCode();
       }
-      hash = (37 * hash) + START_GAME_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartGameTime();
-      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestId();
       hash = (37 * hash) + UNLOCK_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUnlockTime();
-      hash = (37 * hash) + QUEST_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestConfigId();
-      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getParentQuestId();
-      hash = (37 * hash) + ACCEPT_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getAcceptTime();
-      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartTime();
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getState();
-      hash = (37 * hash) + IS_RANDOM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsRandom());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -799,23 +799,23 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        MutualPlaceList_ = emptyIntList();
+        questId_ = 0;
+        state_ = 0;
+        startTime_ = 0;
+        isRandom_ = false;
+        parentQuestId_ = 0;
+        questConfigId_ = 0;
+        startGameTime_ = 0;
+        acceptTime_ = 0;
         finishProgressList_ = emptyIntList();
         failProgressList_ = emptyIntList();
+        MutualPlaceList_ = emptyIntList();
         LackingResourceInfo_ = null;
         if (LackingResourceInfoBuilder_ != null) {
           LackingResourceInfoBuilder_.dispose();
           LackingResourceInfoBuilder_ = null;
         }
-        startGameTime_ = 0;
-        questId_ = 0;
         unlockTime_ = 0;
-        questConfigId_ = 0;
-        parentQuestId_ = 0;
-        acceptTime_ = 0;
-        startTime_ = 0;
-        state_ = 0;
-        isRandom_ = false;
         return this;
       }
 
@@ -850,50 +850,50 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.QuestOuterClass.Quest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          MutualPlaceList_.makeImmutable();
-          result.MutualPlaceList_ = MutualPlaceList_;
+          result.questId_ = questId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.state_ = state_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isRandom_ = isRandom_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.parentQuestId_ = parentQuestId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.questConfigId_ = questConfigId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.startGameTime_ = startGameTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.acceptTime_ = acceptTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           finishProgressList_.makeImmutable();
           result.finishProgressList_ = finishProgressList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           failProgressList_.makeImmutable();
           result.failProgressList_ = failProgressList_;
         }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          MutualPlaceList_.makeImmutable();
+          result.MutualPlaceList_ = MutualPlaceList_;
+        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.LackingResourceInfo_ = LackingResourceInfoBuilder_ == null
               ? LackingResourceInfo_
               : LackingResourceInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.startGameTime_ = startGameTime_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.questId_ = questId_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.unlockTime_ = unlockTime_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.questConfigId_ = questConfigId_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.parentQuestId_ = parentQuestId_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.acceptTime_ = acceptTime_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.startTime_ = startTime_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.state_ = state_;
-        }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.isRandom_ = isRandom_;
+          result.unlockTime_ = unlockTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -910,22 +910,35 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestOuterClass.Quest other) {
         if (other == emu.grasscutter.net.proto.QuestOuterClass.Quest.getDefaultInstance()) return this;
-        if (!other.MutualPlaceList_.isEmpty()) {
-          if (MutualPlaceList_.isEmpty()) {
-            MutualPlaceList_ = other.MutualPlaceList_;
-            MutualPlaceList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureMutualPlaceListIsMutable();
-            MutualPlaceList_.addAll(other.MutualPlaceList_);
-          }
-          onChanged();
+        if (other.getQuestId() != 0) {
+          setQuestId(other.getQuestId());
+        }
+        if (other.getState() != 0) {
+          setState(other.getState());
+        }
+        if (other.getStartTime() != 0) {
+          setStartTime(other.getStartTime());
+        }
+        if (other.getIsRandom() != false) {
+          setIsRandom(other.getIsRandom());
+        }
+        if (other.getParentQuestId() != 0) {
+          setParentQuestId(other.getParentQuestId());
+        }
+        if (other.getQuestConfigId() != 0) {
+          setQuestConfigId(other.getQuestConfigId());
+        }
+        if (other.getStartGameTime() != 0) {
+          setStartGameTime(other.getStartGameTime());
+        }
+        if (other.getAcceptTime() != 0) {
+          setAcceptTime(other.getAcceptTime());
         }
         if (!other.finishProgressList_.isEmpty()) {
           if (finishProgressList_.isEmpty()) {
             finishProgressList_ = other.finishProgressList_;
             finishProgressList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000100;
           } else {
             ensureFinishProgressListIsMutable();
             finishProgressList_.addAll(other.finishProgressList_);
@@ -936,42 +949,29 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
           if (failProgressList_.isEmpty()) {
             failProgressList_ = other.failProgressList_;
             failProgressList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000200;
           } else {
             ensureFailProgressListIsMutable();
             failProgressList_.addAll(other.failProgressList_);
           }
           onChanged();
         }
+        if (!other.MutualPlaceList_.isEmpty()) {
+          if (MutualPlaceList_.isEmpty()) {
+            MutualPlaceList_ = other.MutualPlaceList_;
+            MutualPlaceList_.makeImmutable();
+            bitField0_ |= 0x00000400;
+          } else {
+            ensureMutualPlaceListIsMutable();
+            MutualPlaceList_.addAll(other.MutualPlaceList_);
+          }
+          onChanged();
+        }
         if (other.hasLackingResourceInfo()) {
           mergeLackingResourceInfo(other.getLackingResourceInfo());
         }
-        if (other.getStartGameTime() != 0) {
-          setStartGameTime(other.getStartGameTime());
-        }
-        if (other.getQuestId() != 0) {
-          setQuestId(other.getQuestId());
-        }
         if (other.getUnlockTime() != 0) {
           setUnlockTime(other.getUnlockTime());
-        }
-        if (other.getQuestConfigId() != 0) {
-          setQuestConfigId(other.getQuestConfigId());
-        }
-        if (other.getParentQuestId() != 0) {
-          setParentQuestId(other.getParentQuestId());
-        }
-        if (other.getAcceptTime() != 0) {
-          setAcceptTime(other.getAcceptTime());
-        }
-        if (other.getStartTime() != 0) {
-          setStartTime(other.getStartTime());
-        }
-        if (other.getState() != 0) {
-          setState(other.getState());
-        }
-        if (other.getIsRandom() != false) {
-          setIsRandom(other.getIsRandom());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -999,42 +999,42 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 questId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 state_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 32: {
                 startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 32
               case 40: {
                 isRandom_ = input.readBool();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 40
               case 48: {
                 parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 48
               case 56: {
                 questConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 56
               case 64: {
                 startGameTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 64
               case 72: {
                 acceptTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 72
               case 80: {
@@ -1089,12 +1089,12 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
                 input.readMessage(
                     internalGetLackingResourceInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 106
               case 112: {
                 unlockTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 112
               default: {
@@ -1114,86 +1114,258 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList MutualPlaceList_ = emptyIntList();
-      private void ensureMutualPlaceListIsMutable() {
-        if (!MutualPlaceList_.isModifiable()) {
-          MutualPlaceList_ = makeMutableCopy(MutualPlaceList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int questId_ ;
       /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @return A list containing the mutualPlaceList.
+       * <code>uint32 quest_id = 1;</code>
+       * @return The questId.
        */
-      public java.util.List<java.lang.Integer>
-          getMutualPlaceListList() {
-        MutualPlaceList_.makeImmutable();
-        return MutualPlaceList_;
+      @java.lang.Override
+      public int getQuestId() {
+        return questId_;
       }
       /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @return The count of mutualPlaceList.
-       */
-      public int getMutualPlaceListCount() {
-        return MutualPlaceList_.size();
-      }
-      /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @param index The index of the element to return.
-       * @return The mutualPlaceList at the given index.
-       */
-      public int getMutualPlaceList(int index) {
-        return MutualPlaceList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @param index The index to set the value at.
-       * @param value The mutualPlaceList to set.
+       * <code>uint32 quest_id = 1;</code>
+       * @param value The questId to set.
        * @return This builder for chaining.
        */
-      public Builder setMutualPlaceList(
-          int index, int value) {
+      public Builder setQuestId(int value) {
 
-        ensureMutualPlaceListIsMutable();
-        MutualPlaceList_.setInt(index, value);
+        questId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @param value The mutualPlaceList to add.
+       * <code>uint32 quest_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addMutualPlaceList(int value) {
-
-        ensureMutualPlaceListIsMutable();
-        MutualPlaceList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @param values The mutualPlaceList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMutualPlaceList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMutualPlaceListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, MutualPlaceList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _mutual_place_list = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMutualPlaceList() {
-        MutualPlaceList_ = emptyIntList();
+      public Builder clearQuestId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ ;
+      /**
+       * <code>uint32 state = 2;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public int getState() {
+        return state_;
+      }
+      /**
+       * <code>uint32 state = 2;</code>
+       * @param value The state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setState(int value) {
+
+        state_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 state = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int startTime_ ;
+      /**
+       * <code>uint32 start_time = 4;</code>
+       * @return The startTime.
+       */
+      @java.lang.Override
+      public int getStartTime() {
+        return startTime_;
+      }
+      /**
+       * <code>uint32 start_time = 4;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(int value) {
+
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        startTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isRandom_ ;
+      /**
+       * <code>bool is_random = 5;</code>
+       * @return The isRandom.
+       */
+      @java.lang.Override
+      public boolean getIsRandom() {
+        return isRandom_;
+      }
+      /**
+       * <code>bool is_random = 5;</code>
+       * @param value The isRandom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsRandom(boolean value) {
+
+        isRandom_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_random = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsRandom() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isRandom_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int parentQuestId_ ;
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @return The parentQuestId.
+       */
+      @java.lang.Override
+      public int getParentQuestId() {
+        return parentQuestId_;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @param value The parentQuestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentQuestId(int value) {
+
+        parentQuestId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        parentQuestId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int questConfigId_ ;
+      /**
+       * <code>uint32 quest_config_id = 7;</code>
+       * @return The questConfigId.
+       */
+      @java.lang.Override
+      public int getQuestConfigId() {
+        return questConfigId_;
+      }
+      /**
+       * <code>uint32 quest_config_id = 7;</code>
+       * @param value The questConfigId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestConfigId(int value) {
+
+        questConfigId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_config_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        questConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int startGameTime_ ;
+      /**
+       * <code>uint32 start_game_time = 8;</code>
+       * @return The startGameTime.
+       */
+      @java.lang.Override
+      public int getStartGameTime() {
+        return startGameTime_;
+      }
+      /**
+       * <code>uint32 start_game_time = 8;</code>
+       * @param value The startGameTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartGameTime(int value) {
+
+        startGameTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_game_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartGameTime() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        startGameTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int acceptTime_ ;
+      /**
+       * <code>uint32 accept_time = 9;</code>
+       * @return The acceptTime.
+       */
+      @java.lang.Override
+      public int getAcceptTime() {
+        return acceptTime_;
+      }
+      /**
+       * <code>uint32 accept_time = 9;</code>
+       * @param value The acceptTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcceptTime(int value) {
+
+        acceptTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 accept_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAcceptTime() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        acceptTime_ = 0;
         onChanged();
         return this;
       }
@@ -1203,7 +1375,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         if (!finishProgressList_.isModifiable()) {
           finishProgressList_ = makeMutableCopy(finishProgressList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000100;
       }
       /**
        * <code>repeated uint32 finish_progress_list = 10;</code>
@@ -1240,7 +1412,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureFinishProgressListIsMutable();
         finishProgressList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1253,7 +1425,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureFinishProgressListIsMutable();
         finishProgressList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1267,7 +1439,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         ensureFinishProgressListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, finishProgressList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1277,7 +1449,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearFinishProgressList() {
         finishProgressList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -1287,7 +1459,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         if (!failProgressList_.isModifiable()) {
           failProgressList_ = makeMutableCopy(failProgressList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000200;
       }
       /**
        * <code>repeated uint32 fail_progress_list = 11;</code>
@@ -1324,7 +1496,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureFailProgressListIsMutable();
         failProgressList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1337,7 +1509,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureFailProgressListIsMutable();
         failProgressList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1351,7 +1523,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         ensureFailProgressListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, failProgressList_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1361,7 +1533,91 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearFailProgressList() {
         failProgressList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList MutualPlaceList_ = emptyIntList();
+      private void ensureMutualPlaceListIsMutable() {
+        if (!MutualPlaceList_.isModifiable()) {
+          MutualPlaceList_ = makeMutableCopy(MutualPlaceList_);
+        }
+        bitField0_ |= 0x00000400;
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @return A list containing the mutualPlaceList.
+       */
+      public java.util.List<java.lang.Integer>
+          getMutualPlaceListList() {
+        MutualPlaceList_.makeImmutable();
+        return MutualPlaceList_;
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @return The count of mutualPlaceList.
+       */
+      public int getMutualPlaceListCount() {
+        return MutualPlaceList_.size();
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @param index The index of the element to return.
+       * @return The mutualPlaceList at the given index.
+       */
+      public int getMutualPlaceList(int index) {
+        return MutualPlaceList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @param index The index to set the value at.
+       * @param value The mutualPlaceList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMutualPlaceList(
+          int index, int value) {
+
+        ensureMutualPlaceListIsMutable();
+        MutualPlaceList_.setInt(index, value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @param value The mutualPlaceList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMutualPlaceList(int value) {
+
+        ensureMutualPlaceListIsMutable();
+        MutualPlaceList_.addInt(value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @param values The mutualPlaceList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMutualPlaceList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureMutualPlaceListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, MutualPlaceList_);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _mutual_place_list = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMutualPlaceList() {
+        MutualPlaceList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -1374,7 +1630,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * @return Whether the lackingResourceInfo field is set.
        */
       public boolean hasLackingResourceInfo() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000800) != 0);
       }
       /**
        * <code>._LackingResourceInfo _lacking_resource_info = 13;</code>
@@ -1397,7 +1653,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         } else {
           LackingResourceInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -1411,7 +1667,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         } else {
           LackingResourceInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -1420,7 +1676,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder mergeLackingResourceInfo(emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo value) {
         if (LackingResourceInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000800) != 0) &&
             LackingResourceInfo_ != null &&
             LackingResourceInfo_ != emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo.getDefaultInstance()) {
             getLackingResourceInfoBuilder().mergeFrom(value);
@@ -1431,7 +1687,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
           LackingResourceInfoBuilder_.mergeFrom(value);
         }
         if (LackingResourceInfo_ != null) {
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         return this;
@@ -1440,7 +1696,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * <code>._LackingResourceInfo _lacking_resource_info = 13;</code>
        */
       public Builder clearLackingResourceInfo() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000800);
         LackingResourceInfo_ = null;
         if (LackingResourceInfoBuilder_ != null) {
           LackingResourceInfoBuilder_.dispose();
@@ -1453,7 +1709,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * <code>._LackingResourceInfo _lacking_resource_info = 13;</code>
        */
       public emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo.Builder getLackingResourceInfoBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000800;
         onChanged();
         return internalGetLackingResourceInfoFieldBuilder().getBuilder();
       }
@@ -1485,70 +1741,6 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         return LackingResourceInfoBuilder_;
       }
 
-      private int startGameTime_ ;
-      /**
-       * <code>uint32 start_game_time = 8;</code>
-       * @return The startGameTime.
-       */
-      @java.lang.Override
-      public int getStartGameTime() {
-        return startGameTime_;
-      }
-      /**
-       * <code>uint32 start_game_time = 8;</code>
-       * @param value The startGameTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStartGameTime(int value) {
-
-        startGameTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 start_game_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStartGameTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        startGameTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int questId_ ;
-      /**
-       * <code>uint32 quest_id = 1;</code>
-       * @return The questId.
-       */
-      @java.lang.Override
-      public int getQuestId() {
-        return questId_;
-      }
-      /**
-       * <code>uint32 quest_id = 1;</code>
-       * @param value The questId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setQuestId(int value) {
-
-        questId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 quest_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        questId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int unlockTime_ ;
       /**
        * <code>uint32 unlock_time = 14;</code>
@@ -1566,7 +1758,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder setUnlockTime(int value) {
 
         unlockTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -1575,200 +1767,8 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearUnlockTime() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        unlockTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int questConfigId_ ;
-      /**
-       * <code>uint32 quest_config_id = 7;</code>
-       * @return The questConfigId.
-       */
-      @java.lang.Override
-      public int getQuestConfigId() {
-        return questConfigId_;
-      }
-      /**
-       * <code>uint32 quest_config_id = 7;</code>
-       * @param value The questConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setQuestConfigId(int value) {
-
-        questConfigId_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 quest_config_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        questConfigId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int parentQuestId_ ;
-      /**
-       * <code>uint32 parent_quest_id = 6;</code>
-       * @return The parentQuestId.
-       */
-      @java.lang.Override
-      public int getParentQuestId() {
-        return parentQuestId_;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 6;</code>
-       * @param value The parentQuestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParentQuestId(int value) {
-
-        parentQuestId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParentQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        parentQuestId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int acceptTime_ ;
-      /**
-       * <code>uint32 accept_time = 9;</code>
-       * @return The acceptTime.
-       */
-      @java.lang.Override
-      public int getAcceptTime() {
-        return acceptTime_;
-      }
-      /**
-       * <code>uint32 accept_time = 9;</code>
-       * @param value The acceptTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAcceptTime(int value) {
-
-        acceptTime_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 accept_time = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAcceptTime() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        acceptTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int startTime_ ;
-      /**
-       * <code>uint32 start_time = 4;</code>
-       * @return The startTime.
-       */
-      @java.lang.Override
-      public int getStartTime() {
-        return startTime_;
-      }
-      /**
-       * <code>uint32 start_time = 4;</code>
-       * @param value The startTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStartTime(int value) {
-
-        startTime_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 start_time = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStartTime() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        startTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int state_ ;
-      /**
-       * <code>uint32 state = 2;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public int getState() {
-        return state_;
-      }
-      /**
-       * <code>uint32 state = 2;</code>
-       * @param value The state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setState(int value) {
-
-        state_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 state = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isRandom_ ;
-      /**
-       * <code>bool is_random = 5;</code>
-       * @return The isRandom.
-       */
-      @java.lang.Override
-      public boolean getIsRandom() {
-        return isRandom_;
-      }
-      /**
-       * <code>bool is_random = 5;</code>
-       * @param value The isRandom to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsRandom(boolean value) {
-
-        isRandom_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_random = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsRandom() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        isRandom_ = false;
+        unlockTime_ = 0;
         onChanged();
         return this;
       }
@@ -1839,15 +1839,15 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\013Quest.proto\032\032_LackingResourceInfo.prot" +
-      "o\"\321\002\n\005Quest\022\032\n\022_mutual_place_list\030\014 \003(\r\022" +
-      "\034\n\024finish_progress_list\030\n \003(\r\022\032\n\022fail_pr" +
-      "ogress_list\030\013 \003(\r\0225\n\026_lacking_resource_i" +
-      "nfo\030\r \001(\0132\025._LackingResourceInfo\022\027\n\017star" +
-      "t_game_time\030\010 \001(\r\022\020\n\010quest_id\030\001 \001(\r\022\023\n\013u" +
-      "nlock_time\030\016 \001(\r\022\027\n\017quest_config_id\030\007 \001(" +
-      "\r\022\027\n\017parent_quest_id\030\006 \001(\r\022\023\n\013accept_tim" +
-      "e\030\t \001(\r\022\022\n\nstart_time\030\004 \001(\r\022\r\n\005state\030\002 \001" +
-      "(\r\022\021\n\tis_random\030\005 \001(\010B\033\n\031emu.grasscutter" +
+      "o\"\321\002\n\005Quest\022\020\n\010quest_id\030\001 \001(\r\022\r\n\005state\030\002" +
+      " \001(\r\022\022\n\nstart_time\030\004 \001(\r\022\021\n\tis_random\030\005 " +
+      "\001(\010\022\027\n\017parent_quest_id\030\006 \001(\r\022\027\n\017quest_co" +
+      "nfig_id\030\007 \001(\r\022\027\n\017start_game_time\030\010 \001(\r\022\023" +
+      "\n\013accept_time\030\t \001(\r\022\034\n\024finish_progress_l" +
+      "ist\030\n \003(\r\022\032\n\022fail_progress_list\030\013 \003(\r\022\032\n" +
+      "\022_mutual_place_list\030\014 \003(\r\0225\n\026_lacking_re" +
+      "source_info\030\r \001(\0132\025._LackingResourceInfo" +
+      "\022\023\n\013unlock_time\030\016 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1860,7 +1860,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_Quest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Quest_descriptor,
-        new java.lang.String[] { "MutualPlaceList", "FinishProgressList", "FailProgressList", "LackingResourceInfo", "StartGameTime", "QuestId", "UnlockTime", "QuestConfigId", "ParentQuestId", "AcceptTime", "StartTime", "State", "IsRandom", });
+        new java.lang.String[] { "QuestId", "State", "StartTime", "IsRandom", "ParentQuestId", "QuestConfigId", "StartGameTime", "AcceptTime", "FinishProgressList", "FailProgressList", "MutualPlaceList", "LackingResourceInfo", "UnlockTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LackingResourceInfo.getDescriptor();
   }

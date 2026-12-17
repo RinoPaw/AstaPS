@@ -31,18 +31,22 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 6;</code>
+     * <code>uint32 avatar_id = 2;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 event_id = 7;</code>
+     * <code>uint32 event_id = 12;</code>
      * @return The eventId.
      */
     int getEventId();
   }
   /**
+   * <pre>
+   * CmdId: 9205
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarRewardEventGetReq}
    */
   public static final class HomeAvatarRewardEventGetReq extends
@@ -84,10 +88,10 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
               emu.grasscutter.net.proto.HomeAvatarRewardEventGetReqOuterClass.HomeAvatarRewardEventGetReq.class, emu.grasscutter.net.proto.HomeAvatarRewardEventGetReqOuterClass.HomeAvatarRewardEventGetReq.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 6;
+    public static final int AVATAR_ID_FIELD_NUMBER = 2;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 6;</code>
+     * <code>uint32 avatar_id = 2;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
       return avatarId_;
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 7;
+    public static final int EVENT_ID_FIELD_NUMBER = 12;
     private int eventId_ = 0;
     /**
-     * <code>uint32 event_id = 7;</code>
+     * <code>uint32 event_id = 12;</code>
      * @return The eventId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(6, avatarId_);
+        output.writeUInt32(2, avatarId_);
       }
       if (eventId_ != 0) {
-        output.writeUInt32(7, eventId_);
+        output.writeUInt32(12, eventId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, avatarId_);
+          .computeUInt32Size(2, avatarId_);
       }
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, eventId_);
+          .computeUInt32Size(12, eventId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9205
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarRewardEventGetReq}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 16: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
+              } // case 16
+              case 96: {
                 eventId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -458,7 +466,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 7;</code>
+       * <code>uint32 event_id = 12;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 7;</code>
+       * <code>uint32 event_id = 12;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 event_id = 7;</code>
+       * <code>uint32 event_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -555,7 +563,7 @@ public final class HomeAvatarRewardEventGetReqOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!HomeAvatarRewardEventGetReq.proto\"B\n\033H" +
       "omeAvatarRewardEventGetReq\022\021\n\tavatar_id\030" +
-      "\006 \001(\r\022\020\n\010event_id\030\007 \001(\rB\033\n\031emu.grasscutt" +
+      "\002 \001(\r\022\020\n\010event_id\030\014 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

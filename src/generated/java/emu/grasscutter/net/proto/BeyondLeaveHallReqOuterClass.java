@@ -32,7 +32,7 @@ public final class BeyondLeaveHallReqOuterClass extends com.google.protobuf.Gene
   }
   /**
    * <pre>
-   * 7.2 OFPBIOLBHPK / 26403, captured from Return to Teyvat.
+   * CmdId: 6896
    * </pre>
    *
    * Protobuf type {@code BeyondLeaveHallReq}
@@ -223,7 +223,7 @@ public final class BeyondLeaveHallReqOuterClass extends com.google.protobuf.Gene
     }
     /**
      * <pre>
-     * 7.2 OFPBIOLBHPK / 26403, captured from Return to Teyvat.
+     * CmdId: 6896
      * </pre>
      *
      * Protobuf type {@code BeyondLeaveHallReq}

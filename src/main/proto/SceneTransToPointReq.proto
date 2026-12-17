@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3859
 message SceneTransToPointReq {
-  uint32 scene_id = 2;
-  uint32 point_id = 5;
+  uint32 point_id = 7;
+  uint32 scene_id = 10;
 }

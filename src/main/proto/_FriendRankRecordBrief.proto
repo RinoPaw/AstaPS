@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TpsMercenariesRecordBrief.proto";
+
+message _FriendRankRecordBrief {
+  uint32 _rank_record_key = 8;
+  oneof detail {
+    _TpsMercenariesRecordBrief tps_mercenaries_record_brief = 817;
+  }
+}

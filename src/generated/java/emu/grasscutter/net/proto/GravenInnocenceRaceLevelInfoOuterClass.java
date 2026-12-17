@@ -31,10 +31,10 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_score = 3;</code>
-     * @return The maxScore.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    int getMaxScore();
+    int getLevelId();
 
     /**
      * <code>bool is_open = 2;</code>
@@ -43,10 +43,10 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
     boolean getIsOpen();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 max_score = 3;</code>
+     * @return The maxScore.
      */
-    int getLevelId();
+    int getMaxScore();
   }
   /**
    * Protobuf type {@code GravenInnocenceRaceLevelInfo}
@@ -90,15 +90,15 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
               emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo.class, emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo.Builder.class);
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 3;
-    private int maxScore_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 max_score = 3;</code>
-     * @return The maxScore.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int IS_OPEN_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       return isOpen_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
+    public static final int MAX_SCORE_FIELD_NUMBER = 3;
+    private int maxScore_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 max_score = 3;</code>
+     * @return The maxScore.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public int getMaxScore() {
+      return maxScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo other = (emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo) obj;
 
-      if (getMaxScore()
-          != other.getMaxScore()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (getMaxScore()
+          != other.getMaxScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        maxScore_ = 0;
-        isOpen_ = false;
         levelId_ = 0;
+        isOpen_ = false;
+        maxScore_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.levelId_ = levelId_;
+          result.maxScore_ = maxScore_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo other) {
         if (other == emu.grasscutter.net.proto.GravenInnocenceRaceLevelInfoOuterClass.GravenInnocenceRaceLevelInfo.getDefaultInstance()) return this;
-        if (other.getMaxScore() != 0) {
-          setMaxScore(other.getMaxScore());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getMaxScore() != 0) {
+          setMaxScore(other.getMaxScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
               } // case 16
               case 24: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int maxScore_ ;
+      private int levelId_ ;
       /**
-       * <code>uint32 max_score = 3;</code>
-       * @return The maxScore.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 max_score = 3;</code>
-       * @param value The maxScore to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setMaxScore(int value) {
+      public Builder setLevelId(int value) {
 
-        maxScore_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 max_score = 3;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMaxScore() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        maxScore_ = 0;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private int levelId_ ;
+      private int maxScore_ ;
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
+       * <code>uint32 max_score = 3;</code>
+       * @return The maxScore.
        */
       @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      public int getMaxScore() {
+        return maxScore_;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
+       * <code>uint32 max_score = 3;</code>
+       * @param value The maxScore to set.
        * @return This builder for chaining.
        */
-      public Builder setLevelId(int value) {
+      public Builder setMaxScore(int value) {
 
-        levelId_ = value;
+        maxScore_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 max_score = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearMaxScore() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        levelId_ = 0;
+        maxScore_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"GravenInnocenceRaceLevelInfo.proto\"T\n\034" +
-      "GravenInnocenceRaceLevelInfo\022\021\n\tmax_scor" +
-      "e\030\003 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\020\n\010level_id\030\001 \001" +
+      "GravenInnocenceRaceLevelInfo\022\020\n\010level_id" +
+      "\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\tmax_score\030\003 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class GravenInnocenceRaceLevelInfoOuterClass extends com.google.pro
     internal_static_GravenInnocenceRaceLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GravenInnocenceRaceLevelInfo_descriptor,
-        new java.lang.String[] { "MaxScore", "IsOpen", "LevelId", });
+        new java.lang.String[] { "LevelId", "IsOpen", "MaxScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

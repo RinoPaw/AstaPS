@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalVector2Data.proto";
+
+message BeyondLocalNameplateEnBreakData {
+  BeyondLocalVector2Data offset = 501;
+  BeyondLocalVector2Data size = 502;
+  int32 count_style = 503;
+  int32 color = 504;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LJAPOEHPMKK.proto";
+import "_BeyondChatIndex.proto";
+
+// CmdId: 21336
+message ChatRoomPullMetaInfoRsp {
+  LJAPOEHPMKK DBDILBPCKEP = 4;
+  _BeyondChatIndex index = 8;
+  string JFDKLMCGDMI = 10;
+  int32 retcode = 12;
+}

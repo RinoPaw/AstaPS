@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcStoreMusicInfo.proto";
+import "UgcType.proto";
+import "_LanV5CardBriefInfo.proto";
+
+// CmdId: 1301
+message GetStoreUgcInfoRsp {
+  message LanV5CardInfo {
+    repeated _LanV5CardBriefInfo brief_info_list = 3;
+  }
+  int32 retcode = 2;
+  UgcType ugc_type = 5;
+  oneof detail {
+    UgcStoreMusicInfo music_info = 9;
+    GetStoreUgcInfoRsp.LanV5CardInfo lan_v5_card_info = 12;
+  }
+}

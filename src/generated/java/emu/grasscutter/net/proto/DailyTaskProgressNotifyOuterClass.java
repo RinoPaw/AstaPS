@@ -31,21 +31,25 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      * @return Whether the info field is set.
      */
     boolean hasInfo();
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      * @return The info.
      */
     emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo getInfo();
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      */
     emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 24591
+   * </pre>
+   *
    * Protobuf type {@code DailyTaskProgressNotify}
    */
   public static final class DailyTaskProgressNotify extends
@@ -88,10 +92,10 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
-    public static final int INFO_FIELD_NUMBER = 2;
+    public static final int INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo info_;
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      * @return Whether the info field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      * @return The info.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       return info_ == null ? emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.getDefaultInstance() : info_;
     }
     /**
-     * <code>.DailyTaskInfo info = 2;</code>
+     * <code>.DailyTaskInfo info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getInfo());
+        output.writeMessage(4, getInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getInfo());
+          .computeMessageSize(4, getInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24591
+     * </pre>
+     *
      * Protobuf type {@code DailyTaskProgressNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 34: {
                 input.readMessage(
                     internalGetInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> infoBuilder_;
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        * @return Whether the info field is set.
        */
       public boolean hasInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        * @return The info.
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo getInfo() {
@@ -453,7 +461,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public Builder setInfo(emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo value) {
         if (infoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public Builder setInfo(
           emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public Builder mergeInfo(emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo value) {
         if (infoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public Builder clearInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder getInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         return internalGetInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getInfoOrBuilder() {
         if (infoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.DailyTaskInfo info = 2;</code>
+       * <code>.DailyTaskInfo info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> 
@@ -617,7 +625,7 @@ public final class DailyTaskProgressNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035DailyTaskProgressNotify.proto\032\023DailyTa" +
       "skInfo.proto\"7\n\027DailyTaskProgressNotify\022" +
-      "\034\n\004info\030\002 \001(\0132\016.DailyTaskInfoB\033\n\031emu.gra" +
+      "\034\n\004info\030\004 \001(\0132\016.DailyTaskInfoB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

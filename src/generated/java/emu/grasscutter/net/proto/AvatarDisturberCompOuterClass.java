@@ -31,10 +31,10 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 EJCBIDMALLD = 1;</code>
-     * @return The eJCBIDMALLD.
+     * <code>int32 JGEJGILLCAL = 1;</code>
+     * @return The jGEJGILLCAL.
      */
-    int getEJCBIDMALLD();
+    int getJGEJGILLCAL();
   }
   /**
    * Protobuf type {@code AvatarDisturberComp}
@@ -78,15 +78,15 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.class, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder.class);
     }
 
-    public static final int EJCBIDMALLD_FIELD_NUMBER = 1;
-    private int eJCBIDMALLD_ = 0;
+    public static final int JGEJGILLCAL_FIELD_NUMBER = 1;
+    private int jGEJGILLCAL_ = 0;
     /**
-     * <code>int32 EJCBIDMALLD = 1;</code>
-     * @return The eJCBIDMALLD.
+     * <code>int32 JGEJGILLCAL = 1;</code>
+     * @return The jGEJGILLCAL.
      */
     @java.lang.Override
-    public int getEJCBIDMALLD() {
-      return eJCBIDMALLD_;
+    public int getJGEJGILLCAL() {
+      return jGEJGILLCAL_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eJCBIDMALLD_ != 0) {
-        output.writeInt32(1, eJCBIDMALLD_);
+      if (jGEJGILLCAL_ != 0) {
+        output.writeInt32(1, jGEJGILLCAL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eJCBIDMALLD_ != 0) {
+      if (jGEJGILLCAL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, eJCBIDMALLD_);
+          .computeInt32Size(1, jGEJGILLCAL_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp other = (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) obj;
 
-      if (getEJCBIDMALLD()
-          != other.getEJCBIDMALLD()) return false;
+      if (getJGEJGILLCAL()
+          != other.getJGEJGILLCAL()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + EJCBIDMALLD_FIELD_NUMBER;
-      hash = (53 * hash) + getEJCBIDMALLD();
+      hash = (37 * hash) + JGEJGILLCAL_FIELD_NUMBER;
+      hash = (53 * hash) + getJGEJGILLCAL();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eJCBIDMALLD_ = 0;
+        jGEJGILLCAL_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eJCBIDMALLD_ = eJCBIDMALLD_;
+          result.jGEJGILLCAL_ = jGEJGILLCAL_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp other) {
         if (other == emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance()) return this;
-        if (other.getEJCBIDMALLD() != 0) {
-          setEJCBIDMALLD(other.getEJCBIDMALLD());
+        if (other.getJGEJGILLCAL() != 0) {
+          setJGEJGILLCAL(other.getJGEJGILLCAL());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -363,7 +363,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
                 done = true;
                 break;
               case 8: {
-                eJCBIDMALLD_ = input.readInt32();
+                jGEJGILLCAL_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -384,34 +384,34 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int eJCBIDMALLD_ ;
+      private int jGEJGILLCAL_ ;
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
-       * @return The eJCBIDMALLD.
+       * <code>int32 JGEJGILLCAL = 1;</code>
+       * @return The jGEJGILLCAL.
        */
       @java.lang.Override
-      public int getEJCBIDMALLD() {
-        return eJCBIDMALLD_;
+      public int getJGEJGILLCAL() {
+        return jGEJGILLCAL_;
       }
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
-       * @param value The eJCBIDMALLD to set.
+       * <code>int32 JGEJGILLCAL = 1;</code>
+       * @param value The jGEJGILLCAL to set.
        * @return This builder for chaining.
        */
-      public Builder setEJCBIDMALLD(int value) {
+      public Builder setJGEJGILLCAL(int value) {
 
-        eJCBIDMALLD_ = value;
+        jGEJGILLCAL_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
+       * <code>int32 JGEJGILLCAL = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEJCBIDMALLD() {
+      public Builder clearJGEJGILLCAL() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        eJCBIDMALLD_ = 0;
+        jGEJGILLCAL_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031AvatarDisturberComp.proto\"*\n\023AvatarDis" +
-      "turberComp\022\023\n\013EJCBIDMALLD\030\001 \001(\005B\033\n\031emu.g" +
+      "turberComp\022\023\n\013JGEJGILLCAL\030\001 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
     internal_static_AvatarDisturberComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarDisturberComp_descriptor,
-        new java.lang.String[] { "EJCBIDMALLD", });
+        new java.lang.String[] { "JGEJGILLCAL", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

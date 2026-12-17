@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGalleryCoinCollectInfo {
+  uint32 ICOPACCKEBA = 1;
+  uint32 BGHLNHNCJIB = 2;
+}

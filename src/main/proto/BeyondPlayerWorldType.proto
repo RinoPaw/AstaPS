@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondPlayerWorldType {
+  BeyondPlayerWorldType_TEYVAT = 0;
+  BeyondPlayerWorldType_BEYOND = 1;
+}

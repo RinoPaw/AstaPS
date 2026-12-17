@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_PinName.proto";
+
+message _StepCreateCompoundConnection {
+  uint32 ALGBGCCGLBO = 1;
+  _PinName CLOODHODIHJ = 2;
+  _PinName NGPBLLLCGMI = 3;
+}

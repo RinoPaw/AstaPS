@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_GCGSpectatorShowInfo.proto";
+
+// CmdId: 7981
+message _GCGSpectatorJoinNotify {
+  uint32 server_seq = 11;
+  _GCGSpectatorShowInfo _spectator_show_info = 15;
+}

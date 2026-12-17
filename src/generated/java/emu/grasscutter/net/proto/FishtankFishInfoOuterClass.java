@@ -31,12 +31,6 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float initial_rotation_y = 3;</code>
-     * @return The initialRotationY.
-     */
-    float getInitialRotationY();
-
-    /**
      * <code>float fish_distance_from_water = 1;</code>
      * @return The fishDistanceFromWater.
      */
@@ -47,6 +41,12 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
      * @return The fishScale.
      */
     float getFishScale();
+
+    /**
+     * <code>float initial_rotation_y = 3;</code>
+     * @return The initialRotationY.
+     */
+    float getInitialRotationY();
   }
   /**
    * Protobuf type {@code FishtankFishInfo}
@@ -90,17 +90,6 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo.class, emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo.Builder.class);
     }
 
-    public static final int INITIAL_ROTATION_Y_FIELD_NUMBER = 3;
-    private float initialRotationY_ = 0F;
-    /**
-     * <code>float initial_rotation_y = 3;</code>
-     * @return The initialRotationY.
-     */
-    @java.lang.Override
-    public float getInitialRotationY() {
-      return initialRotationY_;
-    }
-
     public static final int FISH_DISTANCE_FROM_WATER_FIELD_NUMBER = 1;
     private float fishDistanceFromWater_ = 0F;
     /**
@@ -121,6 +110,17 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public float getFishScale() {
       return fishScale_;
+    }
+
+    public static final int INITIAL_ROTATION_Y_FIELD_NUMBER = 3;
+    private float initialRotationY_ = 0F;
+    /**
+     * <code>float initial_rotation_y = 3;</code>
+     * @return The initialRotationY.
+     */
+    @java.lang.Override
+    public float getInitialRotationY() {
+      return initialRotationY_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,15 +186,15 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo other = (emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo) obj;
 
-      if (java.lang.Float.floatToIntBits(getInitialRotationY())
-          != java.lang.Float.floatToIntBits(
-              other.getInitialRotationY())) return false;
       if (java.lang.Float.floatToIntBits(getFishDistanceFromWater())
           != java.lang.Float.floatToIntBits(
               other.getFishDistanceFromWater())) return false;
       if (java.lang.Float.floatToIntBits(getFishScale())
           != java.lang.Float.floatToIntBits(
               other.getFishScale())) return false;
+      if (java.lang.Float.floatToIntBits(getInitialRotationY())
+          != java.lang.Float.floatToIntBits(
+              other.getInitialRotationY())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -206,15 +206,15 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + INITIAL_ROTATION_Y_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getInitialRotationY());
       hash = (37 * hash) + FISH_DISTANCE_FROM_WATER_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getFishDistanceFromWater());
       hash = (37 * hash) + FISH_SCALE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getFishScale());
+      hash = (37 * hash) + INITIAL_ROTATION_Y_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getInitialRotationY());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -346,9 +346,9 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        initialRotationY_ = 0F;
         fishDistanceFromWater_ = 0F;
         fishScale_ = 0F;
+        initialRotationY_ = 0F;
         return this;
       }
 
@@ -383,13 +383,13 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.initialRotationY_ = initialRotationY_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.fishDistanceFromWater_ = fishDistanceFromWater_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.fishScale_ = fishScale_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.initialRotationY_ = initialRotationY_;
         }
       }
 
@@ -405,14 +405,14 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo other) {
         if (other == emu.grasscutter.net.proto.FishtankFishInfoOuterClass.FishtankFishInfo.getDefaultInstance()) return this;
-        if (java.lang.Float.floatToRawIntBits(other.getInitialRotationY()) != 0) {
-          setInitialRotationY(other.getInitialRotationY());
-        }
         if (java.lang.Float.floatToRawIntBits(other.getFishDistanceFromWater()) != 0) {
           setFishDistanceFromWater(other.getFishDistanceFromWater());
         }
         if (java.lang.Float.floatToRawIntBits(other.getFishScale()) != 0) {
           setFishScale(other.getFishScale());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getInitialRotationY()) != 0) {
+          setInitialRotationY(other.getInitialRotationY());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -440,17 +440,17 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 13: {
                 fishDistanceFromWater_ = input.readFloat();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 13
               case 21: {
                 fishScale_ = input.readFloat();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 21
               case 29: {
                 initialRotationY_ = input.readFloat();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 29
               default: {
@@ -470,38 +470,6 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private float initialRotationY_ ;
-      /**
-       * <code>float initial_rotation_y = 3;</code>
-       * @return The initialRotationY.
-       */
-      @java.lang.Override
-      public float getInitialRotationY() {
-        return initialRotationY_;
-      }
-      /**
-       * <code>float initial_rotation_y = 3;</code>
-       * @param value The initialRotationY to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInitialRotationY(float value) {
-
-        initialRotationY_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float initial_rotation_y = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInitialRotationY() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        initialRotationY_ = 0F;
-        onChanged();
-        return this;
-      }
-
       private float fishDistanceFromWater_ ;
       /**
        * <code>float fish_distance_from_water = 1;</code>
@@ -519,7 +487,7 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       public Builder setFishDistanceFromWater(float value) {
 
         fishDistanceFromWater_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -528,7 +496,7 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFishDistanceFromWater() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         fishDistanceFromWater_ = 0F;
         onChanged();
         return this;
@@ -551,7 +519,7 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
       public Builder setFishScale(float value) {
 
         fishScale_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -560,8 +528,40 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFishScale() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         fishScale_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float initialRotationY_ ;
+      /**
+       * <code>float initial_rotation_y = 3;</code>
+       * @return The initialRotationY.
+       */
+      @java.lang.Override
+      public float getInitialRotationY() {
+        return initialRotationY_;
+      }
+      /**
+       * <code>float initial_rotation_y = 3;</code>
+       * @param value The initialRotationY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInitialRotationY(float value) {
+
+        initialRotationY_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float initial_rotation_y = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInitialRotationY() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        initialRotationY_ = 0F;
         onChanged();
         return this;
       }
@@ -632,9 +632,9 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026FishtankFishInfo.proto\"d\n\020FishtankFish" +
-      "Info\022\032\n\022initial_rotation_y\030\003 \001(\002\022 \n\030fish" +
-      "_distance_from_water\030\001 \001(\002\022\022\n\nfish_scale" +
-      "\030\002 \001(\002B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "Info\022 \n\030fish_distance_from_water\030\001 \001(\002\022\022" +
+      "\n\nfish_scale\030\002 \001(\002\022\032\n\022initial_rotation_y" +
+      "\030\003 \001(\002B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -646,7 +646,7 @@ public final class FishtankFishInfoOuterClass extends com.google.protobuf.Genera
     internal_static_FishtankFishInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FishtankFishInfo_descriptor,
-        new java.lang.String[] { "InitialRotationY", "FishDistanceFromWater", "FishScale", });
+        new java.lang.String[] { "FishDistanceFromWater", "FishScale", "InitialRotationY", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

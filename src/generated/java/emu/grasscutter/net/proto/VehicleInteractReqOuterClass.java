@@ -31,18 +31,6 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 2;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>bool _is_need_destroy = 11;</code>
-     * @return The isNeedDestroy.
-     */
-    boolean getIsNeedDestroy();
-
-    /**
      * <code>.VehicleInteractType interact_type = 5;</code>
      * @return The enum numeric value on the wire for interactType.
      */
@@ -54,12 +42,28 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType getInteractType();
 
     /**
-     * <code>uint32 pos = 13;</code>
+     * <code>bool _is_need_destroy = 6;</code>
+     * @return The isNeedDestroy.
+     */
+    boolean getIsNeedDestroy();
+
+    /**
+     * <code>uint32 entity_id = 13;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>uint32 pos = 15;</code>
      * @return The pos.
      */
     int getPos();
   }
   /**
+   * <pre>
+   * CmdId: 5564
+   * </pre>
+   *
    * Protobuf type {@code VehicleInteractReq}
    */
   public static final class VehicleInteractReq extends
@@ -102,28 +106,6 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq.class, emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 2;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 2;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int _IS_NEED_DESTROY_FIELD_NUMBER = 11;
-    private boolean IsNeedDestroy_ = false;
-    /**
-     * <code>bool _is_need_destroy = 11;</code>
-     * @return The isNeedDestroy.
-     */
-    @java.lang.Override
-    public boolean getIsNeedDestroy() {
-      return IsNeedDestroy_;
-    }
-
     public static final int INTERACT_TYPE_FIELD_NUMBER = 5;
     private int interactType_ = 0;
     /**
@@ -142,10 +124,32 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.UNRECOGNIZED : result;
     }
 
-    public static final int POS_FIELD_NUMBER = 13;
+    public static final int _IS_NEED_DESTROY_FIELD_NUMBER = 6;
+    private boolean IsNeedDestroy_ = false;
+    /**
+     * <code>bool _is_need_destroy = 6;</code>
+     * @return The isNeedDestroy.
+     */
+    @java.lang.Override
+    public boolean getIsNeedDestroy() {
+      return IsNeedDestroy_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 13;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 13;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int POS_FIELD_NUMBER = 15;
     private int pos_ = 0;
     /**
-     * <code>uint32 pos = 13;</code>
+     * <code>uint32 pos = 15;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -167,37 +171,37 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(2, entityId_);
-      }
       if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
         output.writeEnum(5, interactType_);
       }
       if (IsNeedDestroy_ != false) {
-        output.writeBool(11, IsNeedDestroy_);
+        output.writeBool(6, IsNeedDestroy_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(13, entityId_);
       }
       if (pos_ != 0) {
-        output.writeUInt32(13, pos_);
+        output.writeUInt32(15, pos_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, entityId_);
-      }
       if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(5, interactType_);
       }
       if (IsNeedDestroy_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, IsNeedDestroy_);
+          .computeBoolSize(6, IsNeedDestroy_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, entityId_);
       }
       if (pos_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pos_);
+          .computeUInt32Size(15, pos_);
       }
       return size;
     }
@@ -223,11 +227,11 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq other = (emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq) obj;
 
-      if (getEntityId()
-          != other.getEntityId()) return false;
+      if (interactType_ != other.interactType_) return false;
       if (getIsNeedDestroy()
           != other.getIsNeedDestroy()) return false;
-      if (interactType_ != other.interactType_) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (getPos()
           != other.getPos()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -241,13 +245,13 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + INTERACT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + interactType_;
       hash = (37 * hash) + _IS_NEED_DESTROY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNeedDestroy());
-      hash = (37 * hash) + INTERACT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + interactType_;
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + POS_FIELD_NUMBER;
       hash = (53 * hash) + getPos();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -348,6 +352,10 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5564
+     * </pre>
+     *
      * Protobuf type {@code VehicleInteractReq}
      */
     public static final class Builder extends
@@ -381,9 +389,9 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityId_ = 0;
-        IsNeedDestroy_ = false;
         interactType_ = 0;
+        IsNeedDestroy_ = false;
+        entityId_ = 0;
         pos_ = 0;
         return this;
       }
@@ -419,13 +427,13 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.entityId_ = entityId_;
+          result.interactType_ = interactType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.IsNeedDestroy_ = IsNeedDestroy_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.interactType_ = interactType_;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pos_ = pos_;
@@ -444,14 +452,14 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq other) {
         if (other == emu.grasscutter.net.proto.VehicleInteractReqOuterClass.VehicleInteractReq.getDefaultInstance()) return this;
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.interactType_ != 0) {
+          setInteractTypeValue(other.getInteractTypeValue());
         }
         if (other.getIsNeedDestroy() != false) {
           setIsNeedDestroy(other.getIsNeedDestroy());
         }
-        if (other.interactType_ != 0) {
-          setInteractTypeValue(other.getInteractTypeValue());
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
         }
         if (other.getPos() != 0) {
           setPos(other.getPos());
@@ -480,26 +488,26 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
               case 40: {
                 interactType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 40
-              case 88: {
+              case 48: {
                 IsNeedDestroy_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 48
               case 104: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
+              case 120: {
                 pos_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -517,70 +525,6 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean IsNeedDestroy_ ;
-      /**
-       * <code>bool _is_need_destroy = 11;</code>
-       * @return The isNeedDestroy.
-       */
-      @java.lang.Override
-      public boolean getIsNeedDestroy() {
-        return IsNeedDestroy_;
-      }
-      /**
-       * <code>bool _is_need_destroy = 11;</code>
-       * @param value The isNeedDestroy to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNeedDestroy(boolean value) {
-
-        IsNeedDestroy_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_need_destroy = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNeedDestroy() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        IsNeedDestroy_ = false;
-        onChanged();
-        return this;
-      }
-
       private int interactType_ = 0;
       /**
        * <code>.VehicleInteractType interact_type = 5;</code>
@@ -596,7 +540,7 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
        */
       public Builder setInteractTypeValue(int value) {
         interactType_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -617,7 +561,7 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
        */
       public Builder setInteractType(emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         interactType_ = value.getNumber();
         onChanged();
         return this;
@@ -627,15 +571,79 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearInteractType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         interactType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean IsNeedDestroy_ ;
+      /**
+       * <code>bool _is_need_destroy = 6;</code>
+       * @return The isNeedDestroy.
+       */
+      @java.lang.Override
+      public boolean getIsNeedDestroy() {
+        return IsNeedDestroy_;
+      }
+      /**
+       * <code>bool _is_need_destroy = 6;</code>
+       * @param value The isNeedDestroy to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNeedDestroy(boolean value) {
+
+        IsNeedDestroy_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_need_destroy = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNeedDestroy() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        IsNeedDestroy_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 13;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 13;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        entityId_ = 0;
         onChanged();
         return this;
       }
 
       private int pos_ ;
       /**
-       * <code>uint32 pos = 13;</code>
+       * <code>uint32 pos = 15;</code>
        * @return The pos.
        */
       @java.lang.Override
@@ -643,7 +651,7 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
         return pos_;
       }
       /**
-       * <code>uint32 pos = 13;</code>
+       * <code>uint32 pos = 15;</code>
        * @param value The pos to set.
        * @return This builder for chaining.
        */
@@ -655,7 +663,7 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 pos = 13;</code>
+       * <code>uint32 pos = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearPos() {
@@ -731,10 +739,10 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030VehicleInteractReq.proto\032\031VehicleInter" +
-      "actType.proto\"{\n\022VehicleInteractReq\022\021\n\te" +
-      "ntity_id\030\002 \001(\r\022\030\n\020_is_need_destroy\030\013 \001(\010" +
-      "\022+\n\rinteract_type\030\005 \001(\0162\024.VehicleInterac" +
-      "tType\022\013\n\003pos\030\r \001(\rB\033\n\031emu.grasscutter.ne" +
+      "actType.proto\"{\n\022VehicleInteractReq\022+\n\ri" +
+      "nteract_type\030\005 \001(\0162\024.VehicleInteractType" +
+      "\022\030\n\020_is_need_destroy\030\006 \001(\010\022\021\n\tentity_id\030" +
+      "\r \001(\r\022\013\n\003pos\030\017 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -747,7 +755,7 @@ public final class VehicleInteractReqOuterClass extends com.google.protobuf.Gene
     internal_static_VehicleInteractReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VehicleInteractReq_descriptor,
-        new java.lang.String[] { "EntityId", "IsNeedDestroy", "InteractType", "Pos", });
+        new java.lang.String[] { "InteractType", "IsNeedDestroy", "EntityId", "Pos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.getDescriptor();
   }

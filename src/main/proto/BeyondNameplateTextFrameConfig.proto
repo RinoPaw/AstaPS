@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiTextContentConfig.proto";
+import "BeyondVector2Config.proto";
+
+message BeyondNameplateTextFrameConfig {
+  string name = 1;
+  int32 font_size = 2;
+  BeyondVector2Config size = 3;
+  BeyondUiTextContentConfig content = 4;
+  BeyondVector2Config offset = 5;
+  int32 bg_color = 6;
+  int32 horizontal_alignment = 7;
+  int32 vertical_alignment = 8;
+  bool adaptive_size = 9;
+  int32 min_adaptive_size = 10;
+}

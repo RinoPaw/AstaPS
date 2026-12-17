@@ -31,13 +31,13 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 key = 13;</code>
+     * <code>uint32 key = 5;</code>
      * @return The key.
      */
     int getKey();
 
     /**
-     * <code>int32 value = 12;</code>
+     * <code>int32 value = 10;</code>
      * @return The value.
      */
     int getValue();
@@ -84,10 +84,10 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class, emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.Builder.class);
     }
 
-    public static final int KEY_FIELD_NUMBER = 13;
+    public static final int KEY_FIELD_NUMBER = 5;
     private int key_ = 0;
     /**
-     * <code>uint32 key = 13;</code>
+     * <code>uint32 key = 5;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
       return key_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 12;
+    public static final int VALUE_FIELD_NUMBER = 10;
     private int value_ = 0;
     /**
-     * <code>int32 value = 12;</code>
+     * <code>int32 value = 10;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (value_ != 0) {
-        output.writeInt32(12, value_);
-      }
       if (key_ != 0) {
-        output.writeUInt32(13, key_);
+        output.writeUInt32(5, key_);
+      }
+      if (value_ != 0) {
+        output.writeInt32(10, value_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (value_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, value_);
-      }
       if (key_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, key_);
+          .computeUInt32Size(5, key_);
+      }
+      if (value_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(10, value_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 96: {
-                value_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
+              case 40: {
                 key_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 40
+              case 80: {
+                value_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
 
       private int key_ ;
       /**
-       * <code>uint32 key = 13;</code>
+       * <code>uint32 key = 5;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
         return key_;
       }
       /**
-       * <code>uint32 key = 13;</code>
+       * <code>uint32 key = 5;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 key = 13;</code>
+       * <code>uint32 key = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -458,7 +458,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
 
       private int value_ ;
       /**
-       * <code>int32 value = 12;</code>
+       * <code>int32 value = 10;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
         return value_;
       }
       /**
-       * <code>int32 value = 12;</code>
+       * <code>int32 value = 10;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 value = 12;</code>
+       * <code>int32 value = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -554,7 +554,7 @@ public final class QuestGlobalVarOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024QuestGlobalVar.proto\",\n\016QuestGlobalVar" +
-      "\022\013\n\003key\030\r \001(\r\022\r\n\005value\030\014 \001(\005B\033\n\031emu.gras" +
+      "\022\013\n\003key\030\005 \001(\r\022\r\n\005value\030\n \001(\005B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

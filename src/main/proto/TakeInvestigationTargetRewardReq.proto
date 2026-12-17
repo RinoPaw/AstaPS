@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3038
+message TakeInvestigationTargetRewardReq {
+  uint32 quest_id = 2;
+}

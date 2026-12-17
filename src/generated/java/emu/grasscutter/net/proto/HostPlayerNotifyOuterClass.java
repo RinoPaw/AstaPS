@@ -31,18 +31,22 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 host_uid = 9;</code>
+     * <code>uint32 host_uid = 8;</code>
      * @return The hostUid.
      */
     int getHostUid();
 
     /**
-     * <code>uint32 host_peer_id = 7;</code>
+     * <code>uint32 host_peer_id = 9;</code>
      * @return The hostPeerId.
      */
     int getHostPeerId();
   }
   /**
+   * <pre>
+   * CmdId: 24208
+   * </pre>
+   *
    * Protobuf type {@code HostPlayerNotify}
    */
   public static final class HostPlayerNotify extends
@@ -84,10 +88,10 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.HostPlayerNotifyOuterClass.HostPlayerNotify.class, emu.grasscutter.net.proto.HostPlayerNotifyOuterClass.HostPlayerNotify.Builder.class);
     }
 
-    public static final int HOST_UID_FIELD_NUMBER = 9;
+    public static final int HOST_UID_FIELD_NUMBER = 8;
     private int hostUid_ = 0;
     /**
-     * <code>uint32 host_uid = 9;</code>
+     * <code>uint32 host_uid = 8;</code>
      * @return The hostUid.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
       return hostUid_;
     }
 
-    public static final int HOST_PEER_ID_FIELD_NUMBER = 7;
+    public static final int HOST_PEER_ID_FIELD_NUMBER = 9;
     private int hostPeerId_ = 0;
     /**
-     * <code>uint32 host_peer_id = 7;</code>
+     * <code>uint32 host_peer_id = 9;</code>
      * @return The hostPeerId.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hostPeerId_ != 0) {
-        output.writeUInt32(7, hostPeerId_);
-      }
       if (hostUid_ != 0) {
-        output.writeUInt32(9, hostUid_);
+        output.writeUInt32(8, hostUid_);
+      }
+      if (hostPeerId_ != 0) {
+        output.writeUInt32(9, hostPeerId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hostPeerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, hostPeerId_);
-      }
       if (hostUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, hostUid_);
+          .computeUInt32Size(8, hostUid_);
+      }
+      if (hostPeerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, hostPeerId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24208
+     * </pre>
+     *
      * Protobuf type {@code HostPlayerNotify}
      */
     public static final class Builder extends
@@ -397,14 +405,14 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 56: {
-                hostPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 72: {
+              case 64: {
                 hostUid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
+                break;
+              } // case 64
+              case 72: {
+                hostPeerId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 72
               default: {
@@ -426,7 +434,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
 
       private int hostUid_ ;
       /**
-       * <code>uint32 host_uid = 9;</code>
+       * <code>uint32 host_uid = 8;</code>
        * @return The hostUid.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
         return hostUid_;
       }
       /**
-       * <code>uint32 host_uid = 9;</code>
+       * <code>uint32 host_uid = 8;</code>
        * @param value The hostUid to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 host_uid = 9;</code>
+       * <code>uint32 host_uid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearHostUid() {
@@ -458,7 +466,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
 
       private int hostPeerId_ ;
       /**
-       * <code>uint32 host_peer_id = 7;</code>
+       * <code>uint32 host_peer_id = 9;</code>
        * @return The hostPeerId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
         return hostPeerId_;
       }
       /**
-       * <code>uint32 host_peer_id = 7;</code>
+       * <code>uint32 host_peer_id = 9;</code>
        * @param value The hostPeerId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 host_peer_id = 7;</code>
+       * <code>uint32 host_peer_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearHostPeerId() {
@@ -554,7 +562,7 @@ public final class HostPlayerNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026HostPlayerNotify.proto\":\n\020HostPlayerNo" +
-      "tify\022\020\n\010host_uid\030\t \001(\r\022\024\n\014host_peer_id\030\007" +
+      "tify\022\020\n\010host_uid\030\010 \001(\r\022\024\n\014host_peer_id\030\t" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

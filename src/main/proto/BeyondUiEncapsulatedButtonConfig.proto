@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondUiEncapsulatedButtonConfig {
+  int32 IMOAJPGCKBM = 1;
+  int32 FHLJEGLICDH = 2;
+  int32 PKFBKHOOEEC = 3;
+  int32 OKNFFKEFLIL = 4;
+  bool is_interactable = 5;
+  uint32 BELHJCGHIML = 6;
+  bool IFOEKBEBBHN = 7;
+}

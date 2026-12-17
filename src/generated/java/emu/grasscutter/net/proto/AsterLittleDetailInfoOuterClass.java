@@ -31,10 +31,10 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 stage_begin_time = 5;</code>
-     * @return The stageBeginTime.
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
      */
-    int getStageBeginTime();
+    boolean getIsOpen();
 
     /**
      * <code>uint32 stage_id = 2;</code>
@@ -60,10 +60,10 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
     int getBeginTime();
 
     /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
+     * <code>uint32 stage_begin_time = 5;</code>
+     * @return The stageBeginTime.
      */
-    boolean getIsOpen();
+    int getStageBeginTime();
   }
   /**
    * Protobuf type {@code AsterLittleDetailInfo}
@@ -108,15 +108,15 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.class, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder.class);
     }
 
-    public static final int STAGE_BEGIN_TIME_FIELD_NUMBER = 5;
-    private int stageBeginTime_ = 0;
+    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    private boolean isOpen_ = false;
     /**
-     * <code>uint32 stage_begin_time = 5;</code>
-     * @return The stageBeginTime.
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
      */
     @java.lang.Override
-    public int getStageBeginTime() {
-      return stageBeginTime_;
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     public static final int STAGE_ID_FIELD_NUMBER = 2;
@@ -159,15 +159,15 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       return beginTime_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
-    private boolean isOpen_ = false;
+    public static final int STAGE_BEGIN_TIME_FIELD_NUMBER = 5;
+    private int stageBeginTime_ = 0;
     /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
+     * <code>uint32 stage_begin_time = 5;</code>
+     * @return The stageBeginTime.
      */
     @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
+    public int getStageBeginTime() {
+      return stageBeginTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -247,15 +247,15 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo other = (emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo) obj;
 
-      if (getStageBeginTime()
-          != other.getStageBeginTime()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (stageState_ != other.stageState_) return false;
       if (getBeginTime()
           != other.getBeginTime()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
+      if (getStageBeginTime()
+          != other.getStageBeginTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -267,17 +267,17 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + STAGE_BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStageBeginTime();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + STAGE_STATE_FIELD_NUMBER;
       hash = (53 * hash) + stageState_;
       hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getBeginTime();
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
+      hash = (37 * hash) + STAGE_BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStageBeginTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -409,11 +409,11 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        stageBeginTime_ = 0;
+        isOpen_ = false;
         stageId_ = 0;
         stageState_ = 0;
         beginTime_ = 0;
-        isOpen_ = false;
+        stageBeginTime_ = 0;
         return this;
       }
 
@@ -448,7 +448,7 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.stageBeginTime_ = stageBeginTime_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
@@ -460,7 +460,7 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
           result.beginTime_ = beginTime_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.stageBeginTime_ = stageBeginTime_;
         }
       }
 
@@ -476,8 +476,8 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo other) {
         if (other == emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance()) return this;
-        if (other.getStageBeginTime() != 0) {
-          setStageBeginTime(other.getStageBeginTime());
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
@@ -488,8 +488,8 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
         if (other.getBeginTime() != 0) {
           setBeginTime(other.getBeginTime());
         }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
+        if (other.getStageBeginTime() != 0) {
+          setStageBeginTime(other.getStageBeginTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -517,7 +517,7 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -537,7 +537,7 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
               } // case 32
               case 40: {
                 stageBeginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -557,34 +557,34 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int stageBeginTime_ ;
+      private boolean isOpen_ ;
       /**
-       * <code>uint32 stage_begin_time = 5;</code>
-       * @return The stageBeginTime.
+       * <code>bool is_open = 1;</code>
+       * @return The isOpen.
        */
       @java.lang.Override
-      public int getStageBeginTime() {
-        return stageBeginTime_;
+      public boolean getIsOpen() {
+        return isOpen_;
       }
       /**
-       * <code>uint32 stage_begin_time = 5;</code>
-       * @param value The stageBeginTime to set.
+       * <code>bool is_open = 1;</code>
+       * @param value The isOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setStageBeginTime(int value) {
+      public Builder setIsOpen(boolean value) {
 
-        stageBeginTime_ = value;
+        isOpen_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_begin_time = 5;</code>
+       * <code>bool is_open = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStageBeginTime() {
+      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        stageBeginTime_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -705,34 +705,34 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private boolean isOpen_ ;
+      private int stageBeginTime_ ;
       /**
-       * <code>bool is_open = 1;</code>
-       * @return The isOpen.
+       * <code>uint32 stage_begin_time = 5;</code>
+       * @return The stageBeginTime.
        */
       @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
+      public int getStageBeginTime() {
+        return stageBeginTime_;
       }
       /**
-       * <code>bool is_open = 1;</code>
-       * @param value The isOpen to set.
+       * <code>uint32 stage_begin_time = 5;</code>
+       * @param value The stageBeginTime to set.
        * @return This builder for chaining.
        */
-      public Builder setIsOpen(boolean value) {
+      public Builder setStageBeginTime(int value) {
 
-        isOpen_ = value;
+        stageBeginTime_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>uint32 stage_begin_time = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsOpen() {
+      public Builder clearStageBeginTime() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isOpen_ = false;
+        stageBeginTime_ = 0;
         onChanged();
         return this;
       }
@@ -804,10 +804,10 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033AsterLittleDetailInfo.proto\032\033AsterLitt" +
       "leStageState.proto\"\225\001\n\025AsterLittleDetail" +
-      "Info\022\030\n\020stage_begin_time\030\005 \001(\r\022\020\n\010stage_" +
-      "id\030\002 \001(\r\022+\n\013stage_state\030\003 \001(\0162\026.AsterLit" +
-      "tleStageState\022\022\n\nbegin_time\030\004 \001(\r\022\017\n\007is_" +
-      "open\030\001 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "Info\022\017\n\007is_open\030\001 \001(\010\022\020\n\010stage_id\030\002 \001(\r\022" +
+      "+\n\013stage_state\030\003 \001(\0162\026.AsterLittleStageS" +
+      "tate\022\022\n\nbegin_time\030\004 \001(\r\022\030\n\020stage_begin_" +
+      "time\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -820,7 +820,7 @@ public final class AsterLittleDetailInfoOuterClass extends com.google.protobuf.G
     internal_static_AsterLittleDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AsterLittleDetailInfo_descriptor,
-        new java.lang.String[] { "StageBeginTime", "StageId", "StageState", "BeginTime", "IsOpen", });
+        new java.lang.String[] { "IsOpen", "StageId", "StageState", "BeginTime", "StageBeginTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AsterLittleStageStateOuterClass.getDescriptor();
   }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum CooperateChallengeSettleReason {
+  CooperateChallengeSettleReason_SETTLE_REASON_NONE = 0;
+  CooperateChallengeSettleReason_SETTLE_REASON_SUCC = 1;
+  CooperateChallengeSettleReason_SETTLE_REASON_PLAYER_NOT_ENOUGH = 2;
+}

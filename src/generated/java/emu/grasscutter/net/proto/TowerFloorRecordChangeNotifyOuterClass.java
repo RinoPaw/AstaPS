@@ -31,36 +31,40 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord> 
         getTowerFloorRecordListList();
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord getTowerFloorRecordList(int index);
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     int getTowerFloorRecordListCount();
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder> 
         getTowerFloorRecordListOrBuilderList();
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder getTowerFloorRecordListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_finished_entrance_floor = 1;</code>
+     * <code>bool is_finished_entrance_floor = 14;</code>
      * @return The isFinishedEntranceFloor.
      */
     boolean getIsFinishedEntranceFloor();
   }
   /**
+   * <pre>
+   * CmdId: 5254
+   * </pre>
+   *
    * Protobuf type {@code TowerFloorRecordChangeNotify}
    */
   public static final class TowerFloorRecordChangeNotify extends
@@ -103,18 +107,18 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
               emu.grasscutter.net.proto.TowerFloorRecordChangeNotifyOuterClass.TowerFloorRecordChangeNotify.class, emu.grasscutter.net.proto.TowerFloorRecordChangeNotifyOuterClass.TowerFloorRecordChangeNotify.Builder.class);
     }
 
-    public static final int TOWER_FLOOR_RECORD_LIST_FIELD_NUMBER = 3;
+    public static final int TOWER_FLOOR_RECORD_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord> towerFloorRecordList_;
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord> getTowerFloorRecordListList() {
       return towerFloorRecordList_;
     }
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder> 
@@ -122,21 +126,21 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
       return towerFloorRecordList_;
     }
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     @java.lang.Override
     public int getTowerFloorRecordListCount() {
       return towerFloorRecordList_.size();
     }
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord getTowerFloorRecordList(int index) {
       return towerFloorRecordList_.get(index);
     }
     /**
-     * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+     * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder getTowerFloorRecordListOrBuilder(
@@ -144,10 +148,10 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
       return towerFloorRecordList_.get(index);
     }
 
-    public static final int IS_FINISHED_ENTRANCE_FLOOR_FIELD_NUMBER = 1;
+    public static final int IS_FINISHED_ENTRANCE_FLOOR_FIELD_NUMBER = 14;
     private boolean isFinishedEntranceFloor_ = false;
     /**
-     * <code>bool is_finished_entrance_floor = 1;</code>
+     * <code>bool is_finished_entrance_floor = 14;</code>
      * @return The isFinishedEntranceFloor.
      */
     @java.lang.Override
@@ -169,20 +173,16 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isFinishedEntranceFloor_ != false) {
-        output.writeBool(1, isFinishedEntranceFloor_);
-      }
       for (int i = 0; i < towerFloorRecordList_.size(); i++) {
-        output.writeMessage(3, towerFloorRecordList_.get(i));
+        output.writeMessage(13, towerFloorRecordList_.get(i));
+      }
+      if (isFinishedEntranceFloor_ != false) {
+        output.writeBool(14, isFinishedEntranceFloor_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isFinishedEntranceFloor_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isFinishedEntranceFloor_);
-      }
 
           {
             final int count = towerFloorRecordList_.size();
@@ -192,6 +192,10 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
+      if (isFinishedEntranceFloor_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isFinishedEntranceFloor_);
+      }
       return size;
     }
     @java.lang.Override
@@ -336,6 +340,10 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5254
+     * </pre>
+     *
      * Protobuf type {@code TowerFloorRecordChangeNotify}
      */
     public static final class Builder extends
@@ -493,12 +501,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isFinishedEntranceFloor_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 26: {
+              case 106: {
                 emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.parser(),
@@ -510,7 +513,12 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
                   towerFloorRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 106
+              case 112: {
+                isFinishedEntranceFloor_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +549,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
           emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder> towerFloorRecordListBuilder_;
 
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord> getTowerFloorRecordListList() {
         if (towerFloorRecordListBuilder_ == null) {
@@ -551,7 +559,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public int getTowerFloorRecordListCount() {
         if (towerFloorRecordListBuilder_ == null) {
@@ -561,7 +569,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord getTowerFloorRecordList(int index) {
         if (towerFloorRecordListBuilder_ == null) {
@@ -571,7 +579,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder setTowerFloorRecordList(
           int index, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord value) {
@@ -586,7 +594,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder setTowerFloorRecordList(
           int index, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder builderForValue) {
@@ -600,7 +608,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder addTowerFloorRecordList(emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord value) {
         if (towerFloorRecordListBuilder_ == null) {
@@ -614,7 +622,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder addTowerFloorRecordList(
           int index, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord value) {
@@ -629,7 +637,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder addTowerFloorRecordList(
           emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder builderForValue) {
@@ -643,7 +651,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder addTowerFloorRecordList(
           int index, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder builderForValue) {
@@ -657,7 +665,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder addAllTowerFloorRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord> values) {
@@ -672,7 +680,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder clearTowerFloorRecordList() {
         if (towerFloorRecordListBuilder_ == null) {
@@ -685,7 +693,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public Builder removeTowerFloorRecordList(int index) {
         if (towerFloorRecordListBuilder_ == null) {
@@ -698,14 +706,14 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder getTowerFloorRecordListBuilder(
           int index) {
         return internalGetTowerFloorRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder getTowerFloorRecordListOrBuilder(
           int index) {
@@ -715,7 +723,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecordOrBuilder> 
            getTowerFloorRecordListOrBuilderList() {
@@ -726,14 +734,14 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder addTowerFloorRecordListBuilder() {
         return internalGetTowerFloorRecordListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder addTowerFloorRecordListBuilder(
           int index) {
@@ -741,7 +749,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
             index, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerFloorRecord tower_floor_record_list = 3;</code>
+       * <code>repeated .TowerFloorRecord tower_floor_record_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder> 
            getTowerFloorRecordListBuilderList() {
@@ -764,7 +772,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
 
       private boolean isFinishedEntranceFloor_ ;
       /**
-       * <code>bool is_finished_entrance_floor = 1;</code>
+       * <code>bool is_finished_entrance_floor = 14;</code>
        * @return The isFinishedEntranceFloor.
        */
       @java.lang.Override
@@ -772,7 +780,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return isFinishedEntranceFloor_;
       }
       /**
-       * <code>bool is_finished_entrance_floor = 1;</code>
+       * <code>bool is_finished_entrance_floor = 14;</code>
        * @param value The isFinishedEntranceFloor to set.
        * @return This builder for chaining.
        */
@@ -784,7 +792,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>bool is_finished_entrance_floor = 1;</code>
+       * <code>bool is_finished_entrance_floor = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinishedEntranceFloor() {
@@ -862,8 +870,8 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
       "\n\"TowerFloorRecordChangeNotify.proto\032\026To" +
       "werFloorRecord.proto\"v\n\034TowerFloorRecord" +
       "ChangeNotify\0222\n\027tower_floor_record_list\030" +
-      "\003 \003(\0132\021.TowerFloorRecord\022\"\n\032is_finished_" +
-      "entrance_floor\030\001 \001(\010B\033\n\031emu.grasscutter." +
+      "\r \003(\0132\021.TowerFloorRecord\022\"\n\032is_finished_" +
+      "entrance_floor\030\016 \001(\010B\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

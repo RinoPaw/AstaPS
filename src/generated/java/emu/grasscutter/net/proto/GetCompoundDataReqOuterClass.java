@@ -31,6 +31,10 @@ public final class GetCompoundDataReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 4801
+   * </pre>
+   *
    * Protobuf type {@code GetCompoundDataReq}
    */
   public static final class GetCompoundDataReq extends
@@ -218,6 +222,10 @@ public final class GetCompoundDataReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4801
+     * </pre>
+     *
      * Protobuf type {@code GetCompoundDataReq}
      */
     public static final class Builder extends

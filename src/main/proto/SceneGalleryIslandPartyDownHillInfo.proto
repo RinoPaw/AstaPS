@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStartSource.proto";
+
+message SceneGalleryIslandPartyDownHillInfo {
+  GalleryStartSource start_source = 4;
+  uint32 max_kill_monster_count = 8;
+  uint32 coin = 12;
+  uint32 total_kill_monster_count = 15;
+}

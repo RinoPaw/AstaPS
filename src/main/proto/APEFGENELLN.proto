@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MBPDKKIPLEF.proto";
+
+message APEFGENELLN {
+  string MELBLNJKGOO = 1;
+  repeated MBPDKKIPLEF CEKAONMDEDO = 2;
+  int32 APLMLHKEOPH = 3;
+}

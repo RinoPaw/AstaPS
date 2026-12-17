@@ -31,45 +31,49 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
+     * @return The parentQuestId.
+     */
+    int getParentQuestId();
+
+    /**
+     * <code>.MotionInfo motion_info = 2;</code>
      * @return Whether the motionInfo field is set.
      */
     boolean hasMotionInfo();
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>.MotionInfo motion_info = 2;</code>
      * @return The motionInfo.
      */
     emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo();
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>.MotionInfo motion_info = 2;</code>
      */
     emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder();
 
     /**
-     * <code>uint32 room_id = 2;</code>
-     * @return The roomId.
-     */
-    int getRoomId();
-
-    /**
-     * <code>uint32 scene_time = 11;</code>
+     * <code>uint32 scene_time = 5;</code>
      * @return The sceneTime.
      */
     int getSceneTime();
 
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 room_id = 9;</code>
+     * @return The roomId.
+     */
+    int getRoomId();
+
+    /**
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     int getEntityId();
-
-    /**
-     * <code>uint32 parent_quest_id = 13;</code>
-     * @return The parentQuestId.
-     */
-    int getParentQuestId();
   }
   /**
+   * <pre>
+   * CmdId: 25063
+   * </pre>
+   *
    * Protobuf type {@code EntityForceSyncReq}
    */
   public static final class EntityForceSyncReq extends
@@ -112,10 +116,21 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int MOTION_INFO_FIELD_NUMBER = 10;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 1;
+    private int parentQuestId_ = 0;
+    /**
+     * <code>uint32 parent_quest_id = 1;</code>
+     * @return The parentQuestId.
+     */
+    @java.lang.Override
+    public int getParentQuestId() {
+      return parentQuestId_;
+    }
+
+    public static final int MOTION_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>.MotionInfo motion_info = 2;</code>
      * @return Whether the motionInfo field is set.
      */
     @java.lang.Override
@@ -123,7 +138,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>.MotionInfo motion_info = 2;</code>
      * @return The motionInfo.
      */
     @java.lang.Override
@@ -131,28 +146,17 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
     }
     /**
-     * <code>.MotionInfo motion_info = 10;</code>
+     * <code>.MotionInfo motion_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder() {
       return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
     }
 
-    public static final int ROOM_ID_FIELD_NUMBER = 2;
-    private int roomId_ = 0;
-    /**
-     * <code>uint32 room_id = 2;</code>
-     * @return The roomId.
-     */
-    @java.lang.Override
-    public int getRoomId() {
-      return roomId_;
-    }
-
-    public static final int SCENE_TIME_FIELD_NUMBER = 11;
+    public static final int SCENE_TIME_FIELD_NUMBER = 5;
     private int sceneTime_ = 0;
     /**
-     * <code>uint32 scene_time = 11;</code>
+     * <code>uint32 scene_time = 5;</code>
      * @return The sceneTime.
      */
     @java.lang.Override
@@ -160,26 +164,26 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       return sceneTime_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ROOM_ID_FIELD_NUMBER = 9;
+    private int roomId_ = 0;
+    /**
+     * <code>uint32 room_id = 9;</code>
+     * @return The roomId.
+     */
+    @java.lang.Override
+    public int getRoomId() {
+      return roomId_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     @java.lang.Override
     public int getEntityId() {
       return entityId_;
-    }
-
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 13;
-    private int parentQuestId_ = 0;
-    /**
-     * <code>uint32 parent_quest_id = 13;</code>
-     * @return The parentQuestId.
-     */
-    @java.lang.Override
-    public int getParentQuestId() {
-      return parentQuestId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -196,44 +200,44 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (roomId_ != 0) {
-        output.writeUInt32(2, roomId_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(1, parentQuestId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getMotionInfo());
+        output.writeMessage(2, getMotionInfo());
       }
       if (sceneTime_ != 0) {
-        output.writeUInt32(11, sceneTime_);
+        output.writeUInt32(5, sceneTime_);
       }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(13, parentQuestId_);
+      if (roomId_ != 0) {
+        output.writeUInt32(9, roomId_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(11, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (roomId_ != 0) {
+      if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, roomId_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
+          .computeUInt32Size(1, parentQuestId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getMotionInfo());
+          .computeMessageSize(2, getMotionInfo());
       }
       if (sceneTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, sceneTime_);
+          .computeUInt32Size(5, sceneTime_);
       }
-      if (parentQuestId_ != 0) {
+      if (roomId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, parentQuestId_);
+          .computeUInt32Size(9, roomId_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, entityId_);
       }
       return size;
     }
@@ -259,19 +263,19 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.EntityForceSyncReqOuterClass.EntityForceSyncReq other = (emu.grasscutter.net.proto.EntityForceSyncReqOuterClass.EntityForceSyncReq) obj;
 
+      if (getParentQuestId()
+          != other.getParentQuestId()) return false;
       if (hasMotionInfo() != other.hasMotionInfo()) return false;
       if (hasMotionInfo()) {
         if (!getMotionInfo()
             .equals(other.getMotionInfo())) return false;
       }
-      if (getRoomId()
-          != other.getRoomId()) return false;
       if (getSceneTime()
           != other.getSceneTime()) return false;
+      if (getRoomId()
+          != other.getRoomId()) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
-      if (getParentQuestId()
-          != other.getParentQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,18 +287,18 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getParentQuestId();
       if (hasMotionInfo()) {
         hash = (37 * hash) + MOTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMotionInfo().hashCode();
       }
-      hash = (37 * hash) + ROOM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRoomId();
       hash = (37 * hash) + SCENE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getSceneTime();
+      hash = (37 * hash) + ROOM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomId();
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getParentQuestId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -393,6 +397,10 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25063
+     * </pre>
+     *
      * Protobuf type {@code EntityForceSyncReq}
      */
     public static final class Builder extends
@@ -432,15 +440,15 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        parentQuestId_ = 0;
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
           motionInfoBuilder_ = null;
         }
-        roomId_ = 0;
         sceneTime_ = 0;
+        roomId_ = 0;
         entityId_ = 0;
-        parentQuestId_ = 0;
         return this;
       }
 
@@ -474,24 +482,24 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.EntityForceSyncReqOuterClass.EntityForceSyncReq result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.parentQuestId_ = parentQuestId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.motionInfo_ = motionInfoBuilder_ == null
               ? motionInfo_
               : motionInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.roomId_ = roomId_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.sceneTime_ = sceneTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.entityId_ = entityId_;
+          result.roomId_ = roomId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.parentQuestId_ = parentQuestId_;
+          result.entityId_ = entityId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -508,20 +516,20 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EntityForceSyncReqOuterClass.EntityForceSyncReq other) {
         if (other == emu.grasscutter.net.proto.EntityForceSyncReqOuterClass.EntityForceSyncReq.getDefaultInstance()) return this;
+        if (other.getParentQuestId() != 0) {
+          setParentQuestId(other.getParentQuestId());
+        }
         if (other.hasMotionInfo()) {
           mergeMotionInfo(other.getMotionInfo());
-        }
-        if (other.getRoomId() != 0) {
-          setRoomId(other.getRoomId());
         }
         if (other.getSceneTime() != 0) {
           setSceneTime(other.getSceneTime());
         }
+        if (other.getRoomId() != 0) {
+          setRoomId(other.getRoomId());
+        }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
-        }
-        if (other.getParentQuestId() != 0) {
-          setParentQuestId(other.getParentQuestId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -547,33 +555,33 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                roomId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 8: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 82: {
+              } // case 8
+              case 18: {
                 input.readMessage(
                     internalGetMotionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 82
-              case 88: {
+              } // case 18
+              case 40: {
                 sceneTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 104: {
-                parentQuestId_ = input.readUInt32();
+              } // case 40
+              case 72: {
+                roomId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 88: {
+                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -591,18 +599,50 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int parentQuestId_ ;
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @return The parentQuestId.
+       */
+      @java.lang.Override
+      public int getParentQuestId() {
+        return parentQuestId_;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @param value The parentQuestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentQuestId(int value) {
+
+        parentQuestId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        parentQuestId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder> motionInfoBuilder_;
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        * @return Whether the motionInfo field is set.
        */
       public boolean hasMotionInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        * @return The motionInfo.
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo() {
@@ -613,7 +653,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public Builder setMotionInfo(emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo value) {
         if (motionInfoBuilder_ == null) {
@@ -622,12 +662,12 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         } else {
           motionInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public Builder setMotionInfo(
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder builderForValue) {
@@ -636,16 +676,16 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         } else {
           motionInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public Builder mergeMotionInfo(emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo value) {
         if (motionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             motionInfo_ != null &&
             motionInfo_ != emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance()) {
             getMotionInfoBuilder().mergeFrom(value);
@@ -656,16 +696,16 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
           motionInfoBuilder_.mergeFrom(value);
         }
         if (motionInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public Builder clearMotionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
@@ -675,15 +715,15 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder getMotionInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetMotionInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder() {
         if (motionInfoBuilder_ != null) {
@@ -694,7 +734,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.MotionInfo motion_info = 10;</code>
+       * <code>.MotionInfo motion_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder> 
@@ -710,41 +750,9 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return motionInfoBuilder_;
       }
 
-      private int roomId_ ;
-      /**
-       * <code>uint32 room_id = 2;</code>
-       * @return The roomId.
-       */
-      @java.lang.Override
-      public int getRoomId() {
-        return roomId_;
-      }
-      /**
-       * <code>uint32 room_id = 2;</code>
-       * @param value The roomId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRoomId(int value) {
-
-        roomId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 room_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRoomId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        roomId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int sceneTime_ ;
       /**
-       * <code>uint32 scene_time = 11;</code>
+       * <code>uint32 scene_time = 5;</code>
        * @return The sceneTime.
        */
       @java.lang.Override
@@ -752,7 +760,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return sceneTime_;
       }
       /**
-       * <code>uint32 scene_time = 11;</code>
+       * <code>uint32 scene_time = 5;</code>
        * @param value The sceneTime to set.
        * @return This builder for chaining.
        */
@@ -764,7 +772,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 scene_time = 11;</code>
+       * <code>uint32 scene_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneTime() {
@@ -774,9 +782,41 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
+      private int roomId_ ;
+      /**
+       * <code>uint32 room_id = 9;</code>
+       * @return The roomId.
+       */
+      @java.lang.Override
+      public int getRoomId() {
+        return roomId_;
+      }
+      /**
+       * <code>uint32 room_id = 9;</code>
+       * @param value The roomId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomId(int value) {
+
+        roomId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 room_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        roomId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -784,56 +824,24 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
       public Builder setEntityId(int value) {
 
         entityId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int parentQuestId_ ;
-      /**
-       * <code>uint32 parent_quest_id = 13;</code>
-       * @return The parentQuestId.
-       */
-      @java.lang.Override
-      public int getParentQuestId() {
-        return parentQuestId_;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 13;</code>
-       * @param value The parentQuestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParentQuestId(int value) {
-
-        parentQuestId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 13;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearParentQuestId() {
+      public Builder clearEntityId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        parentQuestId_ = 0;
+        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -904,10 +912,10 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030EntityForceSyncReq.proto\032\020MotionInfo.p" +
-      "roto\"\207\001\n\022EntityForceSyncReq\022 \n\013motion_in" +
-      "fo\030\n \001(\0132\013.MotionInfo\022\017\n\007room_id\030\002 \001(\r\022\022" +
-      "\n\nscene_time\030\013 \001(\r\022\021\n\tentity_id\030\003 \001(\r\022\027\n" +
-      "\017parent_quest_id\030\r \001(\rB\033\n\031emu.grasscutte" +
+      "roto\"\207\001\n\022EntityForceSyncReq\022\027\n\017parent_qu" +
+      "est_id\030\001 \001(\r\022 \n\013motion_info\030\002 \001(\0132\013.Moti" +
+      "onInfo\022\022\n\nscene_time\030\005 \001(\r\022\017\n\007room_id\030\t " +
+      "\001(\r\022\021\n\tentity_id\030\013 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -920,7 +928,7 @@ public final class EntityForceSyncReqOuterClass extends com.google.protobuf.Gene
     internal_static_EntityForceSyncReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EntityForceSyncReq_descriptor,
-        new java.lang.String[] { "MotionInfo", "RoomId", "SceneTime", "EntityId", "ParentQuestId", });
+        new java.lang.String[] { "ParentQuestId", "MotionInfo", "SceneTime", "RoomId", "EntityId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MotionInfoOuterClass.getDescriptor();
   }

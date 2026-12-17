@@ -31,10 +31,10 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 NAOICAHMEBA = 7;</code>
-     * @return The nAOICAHMEBA.
+     * <code>uint32 client_sequence_id = 3;</code>
+     * @return The clientSequenceId.
      */
-    int getNAOICAHMEBA();
+    int getClientSequenceId();
 
     /**
      * <code>uint64 sent_ms = 6;</code>
@@ -43,28 +43,28 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
     long getSentMs();
 
     /**
-     * <code>uint32 KIBNBAGOICF = 9;</code>
-     * @return The kIBNBAGOICF.
+     * <code>uint32 POPKNKNCGJE = 7;</code>
+     * @return The pOPKNKNCGJE.
      */
-    int getKIBNBAGOICF();
+    int getPOPKNKNCGJE();
 
     /**
-     * <code>uint32 IJAEGLBPOBJ = 10;</code>
-     * @return The iJAEGLBPOBJ.
+     * <code>uint32 _raw_length = 8;</code>
+     * @return The rawLength.
      */
-    int getIJAEGLBPOBJ();
+    int getRawLength();
 
     /**
-     * <code>uint32 client_sequence_id = 3;</code>
-     * @return The clientSequenceId.
+     * <code>uint32 _fragment_index = 9;</code>
+     * @return The fragmentIndex.
      */
-    int getClientSequenceId();
+    int getFragmentIndex();
 
     /**
-     * <code>uint32 NHBKNKEIPAB = 8;</code>
-     * @return The nHBKNKEIPAB.
+     * <code>uint32 _fragment_count = 10;</code>
+     * @return The fragmentCount.
      */
-    int getNHBKNKEIPAB();
+    int getFragmentCount();
   }
   /**
    * Protobuf type {@code PacketHead}
@@ -108,15 +108,15 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead.class, emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead.Builder.class);
     }
 
-    public static final int NAOICAHMEBA_FIELD_NUMBER = 7;
-    private int nAOICAHMEBA_ = 0;
+    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 3;
+    private int clientSequenceId_ = 0;
     /**
-     * <code>uint32 NAOICAHMEBA = 7;</code>
-     * @return The nAOICAHMEBA.
+     * <code>uint32 client_sequence_id = 3;</code>
+     * @return The clientSequenceId.
      */
     @java.lang.Override
-    public int getNAOICAHMEBA() {
-      return nAOICAHMEBA_;
+    public int getClientSequenceId() {
+      return clientSequenceId_;
     }
 
     public static final int SENT_MS_FIELD_NUMBER = 6;
@@ -130,48 +130,48 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       return sentMs_;
     }
 
-    public static final int KIBNBAGOICF_FIELD_NUMBER = 9;
-    private int kIBNBAGOICF_ = 0;
+    public static final int POPKNKNCGJE_FIELD_NUMBER = 7;
+    private int pOPKNKNCGJE_ = 0;
     /**
-     * <code>uint32 KIBNBAGOICF = 9;</code>
-     * @return The kIBNBAGOICF.
+     * <code>uint32 POPKNKNCGJE = 7;</code>
+     * @return The pOPKNKNCGJE.
      */
     @java.lang.Override
-    public int getKIBNBAGOICF() {
-      return kIBNBAGOICF_;
+    public int getPOPKNKNCGJE() {
+      return pOPKNKNCGJE_;
     }
 
-    public static final int IJAEGLBPOBJ_FIELD_NUMBER = 10;
-    private int iJAEGLBPOBJ_ = 0;
+    public static final int _RAW_LENGTH_FIELD_NUMBER = 8;
+    private int RawLength_ = 0;
     /**
-     * <code>uint32 IJAEGLBPOBJ = 10;</code>
-     * @return The iJAEGLBPOBJ.
+     * <code>uint32 _raw_length = 8;</code>
+     * @return The rawLength.
      */
     @java.lang.Override
-    public int getIJAEGLBPOBJ() {
-      return iJAEGLBPOBJ_;
+    public int getRawLength() {
+      return RawLength_;
     }
 
-    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 3;
-    private int clientSequenceId_ = 0;
+    public static final int _FRAGMENT_INDEX_FIELD_NUMBER = 9;
+    private int FragmentIndex_ = 0;
     /**
-     * <code>uint32 client_sequence_id = 3;</code>
-     * @return The clientSequenceId.
+     * <code>uint32 _fragment_index = 9;</code>
+     * @return The fragmentIndex.
      */
     @java.lang.Override
-    public int getClientSequenceId() {
-      return clientSequenceId_;
+    public int getFragmentIndex() {
+      return FragmentIndex_;
     }
 
-    public static final int NHBKNKEIPAB_FIELD_NUMBER = 8;
-    private int nHBKNKEIPAB_ = 0;
+    public static final int _FRAGMENT_COUNT_FIELD_NUMBER = 10;
+    private int FragmentCount_ = 0;
     /**
-     * <code>uint32 NHBKNKEIPAB = 8;</code>
-     * @return The nHBKNKEIPAB.
+     * <code>uint32 _fragment_count = 10;</code>
+     * @return The fragmentCount.
      */
     @java.lang.Override
-    public int getNHBKNKEIPAB() {
-      return nHBKNKEIPAB_;
+    public int getFragmentCount() {
+      return FragmentCount_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -194,17 +194,17 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       if (sentMs_ != 0L) {
         output.writeUInt64(6, sentMs_);
       }
-      if (nAOICAHMEBA_ != 0) {
-        output.writeUInt32(7, nAOICAHMEBA_);
+      if (pOPKNKNCGJE_ != 0) {
+        output.writeUInt32(7, pOPKNKNCGJE_);
       }
-      if (nHBKNKEIPAB_ != 0) {
-        output.writeUInt32(8, nHBKNKEIPAB_);
+      if (RawLength_ != 0) {
+        output.writeUInt32(8, RawLength_);
       }
-      if (kIBNBAGOICF_ != 0) {
-        output.writeUInt32(9, kIBNBAGOICF_);
+      if (FragmentIndex_ != 0) {
+        output.writeUInt32(9, FragmentIndex_);
       }
-      if (iJAEGLBPOBJ_ != 0) {
-        output.writeUInt32(10, iJAEGLBPOBJ_);
+      if (FragmentCount_ != 0) {
+        output.writeUInt32(10, FragmentCount_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(6, sentMs_);
       }
-      if (nAOICAHMEBA_ != 0) {
+      if (pOPKNKNCGJE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, nAOICAHMEBA_);
+          .computeUInt32Size(7, pOPKNKNCGJE_);
       }
-      if (nHBKNKEIPAB_ != 0) {
+      if (RawLength_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, nHBKNKEIPAB_);
+          .computeUInt32Size(8, RawLength_);
       }
-      if (kIBNBAGOICF_ != 0) {
+      if (FragmentIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, kIBNBAGOICF_);
+          .computeUInt32Size(9, FragmentIndex_);
       }
-      if (iJAEGLBPOBJ_ != 0) {
+      if (FragmentCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, iJAEGLBPOBJ_);
+          .computeUInt32Size(10, FragmentCount_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead other = (emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead) obj;
 
-      if (getNAOICAHMEBA()
-          != other.getNAOICAHMEBA()) return false;
-      if (getSentMs()
-          != other.getSentMs()) return false;
-      if (getKIBNBAGOICF()
-          != other.getKIBNBAGOICF()) return false;
-      if (getIJAEGLBPOBJ()
-          != other.getIJAEGLBPOBJ()) return false;
       if (getClientSequenceId()
           != other.getClientSequenceId()) return false;
-      if (getNHBKNKEIPAB()
-          != other.getNHBKNKEIPAB()) return false;
+      if (getSentMs()
+          != other.getSentMs()) return false;
+      if (getPOPKNKNCGJE()
+          != other.getPOPKNKNCGJE()) return false;
+      if (getRawLength()
+          != other.getRawLength()) return false;
+      if (getFragmentIndex()
+          != other.getFragmentIndex()) return false;
+      if (getFragmentCount()
+          != other.getFragmentCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,19 +281,19 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NAOICAHMEBA_FIELD_NUMBER;
-      hash = (53 * hash) + getNAOICAHMEBA();
+      hash = (37 * hash) + CLIENT_SEQUENCE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSequenceId();
       hash = (37 * hash) + SENT_MS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getSentMs());
-      hash = (37 * hash) + KIBNBAGOICF_FIELD_NUMBER;
-      hash = (53 * hash) + getKIBNBAGOICF();
-      hash = (37 * hash) + IJAEGLBPOBJ_FIELD_NUMBER;
-      hash = (53 * hash) + getIJAEGLBPOBJ();
-      hash = (37 * hash) + CLIENT_SEQUENCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSequenceId();
-      hash = (37 * hash) + NHBKNKEIPAB_FIELD_NUMBER;
-      hash = (53 * hash) + getNHBKNKEIPAB();
+      hash = (37 * hash) + POPKNKNCGJE_FIELD_NUMBER;
+      hash = (53 * hash) + getPOPKNKNCGJE();
+      hash = (37 * hash) + _RAW_LENGTH_FIELD_NUMBER;
+      hash = (53 * hash) + getRawLength();
+      hash = (37 * hash) + _FRAGMENT_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getFragmentIndex();
+      hash = (37 * hash) + _FRAGMENT_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getFragmentCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,12 +425,12 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nAOICAHMEBA_ = 0;
-        sentMs_ = 0L;
-        kIBNBAGOICF_ = 0;
-        iJAEGLBPOBJ_ = 0;
         clientSequenceId_ = 0;
-        nHBKNKEIPAB_ = 0;
+        sentMs_ = 0L;
+        pOPKNKNCGJE_ = 0;
+        RawLength_ = 0;
+        FragmentIndex_ = 0;
+        FragmentCount_ = 0;
         return this;
       }
 
@@ -465,22 +465,22 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nAOICAHMEBA_ = nAOICAHMEBA_;
+          result.clientSequenceId_ = clientSequenceId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.sentMs_ = sentMs_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.kIBNBAGOICF_ = kIBNBAGOICF_;
+          result.pOPKNKNCGJE_ = pOPKNKNCGJE_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.iJAEGLBPOBJ_ = iJAEGLBPOBJ_;
+          result.RawLength_ = RawLength_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.clientSequenceId_ = clientSequenceId_;
+          result.FragmentIndex_ = FragmentIndex_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.nHBKNKEIPAB_ = nHBKNKEIPAB_;
+          result.FragmentCount_ = FragmentCount_;
         }
       }
 
@@ -496,23 +496,23 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead other) {
         if (other == emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead.getDefaultInstance()) return this;
-        if (other.getNAOICAHMEBA() != 0) {
-          setNAOICAHMEBA(other.getNAOICAHMEBA());
+        if (other.getClientSequenceId() != 0) {
+          setClientSequenceId(other.getClientSequenceId());
         }
         if (other.getSentMs() != 0L) {
           setSentMs(other.getSentMs());
         }
-        if (other.getKIBNBAGOICF() != 0) {
-          setKIBNBAGOICF(other.getKIBNBAGOICF());
+        if (other.getPOPKNKNCGJE() != 0) {
+          setPOPKNKNCGJE(other.getPOPKNKNCGJE());
         }
-        if (other.getIJAEGLBPOBJ() != 0) {
-          setIJAEGLBPOBJ(other.getIJAEGLBPOBJ());
+        if (other.getRawLength() != 0) {
+          setRawLength(other.getRawLength());
         }
-        if (other.getClientSequenceId() != 0) {
-          setClientSequenceId(other.getClientSequenceId());
+        if (other.getFragmentIndex() != 0) {
+          setFragmentIndex(other.getFragmentIndex());
         }
-        if (other.getNHBKNKEIPAB() != 0) {
-          setNHBKNKEIPAB(other.getNHBKNKEIPAB());
+        if (other.getFragmentCount() != 0) {
+          setFragmentCount(other.getFragmentCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,7 +540,7 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
                 break;
               case 24: {
                 clientSequenceId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 24
               case 48: {
@@ -549,23 +549,23 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
                 break;
               } // case 48
               case 56: {
-                nAOICAHMEBA_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                pOPKNKNCGJE_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 56
               case 64: {
-                nHBKNKEIPAB_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                RawLength_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 64
               case 72: {
-                kIBNBAGOICF_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                FragmentIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 72
               case 80: {
-                iJAEGLBPOBJ_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                FragmentCount_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 80
               default: {
@@ -585,34 +585,34 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int nAOICAHMEBA_ ;
+      private int clientSequenceId_ ;
       /**
-       * <code>uint32 NAOICAHMEBA = 7;</code>
-       * @return The nAOICAHMEBA.
+       * <code>uint32 client_sequence_id = 3;</code>
+       * @return The clientSequenceId.
        */
       @java.lang.Override
-      public int getNAOICAHMEBA() {
-        return nAOICAHMEBA_;
+      public int getClientSequenceId() {
+        return clientSequenceId_;
       }
       /**
-       * <code>uint32 NAOICAHMEBA = 7;</code>
-       * @param value The nAOICAHMEBA to set.
+       * <code>uint32 client_sequence_id = 3;</code>
+       * @param value The clientSequenceId to set.
        * @return This builder for chaining.
        */
-      public Builder setNAOICAHMEBA(int value) {
+      public Builder setClientSequenceId(int value) {
 
-        nAOICAHMEBA_ = value;
+        clientSequenceId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NAOICAHMEBA = 7;</code>
+       * <code>uint32 client_sequence_id = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNAOICAHMEBA() {
+      public Builder clearClientSequenceId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        nAOICAHMEBA_ = 0;
+        clientSequenceId_ = 0;
         onChanged();
         return this;
       }
@@ -649,130 +649,130 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int kIBNBAGOICF_ ;
+      private int pOPKNKNCGJE_ ;
       /**
-       * <code>uint32 KIBNBAGOICF = 9;</code>
-       * @return The kIBNBAGOICF.
+       * <code>uint32 POPKNKNCGJE = 7;</code>
+       * @return The pOPKNKNCGJE.
        */
       @java.lang.Override
-      public int getKIBNBAGOICF() {
-        return kIBNBAGOICF_;
+      public int getPOPKNKNCGJE() {
+        return pOPKNKNCGJE_;
       }
       /**
-       * <code>uint32 KIBNBAGOICF = 9;</code>
-       * @param value The kIBNBAGOICF to set.
+       * <code>uint32 POPKNKNCGJE = 7;</code>
+       * @param value The pOPKNKNCGJE to set.
        * @return This builder for chaining.
        */
-      public Builder setKIBNBAGOICF(int value) {
+      public Builder setPOPKNKNCGJE(int value) {
 
-        kIBNBAGOICF_ = value;
+        pOPKNKNCGJE_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KIBNBAGOICF = 9;</code>
+       * <code>uint32 POPKNKNCGJE = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKIBNBAGOICF() {
+      public Builder clearPOPKNKNCGJE() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        kIBNBAGOICF_ = 0;
+        pOPKNKNCGJE_ = 0;
         onChanged();
         return this;
       }
 
-      private int iJAEGLBPOBJ_ ;
+      private int RawLength_ ;
       /**
-       * <code>uint32 IJAEGLBPOBJ = 10;</code>
-       * @return The iJAEGLBPOBJ.
+       * <code>uint32 _raw_length = 8;</code>
+       * @return The rawLength.
        */
       @java.lang.Override
-      public int getIJAEGLBPOBJ() {
-        return iJAEGLBPOBJ_;
+      public int getRawLength() {
+        return RawLength_;
       }
       /**
-       * <code>uint32 IJAEGLBPOBJ = 10;</code>
-       * @param value The iJAEGLBPOBJ to set.
+       * <code>uint32 _raw_length = 8;</code>
+       * @param value The rawLength to set.
        * @return This builder for chaining.
        */
-      public Builder setIJAEGLBPOBJ(int value) {
+      public Builder setRawLength(int value) {
 
-        iJAEGLBPOBJ_ = value;
+        RawLength_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IJAEGLBPOBJ = 10;</code>
+       * <code>uint32 _raw_length = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIJAEGLBPOBJ() {
+      public Builder clearRawLength() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        iJAEGLBPOBJ_ = 0;
+        RawLength_ = 0;
         onChanged();
         return this;
       }
 
-      private int clientSequenceId_ ;
+      private int FragmentIndex_ ;
       /**
-       * <code>uint32 client_sequence_id = 3;</code>
-       * @return The clientSequenceId.
+       * <code>uint32 _fragment_index = 9;</code>
+       * @return The fragmentIndex.
        */
       @java.lang.Override
-      public int getClientSequenceId() {
-        return clientSequenceId_;
+      public int getFragmentIndex() {
+        return FragmentIndex_;
       }
       /**
-       * <code>uint32 client_sequence_id = 3;</code>
-       * @param value The clientSequenceId to set.
+       * <code>uint32 _fragment_index = 9;</code>
+       * @param value The fragmentIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setClientSequenceId(int value) {
+      public Builder setFragmentIndex(int value) {
 
-        clientSequenceId_ = value;
+        FragmentIndex_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 client_sequence_id = 3;</code>
+       * <code>uint32 _fragment_index = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearClientSequenceId() {
+      public Builder clearFragmentIndex() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        clientSequenceId_ = 0;
+        FragmentIndex_ = 0;
         onChanged();
         return this;
       }
 
-      private int nHBKNKEIPAB_ ;
+      private int FragmentCount_ ;
       /**
-       * <code>uint32 NHBKNKEIPAB = 8;</code>
-       * @return The nHBKNKEIPAB.
+       * <code>uint32 _fragment_count = 10;</code>
+       * @return The fragmentCount.
        */
       @java.lang.Override
-      public int getNHBKNKEIPAB() {
-        return nHBKNKEIPAB_;
+      public int getFragmentCount() {
+        return FragmentCount_;
       }
       /**
-       * <code>uint32 NHBKNKEIPAB = 8;</code>
-       * @param value The nHBKNKEIPAB to set.
+       * <code>uint32 _fragment_count = 10;</code>
+       * @param value The fragmentCount to set.
        * @return This builder for chaining.
        */
-      public Builder setNHBKNKEIPAB(int value) {
+      public Builder setFragmentCount(int value) {
 
-        nHBKNKEIPAB_ = value;
+        FragmentCount_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NHBKNKEIPAB = 8;</code>
+       * <code>uint32 _fragment_count = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNHBKNKEIPAB() {
+      public Builder clearFragmentCount() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        nHBKNKEIPAB_ = 0;
+        FragmentCount_ = 0;
         onChanged();
         return this;
       }
@@ -842,11 +842,12 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020PacketHead.proto\"\215\001\n\nPacketHead\022\023\n\013NAO" +
-      "ICAHMEBA\030\007 \001(\r\022\017\n\007sent_ms\030\006 \001(\004\022\023\n\013KIBNB" +
-      "AGOICF\030\t \001(\r\022\023\n\013IJAEGLBPOBJ\030\n \001(\r\022\032\n\022cli" +
-      "ent_sequence_id\030\003 \001(\r\022\023\n\013NHBKNKEIPAB\030\010 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\020PacketHead.proto\"\225\001\n\nPacketHead\022\032\n\022cli" +
+      "ent_sequence_id\030\003 \001(\r\022\017\n\007sent_ms\030\006 \001(\004\022\023" +
+      "\n\013POPKNKNCGJE\030\007 \001(\r\022\023\n\013_raw_length\030\010 \001(\r" +
+      "\022\027\n\017_fragment_index\030\t \001(\r\022\027\n\017_fragment_c" +
+      "ount\030\n \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -857,7 +858,7 @@ public final class PacketHeadOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_PacketHead_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PacketHead_descriptor,
-        new java.lang.String[] { "NAOICAHMEBA", "SentMs", "KIBNBAGOICF", "IJAEGLBPOBJ", "ClientSequenceId", "NHBKNKEIPAB", });
+        new java.lang.String[] { "ClientSequenceId", "SentMs", "POPKNKNCGJE", "RawLength", "FragmentIndex", "FragmentCount", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

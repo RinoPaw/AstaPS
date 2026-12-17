@@ -31,27 +31,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> 
-        getFACMDMDINJOList();
+    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> 
+        getJBNCMPJEBHEList();
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getFACMDMDINJO(int index);
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getJBNCMPJEBHE(int index);
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
-    int getFACMDMDINJOCount();
+    int getJBNCMPJEBHECount();
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-        getFACMDMDINJOOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+        getJBNCMPJEBHEOrBuilderList();
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getFACMDMDINJOOrBuilder(
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getJBNCMPJEBHEOrBuilder(
         int index);
   }
   /**
@@ -76,7 +76,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       super(builder);
     }
     private BeyondParamValueDictConst() {
-      fACMDMDINJO_ = java.util.Collections.emptyList();
+      jBNCMPJEBHE_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -97,45 +97,45 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
               emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst.Builder.class);
     }
 
-    public static final int FACMDMDINJO_FIELD_NUMBER = 1;
+    public static final int JBNCMPJEBHE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> fACMDMDINJO_;
+    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> jBNCMPJEBHE_;
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getFACMDMDINJOList() {
-      return fACMDMDINJO_;
+    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getJBNCMPJEBHEList() {
+      return jBNCMPJEBHE_;
     }
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-        getFACMDMDINJOOrBuilderList() {
-      return fACMDMDINJO_;
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+        getJBNCMPJEBHEOrBuilderList() {
+      return jBNCMPJEBHE_;
     }
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
     @java.lang.Override
-    public int getFACMDMDINJOCount() {
-      return fACMDMDINJO_.size();
+    public int getJBNCMPJEBHECount() {
+      return jBNCMPJEBHE_.size();
     }
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getFACMDMDINJO(int index) {
-      return fACMDMDINJO_.get(index);
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getJBNCMPJEBHE(int index) {
+      return jBNCMPJEBHE_.get(index);
     }
     /**
-     * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+     * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getFACMDMDINJOOrBuilder(
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getJBNCMPJEBHEOrBuilder(
         int index) {
-      return fACMDMDINJO_.get(index);
+      return jBNCMPJEBHE_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,8 +152,8 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < fACMDMDINJO_.size(); i++) {
-        output.writeMessage(1, fACMDMDINJO_.get(i));
+      for (int i = 0; i < jBNCMPJEBHE_.size(); i++) {
+        output.writeMessage(1, jBNCMPJEBHE_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,10 +161,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       int size = 0;
 
           {
-            final int count = fACMDMDINJO_.size();
+            final int count = jBNCMPJEBHE_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(fACMDMDINJO_.get(i));
+                .computeMessageSizeNoTag(jBNCMPJEBHE_.get(i));
             }
             size += 1 * count;
           }
@@ -192,8 +192,8 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst) obj;
 
-      if (!getFACMDMDINJOList()
-          .equals(other.getFACMDMDINJOList())) return false;
+      if (!getJBNCMPJEBHEList()
+          .equals(other.getJBNCMPJEBHEList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,9 +205,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getFACMDMDINJOCount() > 0) {
-        hash = (37 * hash) + FACMDMDINJO_FIELD_NUMBER;
-        hash = (53 * hash) + getFACMDMDINJOList().hashCode();
+      if (getJBNCMPJEBHECount() > 0) {
+        hash = (37 * hash) + JBNCMPJEBHE_FIELD_NUMBER;
+        hash = (53 * hash) + getJBNCMPJEBHEList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -340,11 +340,11 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (fACMDMDINJOBuilder_ == null) {
-          fACMDMDINJO_ = java.util.Collections.emptyList();
+        if (jBNCMPJEBHEBuilder_ == null) {
+          jBNCMPJEBHE_ = java.util.Collections.emptyList();
         } else {
-          fACMDMDINJO_ = null;
-          fACMDMDINJOBuilder_.clear();
+          jBNCMPJEBHE_ = null;
+          jBNCMPJEBHEBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -380,14 +380,14 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst result) {
-        if (fACMDMDINJOBuilder_ == null) {
+        if (jBNCMPJEBHEBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            fACMDMDINJO_ = java.util.Collections.unmodifiableList(fACMDMDINJO_);
+            jBNCMPJEBHE_ = java.util.Collections.unmodifiableList(jBNCMPJEBHE_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.fACMDMDINJO_ = fACMDMDINJO_;
+          result.jBNCMPJEBHE_ = jBNCMPJEBHE_;
         } else {
-          result.fACMDMDINJO_ = fACMDMDINJOBuilder_.build();
+          result.jBNCMPJEBHE_ = jBNCMPJEBHEBuilder_.build();
         }
       }
 
@@ -407,29 +407,29 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst other) {
         if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst.getDefaultInstance()) return this;
-        if (fACMDMDINJOBuilder_ == null) {
-          if (!other.fACMDMDINJO_.isEmpty()) {
-            if (fACMDMDINJO_.isEmpty()) {
-              fACMDMDINJO_ = other.fACMDMDINJO_;
+        if (jBNCMPJEBHEBuilder_ == null) {
+          if (!other.jBNCMPJEBHE_.isEmpty()) {
+            if (jBNCMPJEBHE_.isEmpty()) {
+              jBNCMPJEBHE_ = other.jBNCMPJEBHE_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureFACMDMDINJOIsMutable();
-              fACMDMDINJO_.addAll(other.fACMDMDINJO_);
+              ensureJBNCMPJEBHEIsMutable();
+              jBNCMPJEBHE_.addAll(other.jBNCMPJEBHE_);
             }
             onChanged();
           }
         } else {
-          if (!other.fACMDMDINJO_.isEmpty()) {
-            if (fACMDMDINJOBuilder_.isEmpty()) {
-              fACMDMDINJOBuilder_.dispose();
-              fACMDMDINJOBuilder_ = null;
-              fACMDMDINJO_ = other.fACMDMDINJO_;
+          if (!other.jBNCMPJEBHE_.isEmpty()) {
+            if (jBNCMPJEBHEBuilder_.isEmpty()) {
+              jBNCMPJEBHEBuilder_.dispose();
+              jBNCMPJEBHEBuilder_ = null;
+              jBNCMPJEBHE_ = other.jBNCMPJEBHE_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              fACMDMDINJOBuilder_ = 
+              jBNCMPJEBHEBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetFACMDMDINJOFieldBuilder() : null;
+                   internalGetJBNCMPJEBHEFieldBuilder() : null;
             } else {
-              fACMDMDINJOBuilder_.addAllMessages(other.fACMDMDINJO_);
+              jBNCMPJEBHEBuilder_.addAllMessages(other.jBNCMPJEBHE_);
             }
           }
         }
@@ -458,15 +458,15 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK m =
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.parser(),
+                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.parser(),
                         extensionRegistry);
-                if (fACMDMDINJOBuilder_ == null) {
-                  ensureFACMDMDINJOIsMutable();
-                  fACMDMDINJO_.add(m);
+                if (jBNCMPJEBHEBuilder_ == null) {
+                  ensureJBNCMPJEBHEIsMutable();
+                  jBNCMPJEBHE_.add(m);
                 } else {
-                  fACMDMDINJOBuilder_.addMessage(m);
+                  jBNCMPJEBHEBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -487,238 +487,238 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> fACMDMDINJO_ =
+      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> jBNCMPJEBHE_ =
         java.util.Collections.emptyList();
-      private void ensureFACMDMDINJOIsMutable() {
+      private void ensureJBNCMPJEBHEIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          fACMDMDINJO_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK>(fACMDMDINJO_);
+          jBNCMPJEBHE_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue>(jBNCMPJEBHE_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> fACMDMDINJOBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> jBNCMPJEBHEBuilder_;
 
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getFACMDMDINJOList() {
-        if (fACMDMDINJOBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(fACMDMDINJO_);
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getJBNCMPJEBHEList() {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(jBNCMPJEBHE_);
         } else {
-          return fACMDMDINJOBuilder_.getMessageList();
+          return jBNCMPJEBHEBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public int getFACMDMDINJOCount() {
-        if (fACMDMDINJOBuilder_ == null) {
-          return fACMDMDINJO_.size();
+      public int getJBNCMPJEBHECount() {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          return jBNCMPJEBHE_.size();
         } else {
-          return fACMDMDINJOBuilder_.getCount();
+          return jBNCMPJEBHEBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getFACMDMDINJO(int index) {
-        if (fACMDMDINJOBuilder_ == null) {
-          return fACMDMDINJO_.get(index);
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getJBNCMPJEBHE(int index) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          return jBNCMPJEBHE_.get(index);
         } else {
-          return fACMDMDINJOBuilder_.getMessage(index);
+          return jBNCMPJEBHEBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder setFACMDMDINJO(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (fACMDMDINJOBuilder_ == null) {
+      public Builder setJBNCMPJEBHE(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (jBNCMPJEBHEBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.set(index, value);
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.set(index, value);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.setMessage(index, value);
+          jBNCMPJEBHEBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder setFACMDMDINJO(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (fACMDMDINJOBuilder_ == null) {
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.set(index, builderForValue.build());
+      public Builder setJBNCMPJEBHE(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.set(index, builderForValue.build());
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.setMessage(index, builderForValue.build());
+          jBNCMPJEBHEBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder addFACMDMDINJO(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (fACMDMDINJOBuilder_ == null) {
+      public Builder addJBNCMPJEBHE(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (jBNCMPJEBHEBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.add(value);
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.add(value);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.addMessage(value);
+          jBNCMPJEBHEBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder addFACMDMDINJO(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (fACMDMDINJOBuilder_ == null) {
+      public Builder addJBNCMPJEBHE(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (jBNCMPJEBHEBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.add(index, value);
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.add(index, value);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.addMessage(index, value);
+          jBNCMPJEBHEBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder addFACMDMDINJO(
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (fACMDMDINJOBuilder_ == null) {
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.add(builderForValue.build());
+      public Builder addJBNCMPJEBHE(
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.add(builderForValue.build());
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.addMessage(builderForValue.build());
+          jBNCMPJEBHEBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder addFACMDMDINJO(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (fACMDMDINJOBuilder_ == null) {
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.add(index, builderForValue.build());
+      public Builder addJBNCMPJEBHE(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.add(index, builderForValue.build());
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.addMessage(index, builderForValue.build());
+          jBNCMPJEBHEBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder addAllFACMDMDINJO(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> values) {
-        if (fACMDMDINJOBuilder_ == null) {
-          ensureFACMDMDINJOIsMutable();
+      public Builder addAllJBNCMPJEBHE(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> values) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          ensureJBNCMPJEBHEIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, fACMDMDINJO_);
+              values, jBNCMPJEBHE_);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.addAllMessages(values);
+          jBNCMPJEBHEBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder clearFACMDMDINJO() {
-        if (fACMDMDINJOBuilder_ == null) {
-          fACMDMDINJO_ = java.util.Collections.emptyList();
+      public Builder clearJBNCMPJEBHE() {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          jBNCMPJEBHE_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.clear();
+          jBNCMPJEBHEBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public Builder removeFACMDMDINJO(int index) {
-        if (fACMDMDINJOBuilder_ == null) {
-          ensureFACMDMDINJOIsMutable();
-          fACMDMDINJO_.remove(index);
+      public Builder removeJBNCMPJEBHE(int index) {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          ensureJBNCMPJEBHEIsMutable();
+          jBNCMPJEBHE_.remove(index);
           onChanged();
         } else {
-          fACMDMDINJOBuilder_.remove(index);
+          jBNCMPJEBHEBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder getFACMDMDINJOBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder getJBNCMPJEBHEBuilder(
           int index) {
-        return internalGetFACMDMDINJOFieldBuilder().getBuilder(index);
+        return internalGetJBNCMPJEBHEFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getFACMDMDINJOOrBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getJBNCMPJEBHEOrBuilder(
           int index) {
-        if (fACMDMDINJOBuilder_ == null) {
-          return fACMDMDINJO_.get(index);  } else {
-          return fACMDMDINJOBuilder_.getMessageOrBuilder(index);
+        if (jBNCMPJEBHEBuilder_ == null) {
+          return jBNCMPJEBHE_.get(index);  } else {
+          return jBNCMPJEBHEBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-           getFACMDMDINJOOrBuilderList() {
-        if (fACMDMDINJOBuilder_ != null) {
-          return fACMDMDINJOBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+           getJBNCMPJEBHEOrBuilderList() {
+        if (jBNCMPJEBHEBuilder_ != null) {
+          return jBNCMPJEBHEBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(fACMDMDINJO_);
+          return java.util.Collections.unmodifiableList(jBNCMPJEBHE_);
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addFACMDMDINJOBuilder() {
-        return internalGetFACMDMDINJOFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addJBNCMPJEBHEBuilder() {
+        return internalGetJBNCMPJEBHEFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addFACMDMDINJOBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addJBNCMPJEBHEBuilder(
           int index) {
-        return internalGetFACMDMDINJOFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
+        return internalGetJBNCMPJEBHEFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .ABFMGNFBCOK FACMDMDINJO = 1;</code>
+       * <code>repeated .BeyondServerParamValue JBNCMPJEBHE = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder> 
-           getFACMDMDINJOBuilderList() {
-        return internalGetFACMDMDINJOFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder> 
+           getJBNCMPJEBHEBuilderList() {
+        return internalGetJBNCMPJEBHEFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-          internalGetFACMDMDINJOFieldBuilder() {
-        if (fACMDMDINJOBuilder_ == null) {
-          fACMDMDINJOBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder>(
-                  fACMDMDINJO_,
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+          internalGetJBNCMPJEBHEFieldBuilder() {
+        if (jBNCMPJEBHEBuilder_ == null) {
+          jBNCMPJEBHEBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder>(
+                  jBNCMPJEBHE_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          fACMDMDINJO_ = null;
+          jBNCMPJEBHE_ = null;
         }
-        return fACMDMDINJOBuilder_;
+        return jBNCMPJEBHEBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:BeyondParamValueDictConst)
@@ -772,778 +772,32 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
   }
 
-  public interface BeyondParamValueStructListConstOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:BeyondParamValueStructListConst)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> 
-        getPGOCCPDHGNHList();
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getPGOCCPDHGNH(int index);
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    int getPGOCCPDHGNHCount();
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-        getPGOCCPDHGNHOrBuilderList();
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getPGOCCPDHGNHOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code BeyondParamValueStructListConst}
-   */
-  public static final class BeyondParamValueStructListConst extends
-      com.google.protobuf.GeneratedMessage implements
-      // @@protoc_insertion_point(message_implements:BeyondParamValueStructListConst)
-      BeyondParamValueStructListConstOrBuilder {
-  private static final long serialVersionUID = 0L;
-    static {
-      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-        /* major= */ 4,
-        /* minor= */ 36,
-        /* patch= */ 2,
-        /* suffix= */ "",
-        "BeyondParamValueStructListConst");
-    }
-    // Use BeyondParamValueStructListConst.newBuilder() to construct.
-    private BeyondParamValueStructListConst(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-      super(builder);
-    }
-    private BeyondParamValueStructListConst() {
-      pGOCCPDHGNH_ = java.util.Collections.emptyList();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.Builder.class);
-    }
-
-    public static final int PGOCCPDHGNH_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> pGOCCPDHGNH_;
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getPGOCCPDHGNHList() {
-      return pGOCCPDHGNH_;
-    }
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-        getPGOCCPDHGNHOrBuilderList() {
-      return pGOCCPDHGNH_;
-    }
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    @java.lang.Override
-    public int getPGOCCPDHGNHCount() {
-      return pGOCCPDHGNH_.size();
-    }
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getPGOCCPDHGNH(int index) {
-      return pGOCCPDHGNH_.get(index);
-    }
-    /**
-     * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getPGOCCPDHGNHOrBuilder(
-        int index) {
-      return pGOCCPDHGNH_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < pGOCCPDHGNH_.size(); i++) {
-        output.writeMessage(1, pGOCCPDHGNH_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-    private int computeSerializedSize_0() {
-      int size = 0;
-
-          {
-            final int count = pGOCCPDHGNH_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(pGOCCPDHGNH_.get(i));
-            }
-            size += 1 * count;
-          }
-      return size;
-    }
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      size += computeSerializedSize_0();
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst)) {
-        return super.equals(obj);
-      }
-      emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst) obj;
-
-      if (!getPGOCCPDHGNHList()
-          .equals(other.getPGOCCPDHGNHList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPGOCCPDHGNHCount() > 0) {
-        hash = (37 * hash) + PGOCCPDHGNH_FIELD_NUMBER;
-        hash = (53 * hash) + getPGOCCPDHGNHList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code BeyondParamValueStructListConst}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:BeyondParamValueStructListConst)
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConstOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.Builder.class);
-      }
-
-      // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        if (pGOCCPDHGNHBuilder_ == null) {
-          pGOCCPDHGNH_ = java.util.Collections.emptyList();
-        } else {
-          pGOCCPDHGNH_ = null;
-          pGOCCPDHGNHBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstanceForType() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst build() {
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst buildPartial() {
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            pGOCCPDHGNH_ = java.util.Collections.unmodifiableList(pGOCCPDHGNH_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.pGOCCPDHGNH_ = pGOCCPDHGNH_;
-        } else {
-          result.pGOCCPDHGNH_ = pGOCCPDHGNHBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result) {
-        int from_bitField0_ = bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst) {
-          return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst other) {
-        if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.getDefaultInstance()) return this;
-        if (pGOCCPDHGNHBuilder_ == null) {
-          if (!other.pGOCCPDHGNH_.isEmpty()) {
-            if (pGOCCPDHGNH_.isEmpty()) {
-              pGOCCPDHGNH_ = other.pGOCCPDHGNH_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensurePGOCCPDHGNHIsMutable();
-              pGOCCPDHGNH_.addAll(other.pGOCCPDHGNH_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.pGOCCPDHGNH_.isEmpty()) {
-            if (pGOCCPDHGNHBuilder_.isEmpty()) {
-              pGOCCPDHGNHBuilder_.dispose();
-              pGOCCPDHGNHBuilder_ = null;
-              pGOCCPDHGNH_ = other.pGOCCPDHGNH_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              pGOCCPDHGNHBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetPGOCCPDHGNHFieldBuilder() : null;
-            } else {
-              pGOCCPDHGNHBuilder_.addAllMessages(other.pGOCCPDHGNH_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        java.util.Objects.requireNonNull(extensionRegistry);
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.parser(),
-                        extensionRegistry);
-                if (pGOCCPDHGNHBuilder_ == null) {
-                  ensurePGOCCPDHGNHIsMutable();
-                  pGOCCPDHGNH_.add(m);
-                } else {
-                  pGOCCPDHGNHBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> pGOCCPDHGNH_ =
-        java.util.Collections.emptyList();
-      private void ensurePGOCCPDHGNHIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          pGOCCPDHGNH_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK>(pGOCCPDHGNH_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> pGOCCPDHGNHBuilder_;
-
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getPGOCCPDHGNHList() {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(pGOCCPDHGNH_);
-        } else {
-          return pGOCCPDHGNHBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public int getPGOCCPDHGNHCount() {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          return pGOCCPDHGNH_.size();
-        } else {
-          return pGOCCPDHGNHBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getPGOCCPDHGNH(int index) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          return pGOCCPDHGNH_.get(index);
-        } else {
-          return pGOCCPDHGNHBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder setPGOCCPDHGNH(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.set(index, value);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder setPGOCCPDHGNH(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder addPGOCCPDHGNH(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.add(value);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder addPGOCCPDHGNH(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.add(index, value);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder addPGOCCPDHGNH(
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.add(builderForValue.build());
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder addPGOCCPDHGNH(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder addAllPGOCCPDHGNH(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> values) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          ensurePGOCCPDHGNHIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, pGOCCPDHGNH_);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder clearPGOCCPDHGNH() {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          pGOCCPDHGNH_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public Builder removePGOCCPDHGNH(int index) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          ensurePGOCCPDHGNHIsMutable();
-          pGOCCPDHGNH_.remove(index);
-          onChanged();
-        } else {
-          pGOCCPDHGNHBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder getPGOCCPDHGNHBuilder(
-          int index) {
-        return internalGetPGOCCPDHGNHFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getPGOCCPDHGNHOrBuilder(
-          int index) {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          return pGOCCPDHGNH_.get(index);  } else {
-          return pGOCCPDHGNHBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-           getPGOCCPDHGNHOrBuilderList() {
-        if (pGOCCPDHGNHBuilder_ != null) {
-          return pGOCCPDHGNHBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(pGOCCPDHGNH_);
-        }
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addPGOCCPDHGNHBuilder() {
-        return internalGetPGOCCPDHGNHFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addPGOCCPDHGNHBuilder(
-          int index) {
-        return internalGetPGOCCPDHGNHFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ABFMGNFBCOK PGOCCPDHGNH = 1;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder> 
-           getPGOCCPDHGNHBuilderList() {
-        return internalGetPGOCCPDHGNHFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
-          internalGetPGOCCPDHGNHFieldBuilder() {
-        if (pGOCCPDHGNHBuilder_ == null) {
-          pGOCCPDHGNHBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder>(
-                  pGOCCPDHGNH_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          pGOCCPDHGNH_ = null;
-        }
-        return pGOCCPDHGNHBuilder_;
-      }
-
-      // @@protoc_insertion_point(builder_scope:BeyondParamValueStructListConst)
-    }
-
-    // @@protoc_insertion_point(class_scope:BeyondParamValueStructListConst)
-    private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst();
-    }
-
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<BeyondParamValueStructListConst>
-        PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueStructListConst>() {
-      @java.lang.Override
-      public BeyondParamValueStructListConst parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<BeyondParamValueStructListConst> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<BeyondParamValueStructListConst> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface BeyondParamValueStructConstOrBuilder extends
       // @@protoc_insertion_point(interface_extends:BeyondParamValueStructConst)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> 
+    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> 
         getMemberListList();
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getMemberList(int index);
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getMemberList(int index);
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     int getMemberListCount();
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
         getMemberListOrBuilderList();
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getMemberListOrBuilder(
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getMemberListOrBuilder(
         int index);
   }
   /**
@@ -1591,41 +845,41 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
     public static final int MEMBER_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> memberList_;
+    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> memberList_;
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getMemberListList() {
+    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getMemberListList() {
       return memberList_;
     }
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
         getMemberListOrBuilderList() {
       return memberList_;
     }
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     @java.lang.Override
     public int getMemberListCount() {
       return memberList_.size();
     }
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getMemberList(int index) {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getMemberList(int index) {
       return memberList_.get(index);
     }
     /**
-     * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+     * <code>repeated .BeyondServerParamValue member_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getMemberListOrBuilder(
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getMemberListOrBuilder(
         int index) {
       return memberList_.get(index);
     }
@@ -1950,9 +1204,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK m =
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.parser(),
+                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.parser(),
                         extensionRegistry);
                 if (memberListBuilder_ == null) {
                   ensureMemberListIsMutable();
@@ -1979,22 +1233,22 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> memberList_ =
+      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> memberList_ =
         java.util.Collections.emptyList();
       private void ensureMemberListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          memberList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK>(memberList_);
+          memberList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue>(memberList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> memberListBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> memberListBuilder_;
 
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> getMemberListList() {
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getMemberListList() {
         if (memberListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(memberList_);
         } else {
@@ -2002,7 +1256,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public int getMemberListCount() {
         if (memberListBuilder_ == null) {
@@ -2012,9 +1266,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getMemberList(int index) {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getMemberList(int index) {
         if (memberListBuilder_ == null) {
           return memberList_.get(index);
         } else {
@@ -2022,10 +1276,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder setMemberList(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
         if (memberListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureMemberListIsMutable();
@@ -2037,10 +1291,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder setMemberList(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
         if (memberListBuilder_ == null) {
           ensureMemberListIsMutable();
           memberList_.set(index, builderForValue.build());
@@ -2051,9 +1305,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public Builder addMemberList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
+      public Builder addMemberList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
         if (memberListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureMemberListIsMutable();
@@ -2065,10 +1319,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder addMemberList(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK value) {
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
         if (memberListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureMemberListIsMutable();
@@ -2080,10 +1334,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder addMemberList(
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
         if (memberListBuilder_ == null) {
           ensureMemberListIsMutable();
           memberList_.add(builderForValue.build());
@@ -2094,10 +1348,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder addMemberList(
-          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
         if (memberListBuilder_ == null) {
           ensureMemberListIsMutable();
           memberList_.add(index, builderForValue.build());
@@ -2108,10 +1362,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder addAllMemberList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> values) {
         if (memberListBuilder_ == null) {
           ensureMemberListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -2123,7 +1377,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder clearMemberList() {
         if (memberListBuilder_ == null) {
@@ -2136,7 +1390,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
       public Builder removeMemberList(int index) {
         if (memberListBuilder_ == null) {
@@ -2149,16 +1403,16 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder getMemberListBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder getMemberListBuilder(
           int index) {
         return internalGetMemberListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder getMemberListOrBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getMemberListOrBuilder(
           int index) {
         if (memberListBuilder_ == null) {
           return memberList_.get(index);  } else {
@@ -2166,9 +1420,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
            getMemberListOrBuilderList() {
         if (memberListBuilder_ != null) {
           return memberListBuilder_.getMessageOrBuilderList();
@@ -2177,33 +1431,33 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addMemberListBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addMemberListBuilder() {
         return internalGetMemberListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
+            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder addMemberListBuilder(
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addMemberListBuilder(
           int index) {
         return internalGetMemberListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance());
+            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .ABFMGNFBCOK member_list = 1;</code>
+       * <code>repeated .BeyondServerParamValue member_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder> 
            getMemberListBuilderList() {
         return internalGetMemberListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
           internalGetMemberListFieldBuilder() {
         if (memberListBuilder_ == null) {
           memberListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder>(
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder>(
                   memberList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -2264,35 +1518,781 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
   }
 
-  public interface ABFMGNFBCOKOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:ABFMGNFBCOK)
+  public interface BeyondParamValueStructListConstOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:BeyondParamValueStructListConst)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-     * @return Whether the kGEKOKKHFMG field is set.
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
      */
-    boolean hasKGEKOKKHFMG();
+    java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> 
+        getStructListList();
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-     * @return The kGEKOKKHFMG.
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
      */
-    emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK getKGEKOKKHFMG();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getStructList(int index);
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
      */
-    emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder();
+    int getStructListCount();
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+        getStructListOrBuilderList();
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getStructListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code BeyondParamValueStructListConst}
+   */
+  public static final class BeyondParamValueStructListConst extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:BeyondParamValueStructListConst)
+      BeyondParamValueStructListConstOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "BeyondParamValueStructListConst");
+    }
+    // Use BeyondParamValueStructListConst.newBuilder() to construct.
+    private BeyondParamValueStructListConst(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private BeyondParamValueStructListConst() {
+      structList_ = java.util.Collections.emptyList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.Builder.class);
+    }
+
+    public static final int STRUCT_LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_;
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getStructListList() {
+      return structList_;
+    }
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+        getStructListOrBuilderList() {
+      return structList_;
+    }
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    @java.lang.Override
+    public int getStructListCount() {
+      return structList_.size();
+    }
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getStructList(int index) {
+      return structList_.get(index);
+    }
+    /**
+     * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getStructListOrBuilder(
+        int index) {
+      return structList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < structList_.size(); i++) {
+        output.writeMessage(1, structList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = structList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(structList_.get(i));
+            }
+            size += 1 * count;
+          }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst) obj;
+
+      if (!getStructListList()
+          .equals(other.getStructListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getStructListCount() > 0) {
+        hash = (37 * hash) + STRUCT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getStructListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code BeyondParamValueStructListConst}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:BeyondParamValueStructListConst)
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConstOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (structListBuilder_ == null) {
+          structList_ = java.util.Collections.emptyList();
+        } else {
+          structList_ = null;
+          structListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondParamValueStructListConst_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst build() {
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst buildPartial() {
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result) {
+        if (structListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            structList_ = java.util.Collections.unmodifiableList(structList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.structList_ = structList_;
+        } else {
+          result.structList_ = structListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst) {
+          return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst other) {
+        if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst.getDefaultInstance()) return this;
+        if (structListBuilder_ == null) {
+          if (!other.structList_.isEmpty()) {
+            if (structList_.isEmpty()) {
+              structList_ = other.structList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureStructListIsMutable();
+              structList_.addAll(other.structList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.structList_.isEmpty()) {
+            if (structListBuilder_.isEmpty()) {
+              structListBuilder_.dispose();
+              structListBuilder_ = null;
+              structList_ = other.structList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              structListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetStructListFieldBuilder() : null;
+            } else {
+              structListBuilder_.addAllMessages(other.structList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.parser(),
+                        extensionRegistry);
+                if (structListBuilder_ == null) {
+                  ensureStructListIsMutable();
+                  structList_.add(m);
+                } else {
+                  structListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_ =
+        java.util.Collections.emptyList();
+      private void ensureStructListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          structList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue>(structList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> structListBuilder_;
+
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> getStructListList() {
+        if (structListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(structList_);
+        } else {
+          return structListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public int getStructListCount() {
+        if (structListBuilder_ == null) {
+          return structList_.size();
+        } else {
+          return structListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getStructList(int index) {
+        if (structListBuilder_ == null) {
+          return structList_.get(index);
+        } else {
+          return structListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder setStructList(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (structListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStructListIsMutable();
+          structList_.set(index, value);
+          onChanged();
+        } else {
+          structListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder setStructList(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (structListBuilder_ == null) {
+          ensureStructListIsMutable();
+          structList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          structListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder addStructList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (structListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStructListIsMutable();
+          structList_.add(value);
+          onChanged();
+        } else {
+          structListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder addStructList(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue value) {
+        if (structListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStructListIsMutable();
+          structList_.add(index, value);
+          onChanged();
+        } else {
+          structListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder addStructList(
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (structListBuilder_ == null) {
+          ensureStructListIsMutable();
+          structList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          structListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder addStructList(
+          int index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder builderForValue) {
+        if (structListBuilder_ == null) {
+          ensureStructListIsMutable();
+          structList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          structListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder addAllStructList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> values) {
+        if (structListBuilder_ == null) {
+          ensureStructListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, structList_);
+          onChanged();
+        } else {
+          structListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder clearStructList() {
+        if (structListBuilder_ == null) {
+          structList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          structListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public Builder removeStructList(int index) {
+        if (structListBuilder_ == null) {
+          ensureStructListIsMutable();
+          structList_.remove(index);
+          onChanged();
+        } else {
+          structListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder getStructListBuilder(
+          int index) {
+        return internalGetStructListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder getStructListOrBuilder(
+          int index) {
+        if (structListBuilder_ == null) {
+          return structList_.get(index);  } else {
+          return structListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+           getStructListOrBuilderList() {
+        if (structListBuilder_ != null) {
+          return structListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(structList_);
+        }
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addStructListBuilder() {
+        return internalGetStructListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder addStructListBuilder(
+          int index) {
+        return internalGetStructListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondServerParamValue struct_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder> 
+           getStructListBuilderList() {
+        return internalGetStructListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder> 
+          internalGetStructListFieldBuilder() {
+        if (structListBuilder_ == null) {
+          structListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder>(
+                  structList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          structList_ = null;
+        }
+        return structListBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:BeyondParamValueStructListConst)
+    }
+
+    // @@protoc_insertion_point(class_scope:BeyondParamValueStructListConst)
+    private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst();
+    }
+
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BeyondParamValueStructListConst>
+        PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueStructListConst>() {
+      @java.lang.Override
+      public BeyondParamValueStructListConst parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BeyondParamValueStructListConst> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BeyondParamValueStructListConst> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructListConst getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BeyondServerParamValueOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:BeyondServerParamValue)
+      com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-     * @return The enum numeric value on the wire for iMBIHDBGJHK.
+     * <code>.BeyondParamEnumType param_type = 1;</code>
+     * @return The enum numeric value on the wire for paramType.
      */
-    int getIMBIHDBGJHKValue();
+    int getParamTypeValue();
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-     * @return The iMBIHDBGJHK.
+     * <code>.BeyondParamEnumType param_type = 1;</code>
+     * @return The paramType.
      */
-    emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD getIMBIHDBGJHK();
+    emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType getParamType();
+
+    /**
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+     * @return Whether the pMHEHOMNGDK field is set.
+     */
+    boolean hasPMHEHOMNGDK();
+    /**
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+     * @return The pMHEHOMNGDK.
+     */
+    emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig getPMHEHOMNGDK();
+    /**
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+     */
+    emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder getPMHEHOMNGDKOrBuilder();
 
     /**
      * <code>._BeyondParamValueEntity beyond_param_value_entity = 11;</code>
@@ -2460,19 +2460,19 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     emu.grasscutter.net.proto.BeyondParamValueStringList._BeyondParamValueStringListOrBuilder getBeyondParamValueStringListOrBuilder();
 
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      * @return Whether the beyondParamValueVector3 field is set.
      */
     boolean hasBeyondParamValueVector3();
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      * @return The beyondParamValueVector3.
      */
-    emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3 getBeyondParamValueVector3();
+    emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3 getBeyondParamValueVector3();
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder();
+    emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder();
 
     /**
      * <code>._BeyondParamValueEntityList beyond_param_value_entity_list = 23;</code>
@@ -2505,19 +2505,19 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     emu.grasscutter.net.proto.BeyondParamValueEnum._BeyondParamValueEnumOrBuilder getBeyondParamValueEnumOrBuilder();
 
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      * @return Whether the beyondParamValueVector3List field is set.
      */
     boolean hasBeyondParamValueVector3List();
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      * @return The beyondParamValueVector3List.
      */
-    emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List getBeyondParamValueVector3List();
+    emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List getBeyondParamValueVector3List();
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder();
+    emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder();
 
     /**
      * <code>._BeyondParamValueVariable beyond_param_value_variable = 26;</code>
@@ -2580,79 +2580,79 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     emu.grasscutter.net.proto.BeyondParamValueCategoryTypeOuterClass.BeyondParamValueCategoryTypeOrBuilder getBeyondParamValueCategoryTypeOrBuilder();
 
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      * @return Whether the beyondParamValueConfigReference field is set.
      */
     boolean hasBeyondParamValueConfigReference();
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      * @return The beyondParamValueConfigReference.
      */
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference getBeyondParamValueConfigReference();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getBeyondParamValueConfigReference();
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder();
 
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      * @return Whether the beyondParamValueEntityReference field is set.
      */
     boolean hasBeyondParamValueEntityReference();
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      * @return The beyondParamValueEntityReference.
      */
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference getBeyondParamValueEntityReference();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getBeyondParamValueEntityReference();
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder();
 
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      * @return Whether the beyondParamValueConfigReferenceList field is set.
      */
     boolean hasBeyondParamValueConfigReferenceList();
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      * @return The beyondParamValueConfigReferenceList.
      */
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList();
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder();
 
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      * @return Whether the beyondParamValueEntityReferenceList field is set.
      */
     boolean hasBeyondParamValueEntityReferenceList();
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      * @return The beyondParamValueEntityReferenceList.
      */
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList();
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder();
 
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      * @return Whether the beyondParamValueArmyList field is set.
      */
     boolean hasBeyondParamValueArmyList();
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      * @return The beyondParamValueArmyList.
      */
-    emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList getBeyondParamValueArmyList();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getBeyondParamValueArmyList();
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder();
 
     /**
      * <code>.BeyondParamValueStructConst beyond_param_value_struct_const = 35;</code>
@@ -2700,44 +2700,74 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConstOrBuilder getBeyondParamValueDictConstOrBuilder();
 
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      * @return Whether the beyondParamValueCustomValueSnapshot field is set.
      */
     boolean hasBeyondParamValueCustomValueSnapshot();
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      * @return The beyondParamValueCustomValueSnapshot.
      */
-    emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot();
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      */
-    emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder();
 
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      * @return Whether the beyondParamValueEnumList field is set.
      */
     boolean hasBeyondParamValueEnumList();
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      * @return The beyondParamValueEnumList.
      */
-    emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC getBeyondParamValueEnumList();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getBeyondParamValueEnumList();
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      */
-    emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder getBeyondParamValueEnumListOrBuilder();
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder getBeyondParamValueEnumListOrBuilder();
 
-    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.DetailCase getDetailCase();
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     * @return Whether the beyondParamValueUid field is set.
+     */
+    boolean hasBeyondParamValueUid();
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     * @return The beyondParamValueUid.
+     */
+    emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid getBeyondParamValueUid();
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     */
+    emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder getBeyondParamValueUidOrBuilder();
+
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     * @return Whether the beyondParamValueUidList field is set.
+     */
+    boolean hasBeyondParamValueUidList();
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     * @return The beyondParamValueUidList.
+     */
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getBeyondParamValueUidList();
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     */
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder getBeyondParamValueUidListOrBuilder();
+
+    emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.DetailCase getDetailCase();
   }
   /**
-   * Protobuf type {@code ABFMGNFBCOK}
+   * Protobuf type {@code BeyondServerParamValue}
    */
-  public static final class ABFMGNFBCOK extends
+  public static final class BeyondServerParamValue extends
       com.google.protobuf.GeneratedMessage implements
-      // @@protoc_insertion_point(message_implements:ABFMGNFBCOK)
-      ABFMGNFBCOKOrBuilder {
+      // @@protoc_insertion_point(message_implements:BeyondServerParamValue)
+      BeyondServerParamValueOrBuilder {
   private static final long serialVersionUID = 0L;
     static {
       com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
@@ -2746,32 +2776,4806 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         /* minor= */ 36,
         /* patch= */ 2,
         /* suffix= */ "",
-        "ABFMGNFBCOK");
+        "BeyondServerParamValue");
     }
-    // Use ABFMGNFBCOK.newBuilder() to construct.
-    private ABFMGNFBCOK(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+    // Use BeyondServerParamValue.newBuilder() to construct.
+    private BeyondServerParamValue(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
       super(builder);
     }
-    private ABFMGNFBCOK() {
-      iMBIHDBGJHK_ = 0;
+    private BeyondServerParamValue() {
+      paramType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_descriptor;
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_descriptor;
     }
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_descriptor;
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_fieldAccessorTable
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder.class);
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder.class);
+    }
+
+    public interface BeyondParamValueArmyListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueArmyList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      java.util.List<java.lang.Integer> getValueListList();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      int getValueListCount();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      int getValueList(int index);
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueArmyList}
+     */
+    public static final class BeyondParamValueArmyList extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueArmyList)
+        BeyondParamValueArmyListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueArmyList");
+      }
+      // Use BeyondParamValueArmyList.newBuilder() to construct.
+      private BeyondParamValueArmyList(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueArmyList() {
+        valueList_ = emptyIntList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder.class);
+      }
+
+      public static final int VALUE_LIST_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.Internal.IntList valueList_ =
+          emptyIntList();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      @java.lang.Override
+      public java.util.List<java.lang.Integer>
+          getValueListList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      public int getValueListCount() {
+        return valueList_.size();
+      }
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      public int getValueList(int index) {
+        return valueList_.getInt(index);
+      }
+      private int valueListMemoizedSerializedSize = -1;
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getSerializedSize();
+        if (getValueListList().size() > 0) {
+          output.writeUInt32NoTag(10);
+          output.writeUInt32NoTag(valueListMemoizedSerializedSize);
+        }
+        for (int i = 0; i < valueList_.size(); i++) {
+          output.writeUInt32NoTag(valueList_.getInt(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        {
+          int dataSize = 0;
+          for (int i = 0; i < valueList_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeUInt32SizeNoTag(valueList_.getInt(i));
+          }
+          size += dataSize;
+          if (!getValueListList().isEmpty()) {
+            size += 1;
+            size += com.google.protobuf.CodedOutputStream
+                .computeInt32SizeNoTag(dataSize);
+          }
+          valueListMemoizedSerializedSize = dataSize;
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) obj;
+
+        if (!getValueListList()
+            .equals(other.getValueListList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getValueListCount() > 0) {
+          hash = (37 * hash) + VALUE_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getValueListList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueArmyList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueArmyList)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          valueList_ = emptyIntList();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            valueList_.makeImmutable();
+            result.valueList_ = valueList_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance()) return this;
+          if (!other.valueList_.isEmpty()) {
+            if (valueList_.isEmpty()) {
+              valueList_ = other.valueList_;
+              valueList_.makeImmutable();
+              bitField0_ |= 0x00000001;
+            } else {
+              ensureValueListIsMutable();
+              valueList_.addAll(other.valueList_);
+            }
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int v = input.readUInt32();
+                  ensureValueListIsMutable();
+                  valueList_.addInt(v);
+                  break;
+                } // case 8
+                case 10: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  ensureValueListIsMutable();
+                  while (input.getBytesUntilLimit() > 0) {
+                    valueList_.addInt(input.readUInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private void ensureValueListIsMutable() {
+          if (!valueList_.isModifiable()) {
+            valueList_ = makeMutableCopy(valueList_);
+          }
+          bitField0_ |= 0x00000001;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return A list containing the valueList.
+         */
+        public java.util.List<java.lang.Integer>
+            getValueListList() {
+          valueList_.makeImmutable();
+          return valueList_;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return The count of valueList.
+         */
+        public int getValueListCount() {
+          return valueList_.size();
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param index The index of the element to return.
+         * @return The valueList at the given index.
+         */
+        public int getValueList(int index) {
+          return valueList_.getInt(index);
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param index The index to set the value at.
+         * @param value The valueList to set.
+         * @return This builder for chaining.
+         */
+        public Builder setValueList(
+            int index, int value) {
+
+          ensureValueListIsMutable();
+          valueList_.setInt(index, value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param value The valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addValueList(int value) {
+
+          ensureValueListIsMutable();
+          valueList_.addInt(value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param values The valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllValueList(
+            java.lang.Iterable<? extends java.lang.Integer> values) {
+          ensureValueListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, valueList_);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearValueList() {
+          valueList_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueArmyList)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueArmyList)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueArmyList>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueArmyList>() {
+        @java.lang.Override
+        public BeyondParamValueArmyList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueArmyList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueArmyList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueConfigReferenceOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueConfigReference)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       * @return Whether the value field is set.
+       */
+      boolean hasValue();
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       * @return The value.
+       */
+      emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValue();
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueOrBuilder();
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueConfigReference}
+     */
+    public static final class BeyondParamValueConfigReference extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueConfigReference)
+        BeyondParamValueConfigReferenceOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueConfigReference");
+      }
+      // Use BeyondParamValueConfigReference.newBuilder() to construct.
+      private BeyondParamValueConfigReference(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueConfigReference() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int VALUE_FIELD_NUMBER = 1;
+      private emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value_;
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       * @return Whether the value field is set.
+       */
+      @java.lang.Override
+      public boolean hasValue() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       * @return The value.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValue() {
+        return value_ == null ? emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance() : value_;
+      }
+      /**
+       * <code>.BeyondConfigReferenceConfig value = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueOrBuilder() {
+        return value_ == null ? emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance() : value_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(1, getValue());
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(1, getValue());
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) obj;
+
+        if (hasValue() != other.hasValue()) return false;
+        if (hasValue()) {
+          if (!getValue()
+              .equals(other.getValue())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasValue()) {
+          hash = (37 * hash) + VALUE_FIELD_NUMBER;
+          hash = (53 * hash) + getValue().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueConfigReference}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueConfigReference)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.newBuilder()
+        private Builder() {
+          maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+          maybeForceBuilderInitialization();
+        }
+        private void maybeForceBuilderInitialization() {
+          if (com.google.protobuf.GeneratedMessage
+                  .alwaysUseFieldBuilders) {
+            internalGetValueFieldBuilder();
+          }
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          value_ = null;
+          if (valueBuilder_ != null) {
+            valueBuilder_.dispose();
+            valueBuilder_ = null;
+          }
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference result) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.value_ = valueBuilder_ == null
+                ? value_
+                : valueBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance()) return this;
+          if (other.hasValue()) {
+            mergeValue(other.getValue());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  input.readMessage(
+                      internalGetValueFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> valueBuilder_;
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         * @return Whether the value field is set.
+         */
+        public boolean hasValue() {
+          return ((bitField0_ & 0x00000001) != 0);
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         * @return The value.
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValue() {
+          if (valueBuilder_ == null) {
+            return value_ == null ? emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance() : value_;
+          } else {
+            return valueBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public Builder setValue(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value) {
+          if (valueBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            value_ = value;
+          } else {
+            valueBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public Builder setValue(
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder builderForValue) {
+          if (valueBuilder_ == null) {
+            value_ = builderForValue.build();
+          } else {
+            valueBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public Builder mergeValue(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value) {
+          if (valueBuilder_ == null) {
+            if (((bitField0_ & 0x00000001) != 0) &&
+              value_ != null &&
+              value_ != emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance()) {
+              getValueBuilder().mergeFrom(value);
+            } else {
+              value_ = value;
+            }
+          } else {
+            valueBuilder_.mergeFrom(value);
+          }
+          if (value_ != null) {
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public Builder clearValue() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          value_ = null;
+          if (valueBuilder_ != null) {
+            valueBuilder_.dispose();
+            valueBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder getValueBuilder() {
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return internalGetValueFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueOrBuilder() {
+          if (valueBuilder_ != null) {
+            return valueBuilder_.getMessageOrBuilder();
+          } else {
+            return value_ == null ?
+                emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance() : value_;
+          }
+        }
+        /**
+         * <code>.BeyondConfigReferenceConfig value = 1;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> 
+            internalGetValueFieldBuilder() {
+          if (valueBuilder_ == null) {
+            valueBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder>(
+                    getValue(),
+                    getParentForChildren(),
+                    isClean());
+            value_ = null;
+          }
+          return valueBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueConfigReference)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueConfigReference)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueConfigReference>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueConfigReference>() {
+        @java.lang.Override
+        public BeyondParamValueConfigReference parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueConfigReference> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueConfigReference> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueConfigReferenceListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueConfigReferenceList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> 
+          getValueListList();
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValueList(int index);
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      int getValueListCount();
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> 
+          getValueListOrBuilderList();
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueListOrBuilder(
+          int index);
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueConfigReferenceList}
+     */
+    public static final class BeyondParamValueConfigReferenceList extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueConfigReferenceList)
+        BeyondParamValueConfigReferenceListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueConfigReferenceList");
+      }
+      // Use BeyondParamValueConfigReferenceList.newBuilder() to construct.
+      private BeyondParamValueConfigReferenceList(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueConfigReferenceList() {
+        valueList_ = java.util.Collections.emptyList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder.class);
+      }
+
+      public static final int VALUE_LIST_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> valueList_;
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> getValueListList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> 
+          getValueListOrBuilderList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public int getValueListCount() {
+        return valueList_.size();
+      }
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValueList(int index) {
+        return valueList_.get(index);
+      }
+      /**
+       * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueListOrBuilder(
+          int index) {
+        return valueList_.get(index);
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        for (int i = 0; i < valueList_.size(); i++) {
+          output.writeMessage(1, valueList_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+
+            {
+              final int count = valueList_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(valueList_.get(i));
+              }
+              size += 1 * count;
+            }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) obj;
+
+        if (!getValueListList()
+            .equals(other.getValueListList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getValueListCount() > 0) {
+          hash = (37 * hash) + VALUE_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getValueListList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueConfigReferenceList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueConfigReferenceList)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          if (valueListBuilder_ == null) {
+            valueList_ = java.util.Collections.emptyList();
+          } else {
+            valueList_ = null;
+            valueListBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000001);
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList result) {
+          if (valueListBuilder_ == null) {
+            if (((bitField0_ & 0x00000001) != 0)) {
+              valueList_ = java.util.Collections.unmodifiableList(valueList_);
+              bitField0_ = (bitField0_ & ~0x00000001);
+            }
+            result.valueList_ = valueList_;
+          } else {
+            result.valueList_ = valueListBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList result) {
+          int from_bitField0_ = bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance()) return this;
+          if (valueListBuilder_ == null) {
+            if (!other.valueList_.isEmpty()) {
+              if (valueList_.isEmpty()) {
+                valueList_ = other.valueList_;
+                bitField0_ = (bitField0_ & ~0x00000001);
+              } else {
+                ensureValueListIsMutable();
+                valueList_.addAll(other.valueList_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.valueList_.isEmpty()) {
+              if (valueListBuilder_.isEmpty()) {
+                valueListBuilder_.dispose();
+                valueListBuilder_ = null;
+                valueList_ = other.valueList_;
+                bitField0_ = (bitField0_ & ~0x00000001);
+                valueListBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetValueListFieldBuilder() : null;
+              } else {
+                valueListBuilder_.addAllMessages(other.valueList_);
+              }
+            }
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.parser(),
+                          extensionRegistry);
+                  if (valueListBuilder_ == null) {
+                    ensureValueListIsMutable();
+                    valueList_.add(m);
+                  } else {
+                    valueListBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> valueList_ =
+          java.util.Collections.emptyList();
+        private void ensureValueListIsMutable() {
+          if (!((bitField0_ & 0x00000001) != 0)) {
+            valueList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig>(valueList_);
+            bitField0_ |= 0x00000001;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> valueListBuilder_;
+
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> getValueListList() {
+          if (valueListBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(valueList_);
+          } else {
+            return valueListBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public int getValueListCount() {
+          if (valueListBuilder_ == null) {
+            return valueList_.size();
+          } else {
+            return valueListBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig getValueList(int index) {
+          if (valueListBuilder_ == null) {
+            return valueList_.get(index);
+          } else {
+            return valueListBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder setValueList(
+            int index, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.set(index, value);
+            onChanged();
+          } else {
+            valueListBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder setValueList(
+            int index, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.add(value);
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            int index, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.add(index, value);
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.add(builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            int index, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder addAllValueList(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> values) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, valueList_);
+            onChanged();
+          } else {
+            valueListBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder clearValueList() {
+          if (valueListBuilder_ == null) {
+            valueList_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+          } else {
+            valueListBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public Builder removeValueList(int index) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.remove(index);
+            onChanged();
+          } else {
+            valueListBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder getValueListBuilder(
+            int index) {
+          return internalGetValueListFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder getValueListOrBuilder(
+            int index) {
+          if (valueListBuilder_ == null) {
+            return valueList_.get(index);  } else {
+            return valueListBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> 
+             getValueListOrBuilderList() {
+          if (valueListBuilder_ != null) {
+            return valueListBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(valueList_);
+          }
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder addValueListBuilder() {
+          return internalGetValueListFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder addValueListBuilder(
+            int index) {
+          return internalGetValueListFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .BeyondConfigReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder> 
+             getValueListBuilderList() {
+          return internalGetValueListFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder> 
+            internalGetValueListFieldBuilder() {
+          if (valueListBuilder_ == null) {
+            valueListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfigOrBuilder>(
+                    valueList_,
+                    ((bitField0_ & 0x00000001) != 0),
+                    getParentForChildren(),
+                    isClean());
+            valueList_ = null;
+          }
+          return valueListBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueConfigReferenceList)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueConfigReferenceList)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueConfigReferenceList>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueConfigReferenceList>() {
+        @java.lang.Override
+        public BeyondParamValueConfigReferenceList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueConfigReferenceList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueConfigReferenceList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueCustomValueSnapshotOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)
+        com.google.protobuf.MessageOrBuilder {
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueCustomValueSnapshot}
+     */
+    public static final class BeyondParamValueCustomValueSnapshot extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)
+        BeyondParamValueCustomValueSnapshotOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueCustomValueSnapshot");
+      }
+      // Use BeyondParamValueCustomValueSnapshot.newBuilder() to construct.
+      private BeyondParamValueCustomValueSnapshot(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueCustomValueSnapshot() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder.class);
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getUnknownFields().writeTo(output);
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) obj;
+
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueCustomValueSnapshot}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot(this);
+          onBuilt();
+          return result;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance()) return this;
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueCustomValueSnapshot)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueCustomValueSnapshot>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueCustomValueSnapshot>() {
+        @java.lang.Override
+        public BeyondParamValueCustomValueSnapshot parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueCustomValueSnapshot> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueCustomValueSnapshot> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueEntityReferenceOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueEntityReference)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       * @return Whether the value field is set.
+       */
+      boolean hasValue();
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       * @return The value.
+       */
+      emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValue();
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueOrBuilder();
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEntityReference}
+     */
+    public static final class BeyondParamValueEntityReference extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueEntityReference)
+        BeyondParamValueEntityReferenceOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueEntityReference");
+      }
+      // Use BeyondParamValueEntityReference.newBuilder() to construct.
+      private BeyondParamValueEntityReference(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueEntityReference() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int VALUE_FIELD_NUMBER = 1;
+      private emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value_;
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       * @return Whether the value field is set.
+       */
+      @java.lang.Override
+      public boolean hasValue() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       * @return The value.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValue() {
+        return value_ == null ? emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance() : value_;
+      }
+      /**
+       * <code>.BeyondEntityReferenceConfig value = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueOrBuilder() {
+        return value_ == null ? emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance() : value_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(1, getValue());
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(1, getValue());
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) obj;
+
+        if (hasValue() != other.hasValue()) return false;
+        if (hasValue()) {
+          if (!getValue()
+              .equals(other.getValue())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasValue()) {
+          hash = (37 * hash) + VALUE_FIELD_NUMBER;
+          hash = (53 * hash) + getValue().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEntityReference}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueEntityReference)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.newBuilder()
+        private Builder() {
+          maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+          maybeForceBuilderInitialization();
+        }
+        private void maybeForceBuilderInitialization() {
+          if (com.google.protobuf.GeneratedMessage
+                  .alwaysUseFieldBuilders) {
+            internalGetValueFieldBuilder();
+          }
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          value_ = null;
+          if (valueBuilder_ != null) {
+            valueBuilder_.dispose();
+            valueBuilder_ = null;
+          }
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference result) {
+          int from_bitField0_ = bitField0_;
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.value_ = valueBuilder_ == null
+                ? value_
+                : valueBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance()) return this;
+          if (other.hasValue()) {
+            mergeValue(other.getValue());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  input.readMessage(
+                      internalGetValueFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> valueBuilder_;
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         * @return Whether the value field is set.
+         */
+        public boolean hasValue() {
+          return ((bitField0_ & 0x00000001) != 0);
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         * @return The value.
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValue() {
+          if (valueBuilder_ == null) {
+            return value_ == null ? emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance() : value_;
+          } else {
+            return valueBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public Builder setValue(emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value) {
+          if (valueBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            value_ = value;
+          } else {
+            valueBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public Builder setValue(
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder builderForValue) {
+          if (valueBuilder_ == null) {
+            value_ = builderForValue.build();
+          } else {
+            valueBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public Builder mergeValue(emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value) {
+          if (valueBuilder_ == null) {
+            if (((bitField0_ & 0x00000001) != 0) &&
+              value_ != null &&
+              value_ != emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance()) {
+              getValueBuilder().mergeFrom(value);
+            } else {
+              value_ = value;
+            }
+          } else {
+            valueBuilder_.mergeFrom(value);
+          }
+          if (value_ != null) {
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public Builder clearValue() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          value_ = null;
+          if (valueBuilder_ != null) {
+            valueBuilder_.dispose();
+            valueBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder getValueBuilder() {
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return internalGetValueFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueOrBuilder() {
+          if (valueBuilder_ != null) {
+            return valueBuilder_.getMessageOrBuilder();
+          } else {
+            return value_ == null ?
+                emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance() : value_;
+          }
+        }
+        /**
+         * <code>.BeyondEntityReferenceConfig value = 1;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> 
+            internalGetValueFieldBuilder() {
+          if (valueBuilder_ == null) {
+            valueBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder>(
+                    getValue(),
+                    getParentForChildren(),
+                    isClean());
+            value_ = null;
+          }
+          return valueBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueEntityReference)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueEntityReference)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueEntityReference>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueEntityReference>() {
+        @java.lang.Override
+        public BeyondParamValueEntityReference parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueEntityReference> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueEntityReference> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueEntityReferenceListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueEntityReferenceList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> 
+          getValueListList();
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValueList(int index);
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      int getValueListCount();
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> 
+          getValueListOrBuilderList();
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueListOrBuilder(
+          int index);
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEntityReferenceList}
+     */
+    public static final class BeyondParamValueEntityReferenceList extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueEntityReferenceList)
+        BeyondParamValueEntityReferenceListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueEntityReferenceList");
+      }
+      // Use BeyondParamValueEntityReferenceList.newBuilder() to construct.
+      private BeyondParamValueEntityReferenceList(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueEntityReferenceList() {
+        valueList_ = java.util.Collections.emptyList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder.class);
+      }
+
+      public static final int VALUE_LIST_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> valueList_;
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> getValueListList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> 
+          getValueListOrBuilderList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public int getValueListCount() {
+        return valueList_.size();
+      }
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValueList(int index) {
+        return valueList_.get(index);
+      }
+      /**
+       * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueListOrBuilder(
+          int index) {
+        return valueList_.get(index);
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        for (int i = 0; i < valueList_.size(); i++) {
+          output.writeMessage(1, valueList_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+
+            {
+              final int count = valueList_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(valueList_.get(i));
+              }
+              size += 1 * count;
+            }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) obj;
+
+        if (!getValueListList()
+            .equals(other.getValueListList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getValueListCount() > 0) {
+          hash = (37 * hash) + VALUE_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getValueListList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEntityReferenceList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueEntityReferenceList)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          if (valueListBuilder_ == null) {
+            valueList_ = java.util.Collections.emptyList();
+          } else {
+            valueList_ = null;
+            valueListBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000001);
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList result) {
+          if (valueListBuilder_ == null) {
+            if (((bitField0_ & 0x00000001) != 0)) {
+              valueList_ = java.util.Collections.unmodifiableList(valueList_);
+              bitField0_ = (bitField0_ & ~0x00000001);
+            }
+            result.valueList_ = valueList_;
+          } else {
+            result.valueList_ = valueListBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList result) {
+          int from_bitField0_ = bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance()) return this;
+          if (valueListBuilder_ == null) {
+            if (!other.valueList_.isEmpty()) {
+              if (valueList_.isEmpty()) {
+                valueList_ = other.valueList_;
+                bitField0_ = (bitField0_ & ~0x00000001);
+              } else {
+                ensureValueListIsMutable();
+                valueList_.addAll(other.valueList_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.valueList_.isEmpty()) {
+              if (valueListBuilder_.isEmpty()) {
+                valueListBuilder_.dispose();
+                valueListBuilder_ = null;
+                valueList_ = other.valueList_;
+                bitField0_ = (bitField0_ & ~0x00000001);
+                valueListBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetValueListFieldBuilder() : null;
+              } else {
+                valueListBuilder_.addAllMessages(other.valueList_);
+              }
+            }
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.parser(),
+                          extensionRegistry);
+                  if (valueListBuilder_ == null) {
+                    ensureValueListIsMutable();
+                    valueList_.add(m);
+                  } else {
+                    valueListBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> valueList_ =
+          java.util.Collections.emptyList();
+        private void ensureValueListIsMutable() {
+          if (!((bitField0_ & 0x00000001) != 0)) {
+            valueList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig>(valueList_);
+            bitField0_ |= 0x00000001;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> valueListBuilder_;
+
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> getValueListList() {
+          if (valueListBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(valueList_);
+          } else {
+            return valueListBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public int getValueListCount() {
+          if (valueListBuilder_ == null) {
+            return valueList_.size();
+          } else {
+            return valueListBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig getValueList(int index) {
+          if (valueListBuilder_ == null) {
+            return valueList_.get(index);
+          } else {
+            return valueListBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder setValueList(
+            int index, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.set(index, value);
+            onChanged();
+          } else {
+            valueListBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder setValueList(
+            int index, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.add(value);
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            int index, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig value) {
+          if (valueListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureValueListIsMutable();
+            valueList_.add(index, value);
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.add(builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder addValueList(
+            int index, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder builderForValue) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            valueListBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder addAllValueList(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig> values) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, valueList_);
+            onChanged();
+          } else {
+            valueListBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder clearValueList() {
+          if (valueListBuilder_ == null) {
+            valueList_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+          } else {
+            valueListBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public Builder removeValueList(int index) {
+          if (valueListBuilder_ == null) {
+            ensureValueListIsMutable();
+            valueList_.remove(index);
+            onChanged();
+          } else {
+            valueListBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder getValueListBuilder(
+            int index) {
+          return internalGetValueListFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder getValueListOrBuilder(
+            int index) {
+          if (valueListBuilder_ == null) {
+            return valueList_.get(index);  } else {
+            return valueListBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> 
+             getValueListOrBuilderList() {
+          if (valueListBuilder_ != null) {
+            return valueListBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(valueList_);
+          }
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder addValueListBuilder() {
+          return internalGetValueListFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder addValueListBuilder(
+            int index) {
+          return internalGetValueListFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .BeyondEntityReferenceConfig value_list = 1;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder> 
+             getValueListBuilderList() {
+          return internalGetValueListFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder> 
+            internalGetValueListFieldBuilder() {
+          if (valueListBuilder_ == null) {
+            valueListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.Builder, emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfigOrBuilder>(
+                    valueList_,
+                    ((bitField0_ & 0x00000001) != 0),
+                    getParentForChildren(),
+                    isClean());
+            valueList_ = null;
+          }
+          return valueListBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueEntityReferenceList)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueEntityReferenceList)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueEntityReferenceList>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueEntityReferenceList>() {
+        @java.lang.Override
+        public BeyondParamValueEntityReferenceList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueEntityReferenceList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueEntityReferenceList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueEnumListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueEnumList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      java.util.List<emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> getValueListList();
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      int getValueListCount();
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValueList(int index);
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return A list containing the enum numeric values on the wire for valueList.
+       */
+      java.util.List<java.lang.Integer>
+      getValueListValueList();
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of valueList at the given index.
+       */
+      int getValueListValue(int index);
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEnumList}
+     */
+    public static final class BeyondParamValueEnumList extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueEnumList)
+        BeyondParamValueEnumListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueEnumList");
+      }
+      // Use BeyondParamValueEnumList.newBuilder() to construct.
+      private BeyondParamValueEnumList(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueEnumList() {
+        valueList_ = emptyIntList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder.class);
+      }
+
+      public static final int VALUE_LIST_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.Internal.IntList valueList_ =
+          emptyIntList();
+      private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
+          emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> valueList_converter_ =
+              new com.google.protobuf.Internal.IntListAdapter.IntConverter<
+                  emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType>() {
+                public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType convert(int from) {
+                  emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType result = emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.forNumber(from);
+                  return result == null ? emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.UNRECOGNIZED : result;
+                }
+              };
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> getValueListList() {
+        return new com.google.protobuf.Internal.IntListAdapter<
+            emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType>(valueList_, valueList_converter_);
+      }
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      @java.lang.Override
+      public int getValueListCount() {
+        return valueList_.size();
+      }
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValueList(int index) {
+        return valueList_converter_.convert(valueList_.getInt(index));
+      }
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @return A list containing the enum numeric values on the wire for valueList.
+       */
+      @java.lang.Override
+      public java.util.List<java.lang.Integer>
+      getValueListValueList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated .BeyondEnumType value_list = 1;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of valueList at the given index.
+       */
+      @java.lang.Override
+      public int getValueListValue(int index) {
+        return valueList_.getInt(index);
+      }
+      private int valueListMemoizedSerializedSize;
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getSerializedSize();
+        if (getValueListList().size() > 0) {
+          output.writeUInt32NoTag(10);
+          output.writeUInt32NoTag(valueListMemoizedSerializedSize);
+        }
+        for (int i = 0; i < valueList_.size(); i++) {
+          output.writeEnumNoTag(valueList_.getInt(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        {
+          int dataSize = 0;
+          for (int i = 0; i < valueList_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeEnumSizeNoTag(valueList_.getInt(i));
+          }
+          size += dataSize;
+          if (!getValueListList().isEmpty()) {  size += 1;
+            size += com.google.protobuf.CodedOutputStream
+              .computeUInt32SizeNoTag(dataSize);
+          }valueListMemoizedSerializedSize = dataSize;
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) obj;
+
+        if (!valueList_.equals(other.valueList_)) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getValueListCount() > 0) {
+          hash = (37 * hash) + VALUE_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + valueList_.hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueEnumList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueEnumList)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          valueList_ = emptyIntList();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            valueList_.makeImmutable();
+            result.valueList_ = valueList_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance()) return this;
+          if (!other.valueList_.isEmpty()) {
+            if (valueList_.isEmpty()) {
+              valueList_ = other.valueList_;
+              valueList_.makeImmutable();
+              bitField0_ |= 0x00000001;
+            } else {
+              ensureValueListIsMutable();
+              valueList_.addAll(other.valueList_);
+            }
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int tmpRaw = input.readEnum();
+                  ensureValueListIsMutable();
+                  valueList_.addInt(tmpRaw);
+                  break;
+                } // case 8
+                case 10: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  ensureValueListIsMutable();
+                  while (input.getBytesUntilLimit() > 0) {
+                    valueList_.addInt(input.readEnum());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private void ensureValueListIsMutable() {
+          if (!valueList_.isModifiable()) {
+            valueList_ = makeMutableCopy(valueList_);
+          }
+          bitField0_ |= 0x00000001;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @return A list containing the valueList.
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> getValueListList() {
+          return new com.google.protobuf.Internal.IntListAdapter<
+              emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType>(valueList_, valueList_converter_);
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @return The count of valueList.
+         */
+        public int getValueListCount() {
+          return valueList_.size();
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param index The index of the element to return.
+         * @return The valueList at the given index.
+         */
+        public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValueList(int index) {
+          return valueList_converter_.convert(valueList_.getInt(index));
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param index The index to set the value at.
+         * @param value The valueList to set.
+         * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+         * @return This builder for chaining.
+         */
+        public Builder setValueList(
+            int index, emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType value) {
+          java.util.Objects.requireNonNull(value);
+          ensureValueListIsMutable();
+          valueList_.setInt(index, value.getNumber());
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param value The valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addValueList(emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType value) {
+          java.util.Objects.requireNonNull(value);
+          ensureValueListIsMutable();
+          valueList_.addInt(value.getNumber());
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param values The valueList to add.
+         * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+         * @return This builder for chaining.
+         */
+        public Builder addAllValueList(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> values) {
+          ensureValueListIsMutable();
+          for (emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType value : values) {
+            valueList_.addInt(value.getNumber());
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearValueList() {
+          valueList_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @return A list containing the enum numeric values on the wire for valueList.
+         */
+        public java.util.List<java.lang.Integer>
+        getValueListValueList() {
+          valueList_.makeImmutable();
+          return valueList_;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param index The index of the value to return.
+         * @return The enum numeric value on the wire of valueList at the given index.
+         */
+        public int getValueListValue(int index) {
+          return valueList_.getInt(index);
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param index The index to set the value at.
+         * @param value The enum numeric value on the wire for valueList to set.
+         * @return This builder for chaining.
+         */
+        public Builder setValueListValue(
+            int index, int value) {
+          ensureValueListIsMutable();
+          valueList_.setInt(index, value);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param value The enum numeric value on the wire for valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addValueListValue(int value) {
+          ensureValueListIsMutable();
+          valueList_.addInt(value);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated .BeyondEnumType value_list = 1;</code>
+         * @param values The enum numeric values on the wire for valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllValueListValue(
+            java.lang.Iterable<java.lang.Integer> values) {
+          ensureValueListIsMutable();
+          for (int value : values) {
+            valueList_.addInt(value);
+          }
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueEnumList)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueEnumList)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueEnumList>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueEnumList>() {
+        @java.lang.Override
+        public BeyondParamValueEnumList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueEnumList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueEnumList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface BeyondParamValueUidListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:BeyondServerParamValue.BeyondParamValueUidList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      java.util.List<java.lang.Integer> getValueListList();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      int getValueListCount();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      int getValueList(int index);
+    }
+    /**
+     * Protobuf type {@code BeyondServerParamValue.BeyondParamValueUidList}
+     */
+    public static final class BeyondParamValueUidList extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:BeyondServerParamValue.BeyondParamValueUidList)
+        BeyondParamValueUidListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondParamValueUidList");
+      }
+      // Use BeyondParamValueUidList.newBuilder() to construct.
+      private BeyondParamValueUidList(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondParamValueUidList() {
+        valueList_ = emptyIntList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder.class);
+      }
+
+      public static final int VALUE_LIST_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.Internal.IntList valueList_ =
+          emptyIntList();
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return A list containing the valueList.
+       */
+      @java.lang.Override
+      public java.util.List<java.lang.Integer>
+          getValueListList() {
+        return valueList_;
+      }
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @return The count of valueList.
+       */
+      public int getValueListCount() {
+        return valueList_.size();
+      }
+      /**
+       * <code>repeated uint32 value_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The valueList at the given index.
+       */
+      public int getValueList(int index) {
+        return valueList_.getInt(index);
+      }
+      private int valueListMemoizedSerializedSize = -1;
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getSerializedSize();
+        if (getValueListList().size() > 0) {
+          output.writeUInt32NoTag(10);
+          output.writeUInt32NoTag(valueListMemoizedSerializedSize);
+        }
+        for (int i = 0; i < valueList_.size(); i++) {
+          output.writeUInt32NoTag(valueList_.getInt(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        {
+          int dataSize = 0;
+          for (int i = 0; i < valueList_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeUInt32SizeNoTag(valueList_.getInt(i));
+          }
+          size += dataSize;
+          if (!getValueListList().isEmpty()) {
+            size += 1;
+            size += com.google.protobuf.CodedOutputStream
+                .computeInt32SizeNoTag(dataSize);
+          }
+          valueListMemoizedSerializedSize = dataSize;
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) obj;
+
+        if (!getValueListList()
+            .equals(other.getValueListList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getValueListCount() > 0) {
+          hash = (37 * hash) + VALUE_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getValueListList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code BeyondServerParamValue.BeyondParamValueUidList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:BeyondServerParamValue.BeyondParamValueUidList)
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          valueList_ = emptyIntList();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList build() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList buildPartial() {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            valueList_.makeImmutable();
+            result.valueList_ = valueList_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) {
+            return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList other) {
+          if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance()) return this;
+          if (!other.valueList_.isEmpty()) {
+            if (valueList_.isEmpty()) {
+              valueList_ = other.valueList_;
+              valueList_.makeImmutable();
+              bitField0_ |= 0x00000001;
+            } else {
+              ensureValueListIsMutable();
+              valueList_.addAll(other.valueList_);
+            }
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  int v = input.readUInt32();
+                  ensureValueListIsMutable();
+                  valueList_.addInt(v);
+                  break;
+                } // case 8
+                case 10: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  ensureValueListIsMutable();
+                  while (input.getBytesUntilLimit() > 0) {
+                    valueList_.addInt(input.readUInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 10
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private void ensureValueListIsMutable() {
+          if (!valueList_.isModifiable()) {
+            valueList_ = makeMutableCopy(valueList_);
+          }
+          bitField0_ |= 0x00000001;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return A list containing the valueList.
+         */
+        public java.util.List<java.lang.Integer>
+            getValueListList() {
+          valueList_.makeImmutable();
+          return valueList_;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return The count of valueList.
+         */
+        public int getValueListCount() {
+          return valueList_.size();
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param index The index of the element to return.
+         * @return The valueList at the given index.
+         */
+        public int getValueList(int index) {
+          return valueList_.getInt(index);
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param index The index to set the value at.
+         * @param value The valueList to set.
+         * @return This builder for chaining.
+         */
+        public Builder setValueList(
+            int index, int value) {
+
+          ensureValueListIsMutable();
+          valueList_.setInt(index, value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param value The valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addValueList(int value) {
+
+          ensureValueListIsMutable();
+          valueList_.addInt(value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @param values The valueList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllValueList(
+            java.lang.Iterable<? extends java.lang.Integer> values) {
+          ensureValueListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, valueList_);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 value_list = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearValueList() {
+          valueList_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:BeyondServerParamValue.BeyondParamValueUidList)
+      }
+
+      // @@protoc_insertion_point(class_scope:BeyondServerParamValue.BeyondParamValueUidList)
+      private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList();
+      }
+
+      public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondParamValueUidList>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondParamValueUidList>() {
+        @java.lang.Override
+        public BeyondParamValueUidList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondParamValueUidList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondParamValueUidList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
     }
 
     private int bitField0_;
@@ -2792,10 +7596,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       BEYOND_PARAM_VALUE_BOOL_LIST(19),
       BEYOND_PARAM_VALUE_FLOAT_LIST(20),
       BEYOND_PARAM_VALUE_STRING_LIST(21),
-      BEYOND_PARAM_VALUE_VECTOR_3(22),
+      BEYOND_PARAM_VALUE_VECTOR3(22),
       BEYOND_PARAM_VALUE_ENTITY_LIST(23),
       BEYOND_PARAM_VALUE_ENUM(24),
-      BEYOND_PARAM_VALUE_VECTOR_3_LIST(25),
+      BEYOND_PARAM_VALUE_VECTOR3_LIST(25),
       BEYOND_PARAM_VALUE_VARIABLE(26),
       BEYOND_PARAM_VALUE_ARMY(27),
       BEYOND_PARAM_VALUE_COMP_TYPE(28),
@@ -2810,6 +7614,8 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       BEYOND_PARAM_VALUE_DICT_CONST(37),
       BEYOND_PARAM_VALUE_CUSTOM_VALUE_SNAPSHOT(38),
       BEYOND_PARAM_VALUE_ENUM_LIST(39),
+      BEYOND_PARAM_VALUE_UID(40),
+      BEYOND_PARAM_VALUE_UID_LIST(41),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -2838,10 +7644,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           case 19: return BEYOND_PARAM_VALUE_BOOL_LIST;
           case 20: return BEYOND_PARAM_VALUE_FLOAT_LIST;
           case 21: return BEYOND_PARAM_VALUE_STRING_LIST;
-          case 22: return BEYOND_PARAM_VALUE_VECTOR_3;
+          case 22: return BEYOND_PARAM_VALUE_VECTOR3;
           case 23: return BEYOND_PARAM_VALUE_ENTITY_LIST;
           case 24: return BEYOND_PARAM_VALUE_ENUM;
-          case 25: return BEYOND_PARAM_VALUE_VECTOR_3_LIST;
+          case 25: return BEYOND_PARAM_VALUE_VECTOR3_LIST;
           case 26: return BEYOND_PARAM_VALUE_VARIABLE;
           case 27: return BEYOND_PARAM_VALUE_ARMY;
           case 28: return BEYOND_PARAM_VALUE_COMP_TYPE;
@@ -2856,6 +7662,8 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           case 37: return BEYOND_PARAM_VALUE_DICT_CONST;
           case 38: return BEYOND_PARAM_VALUE_CUSTOM_VALUE_SNAPSHOT;
           case 39: return BEYOND_PARAM_VALUE_ENUM_LIST;
+          case 40: return BEYOND_PARAM_VALUE_UID;
+          case 41: return BEYOND_PARAM_VALUE_UID_LIST;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -2871,48 +7679,48 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           detailCase_);
     }
 
-    public static final int KGEKOKKHFMG_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK kGEKOKKHFMG_;
+    public static final int PARAM_TYPE_FIELD_NUMBER = 1;
+    private int paramType_ = 0;
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-     * @return Whether the kGEKOKKHFMG field is set.
+     * <code>.BeyondParamEnumType param_type = 1;</code>
+     * @return The enum numeric value on the wire for paramType.
+     */
+    @java.lang.Override public int getParamTypeValue() {
+      return paramType_;
+    }
+    /**
+     * <code>.BeyondParamEnumType param_type = 1;</code>
+     * @return The paramType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType getParamType() {
+      emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType result = emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.forNumber(paramType_);
+      return result == null ? emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.UNRECOGNIZED : result;
+    }
+
+    public static final int PMHEHOMNGDK_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig pMHEHOMNGDK_;
+    /**
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+     * @return Whether the pMHEHOMNGDK field is set.
      */
     @java.lang.Override
-    public boolean hasKGEKOKKHFMG() {
+    public boolean hasPMHEHOMNGDK() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-     * @return The kGEKOKKHFMG.
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+     * @return The pMHEHOMNGDK.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK getKGEKOKKHFMG() {
-      return kGEKOKKHFMG_ == null ? emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance() : kGEKOKKHFMG_;
+    public emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig getPMHEHOMNGDK() {
+      return pMHEHOMNGDK_ == null ? emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.getDefaultInstance() : pMHEHOMNGDK_;
     }
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder() {
-      return kGEKOKKHFMG_ == null ? emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance() : kGEKOKKHFMG_;
-    }
-
-    public static final int IMBIHDBGJHK_FIELD_NUMBER = 1;
-    private int iMBIHDBGJHK_ = 0;
-    /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-     * @return The enum numeric value on the wire for iMBIHDBGJHK.
-     */
-    @java.lang.Override public int getIMBIHDBGJHKValue() {
-      return iMBIHDBGJHK_;
-    }
-    /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-     * @return The iMBIHDBGJHK.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD getIMBIHDBGJHK() {
-      emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD result = emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.forNumber(iMBIHDBGJHK_);
-      return result == null ? emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.UNRECOGNIZED : result;
+    public emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder getPMHEHOMNGDKOrBuilder() {
+      return pMHEHOMNGDK_ == null ? emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.getDefaultInstance() : pMHEHOMNGDK_;
     }
 
     public static final int BEYOND_PARAM_VALUE_ENTITY_FIELD_NUMBER = 11;
@@ -3256,9 +8064,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return emu.grasscutter.net.proto.BeyondParamValueStringList._BeyondParamValueStringList.getDefaultInstance();
     }
 
-    public static final int BEYOND_PARAM_VALUE_VECTOR_3_FIELD_NUMBER = 22;
+    public static final int BEYOND_PARAM_VALUE_VECTOR3_FIELD_NUMBER = 22;
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      * @return Whether the beyondParamValueVector3 field is set.
      */
     @java.lang.Override
@@ -3266,25 +8074,25 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 22;
     }
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      * @return The beyondParamValueVector3.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3 getBeyondParamValueVector3() {
+    public emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3 getBeyondParamValueVector3() {
       if (detailCase_ == 22) {
-         return (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_;
+         return (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+      return emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
     }
     /**
-     * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+     * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder() {
+    public emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder() {
       if (detailCase_ == 22) {
-         return (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_;
+         return (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+      return emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_ENTITY_LIST_FIELD_NUMBER = 23;
@@ -3349,9 +8157,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return emu.grasscutter.net.proto.BeyondParamValueEnum._BeyondParamValueEnum.getDefaultInstance();
     }
 
-    public static final int BEYOND_PARAM_VALUE_VECTOR_3_LIST_FIELD_NUMBER = 25;
+    public static final int BEYOND_PARAM_VALUE_VECTOR3_LIST_FIELD_NUMBER = 25;
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      * @return Whether the beyondParamValueVector3List field is set.
      */
     @java.lang.Override
@@ -3359,25 +8167,25 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 25;
     }
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      * @return The beyondParamValueVector3List.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List getBeyondParamValueVector3List() {
+    public emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List getBeyondParamValueVector3List() {
       if (detailCase_ == 25) {
-         return (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_;
+         return (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+      return emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
     }
     /**
-     * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+     * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder() {
+    public emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder() {
       if (detailCase_ == 25) {
-         return (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_;
+         return (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+      return emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_VARIABLE_FIELD_NUMBER = 26;
@@ -3506,7 +8314,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
     public static final int BEYOND_PARAM_VALUE_CONFIG_REFERENCE_FIELD_NUMBER = 30;
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      * @return Whether the beyondParamValueConfigReference field is set.
      */
     @java.lang.Override
@@ -3514,30 +8322,30 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 30;
     }
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      * @return The beyondParamValueConfigReference.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference getBeyondParamValueConfigReference() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getBeyondParamValueConfigReference() {
       if (detailCase_ == 30) {
-         return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder() {
       if (detailCase_ == 30) {
-         return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_ENTITY_REFERENCE_FIELD_NUMBER = 31;
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      * @return Whether the beyondParamValueEntityReference field is set.
      */
     @java.lang.Override
@@ -3545,30 +8353,30 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 31;
     }
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      * @return The beyondParamValueEntityReference.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference getBeyondParamValueEntityReference() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getBeyondParamValueEntityReference() {
       if (detailCase_ == 31) {
-         return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder() {
       if (detailCase_ == 31) {
-         return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_CONFIG_REFERENCE_LIST_FIELD_NUMBER = 32;
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      * @return Whether the beyondParamValueConfigReferenceList field is set.
      */
     @java.lang.Override
@@ -3576,30 +8384,30 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 32;
     }
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      * @return The beyondParamValueConfigReferenceList.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList() {
       if (detailCase_ == 32) {
-         return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder() {
       if (detailCase_ == 32) {
-         return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_ENTITY_REFERENCE_LIST_FIELD_NUMBER = 33;
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      * @return Whether the beyondParamValueEntityReferenceList field is set.
      */
     @java.lang.Override
@@ -3607,30 +8415,30 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 33;
     }
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      * @return The beyondParamValueEntityReferenceList.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList() {
       if (detailCase_ == 33) {
-         return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder() {
       if (detailCase_ == 33) {
-         return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_ARMY_LIST_FIELD_NUMBER = 34;
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      * @return Whether the beyondParamValueArmyList field is set.
      */
     @java.lang.Override
@@ -3638,25 +8446,25 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 34;
     }
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      * @return The beyondParamValueArmyList.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList getBeyondParamValueArmyList() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getBeyondParamValueArmyList() {
       if (detailCase_ == 34) {
-         return (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder() {
       if (detailCase_ == 34) {
-         return (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_STRUCT_CONST_FIELD_NUMBER = 35;
@@ -3754,7 +8562,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
     public static final int BEYOND_PARAM_VALUE_CUSTOM_VALUE_SNAPSHOT_FIELD_NUMBER = 38;
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      * @return Whether the beyondParamValueCustomValueSnapshot field is set.
      */
     @java.lang.Override
@@ -3762,30 +8570,30 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 38;
     }
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      * @return The beyondParamValueCustomValueSnapshot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot() {
       if (detailCase_ == 38) {
-         return (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
     }
     /**
-     * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder() {
       if (detailCase_ == 38) {
-         return (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_;
       }
-      return emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
     }
 
     public static final int BEYOND_PARAM_VALUE_ENUM_LIST_FIELD_NUMBER = 39;
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      * @return Whether the beyondParamValueEnumList field is set.
      */
     @java.lang.Override
@@ -3793,25 +8601,87 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return detailCase_ == 39;
     }
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      * @return The beyondParamValueEnumList.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC getBeyondParamValueEnumList() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getBeyondParamValueEnumList() {
       if (detailCase_ == 39) {
-         return (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_;
       }
-      return emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
     }
     /**
-     * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+     * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder getBeyondParamValueEnumListOrBuilder() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder getBeyondParamValueEnumListOrBuilder() {
       if (detailCase_ == 39) {
-         return (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_;
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_;
       }
-      return emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
+    }
+
+    public static final int BEYOND_PARAM_VALUE_UID_FIELD_NUMBER = 40;
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     * @return Whether the beyondParamValueUid field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondParamValueUid() {
+      return detailCase_ == 40;
+    }
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     * @return The beyondParamValueUid.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid getBeyondParamValueUid() {
+      if (detailCase_ == 40) {
+         return (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_;
+      }
+      return emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+    }
+    /**
+     * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder getBeyondParamValueUidOrBuilder() {
+      if (detailCase_ == 40) {
+         return (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_;
+      }
+      return emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+    }
+
+    public static final int BEYOND_PARAM_VALUE_UID_LIST_FIELD_NUMBER = 41;
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     * @return Whether the beyondParamValueUidList field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondParamValueUidList() {
+      return detailCase_ == 41;
+    }
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     * @return The beyondParamValueUidList.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getBeyondParamValueUidList() {
+      if (detailCase_ == 41) {
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_;
+      }
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+    }
+    /**
+     * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder getBeyondParamValueUidListOrBuilder() {
+      if (detailCase_ == 41) {
+         return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_;
+      }
+      return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3828,11 +8698,11 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
-        output.writeEnum(1, iMBIHDBGJHK_);
+      if (paramType_ != emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.BeyondParamEnumType_NONE.getNumber()) {
+        output.writeEnum(1, paramType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getKGEKOKKHFMG());
+        output.writeMessage(2, getPMHEHOMNGDK());
       }
       if (detailCase_ == 11) {
         output.writeMessage(11, (emu.grasscutter.net.proto.BeyondParamValueEntity._BeyondParamValueEntity) detail_);
@@ -3868,7 +8738,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         output.writeMessage(21, (emu.grasscutter.net.proto.BeyondParamValueStringList._BeyondParamValueStringList) detail_);
       }
       if (detailCase_ == 22) {
-        output.writeMessage(22, (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_);
+        output.writeMessage(22, (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_);
       }
       if (detailCase_ == 23) {
         output.writeMessage(23, (emu.grasscutter.net.proto.BeyondParamValueEntityList._BeyondParamValueEntityList) detail_);
@@ -3877,7 +8747,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         output.writeMessage(24, (emu.grasscutter.net.proto.BeyondParamValueEnum._BeyondParamValueEnum) detail_);
       }
       if (detailCase_ == 25) {
-        output.writeMessage(25, (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_);
+        output.writeMessage(25, (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_);
       }
       if (detailCase_ == 26) {
         output.writeMessage(26, (emu.grasscutter.net.proto.BeyondParamValueVariable._BeyondParamValueVariable) detail_);
@@ -3892,19 +8762,19 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         output.writeMessage(29, (emu.grasscutter.net.proto.BeyondParamValueCategoryTypeOuterClass.BeyondParamValueCategoryType) detail_);
       }
       if (detailCase_ == 30) {
-        output.writeMessage(30, (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_);
+        output.writeMessage(30, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_);
       }
       if (detailCase_ == 31) {
-        output.writeMessage(31, (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_);
+        output.writeMessage(31, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_);
       }
       if (detailCase_ == 32) {
-        output.writeMessage(32, (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_);
+        output.writeMessage(32, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_);
       }
       if (detailCase_ == 33) {
-        output.writeMessage(33, (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_);
+        output.writeMessage(33, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_);
       }
       if (detailCase_ == 34) {
-        output.writeMessage(34, (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_);
+        output.writeMessage(34, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_);
       }
       if (detailCase_ == 35) {
         output.writeMessage(35, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueStructConst) detail_);
@@ -3916,22 +8786,28 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         output.writeMessage(37, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondParamValueDictConst) detail_);
       }
       if (detailCase_ == 38) {
-        output.writeMessage(38, (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_);
+        output.writeMessage(38, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_);
       }
       if (detailCase_ == 39) {
-        output.writeMessage(39, (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_);
+        output.writeMessage(39, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_);
+      }
+      if (detailCase_ == 40) {
+        output.writeMessage(40, (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_);
+      }
+      if (detailCase_ == 41) {
+        output.writeMessage(41, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
+      if (paramType_ != emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.BeyondParamEnumType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, iMBIHDBGJHK_);
+          .computeEnumSize(1, paramType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getKGEKOKKHFMG());
+          .computeMessageSize(2, getPMHEHOMNGDK());
       }
       if (detailCase_ == 11) {
         size += com.google.protobuf.CodedOutputStream
@@ -3979,7 +8855,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       if (detailCase_ == 22) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(22, (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_);
+          .computeMessageSize(22, (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_);
       }
       if (detailCase_ == 23) {
         size += com.google.protobuf.CodedOutputStream
@@ -3991,7 +8867,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       if (detailCase_ == 25) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(25, (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_);
+          .computeMessageSize(25, (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_);
       }
       if (detailCase_ == 26) {
         size += com.google.protobuf.CodedOutputStream
@@ -4011,23 +8887,23 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       if (detailCase_ == 30) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(30, (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_);
+          .computeMessageSize(30, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_);
       }
       if (detailCase_ == 31) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(31, (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_);
+          .computeMessageSize(31, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_);
       }
       if (detailCase_ == 32) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(32, (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_);
+          .computeMessageSize(32, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_);
       }
       if (detailCase_ == 33) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(33, (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_);
+          .computeMessageSize(33, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_);
       }
       if (detailCase_ == 34) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(34, (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_);
+          .computeMessageSize(34, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_);
       }
       if (detailCase_ == 35) {
         size += com.google.protobuf.CodedOutputStream
@@ -4043,11 +8919,23 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       if (detailCase_ == 38) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(38, (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_);
+          .computeMessageSize(38, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_);
       }
       if (detailCase_ == 39) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(39, (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_);
+          .computeMessageSize(39, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_);
+      }
+      if (detailCase_ == 40) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(40, (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_);
+      }
+      return size;
+    }
+    private int computeSerializedSize_1() {
+      int size = 0;
+      if (detailCase_ == 41) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(41, (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_);
       }
       return size;
     }
@@ -4058,6 +8946,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
 
       size = 0;
       size += computeSerializedSize_0();
+      size += computeSerializedSize_1();
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4068,17 +8957,17 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK)) {
+      if (!(obj instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue)) {
         return super.equals(obj);
       }
-      emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK) obj;
+      emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue other = (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue) obj;
 
-      if (hasKGEKOKKHFMG() != other.hasKGEKOKKHFMG()) return false;
-      if (hasKGEKOKKHFMG()) {
-        if (!getKGEKOKKHFMG()
-            .equals(other.getKGEKOKKHFMG())) return false;
+      if (paramType_ != other.paramType_) return false;
+      if (hasPMHEHOMNGDK() != other.hasPMHEHOMNGDK()) return false;
+      if (hasPMHEHOMNGDK()) {
+        if (!getPMHEHOMNGDK()
+            .equals(other.getPMHEHOMNGDK())) return false;
       }
-      if (iMBIHDBGJHK_ != other.iMBIHDBGJHK_) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
         case 11:
@@ -4197,6 +9086,14 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           if (!getBeyondParamValueEnumList()
               .equals(other.getBeyondParamValueEnumList())) return false;
           break;
+        case 40:
+          if (!getBeyondParamValueUid()
+              .equals(other.getBeyondParamValueUid())) return false;
+          break;
+        case 41:
+          if (!getBeyondParamValueUidList()
+              .equals(other.getBeyondParamValueUidList())) return false;
+          break;
         case 0:
         default:
       }
@@ -4211,12 +9108,12 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasKGEKOKKHFMG()) {
-        hash = (37 * hash) + KGEKOKKHFMG_FIELD_NUMBER;
-        hash = (53 * hash) + getKGEKOKKHFMG().hashCode();
+      hash = (37 * hash) + PARAM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + paramType_;
+      if (hasPMHEHOMNGDK()) {
+        hash = (37 * hash) + PMHEHOMNGDK_FIELD_NUMBER;
+        hash = (53 * hash) + getPMHEHOMNGDK().hashCode();
       }
-      hash = (37 * hash) + IMBIHDBGJHK_FIELD_NUMBER;
-      hash = (53 * hash) + iMBIHDBGJHK_;
       switch (detailCase_) {
         case 11:
           hash = (37 * hash) + BEYOND_PARAM_VALUE_ENTITY_FIELD_NUMBER;
@@ -4263,7 +9160,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           hash = (53 * hash) + getBeyondParamValueStringList().hashCode();
           break;
         case 22:
-          hash = (37 * hash) + BEYOND_PARAM_VALUE_VECTOR_3_FIELD_NUMBER;
+          hash = (37 * hash) + BEYOND_PARAM_VALUE_VECTOR3_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondParamValueVector3().hashCode();
           break;
         case 23:
@@ -4275,7 +9172,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           hash = (53 * hash) + getBeyondParamValueEnum().hashCode();
           break;
         case 25:
-          hash = (37 * hash) + BEYOND_PARAM_VALUE_VECTOR_3_LIST_FIELD_NUMBER;
+          hash = (37 * hash) + BEYOND_PARAM_VALUE_VECTOR3_LIST_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondParamValueVector3List().hashCode();
           break;
         case 26:
@@ -4334,6 +9231,14 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           hash = (37 * hash) + BEYOND_PARAM_VALUE_ENUM_LIST_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondParamValueEnumList().hashCode();
           break;
+        case 40:
+          hash = (37 * hash) + BEYOND_PARAM_VALUE_UID_FIELD_NUMBER;
+          hash = (53 * hash) + getBeyondParamValueUid().hashCode();
+          break;
+        case 41:
+          hash = (37 * hash) + BEYOND_PARAM_VALUE_UID_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getBeyondParamValueUidList().hashCode();
+          break;
         case 0:
         default:
       }
@@ -4342,44 +9247,44 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return hash;
     }
 
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(byte[] data)
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(java.io.InputStream input)
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessage
           .parseWithIOException(PARSER, input);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4387,26 +9292,26 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseDelimitedFrom(java.io.InputStream input)
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessage
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseDelimitedFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessage
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessage
           .parseWithIOException(PARSER, input);
     }
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK parseFrom(
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4419,7 +9324,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK prototype) {
+    public static Builder newBuilder(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -4435,26 +9340,26 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return builder;
     }
     /**
-     * Protobuf type {@code ABFMGNFBCOK}
+     * Protobuf type {@code BeyondServerParamValue}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:ABFMGNFBCOK)
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOKOrBuilder {
+        // @@protoc_insertion_point(builder_implements:BeyondServerParamValue)
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValueOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_descriptor;
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_fieldAccessorTable
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.Builder.class);
+                emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.Builder.class);
       }
 
-      // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.newBuilder()
+      // Construct using emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.newBuilder()
       private Builder() {
         maybeForceBuilderInitialization();
       }
@@ -4467,19 +9372,20 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetKGEKOKKHFMGFieldBuilder();
+          internalGetPMHEHOMNGDKFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kGEKOKKHFMG_ = null;
-        if (kGEKOKKHFMGBuilder_ != null) {
-          kGEKOKKHFMGBuilder_.dispose();
-          kGEKOKKHFMGBuilder_ = null;
+        bitField1_ = 0;
+        paramType_ = 0;
+        pMHEHOMNGDK_ = null;
+        if (pMHEHOMNGDKBuilder_ != null) {
+          pMHEHOMNGDKBuilder_.dispose();
+          pMHEHOMNGDKBuilder_ = null;
         }
-        iMBIHDBGJHK_ = 0;
         if (beyondParamValueEntityBuilder_ != null) {
           beyondParamValueEntityBuilder_.clear();
         }
@@ -4567,6 +9473,12 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         if (beyondParamValueEnumListBuilder_ != null) {
           beyondParamValueEnumListBuilder_.clear();
         }
+        if (beyondParamValueUidBuilder_ != null) {
+          beyondParamValueUidBuilder_.clear();
+        }
+        if (beyondParamValueUidListBuilder_ != null) {
+          beyondParamValueUidListBuilder_.clear();
+        }
         detailCase_ = 0;
         detail_ = null;
         return this;
@@ -4575,17 +9487,17 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_ABFMGNFBCOK_descriptor;
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.internal_static_BeyondServerParamValue_descriptor;
       }
 
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getDefaultInstanceForType() {
-        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance();
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance();
       }
 
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK build() {
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK result = buildPartial();
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue build() {
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -4593,30 +9505,35 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK buildPartial() {
-        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK(this);
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue buildPartial() {
+        emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue result = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         buildPartialOneofs(result);
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK result) {
+      private void buildPartial0(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kGEKOKKHFMG_ = kGEKOKKHFMGBuilder_ == null
-              ? kGEKOKKHFMG_
-              : kGEKOKKHFMGBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.paramType_ = paramType_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.iMBIHDBGJHK_ = iMBIHDBGJHK_;
+          result.pMHEHOMNGDK_ = pMHEHOMNGDKBuilder_ == null
+              ? pMHEHOMNGDK_
+              : pMHEHOMNGDKBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
 
-      private void buildPartialOneofs(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK result) {
+      private void buildPartial1(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue result) {
+        int from_bitField1_ = bitField1_;
+      }
+
+      private void buildPartialOneofs(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
         if (detailCase_ == 11 &&
@@ -4735,25 +9652,33 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             beyondParamValueEnumListBuilder_ != null) {
           result.detail_ = beyondParamValueEnumListBuilder_.build();
         }
+        if (detailCase_ == 40 &&
+            beyondParamValueUidBuilder_ != null) {
+          result.detail_ = beyondParamValueUidBuilder_.build();
+        }
+        if (detailCase_ == 41 &&
+            beyondParamValueUidListBuilder_ != null) {
+          result.detail_ = beyondParamValueUidListBuilder_.build();
+        }
       }
 
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK) {
-          return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK)other);
+        if (other instanceof emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue) {
+          return mergeFrom((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK other) {
-        if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK.getDefaultInstance()) return this;
-        if (other.hasKGEKOKKHFMG()) {
-          mergeKGEKOKKHFMG(other.getKGEKOKKHFMG());
+      public Builder mergeFrom(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue other) {
+        if (other == emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.getDefaultInstance()) return this;
+        if (other.paramType_ != 0) {
+          setParamTypeValue(other.getParamTypeValue());
         }
-        if (other.iMBIHDBGJHK_ != 0) {
-          setIMBIHDBGJHKValue(other.getIMBIHDBGJHKValue());
+        if (other.hasPMHEHOMNGDK()) {
+          mergePMHEHOMNGDK(other.getPMHEHOMNGDK());
         }
         switch (other.getDetailCase()) {
           case BEYOND_PARAM_VALUE_ENTITY: {
@@ -4800,7 +9725,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             mergeBeyondParamValueStringList(other.getBeyondParamValueStringList());
             break;
           }
-          case BEYOND_PARAM_VALUE_VECTOR_3: {
+          case BEYOND_PARAM_VALUE_VECTOR3: {
             mergeBeyondParamValueVector3(other.getBeyondParamValueVector3());
             break;
           }
@@ -4812,7 +9737,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             mergeBeyondParamValueEnum(other.getBeyondParamValueEnum());
             break;
           }
-          case BEYOND_PARAM_VALUE_VECTOR_3_LIST: {
+          case BEYOND_PARAM_VALUE_VECTOR3_LIST: {
             mergeBeyondParamValueVector3List(other.getBeyondParamValueVector3List());
             break;
           }
@@ -4872,6 +9797,14 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             mergeBeyondParamValueEnumList(other.getBeyondParamValueEnumList());
             break;
           }
+          case BEYOND_PARAM_VALUE_UID: {
+            mergeBeyondParamValueUid(other.getBeyondParamValueUid());
+            break;
+          }
+          case BEYOND_PARAM_VALUE_UID_LIST: {
+            mergeBeyondParamValueUidList(other.getBeyondParamValueUidList());
+            break;
+          }
           case DETAIL_NOT_SET: {
             break;
           }
@@ -4901,15 +9834,15 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 done = true;
                 break;
               case 8: {
-                iMBIHDBGJHK_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                paramType_ = input.readEnum();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
-                    internalGetKGEKOKKHFMGFieldBuilder().getBuilder(),
+                    internalGetPMHEHOMNGDKFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 90: {
@@ -5115,6 +10048,20 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 detailCase_ = 39;
                 break;
               } // case 314
+              case 322: {
+                input.readMessage(
+                    internalGetBeyondParamValueUidFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 40;
+                break;
+              } // case 322
+              case 330: {
+                input.readMessage(
+                    internalGetBeyondParamValueUidListFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 41;
+                break;
+              } // case 330
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5146,176 +10093,177 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private int bitField0_;
+      private int bitField1_;
 
-      private emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK kGEKOKKHFMG_;
+      private int paramType_ = 0;
+      /**
+       * <code>.BeyondParamEnumType param_type = 1;</code>
+       * @return The enum numeric value on the wire for paramType.
+       */
+      @java.lang.Override public int getParamTypeValue() {
+        return paramType_;
+      }
+      /**
+       * <code>.BeyondParamEnumType param_type = 1;</code>
+       * @param value The enum numeric value on the wire for paramType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParamTypeValue(int value) {
+        paramType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondParamEnumType param_type = 1;</code>
+       * @return The paramType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType getParamType() {
+        emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType result = emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.forNumber(paramType_);
+        return result == null ? emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondParamEnumType param_type = 1;</code>
+       * @param value The paramType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setParamType(emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.BeyondParamEnumType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        paramType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondParamEnumType param_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParamType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        paramType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig pMHEHOMNGDK_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder> kGEKOKKHFMGBuilder_;
+          emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.Builder, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder> pMHEHOMNGDKBuilder_;
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-       * @return Whether the kGEKOKKHFMG field is set.
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+       * @return Whether the pMHEHOMNGDK field is set.
        */
-      public boolean hasKGEKOKKHFMG() {
-        return ((bitField0_ & 0x00000001) != 0);
+      public boolean hasPMHEHOMNGDK() {
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
-       * @return The kGEKOKKHFMG.
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
+       * @return The pMHEHOMNGDK.
        */
-      public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK getKGEKOKKHFMG() {
-        if (kGEKOKKHFMGBuilder_ == null) {
-          return kGEKOKKHFMG_ == null ? emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance() : kGEKOKKHFMG_;
+      public emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig getPMHEHOMNGDK() {
+        if (pMHEHOMNGDKBuilder_ == null) {
+          return pMHEHOMNGDK_ == null ? emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.getDefaultInstance() : pMHEHOMNGDK_;
         } else {
-          return kGEKOKKHFMGBuilder_.getMessage();
+          return pMHEHOMNGDKBuilder_.getMessage();
         }
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public Builder setKGEKOKKHFMG(emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK value) {
-        if (kGEKOKKHFMGBuilder_ == null) {
+      public Builder setPMHEHOMNGDK(emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig value) {
+        if (pMHEHOMNGDKBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          kGEKOKKHFMG_ = value;
+          pMHEHOMNGDK_ = value;
         } else {
-          kGEKOKKHFMGBuilder_.setMessage(value);
+          pMHEHOMNGDKBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public Builder setKGEKOKKHFMG(
-          emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder builderForValue) {
-        if (kGEKOKKHFMGBuilder_ == null) {
-          kGEKOKKHFMG_ = builderForValue.build();
+      public Builder setPMHEHOMNGDK(
+          emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.Builder builderForValue) {
+        if (pMHEHOMNGDKBuilder_ == null) {
+          pMHEHOMNGDK_ = builderForValue.build();
         } else {
-          kGEKOKKHFMGBuilder_.setMessage(builderForValue.build());
+          pMHEHOMNGDKBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public Builder mergeKGEKOKKHFMG(emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK value) {
-        if (kGEKOKKHFMGBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            kGEKOKKHFMG_ != null &&
-            kGEKOKKHFMG_ != emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance()) {
-            getKGEKOKKHFMGBuilder().mergeFrom(value);
+      public Builder mergePMHEHOMNGDK(emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig value) {
+        if (pMHEHOMNGDKBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            pMHEHOMNGDK_ != null &&
+            pMHEHOMNGDK_ != emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.getDefaultInstance()) {
+            getPMHEHOMNGDKBuilder().mergeFrom(value);
           } else {
-            kGEKOKKHFMG_ = value;
+            pMHEHOMNGDK_ = value;
           }
         } else {
-          kGEKOKKHFMGBuilder_.mergeFrom(value);
+          pMHEHOMNGDKBuilder_.mergeFrom(value);
         }
-        if (kGEKOKKHFMG_ != null) {
-          bitField0_ |= 0x00000001;
+        if (pMHEHOMNGDK_ != null) {
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public Builder clearKGEKOKKHFMG() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        kGEKOKKHFMG_ = null;
-        if (kGEKOKKHFMGBuilder_ != null) {
-          kGEKOKKHFMGBuilder_.dispose();
-          kGEKOKKHFMGBuilder_ = null;
+      public Builder clearPMHEHOMNGDK() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pMHEHOMNGDK_ = null;
+        if (pMHEHOMNGDKBuilder_ != null) {
+          pMHEHOMNGDKBuilder_.dispose();
+          pMHEHOMNGDKBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder getKGEKOKKHFMGBuilder() {
-        bitField0_ |= 0x00000001;
+      public emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.Builder getPMHEHOMNGDKBuilder() {
+        bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetKGEKOKKHFMGFieldBuilder().getBuilder();
+        return internalGetPMHEHOMNGDKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
-      public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder() {
-        if (kGEKOKKHFMGBuilder_ != null) {
-          return kGEKOKKHFMGBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder getPMHEHOMNGDKOrBuilder() {
+        if (pMHEHOMNGDKBuilder_ != null) {
+          return pMHEHOMNGDKBuilder_.getMessageOrBuilder();
         } else {
-          return kGEKOKKHFMG_ == null ?
-              emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance() : kGEKOKKHFMG_;
+          return pMHEHOMNGDK_ == null ?
+              emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.getDefaultInstance() : pMHEHOMNGDK_;
         }
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.BeyondParamTypeConfig PMHEHOMNGDK = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder> 
-          internalGetKGEKOKKHFMGFieldBuilder() {
-        if (kGEKOKKHFMGBuilder_ == null) {
-          kGEKOKKHFMGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder>(
-                  getKGEKOKKHFMG(),
+          emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.Builder, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder> 
+          internalGetPMHEHOMNGDKFieldBuilder() {
+        if (pMHEHOMNGDKBuilder_ == null) {
+          pMHEHOMNGDKBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfig.Builder, emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.BeyondParamTypeConfigOrBuilder>(
+                  getPMHEHOMNGDK(),
                   getParentForChildren(),
                   isClean());
-          kGEKOKKHFMG_ = null;
+          pMHEHOMNGDK_ = null;
         }
-        return kGEKOKKHFMGBuilder_;
-      }
-
-      private int iMBIHDBGJHK_ = 0;
-      /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-       * @return The enum numeric value on the wire for iMBIHDBGJHK.
-       */
-      @java.lang.Override public int getIMBIHDBGJHKValue() {
-        return iMBIHDBGJHK_;
-      }
-      /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-       * @param value The enum numeric value on the wire for iMBIHDBGJHK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIMBIHDBGJHKValue(int value) {
-        iMBIHDBGJHK_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-       * @return The iMBIHDBGJHK.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD getIMBIHDBGJHK() {
-        emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD result = emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.forNumber(iMBIHDBGJHK_);
-        return result == null ? emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-       * @param value The iMBIHDBGJHK to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setIMBIHDBGJHK(emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        iMBIHDBGJHK_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIMBIHDBGJHK() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        iMBIHDBGJHK_ = 0;
-        onChanged();
-        return this;
+        return pMHEHOMNGDKBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
@@ -6859,9 +11807,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder> beyondParamValueVector3Builder_;
+          emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder> beyondParamValueVector3Builder_;
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        * @return Whether the beyondParamValueVector3 field is set.
        */
       @java.lang.Override
@@ -6869,27 +11817,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 22;
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        * @return The beyondParamValueVector3.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3 getBeyondParamValueVector3() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3 getBeyondParamValueVector3() {
         if (beyondParamValueVector3Builder_ == null) {
           if (detailCase_ == 22) {
-            return (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_;
+            return (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
         } else {
           if (detailCase_ == 22) {
             return beyondParamValueVector3Builder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
         }
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
-      public Builder setBeyondParamValueVector3(emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3 value) {
+      public Builder setBeyondParamValueVector3(emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3 value) {
         if (beyondParamValueVector3Builder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -6901,10 +11849,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
       public Builder setBeyondParamValueVector3(
-          emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.Builder builderForValue) {
+          emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.Builder builderForValue) {
         if (beyondParamValueVector3Builder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -6915,13 +11863,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
-      public Builder mergeBeyondParamValueVector3(emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3 value) {
+      public Builder mergeBeyondParamValueVector3(emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3 value) {
         if (beyondParamValueVector3Builder_ == null) {
           if (detailCase_ == 22 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.newBuilder((emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_)
+              detail_ != emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.newBuilder((emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -6938,7 +11886,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
       public Builder clearBeyondParamValueVector3() {
         if (beyondParamValueVector3Builder_ == null) {
@@ -6957,38 +11905,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.Builder getBeyondParamValueVector3Builder() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.Builder getBeyondParamValueVector3Builder() {
         return internalGetBeyondParamValueVector3FieldBuilder().getBuilder();
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder getBeyondParamValueVector3OrBuilder() {
         if ((detailCase_ == 22) && (beyondParamValueVector3Builder_ != null)) {
           return beyondParamValueVector3Builder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 22) {
-            return (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_;
+            return (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
         }
       }
       /**
-       * <code>._BeyondParamValueVector3 beyond_param_value_vector_3 = 22;</code>
+       * <code>._BeyondParamValueVector3 beyond_param_value_vector3 = 22;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder> 
+          emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder> 
           internalGetBeyondParamValueVector3FieldBuilder() {
         if (beyondParamValueVector3Builder_ == null) {
           if (!(detailCase_ == 22)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.getDefaultInstance();
           }
           beyondParamValueVector3Builder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3OrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueVector3._BeyondParamValueVector3) detail_,
+              emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3OrBuilder>(
+                  (emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass._BeyondParamValueVector3) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -7279,9 +12227,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder> beyondParamValueVector3ListBuilder_;
+          emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder> beyondParamValueVector3ListBuilder_;
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        * @return Whether the beyondParamValueVector3List field is set.
        */
       @java.lang.Override
@@ -7289,27 +12237,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 25;
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        * @return The beyondParamValueVector3List.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List getBeyondParamValueVector3List() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List getBeyondParamValueVector3List() {
         if (beyondParamValueVector3ListBuilder_ == null) {
           if (detailCase_ == 25) {
-            return (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_;
+            return (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
         } else {
           if (detailCase_ == 25) {
             return beyondParamValueVector3ListBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
         }
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
-      public Builder setBeyondParamValueVector3List(emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List value) {
+      public Builder setBeyondParamValueVector3List(emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List value) {
         if (beyondParamValueVector3ListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -7321,10 +12269,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
       public Builder setBeyondParamValueVector3List(
-          emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.Builder builderForValue) {
+          emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.Builder builderForValue) {
         if (beyondParamValueVector3ListBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -7335,13 +12283,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
-      public Builder mergeBeyondParamValueVector3List(emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List value) {
+      public Builder mergeBeyondParamValueVector3List(emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List value) {
         if (beyondParamValueVector3ListBuilder_ == null) {
           if (detailCase_ == 25 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.newBuilder((emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_)
+              detail_ != emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.newBuilder((emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -7358,7 +12306,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
       public Builder clearBeyondParamValueVector3List() {
         if (beyondParamValueVector3ListBuilder_ == null) {
@@ -7377,38 +12325,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.Builder getBeyondParamValueVector3ListBuilder() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.Builder getBeyondParamValueVector3ListBuilder() {
         return internalGetBeyondParamValueVector3ListFieldBuilder().getBuilder();
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder() {
+      public emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder getBeyondParamValueVector3ListOrBuilder() {
         if ((detailCase_ == 25) && (beyondParamValueVector3ListBuilder_ != null)) {
           return beyondParamValueVector3ListBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 25) {
-            return (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_;
+            return (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+          return emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
         }
       }
       /**
-       * <code>._BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;</code>
+       * <code>._BeyondParamValueVector3List beyond_param_value_vector3_list = 25;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder> 
+          emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder> 
           internalGetBeyondParamValueVector3ListFieldBuilder() {
         if (beyondParamValueVector3ListBuilder_ == null) {
           if (!(detailCase_ == 25)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.getDefaultInstance();
           }
           beyondParamValueVector3ListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3ListOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueVector3List._BeyondParamValueVector3List) detail_,
+              emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List.Builder, emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3ListOrBuilder>(
+                  (emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass._BeyondParamValueVector3List) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -7979,9 +12927,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder> beyondParamValueConfigReferenceBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder> beyondParamValueConfigReferenceBuilder_;
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        * @return Whether the beyondParamValueConfigReference field is set.
        */
       @java.lang.Override
@@ -7989,27 +12937,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 30;
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        * @return The beyondParamValueConfigReference.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference getBeyondParamValueConfigReference() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference getBeyondParamValueConfigReference() {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
           if (detailCase_ == 30) {
-            return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
         } else {
           if (detailCase_ == 30) {
             return beyondParamValueConfigReferenceBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
-      public Builder setBeyondParamValueConfigReference(emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference value) {
+      public Builder setBeyondParamValueConfigReference(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference value) {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -8021,10 +12969,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
       public Builder setBeyondParamValueConfigReference(
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder builderForValue) {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -8035,13 +12983,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
-      public Builder mergeBeyondParamValueConfigReference(emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference value) {
+      public Builder mergeBeyondParamValueConfigReference(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference value) {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
           if (detailCase_ == 30 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.newBuilder((emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -8058,7 +13006,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
       public Builder clearBeyondParamValueConfigReference() {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
@@ -8077,38 +13025,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.Builder getBeyondParamValueConfigReferenceBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder getBeyondParamValueConfigReferenceBuilder() {
         return internalGetBeyondParamValueConfigReferenceFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder getBeyondParamValueConfigReferenceOrBuilder() {
         if ((detailCase_ == 30) && (beyondParamValueConfigReferenceBuilder_ != null)) {
           return beyondParamValueConfigReferenceBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 30) {
-            return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder> 
           internalGetBeyondParamValueConfigReferenceFieldBuilder() {
         if (beyondParamValueConfigReferenceBuilder_ == null) {
           if (!(detailCase_ == 30)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.getDefaultInstance();
           }
           beyondParamValueConfigReferenceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReferenceOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.BeyondParamValueConfigReference) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReference) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -8119,9 +13067,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder> beyondParamValueEntityReferenceBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder> beyondParamValueEntityReferenceBuilder_;
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        * @return Whether the beyondParamValueEntityReference field is set.
        */
       @java.lang.Override
@@ -8129,27 +13077,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 31;
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        * @return The beyondParamValueEntityReference.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference getBeyondParamValueEntityReference() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference getBeyondParamValueEntityReference() {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
           if (detailCase_ == 31) {
-            return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
         } else {
           if (detailCase_ == 31) {
             return beyondParamValueEntityReferenceBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
-      public Builder setBeyondParamValueEntityReference(emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference value) {
+      public Builder setBeyondParamValueEntityReference(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference value) {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -8161,10 +13109,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
       public Builder setBeyondParamValueEntityReference(
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder builderForValue) {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -8175,13 +13123,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
-      public Builder mergeBeyondParamValueEntityReference(emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference value) {
+      public Builder mergeBeyondParamValueEntityReference(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference value) {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
           if (detailCase_ == 31 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.newBuilder((emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -8198,7 +13146,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
       public Builder clearBeyondParamValueEntityReference() {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
@@ -8217,38 +13165,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.Builder getBeyondParamValueEntityReferenceBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder getBeyondParamValueEntityReferenceBuilder() {
         return internalGetBeyondParamValueEntityReferenceFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder getBeyondParamValueEntityReferenceOrBuilder() {
         if ((detailCase_ == 31) && (beyondParamValueEntityReferenceBuilder_ != null)) {
           return beyondParamValueEntityReferenceBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 31) {
-            return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder> 
           internalGetBeyondParamValueEntityReferenceFieldBuilder() {
         if (beyondParamValueEntityReferenceBuilder_ == null) {
           if (!(detailCase_ == 31)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.getDefaultInstance();
           }
           beyondParamValueEntityReferenceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReferenceOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.BeyondParamValueEntityReference) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReference) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -8259,9 +13207,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder> beyondParamValueConfigReferenceListBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder> beyondParamValueConfigReferenceListBuilder_;
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        * @return Whether the beyondParamValueConfigReferenceList field is set.
        */
       @java.lang.Override
@@ -8269,27 +13217,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 32;
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        * @return The beyondParamValueConfigReferenceList.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList getBeyondParamValueConfigReferenceList() {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
           if (detailCase_ == 32) {
-            return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
         } else {
           if (detailCase_ == 32) {
             return beyondParamValueConfigReferenceListBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
-      public Builder setBeyondParamValueConfigReferenceList(emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList value) {
+      public Builder setBeyondParamValueConfigReferenceList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList value) {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -8301,10 +13249,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
       public Builder setBeyondParamValueConfigReferenceList(
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder builderForValue) {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -8315,13 +13263,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
-      public Builder mergeBeyondParamValueConfigReferenceList(emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList value) {
+      public Builder mergeBeyondParamValueConfigReferenceList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList value) {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
           if (detailCase_ == 32 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -8338,7 +13286,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
       public Builder clearBeyondParamValueConfigReferenceList() {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
@@ -8357,38 +13305,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.Builder getBeyondParamValueConfigReferenceListBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder getBeyondParamValueConfigReferenceListBuilder() {
         return internalGetBeyondParamValueConfigReferenceListFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder getBeyondParamValueConfigReferenceListOrBuilder() {
         if ((detailCase_ == 32) && (beyondParamValueConfigReferenceListBuilder_ != null)) {
           return beyondParamValueConfigReferenceListBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 32) {
-            return (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder> 
           internalGetBeyondParamValueConfigReferenceListFieldBuilder() {
         if (beyondParamValueConfigReferenceListBuilder_ == null) {
           if (!(detailCase_ == 32)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.getDefaultInstance();
           }
           beyondParamValueConfigReferenceListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceListOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.BeyondParamValueConfigReferenceList) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceListOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueConfigReferenceList) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -8399,9 +13347,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder> beyondParamValueEntityReferenceListBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder> beyondParamValueEntityReferenceListBuilder_;
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        * @return Whether the beyondParamValueEntityReferenceList field is set.
        */
       @java.lang.Override
@@ -8409,27 +13357,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 33;
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        * @return The beyondParamValueEntityReferenceList.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList getBeyondParamValueEntityReferenceList() {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
           if (detailCase_ == 33) {
-            return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
         } else {
           if (detailCase_ == 33) {
             return beyondParamValueEntityReferenceListBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
-      public Builder setBeyondParamValueEntityReferenceList(emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList value) {
+      public Builder setBeyondParamValueEntityReferenceList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList value) {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -8441,10 +13389,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
       public Builder setBeyondParamValueEntityReferenceList(
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder builderForValue) {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -8455,13 +13403,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
-      public Builder mergeBeyondParamValueEntityReferenceList(emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList value) {
+      public Builder mergeBeyondParamValueEntityReferenceList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList value) {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
           if (detailCase_ == 33 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -8478,7 +13426,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
       public Builder clearBeyondParamValueEntityReferenceList() {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
@@ -8497,38 +13445,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.Builder getBeyondParamValueEntityReferenceListBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder getBeyondParamValueEntityReferenceListBuilder() {
         return internalGetBeyondParamValueEntityReferenceListFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder getBeyondParamValueEntityReferenceListOrBuilder() {
         if ((detailCase_ == 33) && (beyondParamValueEntityReferenceListBuilder_ != null)) {
           return beyondParamValueEntityReferenceListBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 33) {
-            return (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder> 
           internalGetBeyondParamValueEntityReferenceListFieldBuilder() {
         if (beyondParamValueEntityReferenceListBuilder_ == null) {
           if (!(detailCase_ == 33)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.getDefaultInstance();
           }
           beyondParamValueEntityReferenceListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceListOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.BeyondParamValueEntityReferenceList) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceListOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEntityReferenceList) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -8539,9 +13487,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder> beyondParamValueArmyListBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder> beyondParamValueArmyListBuilder_;
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        * @return Whether the beyondParamValueArmyList field is set.
        */
       @java.lang.Override
@@ -8549,27 +13497,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 34;
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        * @return The beyondParamValueArmyList.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList getBeyondParamValueArmyList() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList getBeyondParamValueArmyList() {
         if (beyondParamValueArmyListBuilder_ == null) {
           if (detailCase_ == 34) {
-            return (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
         } else {
           if (detailCase_ == 34) {
             return beyondParamValueArmyListBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
-      public Builder setBeyondParamValueArmyList(emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList value) {
+      public Builder setBeyondParamValueArmyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList value) {
         if (beyondParamValueArmyListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -8581,10 +13529,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
       public Builder setBeyondParamValueArmyList(
-          emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder builderForValue) {
         if (beyondParamValueArmyListBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -8595,13 +13543,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
-      public Builder mergeBeyondParamValueArmyList(emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList value) {
+      public Builder mergeBeyondParamValueArmyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList value) {
         if (beyondParamValueArmyListBuilder_ == null) {
           if (detailCase_ == 34 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -8618,7 +13566,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
       public Builder clearBeyondParamValueArmyList() {
         if (beyondParamValueArmyListBuilder_ == null) {
@@ -8637,38 +13585,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.Builder getBeyondParamValueArmyListBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder getBeyondParamValueArmyListBuilder() {
         return internalGetBeyondParamValueArmyListFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder getBeyondParamValueArmyListOrBuilder() {
         if ((detailCase_ == 34) && (beyondParamValueArmyListBuilder_ != null)) {
           return beyondParamValueArmyListBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 34) {
-            return (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder> 
           internalGetBeyondParamValueArmyListFieldBuilder() {
         if (beyondParamValueArmyListBuilder_ == null) {
           if (!(detailCase_ == 34)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.getDefaultInstance();
           }
           beyondParamValueArmyListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyListOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.BeyondParamValueArmyList) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyListOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueArmyList) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -9099,9 +14047,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder> beyondParamValueCustomValueSnapshotBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder> beyondParamValueCustomValueSnapshotBuilder_;
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        * @return Whether the beyondParamValueCustomValueSnapshot field is set.
        */
       @java.lang.Override
@@ -9109,27 +14057,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 38;
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        * @return The beyondParamValueCustomValueSnapshot.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot getBeyondParamValueCustomValueSnapshot() {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
           if (detailCase_ == 38) {
-            return (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
         } else {
           if (detailCase_ == 38) {
             return beyondParamValueCustomValueSnapshotBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
-      public Builder setBeyondParamValueCustomValueSnapshot(emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot value) {
+      public Builder setBeyondParamValueCustomValueSnapshot(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot value) {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -9141,10 +14089,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
       public Builder setBeyondParamValueCustomValueSnapshot(
-          emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder builderForValue) {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -9155,13 +14103,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
-      public Builder mergeBeyondParamValueCustomValueSnapshot(emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot value) {
+      public Builder mergeBeyondParamValueCustomValueSnapshot(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot value) {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
           if (detailCase_ == 38 &&
-              detail_ != emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.newBuilder((emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -9178,7 +14126,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
       public Builder clearBeyondParamValueCustomValueSnapshot() {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
@@ -9197,38 +14145,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
-      public emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.Builder getBeyondParamValueCustomValueSnapshotBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder getBeyondParamValueCustomValueSnapshotBuilder() {
         return internalGetBeyondParamValueCustomValueSnapshotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder getBeyondParamValueCustomValueSnapshotOrBuilder() {
         if ((detailCase_ == 38) && (beyondParamValueCustomValueSnapshotBuilder_ != null)) {
           return beyondParamValueCustomValueSnapshotBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 38) {
-            return (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_;
           }
-          return emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
         }
       }
       /**
-       * <code>.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder> 
           internalGetBeyondParamValueCustomValueSnapshotFieldBuilder() {
         if (beyondParamValueCustomValueSnapshotBuilder_ == null) {
           if (!(detailCase_ == 38)) {
-            detail_ = emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.getDefaultInstance();
           }
           beyondParamValueCustomValueSnapshotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshotOrBuilder>(
-                  (emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.BeyondParamValueCustomValueSnapshot) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshotOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueCustomValueSnapshot) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -9239,9 +14187,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.Builder, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder> beyondParamValueEnumListBuilder_;
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder> beyondParamValueEnumListBuilder_;
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        * @return Whether the beyondParamValueEnumList field is set.
        */
       @java.lang.Override
@@ -9249,27 +14197,27 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return detailCase_ == 39;
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        * @return The beyondParamValueEnumList.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC getBeyondParamValueEnumList() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList getBeyondParamValueEnumList() {
         if (beyondParamValueEnumListBuilder_ == null) {
           if (detailCase_ == 39) {
-            return (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_;
           }
-          return emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
         } else {
           if (detailCase_ == 39) {
             return beyondParamValueEnumListBuilder_.getMessage();
           }
-          return emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
         }
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
-      public Builder setBeyondParamValueEnumList(emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC value) {
+      public Builder setBeyondParamValueEnumList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList value) {
         if (beyondParamValueEnumListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -9281,10 +14229,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
       public Builder setBeyondParamValueEnumList(
-          emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder builderForValue) {
         if (beyondParamValueEnumListBuilder_ == null) {
           detail_ = builderForValue.build();
           onChanged();
@@ -9295,13 +14243,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
-      public Builder mergeBeyondParamValueEnumList(emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC value) {
+      public Builder mergeBeyondParamValueEnumList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList value) {
         if (beyondParamValueEnumListBuilder_ == null) {
           if (detailCase_ == 39 &&
-              detail_ != emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.newBuilder((emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_)
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_)
                 .mergeFrom(value).buildPartial();
           } else {
             detail_ = value;
@@ -9318,7 +14266,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
       public Builder clearBeyondParamValueEnumList() {
         if (beyondParamValueEnumListBuilder_ == null) {
@@ -9337,38 +14285,38 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
-      public emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.Builder getBeyondParamValueEnumListBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder getBeyondParamValueEnumListBuilder() {
         return internalGetBeyondParamValueEnumListFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder getBeyondParamValueEnumListOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder getBeyondParamValueEnumListOrBuilder() {
         if ((detailCase_ == 39) && (beyondParamValueEnumListBuilder_ != null)) {
           return beyondParamValueEnumListBuilder_.getMessageOrBuilder();
         } else {
           if (detailCase_ == 39) {
-            return (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_;
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_;
           }
-          return emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
         }
       }
       /**
-       * <code>.HJCCKJNLDEC beyond_param_value_enum_list = 39;</code>
+       * <code>.BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.Builder, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder> 
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder> 
           internalGetBeyondParamValueEnumListFieldBuilder() {
         if (beyondParamValueEnumListBuilder_ == null) {
           if (!(detailCase_ == 39)) {
-            detail_ = emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.getDefaultInstance();
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.getDefaultInstance();
           }
           beyondParamValueEnumListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC.Builder, emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDECOrBuilder>(
-                  (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_,
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumListOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueEnumList) detail_,
                   getParentForChildren(),
                   isClean());
           detail_ = null;
@@ -9378,23 +14326,303 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return beyondParamValueEnumListBuilder_;
       }
 
-      // @@protoc_insertion_point(builder_scope:ABFMGNFBCOK)
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.Builder, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder> beyondParamValueUidBuilder_;
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       * @return Whether the beyondParamValueUid field is set.
+       */
+      @java.lang.Override
+      public boolean hasBeyondParamValueUid() {
+        return detailCase_ == 40;
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       * @return The beyondParamValueUid.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid getBeyondParamValueUid() {
+        if (beyondParamValueUidBuilder_ == null) {
+          if (detailCase_ == 40) {
+            return (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_;
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+        } else {
+          if (detailCase_ == 40) {
+            return beyondParamValueUidBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      public Builder setBeyondParamValueUid(emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid value) {
+        if (beyondParamValueUidBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          beyondParamValueUidBuilder_.setMessage(value);
+        }
+        detailCase_ = 40;
+        return this;
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      public Builder setBeyondParamValueUid(
+          emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.Builder builderForValue) {
+        if (beyondParamValueUidBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          beyondParamValueUidBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 40;
+        return this;
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      public Builder mergeBeyondParamValueUid(emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid value) {
+        if (beyondParamValueUidBuilder_ == null) {
+          if (detailCase_ == 40 &&
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.newBuilder((emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 40) {
+            beyondParamValueUidBuilder_.mergeFrom(value);
+          } else {
+            beyondParamValueUidBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 40;
+        return this;
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      public Builder clearBeyondParamValueUid() {
+        if (beyondParamValueUidBuilder_ == null) {
+          if (detailCase_ == 40) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 40) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          beyondParamValueUidBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.Builder getBeyondParamValueUidBuilder() {
+        return internalGetBeyondParamValueUidFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder getBeyondParamValueUidOrBuilder() {
+        if ((detailCase_ == 40) && (beyondParamValueUidBuilder_ != null)) {
+          return beyondParamValueUidBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 40) {
+            return (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_;
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>._BeyondParamValueUid beyond_param_value_uid = 40;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.Builder, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder> 
+          internalGetBeyondParamValueUidFieldBuilder() {
+        if (beyondParamValueUidBuilder_ == null) {
+          if (!(detailCase_ == 40)) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.getDefaultInstance();
+          }
+          beyondParamValueUidBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid.Builder, emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUidOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueUid._BeyondParamValueUid) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 40;
+        onChanged();
+        return beyondParamValueUidBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder> beyondParamValueUidListBuilder_;
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       * @return Whether the beyondParamValueUidList field is set.
+       */
+      @java.lang.Override
+      public boolean hasBeyondParamValueUidList() {
+        return detailCase_ == 41;
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       * @return The beyondParamValueUidList.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList getBeyondParamValueUidList() {
+        if (beyondParamValueUidListBuilder_ == null) {
+          if (detailCase_ == 41) {
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_;
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+        } else {
+          if (detailCase_ == 41) {
+            return beyondParamValueUidListBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      public Builder setBeyondParamValueUidList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList value) {
+        if (beyondParamValueUidListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          beyondParamValueUidListBuilder_.setMessage(value);
+        }
+        detailCase_ = 41;
+        return this;
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      public Builder setBeyondParamValueUidList(
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder builderForValue) {
+        if (beyondParamValueUidListBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          beyondParamValueUidListBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 41;
+        return this;
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      public Builder mergeBeyondParamValueUidList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList value) {
+        if (beyondParamValueUidListBuilder_ == null) {
+          if (detailCase_ == 41 &&
+              detail_ != emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.newBuilder((emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 41) {
+            beyondParamValueUidListBuilder_.mergeFrom(value);
+          } else {
+            beyondParamValueUidListBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 41;
+        return this;
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      public Builder clearBeyondParamValueUidList() {
+        if (beyondParamValueUidListBuilder_ == null) {
+          if (detailCase_ == 41) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 41) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          beyondParamValueUidListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder getBeyondParamValueUidListBuilder() {
+        return internalGetBeyondParamValueUidListFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder getBeyondParamValueUidListOrBuilder() {
+        if ((detailCase_ == 41) && (beyondParamValueUidListBuilder_ != null)) {
+          return beyondParamValueUidListBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 41) {
+            return (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_;
+          }
+          return emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder> 
+          internalGetBeyondParamValueUidListFieldBuilder() {
+        if (beyondParamValueUidListBuilder_ == null) {
+          if (!(detailCase_ == 41)) {
+            detail_ = emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.getDefaultInstance();
+          }
+          beyondParamValueUidListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList.Builder, emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidListOrBuilder>(
+                  (emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.BeyondParamValueUidList) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 41;
+        onChanged();
+        return beyondParamValueUidListBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:BeyondServerParamValue)
     }
 
-    // @@protoc_insertion_point(class_scope:ABFMGNFBCOK)
-    private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:BeyondServerParamValue)
+    private static final emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK();
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue();
     }
 
-    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getDefaultInstance() {
+    public static emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ABFMGNFBCOK>
-        PARSER = new com.google.protobuf.AbstractParser<ABFMGNFBCOK>() {
+    private static final com.google.protobuf.Parser<BeyondServerParamValue>
+        PARSER = new com.google.protobuf.AbstractParser<BeyondServerParamValue>() {
       @java.lang.Override
-      public ABFMGNFBCOK parsePartialFrom(
+      public BeyondServerParamValue parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -9413,17 +14641,17 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       }
     };
 
-    public static com.google.protobuf.Parser<ABFMGNFBCOK> parser() {
+    public static com.google.protobuf.Parser<BeyondServerParamValue> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ABFMGNFBCOK> getParserForType() {
+    public com.google.protobuf.Parser<BeyondServerParamValue> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.ABFMGNFBCOK getDefaultInstanceForType() {
+    public emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9435,20 +14663,60 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_BeyondParamValueDictConst_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_BeyondParamValueStructListConst_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_BeyondParamValueStructListConst_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_BeyondParamValueStructConst_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_BeyondParamValueStructConst_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_ABFMGNFBCOK_descriptor;
+    internal_static_BeyondParamValueStructListConst_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_ABFMGNFBCOK_fieldAccessorTable;
+      internal_static_BeyondParamValueStructListConst_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueArmyList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueEnumList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_BeyondServerParamValue_BeyondParamValueUidList_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -9458,103 +14726,119 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037BeyondParamValueDictConst.proto\032\021AABLE" +
-      "DJBAKK.proto\032\021APIBGNMPLHD.proto\032\036BeyondP" +
-      "aramValueArmyList.proto\032\"BeyondParamValu" +
-      "eCategoryType.proto\032%BeyondParamValueCon" +
-      "figReference.proto\032)BeyondParamValueConf" +
-      "igReferenceList.proto\032)BeyondParamValueC" +
-      "ustomValueSnapshot.proto\032%BeyondParamVal" +
-      "ueEntityReference.proto\032)BeyondParamValu" +
-      "eEntityReferenceList.proto\032\021HJCCKJNLDEC." +
-      "proto\032\033_BeyondParamValueArmy.proto\032\033_Bey" +
-      "ondParamValueBool.proto\032\037_BeyondParamVal" +
-      "ueBoolList.proto\032\037_BeyondParamValueCompT" +
-      "ype.proto\032\035_BeyondParamValueEntity.proto" +
-      "\032!_BeyondParamValueEntityList.proto\032\033_Be" +
-      "yondParamValueEnum.proto\032\034_BeyondParamVa" +
-      "lueFloat.proto\032 _BeyondParamValueFloatLi" +
-      "st.proto\032\033_BeyondParamValueGuid.proto\032\037_" +
-      "BeyondParamValueGuidList.proto\032\032_BeyondP" +
-      "aramValueInt.proto\032\036_BeyondParamValueInt" +
-      "List.proto\032\035_BeyondParamValueString.prot" +
-      "o\032!_BeyondParamValueStringList.proto\032\037_B" +
+      "\n\037BeyondParamValueDictConst.proto\032!Beyon" +
+      "dConfigReferenceConfig.proto\032!BeyondEnti" +
+      "tyReferenceConfig.proto\032\024BeyondEnumType." +
+      "proto\032\031BeyondParamEnumType.proto\032\033Beyond" +
+      "ParamTypeConfig.proto\032\"BeyondParamValueC" +
+      "ategoryType.proto\032\033_BeyondParamValueArmy" +
+      ".proto\032\033_BeyondParamValueBool.proto\032\037_Be" +
+      "yondParamValueBoolList.proto\032\037_BeyondPar" +
+      "amValueCompType.proto\032\035_BeyondParamValue" +
+      "Entity.proto\032!_BeyondParamValueEntityLis" +
+      "t.proto\032\033_BeyondParamValueEnum.proto\032\034_B" +
+      "eyondParamValueFloat.proto\032 _BeyondParam" +
+      "ValueFloatList.proto\032\033_BeyondParamValueG" +
+      "uid.proto\032\037_BeyondParamValueGuidList.pro" +
+      "to\032\032_BeyondParamValueInt.proto\032\036_BeyondP" +
+      "aramValueIntList.proto\032\035_BeyondParamValu" +
+      "eString.proto\032!_BeyondParamValueStringLi" +
+      "st.proto\032\032_BeyondParamValueUid.proto\032\037_B" +
       "eyondParamValueVariable.proto\032\036_BeyondPa" +
       "ramValueVector3.proto\032\"_BeyondParamValue" +
-      "Vector3List.proto\">\n\031BeyondParamValueDic" +
-      "tConst\022!\n\013FACMDMDINJO\030\001 \003(\0132\014.ABFMGNFBCO" +
-      "K\"D\n\037BeyondParamValueStructListConst\022!\n\013" +
-      "PGOCCPDHGNH\030\001 \003(\0132\014.ABFMGNFBCOK\"@\n\033Beyon" +
-      "dParamValueStructConst\022!\n\013member_list\030\001 " +
-      "\003(\0132\014.ABFMGNFBCOK\"\305\020\n\013ABFMGNFBCOK\022!\n\013KGE" +
-      "KOKKHFMG\030\002 \001(\0132\014.AABLEDJBAKK\022!\n\013IMBIHDBG" +
-      "JHK\030\001 \001(\0162\014.APIBGNMPLHD\022=\n\031beyond_param_" +
-      "value_entity\030\013 \001(\0132\030._BeyondParamValueEn" +
-      "tityH\000\0229\n\027beyond_param_value_guid\030\014 \001(\0132" +
-      "\026._BeyondParamValueGuidH\000\0227\n\026beyond_para" +
-      "m_value_int\030\r \001(\0132\025._BeyondParamValueInt" +
-      "H\000\0229\n\027beyond_param_value_bool\030\016 \001(\0132\026._B" +
-      "eyondParamValueBoolH\000\022;\n\030beyond_param_va" +
-      "lue_float\030\017 \001(\0132\027._BeyondParamValueFloat" +
-      "H\000\022=\n\031beyond_param_value_string\030\020 \001(\0132\030." +
-      "_BeyondParamValueStringH\000\022B\n\034beyond_para" +
-      "m_value_guid_list\030\021 \001(\0132\032._BeyondParamVa" +
-      "lueGuidListH\000\022@\n\033beyond_param_value_int_" +
-      "list\030\022 \001(\0132\031._BeyondParamValueIntListH\000\022" +
-      "B\n\034beyond_param_value_bool_list\030\023 \001(\0132\032." +
-      "_BeyondParamValueBoolListH\000\022D\n\035beyond_pa" +
-      "ram_value_float_list\030\024 \001(\0132\033._BeyondPara" +
-      "mValueFloatListH\000\022F\n\036beyond_param_value_" +
-      "string_list\030\025 \001(\0132\034._BeyondParamValueStr" +
-      "ingListH\000\022@\n\033beyond_param_value_vector_3" +
-      "\030\026 \001(\0132\031._BeyondParamValueVector3H\000\022F\n\036b" +
-      "eyond_param_value_entity_list\030\027 \001(\0132\034._B" +
-      "eyondParamValueEntityListH\000\0229\n\027beyond_pa" +
-      "ram_value_enum\030\030 \001(\0132\026._BeyondParamValue" +
-      "EnumH\000\022I\n beyond_param_value_vector_3_li" +
-      "st\030\031 \001(\0132\035._BeyondParamValueVector3ListH" +
-      "\000\022A\n\033beyond_param_value_variable\030\032 \001(\0132\032" +
-      "._BeyondParamValueVariableH\000\0229\n\027beyond_p" +
-      "aram_value_army\030\033 \001(\0132\026._BeyondParamValu" +
-      "eArmyH\000\022B\n\034beyond_param_value_comp_type\030" +
-      "\034 \001(\0132\032._BeyondParamValueCompTypeH\000\022I\n b" +
-      "eyond_param_value_category_type\030\035 \001(\0132\035." +
-      "BeyondParamValueCategoryTypeH\000\022O\n#beyond" +
-      "_param_value_config_reference\030\036 \001(\0132 .Be" +
-      "yondParamValueConfigReferenceH\000\022O\n#beyon" +
-      "d_param_value_entity_reference\030\037 \001(\0132 .B" +
-      "eyondParamValueEntityReferenceH\000\022X\n(beyo" +
-      "nd_param_value_config_reference_list\030  \001" +
-      "(\0132$.BeyondParamValueConfigReferenceList" +
-      "H\000\022X\n(beyond_param_value_entity_referenc" +
-      "e_list\030! \001(\0132$.BeyondParamValueEntityRef" +
-      "erenceListH\000\022A\n\034beyond_param_value_army_" +
-      "list\030\" \001(\0132\031.BeyondParamValueArmyListH\000\022" +
-      "G\n\037beyond_param_value_struct_const\030# \001(\013" +
-      "2\034.BeyondParamValueStructConstH\000\022P\n$beyo" +
-      "nd_param_value_struct_list_const\030$ \001(\0132 " +
-      ".BeyondParamValueStructListConstH\000\022C\n\035be" +
-      "yond_param_value_dict_const\030% \001(\0132\032.Beyo" +
-      "ndParamValueDictConstH\000\022X\n(beyond_param_" +
-      "value_custom_value_snapshot\030& \001(\0132$.Beyo" +
-      "ndParamValueCustomValueSnapshotH\000\0224\n\034bey" +
-      "ond_param_value_enum_list\030\' \001(\0132\014.HJCCKJ" +
-      "NLDECH\000B\010\n\006detailB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "Vector3List.proto\"I\n\031BeyondParamValueDic" +
+      "tConst\022,\n\013JBNCMPJEBHE\030\001 \003(\0132\027.BeyondServ" +
+      "erParamValue\"K\n\033BeyondParamValueStructCo" +
+      "nst\022,\n\013member_list\030\001 \003(\0132\027.BeyondServerP" +
+      "aramValue\"O\n\037BeyondParamValueStructListC" +
+      "onst\022,\n\013struct_list\030\001 \003(\0132\027.BeyondServer" +
+      "ParamValue\"\267\027\n\026BeyondServerParamValue\022(\n" +
+      "\nparam_type\030\001 \001(\0162\024.BeyondParamEnumType\022" +
+      "+\n\013PMHEHOMNGDK\030\002 \001(\0132\026.BeyondParamTypeCo" +
+      "nfig\022=\n\031beyond_param_value_entity\030\013 \001(\0132" +
+      "\030._BeyondParamValueEntityH\000\0229\n\027beyond_pa" +
+      "ram_value_guid\030\014 \001(\0132\026._BeyondParamValue" +
+      "GuidH\000\0227\n\026beyond_param_value_int\030\r \001(\0132\025" +
+      "._BeyondParamValueIntH\000\0229\n\027beyond_param_" +
+      "value_bool\030\016 \001(\0132\026._BeyondParamValueBool" +
+      "H\000\022;\n\030beyond_param_value_float\030\017 \001(\0132\027._" +
+      "BeyondParamValueFloatH\000\022=\n\031beyond_param_" +
+      "value_string\030\020 \001(\0132\030._BeyondParamValueSt" +
+      "ringH\000\022B\n\034beyond_param_value_guid_list\030\021" +
+      " \001(\0132\032._BeyondParamValueGuidListH\000\022@\n\033be" +
+      "yond_param_value_int_list\030\022 \001(\0132\031._Beyon" +
+      "dParamValueIntListH\000\022B\n\034beyond_param_val" +
+      "ue_bool_list\030\023 \001(\0132\032._BeyondParamValueBo" +
+      "olListH\000\022D\n\035beyond_param_value_float_lis" +
+      "t\030\024 \001(\0132\033._BeyondParamValueFloatListH\000\022F" +
+      "\n\036beyond_param_value_string_list\030\025 \001(\0132\034" +
+      "._BeyondParamValueStringListH\000\022?\n\032beyond" +
+      "_param_value_vector3\030\026 \001(\0132\031._BeyondPara" +
+      "mValueVector3H\000\022F\n\036beyond_param_value_en" +
+      "tity_list\030\027 \001(\0132\034._BeyondParamValueEntit" +
+      "yListH\000\0229\n\027beyond_param_value_enum\030\030 \001(\013" +
+      "2\026._BeyondParamValueEnumH\000\022H\n\037beyond_par" +
+      "am_value_vector3_list\030\031 \001(\0132\035._BeyondPar" +
+      "amValueVector3ListH\000\022A\n\033beyond_param_val" +
+      "ue_variable\030\032 \001(\0132\032._BeyondParamValueVar" +
+      "iableH\000\0229\n\027beyond_param_value_army\030\033 \001(\013" +
+      "2\026._BeyondParamValueArmyH\000\022B\n\034beyond_par" +
+      "am_value_comp_type\030\034 \001(\0132\032._BeyondParamV" +
+      "alueCompTypeH\000\022I\n beyond_param_value_cat" +
+      "egory_type\030\035 \001(\0132\035.BeyondParamValueCateg" +
+      "oryTypeH\000\022f\n#beyond_param_value_config_r" +
+      "eference\030\036 \001(\01327.BeyondServerParamValue." +
+      "BeyondParamValueConfigReferenceH\000\022f\n#bey" +
+      "ond_param_value_entity_reference\030\037 \001(\01327" +
+      ".BeyondServerParamValue.BeyondParamValue" +
+      "EntityReferenceH\000\022o\n(beyond_param_value_" +
+      "config_reference_list\030  \001(\0132;.BeyondServ" +
+      "erParamValue.BeyondParamValueConfigRefer" +
+      "enceListH\000\022o\n(beyond_param_value_entity_" +
+      "reference_list\030! \001(\0132;.BeyondServerParam" +
+      "Value.BeyondParamValueEntityReferenceLis" +
+      "tH\000\022X\n\034beyond_param_value_army_list\030\" \001(" +
+      "\01320.BeyondServerParamValue.BeyondParamVa" +
+      "lueArmyListH\000\022G\n\037beyond_param_value_stru" +
+      "ct_const\030# \001(\0132\034.BeyondParamValueStructC" +
+      "onstH\000\022P\n$beyond_param_value_struct_list" +
+      "_const\030$ \001(\0132 .BeyondParamValueStructLis" +
+      "tConstH\000\022C\n\035beyond_param_value_dict_cons" +
+      "t\030% \001(\0132\032.BeyondParamValueDictConstH\000\022o\n" +
+      "(beyond_param_value_custom_value_snapsho" +
+      "t\030& \001(\0132;.BeyondServerParamValue.BeyondP" +
+      "aramValueCustomValueSnapshotH\000\022X\n\034beyond" +
+      "_param_value_enum_list\030\' \001(\01320.BeyondSer" +
+      "verParamValue.BeyondParamValueEnumListH\000" +
+      "\0227\n\026beyond_param_value_uid\030( \001(\0132\025._Beyo" +
+      "ndParamValueUidH\000\022V\n\033beyond_param_value_" +
+      "uid_list\030) \001(\0132/.BeyondServerParamValue." +
+      "BeyondParamValueUidListH\000\032.\n\030BeyondParam" +
+      "ValueArmyList\022\022\n\nvalue_list\030\001 \003(\r\032N\n\037Bey" +
+      "ondParamValueConfigReference\022+\n\005value\030\001 " +
+      "\001(\0132\034.BeyondConfigReferenceConfig\032W\n#Bey" +
+      "ondParamValueConfigReferenceList\0220\n\nvalu" +
+      "e_list\030\001 \003(\0132\034.BeyondConfigReferenceConf" +
+      "ig\032%\n#BeyondParamValueCustomValueSnapsho" +
+      "t\032N\n\037BeyondParamValueEntityReference\022+\n\005" +
+      "value\030\001 \001(\0132\034.BeyondEntityReferenceConfi" +
+      "g\032W\n#BeyondParamValueEntityReferenceList" +
+      "\0220\n\nvalue_list\030\001 \003(\0132\034.BeyondEntityRefer" +
+      "enceConfig\032?\n\030BeyondParamValueEnumList\022#" +
+      "\n\nvalue_list\030\001 \003(\0162\017.BeyondEnumType\032-\n\027B" +
+      "eyondParamValueUidList\022\022\n\nvalue_list\030\001 \003" +
+      "(\rB\010\n\006detailB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueCategoryTypeOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueArmy.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueBool.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueBoolList.getDescriptor(),
@@ -9570,45 +14854,90 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           emu.grasscutter.net.proto.BeyondParamValueIntList.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueString.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueStringList.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondParamValueUid.getDescriptor(),
           emu.grasscutter.net.proto.BeyondParamValueVariable.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueVector3.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondParamValueVector3List.getDescriptor(),
+          emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass.getDescriptor(),
+          emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass.getDescriptor(),
         });
     internal_static_BeyondParamValueDictConst_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_BeyondParamValueDictConst_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondParamValueDictConst_descriptor,
-        new java.lang.String[] { "FACMDMDINJO", });
-    internal_static_BeyondParamValueStructListConst_descriptor =
-      getDescriptor().getMessageType(1);
-    internal_static_BeyondParamValueStructListConst_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_BeyondParamValueStructListConst_descriptor,
-        new java.lang.String[] { "PGOCCPDHGNH", });
+        new java.lang.String[] { "JBNCMPJEBHE", });
     internal_static_BeyondParamValueStructConst_descriptor =
-      getDescriptor().getMessageType(2);
+      getDescriptor().getMessageType(1);
     internal_static_BeyondParamValueStructConst_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondParamValueStructConst_descriptor,
         new java.lang.String[] { "MemberList", });
-    internal_static_ABFMGNFBCOK_descriptor =
-      getDescriptor().getMessageType(3);
-    internal_static_ABFMGNFBCOK_fieldAccessorTable = new
+    internal_static_BeyondParamValueStructListConst_descriptor =
+      getDescriptor().getMessageType(2);
+    internal_static_BeyondParamValueStructListConst_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_ABFMGNFBCOK_descriptor,
-        new java.lang.String[] { "KGEKOKKHFMG", "IMBIHDBGJHK", "BeyondParamValueEntity", "BeyondParamValueGuid", "BeyondParamValueInt", "BeyondParamValueBool", "BeyondParamValueFloat", "BeyondParamValueString", "BeyondParamValueGuidList", "BeyondParamValueIntList", "BeyondParamValueBoolList", "BeyondParamValueFloatList", "BeyondParamValueStringList", "BeyondParamValueVector3", "BeyondParamValueEntityList", "BeyondParamValueEnum", "BeyondParamValueVector3List", "BeyondParamValueVariable", "BeyondParamValueArmy", "BeyondParamValueCompType", "BeyondParamValueCategoryType", "BeyondParamValueConfigReference", "BeyondParamValueEntityReference", "BeyondParamValueConfigReferenceList", "BeyondParamValueEntityReferenceList", "BeyondParamValueArmyList", "BeyondParamValueStructConst", "BeyondParamValueStructListConst", "BeyondParamValueDictConst", "BeyondParamValueCustomValueSnapshot", "BeyondParamValueEnumList", "Detail", });
+        internal_static_BeyondParamValueStructListConst_descriptor,
+        new java.lang.String[] { "StructList", });
+    internal_static_BeyondServerParamValue_descriptor =
+      getDescriptor().getMessageType(3);
+    internal_static_BeyondServerParamValue_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_descriptor,
+        new java.lang.String[] { "ParamType", "PMHEHOMNGDK", "BeyondParamValueEntity", "BeyondParamValueGuid", "BeyondParamValueInt", "BeyondParamValueBool", "BeyondParamValueFloat", "BeyondParamValueString", "BeyondParamValueGuidList", "BeyondParamValueIntList", "BeyondParamValueBoolList", "BeyondParamValueFloatList", "BeyondParamValueStringList", "BeyondParamValueVector3", "BeyondParamValueEntityList", "BeyondParamValueEnum", "BeyondParamValueVector3List", "BeyondParamValueVariable", "BeyondParamValueArmy", "BeyondParamValueCompType", "BeyondParamValueCategoryType", "BeyondParamValueConfigReference", "BeyondParamValueEntityReference", "BeyondParamValueConfigReferenceList", "BeyondParamValueEntityReferenceList", "BeyondParamValueArmyList", "BeyondParamValueStructConst", "BeyondParamValueStructListConst", "BeyondParamValueDictConst", "BeyondParamValueCustomValueSnapshot", "BeyondParamValueEnumList", "BeyondParamValueUid", "BeyondParamValueUidList", "Detail", });
+    internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(0);
+    internal_static_BeyondServerParamValue_BeyondParamValueArmyList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueArmyList_descriptor,
+        new java.lang.String[] { "ValueList", });
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(1);
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueConfigReference_descriptor,
+        new java.lang.String[] { "Value", });
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(2);
+    internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueConfigReferenceList_descriptor,
+        new java.lang.String[] { "ValueList", });
+    internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(3);
+    internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueCustomValueSnapshot_descriptor,
+        new java.lang.String[] { });
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(4);
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueEntityReference_descriptor,
+        new java.lang.String[] { "Value", });
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(5);
+    internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueEntityReferenceList_descriptor,
+        new java.lang.String[] { "ValueList", });
+    internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(6);
+    internal_static_BeyondServerParamValue_BeyondParamValueEnumList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueEnumList_descriptor,
+        new java.lang.String[] { "ValueList", });
+    internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor =
+      internal_static_BeyondServerParamValue_descriptor.getNestedType(7);
+    internal_static_BeyondServerParamValue_BeyondParamValueUidList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_BeyondServerParamValue_BeyondParamValueUidList_descriptor,
+        new java.lang.String[] { "ValueList", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueArmyListOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondParamEnumTypeOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondParamTypeConfigOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueCategoryTypeOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueConfigReferenceListOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueCustomValueSnapshotOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueEntityReferenceListOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueArmy.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueBool.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueBoolList.getDescriptor();
@@ -9624,9 +14953,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
     emu.grasscutter.net.proto.BeyondParamValueIntList.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueString.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueStringList.getDescriptor();
+    emu.grasscutter.net.proto.BeyondParamValueUid.getDescriptor();
     emu.grasscutter.net.proto.BeyondParamValueVariable.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueVector3.getDescriptor();
-    emu.grasscutter.net.proto.BeyondParamValueVector3List.getDescriptor();
+    emu.grasscutter.net.proto._BeyondParamValueVector3OuterClass.getDescriptor();
+    emu.grasscutter.net.proto._BeyondParamValueVector3ListOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

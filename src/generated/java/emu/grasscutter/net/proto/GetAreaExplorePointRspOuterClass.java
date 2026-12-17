@@ -31,46 +31,50 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @return A list containing the explorePointList.
      */
     java.util.List<java.lang.Integer> getExplorePointListList();
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @return The count of explorePointList.
      */
     int getExplorePointListCount();
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @param index The index of the element to return.
      * @return The explorePointList at the given index.
      */
     int getExplorePointList(int index);
 
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @return A list containing the areaIdList.
      */
     java.util.List<java.lang.Integer> getAreaIdListList();
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @return The count of areaIdList.
      */
     int getAreaIdListCount();
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The areaIdList at the given index.
      */
     int getAreaIdList(int index);
-
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 4480
+   * </pre>
+   *
    * Protobuf type {@code GetAreaExplorePointRsp}
    */
   public static final class GetAreaExplorePointRsp extends
@@ -114,12 +118,23 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp.class, emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp.Builder.class);
     }
 
-    public static final int EXPLORE_POINT_LIST_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 12;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int EXPLORE_POINT_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList explorePointList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @return A list containing the explorePointList.
      */
     @java.lang.Override
@@ -128,14 +143,14 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       return explorePointList_;
     }
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @return The count of explorePointList.
      */
     public int getExplorePointListCount() {
       return explorePointList_.size();
     }
     /**
-     * <code>repeated uint32 explore_point_list = 4;</code>
+     * <code>repeated uint32 explore_point_list = 13;</code>
      * @param index The index of the element to return.
      * @return The explorePointList at the given index.
      */
@@ -144,12 +159,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
     }
     private int explorePointListMemoizedSerializedSize = -1;
 
-    public static final int AREA_ID_LIST_FIELD_NUMBER = 1;
+    public static final int AREA_ID_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList areaIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @return A list containing the areaIdList.
      */
     @java.lang.Override
@@ -158,14 +173,14 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       return areaIdList_;
     }
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @return The count of areaIdList.
      */
     public int getAreaIdListCount() {
       return areaIdList_.size();
     }
     /**
-     * <code>repeated uint32 area_id_list = 1;</code>
+     * <code>repeated uint32 area_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The areaIdList at the given index.
      */
@@ -173,17 +188,6 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       return areaIdList_.getInt(index);
     }
     private int areaIdListMemoizedSerializedSize = -1;
-
-    public static final int RETCODE_FIELD_NUMBER = 8;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -200,40 +204,30 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getAreaIdListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(areaIdListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < areaIdList_.size(); i++) {
-        output.writeUInt32NoTag(areaIdList_.getInt(i));
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       if (getExplorePointListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(explorePointListMemoizedSerializedSize);
       }
       for (int i = 0; i < explorePointList_.size(); i++) {
         output.writeUInt32NoTag(explorePointList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+      if (getAreaIdListList().size() > 0) {
+        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(areaIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < areaIdList_.size(); i++) {
+        output.writeUInt32NoTag(areaIdList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < areaIdList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(areaIdList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getAreaIdListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        areaIdListMemoizedSerializedSize = dataSize;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       {
         int dataSize = 0;
@@ -249,9 +243,19 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         }
         explorePointListMemoizedSerializedSize = dataSize;
       }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < areaIdList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(areaIdList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getAreaIdListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        areaIdListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -277,12 +281,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp other = (emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getExplorePointListList()
           .equals(other.getExplorePointListList())) return false;
       if (!getAreaIdListList()
           .equals(other.getAreaIdListList())) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -294,6 +298,8 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getExplorePointListCount() > 0) {
         hash = (37 * hash) + EXPLORE_POINT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getExplorePointListList().hashCode();
@@ -302,8 +308,6 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         hash = (37 * hash) + AREA_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAreaIdListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -402,6 +406,10 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4480
+     * </pre>
+     *
      * Protobuf type {@code GetAreaExplorePointRsp}
      */
     public static final class Builder extends
@@ -435,9 +443,9 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         explorePointList_ = emptyIntList();
         areaIdList_ = emptyIntList();
-        retcode_ = 0;
         return this;
       }
 
@@ -472,15 +480,15 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           explorePointList_.makeImmutable();
           result.explorePointList_ = explorePointList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           areaIdList_.makeImmutable();
           result.areaIdList_ = areaIdList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
         }
       }
 
@@ -496,11 +504,14 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp other) {
         if (other == emu.grasscutter.net.proto.GetAreaExplorePointRspOuterClass.GetAreaExplorePointRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (!other.explorePointList_.isEmpty()) {
           if (explorePointList_.isEmpty()) {
             explorePointList_ = other.explorePointList_;
             explorePointList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureExplorePointListIsMutable();
             explorePointList_.addAll(other.explorePointList_);
@@ -511,15 +522,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
           if (areaIdList_.isEmpty()) {
             areaIdList_ = other.areaIdList_;
             areaIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000004;
           } else {
             ensureAreaIdListIsMutable();
             areaIdList_.addAll(other.areaIdList_);
           }
           onChanged();
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -545,29 +553,18 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 8: {
-                int v = input.readUInt32();
-                ensureAreaIdListIsMutable();
-                areaIdList_.addInt(v);
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAreaIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  areaIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 32: {
+              } // case 96
+              case 104: {
                 int v = input.readUInt32();
                 ensureExplorePointListIsMutable();
                 explorePointList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureExplorePointListIsMutable();
@@ -576,12 +573,23 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
+              } // case 106
+              case 120: {
+                int v = input.readUInt32();
+                ensureAreaIdListIsMutable();
+                areaIdList_.addInt(v);
                 break;
-              } // case 64
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAreaIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  areaIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -599,15 +607,47 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList explorePointList_ = emptyIntList();
       private void ensureExplorePointListIsMutable() {
         if (!explorePointList_.isModifiable()) {
           explorePointList_ = makeMutableCopy(explorePointList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @return A list containing the explorePointList.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +656,14 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         return explorePointList_;
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @return The count of explorePointList.
        */
       public int getExplorePointListCount() {
         return explorePointList_.size();
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @param index The index of the element to return.
        * @return The explorePointList at the given index.
        */
@@ -631,7 +671,7 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         return explorePointList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The explorePointList to set.
        * @return This builder for chaining.
@@ -641,12 +681,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
 
         ensureExplorePointListIsMutable();
         explorePointList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @param value The explorePointList to add.
        * @return This builder for chaining.
        */
@@ -654,12 +694,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
 
         ensureExplorePointListIsMutable();
         explorePointList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @param values The explorePointList to add.
        * @return This builder for chaining.
        */
@@ -668,17 +708,17 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         ensureExplorePointListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, explorePointList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 explore_point_list = 4;</code>
+       * <code>repeated uint32 explore_point_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearExplorePointList() {
         explorePointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -688,10 +728,10 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         if (!areaIdList_.isModifiable()) {
           areaIdList_ = makeMutableCopy(areaIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @return A list containing the areaIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -700,14 +740,14 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         return areaIdList_;
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @return The count of areaIdList.
        */
       public int getAreaIdListCount() {
         return areaIdList_.size();
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @param index The index of the element to return.
        * @return The areaIdList at the given index.
        */
@@ -715,7 +755,7 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         return areaIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The areaIdList to set.
        * @return This builder for chaining.
@@ -725,12 +765,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
 
         ensureAreaIdListIsMutable();
         areaIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @param value The areaIdList to add.
        * @return This builder for chaining.
        */
@@ -738,12 +778,12 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
 
         ensureAreaIdListIsMutable();
         areaIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 area_id_list = 1;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @param values The areaIdList to add.
        * @return This builder for chaining.
        */
@@ -752,49 +792,17 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         ensureAreaIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, areaIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 area_id_list = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaIdList() {
-        areaIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>repeated uint32 area_id_list = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearAreaIdList() {
+        areaIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -865,9 +873,9 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034GetAreaExplorePointRsp.proto\"[\n\026GetAre" +
-      "aExplorePointRsp\022\032\n\022explore_point_list\030\004" +
-      " \003(\r\022\024\n\014area_id_list\030\001 \003(\r\022\017\n\007retcode\030\010 " +
-      "\001(\005B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "aExplorePointRsp\022\017\n\007retcode\030\014 \001(\005\022\032\n\022exp" +
+      "lore_point_list\030\r \003(\r\022\024\n\014area_id_list\030\017 " +
+      "\003(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -878,7 +886,7 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
     internal_static_GetAreaExplorePointRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetAreaExplorePointRsp_descriptor,
-        new java.lang.String[] { "ExplorePointList", "AreaIdList", "Retcode", });
+        new java.lang.String[] { "Retcode", "ExplorePointList", "AreaIdList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

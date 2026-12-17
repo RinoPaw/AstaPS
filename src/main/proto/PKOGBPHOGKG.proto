@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message PKOGBPHOGKG {
+  BeyondEnumType DCOAEOEIFBD = 1;
+  BeyondVector3Config MHHMHGKHPKK = 10;
+  float FIMJAMIGILL = 20;
+  float BHAJHJFBLJH = 30;
+  float BNCMDPOCKMJ = 31;
+  float GOIIGBPLFMO = 32;
+  float LDHJNNBNOGM = 33;
+  BeyondEnumType CPPFNDLJLOG = 34;
+}

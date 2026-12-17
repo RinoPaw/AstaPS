@@ -31,179 +31,179 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string _xuid = 879;</code>
-     * @return The xuid.
+     * <code>uint32 NGIGHBFGLLO = 1;</code>
+     * @return The nGIGHBFGLLO.
      */
-    java.lang.String getXuid();
-    /**
-     * <code>string _xuid = 879;</code>
-     * @return The bytes for xuid.
-     */
-    com.google.protobuf.ByteString
-        getXuidBytes();
+    int getNGIGHBFGLLO();
 
     /**
-     * <code>string psn_id = 110;</code>
-     * @return The psnId.
-     */
-    java.lang.String getPsnId();
-    /**
-     * <code>string psn_id = 110;</code>
-     * @return The bytes for psnId.
-     */
-    com.google.protobuf.ByteString
-        getPsnIdBytes();
-
-    /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      * @return Whether the social field is set.
      */
     boolean hasSocial();
     /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      * @return The social.
      */
     emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial getSocial();
     /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      */
     emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocialOrBuilder getSocialOrBuilder();
 
     /**
-     * <code>string creator_nickname = 7;</code>
+     * <code>uint32 LGIBPIIDFDA = 3;</code>
+     * @return The lGIBPIIDFDA.
+     */
+    int getLGIBPIIDFDA();
+
+    /**
+     * <code>uint32 note_count = 4;</code>
+     * @return The noteCount.
+     */
+    int getNoteCount();
+
+    /**
+     * <code>bool is_stored = 5;</code>
+     * @return The isStored.
+     */
+    boolean getIsStored();
+
+    /**
+     * <code>uint32 max_score = 6;</code>
+     * @return The maxScore.
+     */
+    int getMaxScore();
+
+    /**
+     * <code>uint32 music_id = 7;</code>
+     * @return The musicId.
+     */
+    int getMusicId();
+
+    /**
+     * <code>bool is_played = 8;</code>
+     * @return The isPlayed.
+     */
+    boolean getIsPlayed();
+
+    /**
+     * <code>string creator_nickname = 9;</code>
      * @return The creatorNickname.
      */
     java.lang.String getCreatorNickname();
     /**
-     * <code>string creator_nickname = 7;</code>
+     * <code>string creator_nickname = 9;</code>
      * @return The bytes for creatorNickname.
      */
     com.google.protobuf.ByteString
         getCreatorNicknameBytes();
 
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>uint32 publish_time = 10;</code>
+     * @return The publishTime.
+     */
+    int getPublishTime();
+
+    /**
+     * <code>bool _is_allow_import = 11;</code>
+     * @return The isAllowImport.
+     */
+    boolean getIsAllowImport();
+
+    /**
+     * <code>bool is_psn_platform = 12;</code>
+     * @return The isPsnPlatform.
+     */
+    boolean getIsPsnPlatform();
+
+    /**
+     * <code>uint32 PCADGEBDCKM = 13;</code>
+     * @return The pCADGEBDCKM.
+     */
+    int getPCADGEBDCKM();
+
+    /**
+     * <code>uint32 DIFKFDIOLLP = 14;</code>
+     * @return The dIFKFDIOLLP.
+     */
+    int getDIFKFDIOLLP();
+
+    /**
+     * <code>uint64 ugc_guid = 15;</code>
+     * @return The ugcGuid.
+     */
+    long getUgcGuid();
+
+    /**
+     * <code>uint32 star_level = 520;</code>
+     * @return The starLevel.
+     */
+    int getStarLevel();
+
+    /**
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @return A list containing the beatmapCategoryIdList.
      */
     java.util.List<java.lang.Integer> getBeatmapCategoryIdListList();
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @return The count of beatmapCategoryIdList.
      */
     int getBeatmapCategoryIdListCount();
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @param index The index of the element to return.
      * @return The beatmapCategoryIdList at the given index.
      */
     int getBeatmapCategoryIdList(int index);
 
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-     * @return A list containing the mELMIHMGOHF.
+     * <code>string psn_id = 707;</code>
+     * @return The psnId.
      */
-    java.util.List<java.lang.Integer> getMELMIHMGOHFList();
+    java.lang.String getPsnId();
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-     * @return The count of mELMIHMGOHF.
+     * <code>string psn_id = 707;</code>
+     * @return The bytes for psnId.
      */
-    int getMELMIHMGOHFCount();
+    com.google.protobuf.ByteString
+        getPsnIdBytes();
+
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+     * @return A list containing the oOLLFHBLLKB.
+     */
+    java.util.List<java.lang.Integer> getOOLLFHBLLKBList();
+    /**
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+     * @return The count of oOLLFHBLLKB.
+     */
+    int getOOLLFHBLLKBCount();
+    /**
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
      * @param index The index of the element to return.
-     * @return The mELMIHMGOHF at the given index.
+     * @return The oOLLFHBLLKB at the given index.
      */
-    int getMELMIHMGOHF(int index);
+    int getOOLLFHBLLKB(int index);
 
     /**
-     * <code>uint32 max_score = 12;</code>
-     * @return The maxScore.
-     */
-    int getMaxScore();
-
-    /**
-     * <code>uint32 _beatmap_entry_type = 775;</code>
+     * <code>uint32 _beatmap_entry_type = 1200;</code>
      * @return The beatmapEntryType.
      */
     int getBeatmapEntryType();
 
     /**
-     * <code>uint64 ugc_guid = 3;</code>
-     * @return The ugcGuid.
+     * <code>string _xuid = 1291;</code>
+     * @return The xuid.
      */
-    long getUgcGuid();
-
+    java.lang.String getXuid();
     /**
-     * <code>uint32 MLAJCIMGINA = 1697;</code>
-     * @return The mLAJCIMGINA.
+     * <code>string _xuid = 1291;</code>
+     * @return The bytes for xuid.
      */
-    int getMLAJCIMGINA();
-
-    /**
-     * <code>bool _is_allow_import = 8;</code>
-     * @return The isAllowImport.
-     */
-    boolean getIsAllowImport();
-
-    /**
-     * <code>bool is_psn_platform = 14;</code>
-     * @return The isPsnPlatform.
-     */
-    boolean getIsPsnPlatform();
-
-    /**
-     * <code>bool is_stored = 9;</code>
-     * @return The isStored.
-     */
-    boolean getIsStored();
-
-    /**
-     * <code>bool is_played = 11;</code>
-     * @return The isPlayed.
-     */
-    boolean getIsPlayed();
-
-    /**
-     * <code>uint32 self_max_score = 20002;</code>
-     * @return The selfMaxScore.
-     */
-    int getSelfMaxScore();
-
-    /**
-     * <code>uint32 PGHGCGNLNPG = 15;</code>
-     * @return The pGHGCGNLNPG.
-     */
-    int getPGHGCGNLNPG();
-
-    /**
-     * <code>uint32 music_id = 5;</code>
-     * @return The musicId.
-     */
-    int getMusicId();
-
-    /**
-     * <code>uint32 publish_time = 6;</code>
-     * @return The publishTime.
-     */
-    int getPublishTime();
-
-    /**
-     * <code>uint32 note_count = 20004;</code>
-     * @return The noteCount.
-     */
-    int getNoteCount();
-
-    /**
-     * <code>uint32 MOIDOMCHPFG = 20005;</code>
-     * @return The mOIDOMCHPFG.
-     */
-    int getMOIDOMCHPFG();
-
-    /**
-     * <code>uint32 PNLPELDJLFL = 13;</code>
-     * @return The pNLPELDJLFL.
-     */
-    int getPNLPELDJLFL();
+    com.google.protobuf.ByteString
+        getXuidBytes();
   }
   /**
    * Protobuf type {@code _MusicBriefInfo}
@@ -227,11 +227,11 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _MusicBriefInfo() {
-      Xuid_ = "";
-      psnId_ = "";
       creatorNickname_ = "";
       BeatmapCategoryIdList_ = emptyIntList();
-      mELMIHMGOHF_ = emptyIntList();
+      psnId_ = "";
+      oOLLFHBLLKB_ = emptyIntList();
+      Xuid_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -253,88 +253,21 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int _XUID_FIELD_NUMBER = 879;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object Xuid_ = "";
+    public static final int NGIGHBFGLLO_FIELD_NUMBER = 1;
+    private int nGIGHBFGLLO_ = 0;
     /**
-     * <code>string _xuid = 879;</code>
-     * @return The xuid.
+     * <code>uint32 NGIGHBFGLLO = 1;</code>
+     * @return The nGIGHBFGLLO.
      */
     @java.lang.Override
-    public java.lang.String getXuid() {
-      java.lang.Object ref = Xuid_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        Xuid_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string _xuid = 879;</code>
-     * @return The bytes for xuid.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getXuidBytes() {
-      java.lang.Object ref = Xuid_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        Xuid_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getNGIGHBFGLLO() {
+      return nGIGHBFGLLO_;
     }
 
-    public static final int PSN_ID_FIELD_NUMBER = 110;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object psnId_ = "";
-    /**
-     * <code>string psn_id = 110;</code>
-     * @return The psnId.
-     */
-    @java.lang.Override
-    public java.lang.String getPsnId() {
-      java.lang.Object ref = psnId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        psnId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string psn_id = 110;</code>
-     * @return The bytes for psnId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPsnIdBytes() {
-      java.lang.Object ref = psnId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        psnId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int SOCIAL_FIELD_NUMBER = 4;
+    public static final int SOCIAL_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial social_;
     /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      * @return Whether the social field is set.
      */
     @java.lang.Override
@@ -342,7 +275,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      * @return The social.
      */
     @java.lang.Override
@@ -350,18 +283,84 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       return social_ == null ? emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.getDefaultInstance() : social_;
     }
     /**
-     * <code>._MusicGameSocial social = 4;</code>
+     * <code>._MusicGameSocial social = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocialOrBuilder getSocialOrBuilder() {
       return social_ == null ? emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.getDefaultInstance() : social_;
     }
 
-    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 7;
+    public static final int LGIBPIIDFDA_FIELD_NUMBER = 3;
+    private int lGIBPIIDFDA_ = 0;
+    /**
+     * <code>uint32 LGIBPIIDFDA = 3;</code>
+     * @return The lGIBPIIDFDA.
+     */
+    @java.lang.Override
+    public int getLGIBPIIDFDA() {
+      return lGIBPIIDFDA_;
+    }
+
+    public static final int NOTE_COUNT_FIELD_NUMBER = 4;
+    private int noteCount_ = 0;
+    /**
+     * <code>uint32 note_count = 4;</code>
+     * @return The noteCount.
+     */
+    @java.lang.Override
+    public int getNoteCount() {
+      return noteCount_;
+    }
+
+    public static final int IS_STORED_FIELD_NUMBER = 5;
+    private boolean isStored_ = false;
+    /**
+     * <code>bool is_stored = 5;</code>
+     * @return The isStored.
+     */
+    @java.lang.Override
+    public boolean getIsStored() {
+      return isStored_;
+    }
+
+    public static final int MAX_SCORE_FIELD_NUMBER = 6;
+    private int maxScore_ = 0;
+    /**
+     * <code>uint32 max_score = 6;</code>
+     * @return The maxScore.
+     */
+    @java.lang.Override
+    public int getMaxScore() {
+      return maxScore_;
+    }
+
+    public static final int MUSIC_ID_FIELD_NUMBER = 7;
+    private int musicId_ = 0;
+    /**
+     * <code>uint32 music_id = 7;</code>
+     * @return The musicId.
+     */
+    @java.lang.Override
+    public int getMusicId() {
+      return musicId_;
+    }
+
+    public static final int IS_PLAYED_FIELD_NUMBER = 8;
+    private boolean isPlayed_ = false;
+    /**
+     * <code>bool is_played = 8;</code>
+     * @return The isPlayed.
+     */
+    @java.lang.Override
+    public boolean getIsPlayed() {
+      return isPlayed_;
+    }
+
+    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creatorNickname_ = "";
     /**
-     * <code>string creator_nickname = 7;</code>
+     * <code>string creator_nickname = 9;</code>
      * @return The creatorNickname.
      */
     @java.lang.Override
@@ -378,7 +377,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string creator_nickname = 7;</code>
+     * <code>string creator_nickname = 9;</code>
      * @return The bytes for creatorNickname.
      */
     @java.lang.Override
@@ -396,12 +395,89 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int _BEATMAP_CATEGORY_ID_LIST_FIELD_NUMBER = 478;
+    public static final int PUBLISH_TIME_FIELD_NUMBER = 10;
+    private int publishTime_ = 0;
+    /**
+     * <code>uint32 publish_time = 10;</code>
+     * @return The publishTime.
+     */
+    @java.lang.Override
+    public int getPublishTime() {
+      return publishTime_;
+    }
+
+    public static final int _IS_ALLOW_IMPORT_FIELD_NUMBER = 11;
+    private boolean IsAllowImport_ = false;
+    /**
+     * <code>bool _is_allow_import = 11;</code>
+     * @return The isAllowImport.
+     */
+    @java.lang.Override
+    public boolean getIsAllowImport() {
+      return IsAllowImport_;
+    }
+
+    public static final int IS_PSN_PLATFORM_FIELD_NUMBER = 12;
+    private boolean isPsnPlatform_ = false;
+    /**
+     * <code>bool is_psn_platform = 12;</code>
+     * @return The isPsnPlatform.
+     */
+    @java.lang.Override
+    public boolean getIsPsnPlatform() {
+      return isPsnPlatform_;
+    }
+
+    public static final int PCADGEBDCKM_FIELD_NUMBER = 13;
+    private int pCADGEBDCKM_ = 0;
+    /**
+     * <code>uint32 PCADGEBDCKM = 13;</code>
+     * @return The pCADGEBDCKM.
+     */
+    @java.lang.Override
+    public int getPCADGEBDCKM() {
+      return pCADGEBDCKM_;
+    }
+
+    public static final int DIFKFDIOLLP_FIELD_NUMBER = 14;
+    private int dIFKFDIOLLP_ = 0;
+    /**
+     * <code>uint32 DIFKFDIOLLP = 14;</code>
+     * @return The dIFKFDIOLLP.
+     */
+    @java.lang.Override
+    public int getDIFKFDIOLLP() {
+      return dIFKFDIOLLP_;
+    }
+
+    public static final int UGC_GUID_FIELD_NUMBER = 15;
+    private long ugcGuid_ = 0L;
+    /**
+     * <code>uint64 ugc_guid = 15;</code>
+     * @return The ugcGuid.
+     */
+    @java.lang.Override
+    public long getUgcGuid() {
+      return ugcGuid_;
+    }
+
+    public static final int STAR_LEVEL_FIELD_NUMBER = 520;
+    private int starLevel_ = 0;
+    /**
+     * <code>uint32 star_level = 520;</code>
+     * @return The starLevel.
+     */
+    @java.lang.Override
+    public int getStarLevel() {
+      return starLevel_;
+    }
+
+    public static final int _BEATMAP_CATEGORY_ID_LIST_FIELD_NUMBER = 555;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList BeatmapCategoryIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @return A list containing the beatmapCategoryIdList.
      */
     @java.lang.Override
@@ -410,14 +486,14 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       return BeatmapCategoryIdList_;
     }
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @return The count of beatmapCategoryIdList.
      */
     public int getBeatmapCategoryIdListCount() {
       return BeatmapCategoryIdList_.size();
     }
     /**
-     * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
+     * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
      * @param index The index of the element to return.
      * @return The beatmapCategoryIdList at the given index.
      */
@@ -426,51 +502,79 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
     }
     private int BeatmapCategoryIdListMemoizedSerializedSize = -1;
 
-    public static final int MELMIHMGOHF_FIELD_NUMBER = 20000;
+    public static final int PSN_ID_FIELD_NUMBER = 707;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mELMIHMGOHF_ =
+    private volatile java.lang.Object psnId_ = "";
+    /**
+     * <code>string psn_id = 707;</code>
+     * @return The psnId.
+     */
+    @java.lang.Override
+    public java.lang.String getPsnId() {
+      java.lang.Object ref = psnId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        psnId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string psn_id = 707;</code>
+     * @return The bytes for psnId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPsnIdBytes() {
+      java.lang.Object ref = psnId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        psnId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OOLLFHBLLKB_FIELD_NUMBER = 932;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList oOLLFHBLLKB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-     * @return A list containing the mELMIHMGOHF.
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+     * @return A list containing the oOLLFHBLLKB.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getMELMIHMGOHFList() {
-      return mELMIHMGOHF_;
+        getOOLLFHBLLKBList() {
+      return oOLLFHBLLKB_;
     }
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-     * @return The count of mELMIHMGOHF.
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+     * @return The count of oOLLFHBLLKB.
      */
-    public int getMELMIHMGOHFCount() {
-      return mELMIHMGOHF_.size();
+    public int getOOLLFHBLLKBCount() {
+      return oOLLFHBLLKB_.size();
     }
     /**
-     * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
+     * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
      * @param index The index of the element to return.
-     * @return The mELMIHMGOHF at the given index.
+     * @return The oOLLFHBLLKB at the given index.
      */
-    public int getMELMIHMGOHF(int index) {
-      return mELMIHMGOHF_.getInt(index);
+    public int getOOLLFHBLLKB(int index) {
+      return oOLLFHBLLKB_.getInt(index);
     }
-    private int mELMIHMGOHFMemoizedSerializedSize = -1;
+    private int oOLLFHBLLKBMemoizedSerializedSize = -1;
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 12;
-    private int maxScore_ = 0;
-    /**
-     * <code>uint32 max_score = 12;</code>
-     * @return The maxScore.
-     */
-    @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
-    }
-
-    public static final int _BEATMAP_ENTRY_TYPE_FIELD_NUMBER = 775;
+    public static final int _BEATMAP_ENTRY_TYPE_FIELD_NUMBER = 1200;
     private int BeatmapEntryType_ = 0;
     /**
-     * <code>uint32 _beatmap_entry_type = 775;</code>
+     * <code>uint32 _beatmap_entry_type = 1200;</code>
      * @return The beatmapEntryType.
      */
     @java.lang.Override
@@ -478,147 +582,43 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       return BeatmapEntryType_;
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 3;
-    private long ugcGuid_ = 0L;
+    public static final int _XUID_FIELD_NUMBER = 1291;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object Xuid_ = "";
     /**
-     * <code>uint64 ugc_guid = 3;</code>
-     * @return The ugcGuid.
+     * <code>string _xuid = 1291;</code>
+     * @return The xuid.
      */
     @java.lang.Override
-    public long getUgcGuid() {
-      return ugcGuid_;
+    public java.lang.String getXuid() {
+      java.lang.Object ref = Xuid_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        Xuid_ = s;
+        return s;
+      }
     }
-
-    public static final int MLAJCIMGINA_FIELD_NUMBER = 1697;
-    private int mLAJCIMGINA_ = 0;
     /**
-     * <code>uint32 MLAJCIMGINA = 1697;</code>
-     * @return The mLAJCIMGINA.
+     * <code>string _xuid = 1291;</code>
+     * @return The bytes for xuid.
      */
     @java.lang.Override
-    public int getMLAJCIMGINA() {
-      return mLAJCIMGINA_;
-    }
-
-    public static final int _IS_ALLOW_IMPORT_FIELD_NUMBER = 8;
-    private boolean IsAllowImport_ = false;
-    /**
-     * <code>bool _is_allow_import = 8;</code>
-     * @return The isAllowImport.
-     */
-    @java.lang.Override
-    public boolean getIsAllowImport() {
-      return IsAllowImport_;
-    }
-
-    public static final int IS_PSN_PLATFORM_FIELD_NUMBER = 14;
-    private boolean isPsnPlatform_ = false;
-    /**
-     * <code>bool is_psn_platform = 14;</code>
-     * @return The isPsnPlatform.
-     */
-    @java.lang.Override
-    public boolean getIsPsnPlatform() {
-      return isPsnPlatform_;
-    }
-
-    public static final int IS_STORED_FIELD_NUMBER = 9;
-    private boolean isStored_ = false;
-    /**
-     * <code>bool is_stored = 9;</code>
-     * @return The isStored.
-     */
-    @java.lang.Override
-    public boolean getIsStored() {
-      return isStored_;
-    }
-
-    public static final int IS_PLAYED_FIELD_NUMBER = 11;
-    private boolean isPlayed_ = false;
-    /**
-     * <code>bool is_played = 11;</code>
-     * @return The isPlayed.
-     */
-    @java.lang.Override
-    public boolean getIsPlayed() {
-      return isPlayed_;
-    }
-
-    public static final int SELF_MAX_SCORE_FIELD_NUMBER = 20002;
-    private int selfMaxScore_ = 0;
-    /**
-     * <code>uint32 self_max_score = 20002;</code>
-     * @return The selfMaxScore.
-     */
-    @java.lang.Override
-    public int getSelfMaxScore() {
-      return selfMaxScore_;
-    }
-
-    public static final int PGHGCGNLNPG_FIELD_NUMBER = 15;
-    private int pGHGCGNLNPG_ = 0;
-    /**
-     * <code>uint32 PGHGCGNLNPG = 15;</code>
-     * @return The pGHGCGNLNPG.
-     */
-    @java.lang.Override
-    public int getPGHGCGNLNPG() {
-      return pGHGCGNLNPG_;
-    }
-
-    public static final int MUSIC_ID_FIELD_NUMBER = 5;
-    private int musicId_ = 0;
-    /**
-     * <code>uint32 music_id = 5;</code>
-     * @return The musicId.
-     */
-    @java.lang.Override
-    public int getMusicId() {
-      return musicId_;
-    }
-
-    public static final int PUBLISH_TIME_FIELD_NUMBER = 6;
-    private int publishTime_ = 0;
-    /**
-     * <code>uint32 publish_time = 6;</code>
-     * @return The publishTime.
-     */
-    @java.lang.Override
-    public int getPublishTime() {
-      return publishTime_;
-    }
-
-    public static final int NOTE_COUNT_FIELD_NUMBER = 20004;
-    private int noteCount_ = 0;
-    /**
-     * <code>uint32 note_count = 20004;</code>
-     * @return The noteCount.
-     */
-    @java.lang.Override
-    public int getNoteCount() {
-      return noteCount_;
-    }
-
-    public static final int MOIDOMCHPFG_FIELD_NUMBER = 20005;
-    private int mOIDOMCHPFG_ = 0;
-    /**
-     * <code>uint32 MOIDOMCHPFG = 20005;</code>
-     * @return The mOIDOMCHPFG.
-     */
-    @java.lang.Override
-    public int getMOIDOMCHPFG() {
-      return mOIDOMCHPFG_;
-    }
-
-    public static final int PNLPELDJLFL_FIELD_NUMBER = 13;
-    private int pNLPELDJLFL_ = 0;
-    /**
-     * <code>uint32 PNLPELDJLFL = 13;</code>
-     * @return The pNLPELDJLFL.
-     */
-    @java.lang.Override
-    public int getPNLPELDJLFL() {
-      return pNLPELDJLFL_;
+    public com.google.protobuf.ByteString
+        getXuidBytes() {
+      java.lang.Object ref = Xuid_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        Xuid_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -636,130 +636,143 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(3, ugcGuid_);
+      if (nGIGHBFGLLO_ != 0) {
+        output.writeUInt32(1, nGIGHBFGLLO_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getSocial());
+        output.writeMessage(2, getSocial());
       }
-      if (musicId_ != 0) {
-        output.writeUInt32(5, musicId_);
+      if (lGIBPIIDFDA_ != 0) {
+        output.writeUInt32(3, lGIBPIIDFDA_);
       }
-      if (publishTime_ != 0) {
-        output.writeUInt32(6, publishTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, creatorNickname_);
-      }
-      if (IsAllowImport_ != false) {
-        output.writeBool(8, IsAllowImport_);
+      if (noteCount_ != 0) {
+        output.writeUInt32(4, noteCount_);
       }
       if (isStored_ != false) {
-        output.writeBool(9, isStored_);
-      }
-      if (isPlayed_ != false) {
-        output.writeBool(11, isPlayed_);
+        output.writeBool(5, isStored_);
       }
       if (maxScore_ != 0) {
-        output.writeUInt32(12, maxScore_);
+        output.writeUInt32(6, maxScore_);
       }
-      if (pNLPELDJLFL_ != 0) {
-        output.writeUInt32(13, pNLPELDJLFL_);
+      if (musicId_ != 0) {
+        output.writeUInt32(7, musicId_);
+      }
+      if (isPlayed_ != false) {
+        output.writeBool(8, isPlayed_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 9, creatorNickname_);
+      }
+      if (publishTime_ != 0) {
+        output.writeUInt32(10, publishTime_);
+      }
+      if (IsAllowImport_ != false) {
+        output.writeBool(11, IsAllowImport_);
       }
       if (isPsnPlatform_ != false) {
-        output.writeBool(14, isPsnPlatform_);
+        output.writeBool(12, isPsnPlatform_);
       }
-      if (pGHGCGNLNPG_ != 0) {
-        output.writeUInt32(15, pGHGCGNLNPG_);
+      if (pCADGEBDCKM_ != 0) {
+        output.writeUInt32(13, pCADGEBDCKM_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 110, psnId_);
+      if (dIFKFDIOLLP_ != 0) {
+        output.writeUInt32(14, dIFKFDIOLLP_);
+      }
+      if (ugcGuid_ != 0L) {
+        output.writeUInt64(15, ugcGuid_);
+      }
+      if (starLevel_ != 0) {
+        output.writeUInt32(520, starLevel_);
       }
       if (getBeatmapCategoryIdListList().size() > 0) {
-        output.writeUInt32NoTag(3826);
+        output.writeUInt32NoTag(4442);
         output.writeUInt32NoTag(BeatmapCategoryIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < BeatmapCategoryIdList_.size(); i++) {
         output.writeUInt32NoTag(BeatmapCategoryIdList_.getInt(i));
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 707, psnId_);
+      }
+      if (getOOLLFHBLLKBList().size() > 0) {
+        output.writeUInt32NoTag(7458);
+        output.writeUInt32NoTag(oOLLFHBLLKBMemoizedSerializedSize);
+      }
+      for (int i = 0; i < oOLLFHBLLKB_.size(); i++) {
+        output.writeUInt32NoTag(oOLLFHBLLKB_.getInt(i));
+      }
       if (BeatmapEntryType_ != 0) {
-        output.writeUInt32(775, BeatmapEntryType_);
+        output.writeUInt32(1200, BeatmapEntryType_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 879, Xuid_);
-      }
-      if (mLAJCIMGINA_ != 0) {
-        output.writeUInt32(1697, mLAJCIMGINA_);
-      }
-      if (getMELMIHMGOHFList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mELMIHMGOHFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mELMIHMGOHF_.size(); i++) {
-        output.writeUInt32NoTag(mELMIHMGOHF_.getInt(i));
-      }
-      if (selfMaxScore_ != 0) {
-        output.writeUInt32(20002, selfMaxScore_);
-      }
-      if (noteCount_ != 0) {
-        output.writeUInt32(20004, noteCount_);
-      }
-      if (mOIDOMCHPFG_ != 0) {
-        output.writeUInt32(20005, mOIDOMCHPFG_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1291, Xuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ugcGuid_ != 0L) {
+      if (nGIGHBFGLLO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, ugcGuid_);
+          .computeUInt32Size(1, nGIGHBFGLLO_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getSocial());
+          .computeMessageSize(2, getSocial());
       }
-      if (musicId_ != 0) {
+      if (lGIBPIIDFDA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, musicId_);
+          .computeUInt32Size(3, lGIBPIIDFDA_);
       }
-      if (publishTime_ != 0) {
+      if (noteCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, publishTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, creatorNickname_);
-      }
-      if (IsAllowImport_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, IsAllowImport_);
+          .computeUInt32Size(4, noteCount_);
       }
       if (isStored_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isStored_);
-      }
-      if (isPlayed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isPlayed_);
+          .computeBoolSize(5, isStored_);
       }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, maxScore_);
+          .computeUInt32Size(6, maxScore_);
       }
-      if (pNLPELDJLFL_ != 0) {
+      if (musicId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pNLPELDJLFL_);
+          .computeUInt32Size(7, musicId_);
+      }
+      if (isPlayed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, isPlayed_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, creatorNickname_);
+      }
+      if (publishTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, publishTime_);
+      }
+      if (IsAllowImport_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, IsAllowImport_);
       }
       if (isPsnPlatform_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isPsnPlatform_);
+          .computeBoolSize(12, isPsnPlatform_);
       }
-      if (pGHGCGNLNPG_ != 0) {
+      if (pCADGEBDCKM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, pGHGCGNLNPG_);
+          .computeUInt32Size(13, pCADGEBDCKM_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(110, psnId_);
+      if (dIFKFDIOLLP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, dIFKFDIOLLP_);
+      }
+      if (ugcGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(15, ugcGuid_);
+      }
+      if (starLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(520, starLevel_);
       }
       {
         int dataSize = 0;
@@ -775,42 +788,29 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         }
         BeatmapCategoryIdListMemoizedSerializedSize = dataSize;
       }
-      if (BeatmapEntryType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(775, BeatmapEntryType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(879, Xuid_);
-      }
-      if (mLAJCIMGINA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1697, mLAJCIMGINA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(707, psnId_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < mELMIHMGOHF_.size(); i++) {
+        for (int i = 0; i < oOLLFHBLLKB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mELMIHMGOHF_.getInt(i));
+            .computeUInt32SizeNoTag(oOLLFHBLLKB_.getInt(i));
         }
         size += dataSize;
-        if (!getMELMIHMGOHFList().isEmpty()) {
-          size += 3;
+        if (!getOOLLFHBLLKBList().isEmpty()) {
+          size += 2;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mELMIHMGOHFMemoizedSerializedSize = dataSize;
+        oOLLFHBLLKBMemoizedSerializedSize = dataSize;
       }
-      if (selfMaxScore_ != 0) {
+      if (BeatmapEntryType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, selfMaxScore_);
+          .computeUInt32Size(1200, BeatmapEntryType_);
       }
-      if (noteCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, noteCount_);
-      }
-      if (mOIDOMCHPFG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, mOIDOMCHPFG_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1291, Xuid_);
       }
       return size;
     }
@@ -836,51 +836,51 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MusicBriefInfo._MusicBriefInfo other = (emu.grasscutter.net.proto.MusicBriefInfo._MusicBriefInfo) obj;
 
-      if (!getXuid()
-          .equals(other.getXuid())) return false;
-      if (!getPsnId()
-          .equals(other.getPsnId())) return false;
+      if (getNGIGHBFGLLO()
+          != other.getNGIGHBFGLLO()) return false;
       if (hasSocial() != other.hasSocial()) return false;
       if (hasSocial()) {
         if (!getSocial()
             .equals(other.getSocial())) return false;
       }
-      if (!getCreatorNickname()
-          .equals(other.getCreatorNickname())) return false;
-      if (!getBeatmapCategoryIdListList()
-          .equals(other.getBeatmapCategoryIdListList())) return false;
-      if (!getMELMIHMGOHFList()
-          .equals(other.getMELMIHMGOHFList())) return false;
+      if (getLGIBPIIDFDA()
+          != other.getLGIBPIIDFDA()) return false;
+      if (getNoteCount()
+          != other.getNoteCount()) return false;
+      if (getIsStored()
+          != other.getIsStored()) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
-      if (getBeatmapEntryType()
-          != other.getBeatmapEntryType()) return false;
-      if (getUgcGuid()
-          != other.getUgcGuid()) return false;
-      if (getMLAJCIMGINA()
-          != other.getMLAJCIMGINA()) return false;
+      if (getMusicId()
+          != other.getMusicId()) return false;
+      if (getIsPlayed()
+          != other.getIsPlayed()) return false;
+      if (!getCreatorNickname()
+          .equals(other.getCreatorNickname())) return false;
+      if (getPublishTime()
+          != other.getPublishTime()) return false;
       if (getIsAllowImport()
           != other.getIsAllowImport()) return false;
       if (getIsPsnPlatform()
           != other.getIsPsnPlatform()) return false;
-      if (getIsStored()
-          != other.getIsStored()) return false;
-      if (getIsPlayed()
-          != other.getIsPlayed()) return false;
-      if (getSelfMaxScore()
-          != other.getSelfMaxScore()) return false;
-      if (getPGHGCGNLNPG()
-          != other.getPGHGCGNLNPG()) return false;
-      if (getMusicId()
-          != other.getMusicId()) return false;
-      if (getPublishTime()
-          != other.getPublishTime()) return false;
-      if (getNoteCount()
-          != other.getNoteCount()) return false;
-      if (getMOIDOMCHPFG()
-          != other.getMOIDOMCHPFG()) return false;
-      if (getPNLPELDJLFL()
-          != other.getPNLPELDJLFL()) return false;
+      if (getPCADGEBDCKM()
+          != other.getPCADGEBDCKM()) return false;
+      if (getDIFKFDIOLLP()
+          != other.getDIFKFDIOLLP()) return false;
+      if (getUgcGuid()
+          != other.getUgcGuid()) return false;
+      if (getStarLevel()
+          != other.getStarLevel()) return false;
+      if (!getBeatmapCategoryIdListList()
+          .equals(other.getBeatmapCategoryIdListList())) return false;
+      if (!getPsnId()
+          .equals(other.getPsnId())) return false;
+      if (!getOOLLFHBLLKBList()
+          .equals(other.getOOLLFHBLLKBList())) return false;
+      if (getBeatmapEntryType()
+          != other.getBeatmapEntryType()) return false;
+      if (!getXuid()
+          .equals(other.getXuid())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -892,59 +892,59 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _XUID_FIELD_NUMBER;
-      hash = (53 * hash) + getXuid().hashCode();
-      hash = (37 * hash) + PSN_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPsnId().hashCode();
+      hash = (37 * hash) + NGIGHBFGLLO_FIELD_NUMBER;
+      hash = (53 * hash) + getNGIGHBFGLLO();
       if (hasSocial()) {
         hash = (37 * hash) + SOCIAL_FIELD_NUMBER;
         hash = (53 * hash) + getSocial().hashCode();
       }
-      hash = (37 * hash) + CREATOR_NICKNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreatorNickname().hashCode();
-      if (getBeatmapCategoryIdListCount() > 0) {
-        hash = (37 * hash) + _BEATMAP_CATEGORY_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBeatmapCategoryIdListList().hashCode();
-      }
-      if (getMELMIHMGOHFCount() > 0) {
-        hash = (37 * hash) + MELMIHMGOHF_FIELD_NUMBER;
-        hash = (53 * hash) + getMELMIHMGOHFList().hashCode();
-      }
+      hash = (37 * hash) + LGIBPIIDFDA_FIELD_NUMBER;
+      hash = (53 * hash) + getLGIBPIIDFDA();
+      hash = (37 * hash) + NOTE_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getNoteCount();
+      hash = (37 * hash) + IS_STORED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsStored());
       hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getMaxScore();
-      hash = (37 * hash) + _BEATMAP_ENTRY_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getBeatmapEntryType();
-      hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUgcGuid());
-      hash = (37 * hash) + MLAJCIMGINA_FIELD_NUMBER;
-      hash = (53 * hash) + getMLAJCIMGINA();
+      hash = (37 * hash) + MUSIC_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMusicId();
+      hash = (37 * hash) + IS_PLAYED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsPlayed());
+      hash = (37 * hash) + CREATOR_NICKNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreatorNickname().hashCode();
+      hash = (37 * hash) + PUBLISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getPublishTime();
       hash = (37 * hash) + _IS_ALLOW_IMPORT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsAllowImport());
       hash = (37 * hash) + IS_PSN_PLATFORM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsPsnPlatform());
-      hash = (37 * hash) + IS_STORED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsStored());
-      hash = (37 * hash) + IS_PLAYED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsPlayed());
-      hash = (37 * hash) + SELF_MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getSelfMaxScore();
-      hash = (37 * hash) + PGHGCGNLNPG_FIELD_NUMBER;
-      hash = (53 * hash) + getPGHGCGNLNPG();
-      hash = (37 * hash) + MUSIC_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMusicId();
-      hash = (37 * hash) + PUBLISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getPublishTime();
-      hash = (37 * hash) + NOTE_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getNoteCount();
-      hash = (37 * hash) + MOIDOMCHPFG_FIELD_NUMBER;
-      hash = (53 * hash) + getMOIDOMCHPFG();
-      hash = (37 * hash) + PNLPELDJLFL_FIELD_NUMBER;
-      hash = (53 * hash) + getPNLPELDJLFL();
+      hash = (37 * hash) + PCADGEBDCKM_FIELD_NUMBER;
+      hash = (53 * hash) + getPCADGEBDCKM();
+      hash = (37 * hash) + DIFKFDIOLLP_FIELD_NUMBER;
+      hash = (53 * hash) + getDIFKFDIOLLP();
+      hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUgcGuid());
+      hash = (37 * hash) + STAR_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getStarLevel();
+      if (getBeatmapCategoryIdListCount() > 0) {
+        hash = (37 * hash) + _BEATMAP_CATEGORY_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBeatmapCategoryIdListList().hashCode();
+      }
+      hash = (37 * hash) + PSN_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPsnId().hashCode();
+      if (getOOLLFHBLLKBCount() > 0) {
+        hash = (37 * hash) + OOLLFHBLLKB_FIELD_NUMBER;
+        hash = (53 * hash) + getOOLLFHBLLKBList().hashCode();
+      }
+      hash = (37 * hash) + _BEATMAP_ENTRY_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getBeatmapEntryType();
+      hash = (37 * hash) + _XUID_FIELD_NUMBER;
+      hash = (53 * hash) + getXuid().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1082,31 +1082,31 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        Xuid_ = "";
-        psnId_ = "";
+        nGIGHBFGLLO_ = 0;
         social_ = null;
         if (socialBuilder_ != null) {
           socialBuilder_.dispose();
           socialBuilder_ = null;
         }
-        creatorNickname_ = "";
-        BeatmapCategoryIdList_ = emptyIntList();
-        mELMIHMGOHF_ = emptyIntList();
+        lGIBPIIDFDA_ = 0;
+        noteCount_ = 0;
+        isStored_ = false;
         maxScore_ = 0;
-        BeatmapEntryType_ = 0;
-        ugcGuid_ = 0L;
-        mLAJCIMGINA_ = 0;
+        musicId_ = 0;
+        isPlayed_ = false;
+        creatorNickname_ = "";
+        publishTime_ = 0;
         IsAllowImport_ = false;
         isPsnPlatform_ = false;
-        isStored_ = false;
-        isPlayed_ = false;
-        selfMaxScore_ = 0;
-        pGHGCGNLNPG_ = 0;
-        musicId_ = 0;
-        publishTime_ = 0;
-        noteCount_ = 0;
-        mOIDOMCHPFG_ = 0;
-        pNLPELDJLFL_ = 0;
+        pCADGEBDCKM_ = 0;
+        dIFKFDIOLLP_ = 0;
+        ugcGuid_ = 0L;
+        starLevel_ = 0;
+        BeatmapCategoryIdList_ = emptyIntList();
+        psnId_ = "";
+        oOLLFHBLLKB_ = emptyIntList();
+        BeatmapEntryType_ = 0;
+        Xuid_ = "";
         return this;
       }
 
@@ -1141,40 +1141,38 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MusicBriefInfo._MusicBriefInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.Xuid_ = Xuid_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.psnId_ = psnId_;
+          result.nGIGHBFGLLO_ = nGIGHBFGLLO_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.social_ = socialBuilder_ == null
               ? social_
               : socialBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.lGIBPIIDFDA_ = lGIBPIIDFDA_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.creatorNickname_ = creatorNickname_;
+          result.noteCount_ = noteCount_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          BeatmapCategoryIdList_.makeImmutable();
-          result.BeatmapCategoryIdList_ = BeatmapCategoryIdList_;
+          result.isStored_ = isStored_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          mELMIHMGOHF_.makeImmutable();
-          result.mELMIHMGOHF_ = mELMIHMGOHF_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.maxScore_ = maxScore_;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.musicId_ = musicId_;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.BeatmapEntryType_ = BeatmapEntryType_;
+          result.isPlayed_ = isPlayed_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.ugcGuid_ = ugcGuid_;
+          result.creatorNickname_ = creatorNickname_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.mLAJCIMGINA_ = mLAJCIMGINA_;
+          result.publishTime_ = publishTime_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.IsAllowImport_ = IsAllowImport_;
@@ -1183,31 +1181,33 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
           result.isPsnPlatform_ = isPsnPlatform_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.isStored_ = isStored_;
+          result.pCADGEBDCKM_ = pCADGEBDCKM_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.isPlayed_ = isPlayed_;
+          result.dIFKFDIOLLP_ = dIFKFDIOLLP_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.selfMaxScore_ = selfMaxScore_;
+          result.ugcGuid_ = ugcGuid_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.pGHGCGNLNPG_ = pGHGCGNLNPG_;
+          result.starLevel_ = starLevel_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.musicId_ = musicId_;
+          BeatmapCategoryIdList_.makeImmutable();
+          result.BeatmapCategoryIdList_ = BeatmapCategoryIdList_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.publishTime_ = publishTime_;
+          result.psnId_ = psnId_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.noteCount_ = noteCount_;
+          oOLLFHBLLKB_.makeImmutable();
+          result.oOLLFHBLLKB_ = oOLLFHBLLKB_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.mOIDOMCHPFG_ = mOIDOMCHPFG_;
+          result.BeatmapEntryType_ = BeatmapEntryType_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.pNLPELDJLFL_ = pNLPELDJLFL_;
+          result.Xuid_ = Xuid_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1224,57 +1224,37 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicBriefInfo._MusicBriefInfo other) {
         if (other == emu.grasscutter.net.proto.MusicBriefInfo._MusicBriefInfo.getDefaultInstance()) return this;
-        if (!other.getXuid().isEmpty()) {
-          Xuid_ = other.Xuid_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getPsnId().isEmpty()) {
-          psnId_ = other.psnId_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getNGIGHBFGLLO() != 0) {
+          setNGIGHBFGLLO(other.getNGIGHBFGLLO());
         }
         if (other.hasSocial()) {
           mergeSocial(other.getSocial());
         }
-        if (!other.getCreatorNickname().isEmpty()) {
-          creatorNickname_ = other.creatorNickname_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getLGIBPIIDFDA() != 0) {
+          setLGIBPIIDFDA(other.getLGIBPIIDFDA());
         }
-        if (!other.BeatmapCategoryIdList_.isEmpty()) {
-          if (BeatmapCategoryIdList_.isEmpty()) {
-            BeatmapCategoryIdList_ = other.BeatmapCategoryIdList_;
-            BeatmapCategoryIdList_.makeImmutable();
-            bitField0_ |= 0x00000010;
-          } else {
-            ensureBeatmapCategoryIdListIsMutable();
-            BeatmapCategoryIdList_.addAll(other.BeatmapCategoryIdList_);
-          }
-          onChanged();
+        if (other.getNoteCount() != 0) {
+          setNoteCount(other.getNoteCount());
         }
-        if (!other.mELMIHMGOHF_.isEmpty()) {
-          if (mELMIHMGOHF_.isEmpty()) {
-            mELMIHMGOHF_ = other.mELMIHMGOHF_;
-            mELMIHMGOHF_.makeImmutable();
-            bitField0_ |= 0x00000020;
-          } else {
-            ensureMELMIHMGOHFIsMutable();
-            mELMIHMGOHF_.addAll(other.mELMIHMGOHF_);
-          }
-          onChanged();
+        if (other.getIsStored() != false) {
+          setIsStored(other.getIsStored());
         }
         if (other.getMaxScore() != 0) {
           setMaxScore(other.getMaxScore());
         }
-        if (other.getBeatmapEntryType() != 0) {
-          setBeatmapEntryType(other.getBeatmapEntryType());
+        if (other.getMusicId() != 0) {
+          setMusicId(other.getMusicId());
         }
-        if (other.getUgcGuid() != 0L) {
-          setUgcGuid(other.getUgcGuid());
+        if (other.getIsPlayed() != false) {
+          setIsPlayed(other.getIsPlayed());
         }
-        if (other.getMLAJCIMGINA() != 0) {
-          setMLAJCIMGINA(other.getMLAJCIMGINA());
+        if (!other.getCreatorNickname().isEmpty()) {
+          creatorNickname_ = other.creatorNickname_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (other.getPublishTime() != 0) {
+          setPublishTime(other.getPublishTime());
         }
         if (other.getIsAllowImport() != false) {
           setIsAllowImport(other.getIsAllowImport());
@@ -1282,32 +1262,52 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         if (other.getIsPsnPlatform() != false) {
           setIsPsnPlatform(other.getIsPsnPlatform());
         }
-        if (other.getIsStored() != false) {
-          setIsStored(other.getIsStored());
+        if (other.getPCADGEBDCKM() != 0) {
+          setPCADGEBDCKM(other.getPCADGEBDCKM());
         }
-        if (other.getIsPlayed() != false) {
-          setIsPlayed(other.getIsPlayed());
+        if (other.getDIFKFDIOLLP() != 0) {
+          setDIFKFDIOLLP(other.getDIFKFDIOLLP());
         }
-        if (other.getSelfMaxScore() != 0) {
-          setSelfMaxScore(other.getSelfMaxScore());
+        if (other.getUgcGuid() != 0L) {
+          setUgcGuid(other.getUgcGuid());
         }
-        if (other.getPGHGCGNLNPG() != 0) {
-          setPGHGCGNLNPG(other.getPGHGCGNLNPG());
+        if (other.getStarLevel() != 0) {
+          setStarLevel(other.getStarLevel());
         }
-        if (other.getMusicId() != 0) {
-          setMusicId(other.getMusicId());
+        if (!other.BeatmapCategoryIdList_.isEmpty()) {
+          if (BeatmapCategoryIdList_.isEmpty()) {
+            BeatmapCategoryIdList_ = other.BeatmapCategoryIdList_;
+            BeatmapCategoryIdList_.makeImmutable();
+            bitField0_ |= 0x00010000;
+          } else {
+            ensureBeatmapCategoryIdListIsMutable();
+            BeatmapCategoryIdList_.addAll(other.BeatmapCategoryIdList_);
+          }
+          onChanged();
         }
-        if (other.getPublishTime() != 0) {
-          setPublishTime(other.getPublishTime());
+        if (!other.getPsnId().isEmpty()) {
+          psnId_ = other.psnId_;
+          bitField0_ |= 0x00020000;
+          onChanged();
         }
-        if (other.getNoteCount() != 0) {
-          setNoteCount(other.getNoteCount());
+        if (!other.oOLLFHBLLKB_.isEmpty()) {
+          if (oOLLFHBLLKB_.isEmpty()) {
+            oOLLFHBLLKB_ = other.oOLLFHBLLKB_;
+            oOLLFHBLLKB_.makeImmutable();
+            bitField0_ |= 0x00040000;
+          } else {
+            ensureOOLLFHBLLKBIsMutable();
+            oOLLFHBLLKB_.addAll(other.oOLLFHBLLKB_);
+          }
+          onChanged();
         }
-        if (other.getMOIDOMCHPFG() != 0) {
-          setMOIDOMCHPFG(other.getMOIDOMCHPFG());
+        if (other.getBeatmapEntryType() != 0) {
+          setBeatmapEntryType(other.getBeatmapEntryType());
         }
-        if (other.getPNLPELDJLFL() != 0) {
-          setPNLPELDJLFL(other.getPNLPELDJLFL());
+        if (!other.getXuid().isEmpty()) {
+          Xuid_ = other.Xuid_;
+          bitField0_ |= 0x00100000;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1333,80 +1333,95 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 24: {
-                ugcGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000100;
+              case 8: {
+                nGIGHBFGLLO_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 34: {
+              } // case 8
+              case 18: {
                 input.readMessage(
                     internalGetSocialFieldBuilder().getBuilder(),
                     extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                lGIBPIIDFDA_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 34
+              } // case 24
+              case 32: {
+                noteCount_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 40: {
-                musicId_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                isStored_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
-                publishTime_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 58: {
-                creatorNickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+              case 56: {
+                musicId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 58
+              } // case 56
               case 64: {
+                isPlayed_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 74: {
+                creatorNickname_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 80: {
+                publishTime_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 88: {
                 IsAllowImport_ = input.readBool();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 64
-              case 72: {
-                isStored_ = input.readBool();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 72
-              case 88: {
-                isPlayed_ = input.readBool();
-                bitField0_ |= 0x00002000;
-                break;
               } // case 88
               case 96: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 104: {
-                pNLPELDJLFL_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 104
-              case 112: {
                 isPsnPlatform_ = input.readBool();
                 bitField0_ |= 0x00000800;
                 break;
+              } // case 96
+              case 104: {
+                pCADGEBDCKM_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
+              case 112: {
+                dIFKFDIOLLP_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
               } // case 112
               case 120: {
-                pGHGCGNLNPG_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                ugcGuid_ = input.readUInt64();
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
-              case 882: {
-                psnId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+              case 4160: {
+                starLevel_ = input.readUInt32();
+                bitField0_ |= 0x00008000;
                 break;
-              } // case 882
-              case 3824: {
+              } // case 4160
+              case 4440: {
                 int v = input.readUInt32();
                 ensureBeatmapCategoryIdListIsMutable();
                 BeatmapCategoryIdList_.addInt(v);
                 break;
-              } // case 3824
-              case 3826: {
+              } // case 4440
+              case 4442: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBeatmapCategoryIdListIsMutable();
@@ -1415,53 +1430,38 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 3826
-              case 6200: {
-                BeatmapEntryType_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+              } // case 4442
+              case 5658: {
+                psnId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
                 break;
-              } // case 6200
-              case 7034: {
-                Xuid_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 7034
-              case 13576: {
-                mLAJCIMGINA_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 13576
-              case 160000: {
+              } // case 5658
+              case 7456: {
                 int v = input.readUInt32();
-                ensureMELMIHMGOHFIsMutable();
-                mELMIHMGOHF_.addInt(v);
+                ensureOOLLFHBLLKBIsMutable();
+                oOLLFHBLLKB_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 7456
+              case 7458: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMELMIHMGOHFIsMutable();
+                ensureOOLLFHBLLKBIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mELMIHMGOHF_.addInt(input.readUInt32());
+                  oOLLFHBLLKB_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160016: {
-                selfMaxScore_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 160016
-              case 160032: {
-                noteCount_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
-                break;
-              } // case 160032
-              case 160040: {
-                mOIDOMCHPFG_ = input.readUInt32();
+              } // case 7458
+              case 9600: {
+                BeatmapEntryType_ = input.readUInt32();
                 bitField0_ |= 0x00080000;
                 break;
-              } // case 160040
+              } // case 9600
+              case 10330: {
+                Xuid_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 10330
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1479,146 +1479,34 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.lang.Object Xuid_ = "";
+      private int nGIGHBFGLLO_ ;
       /**
-       * <code>string _xuid = 879;</code>
-       * @return The xuid.
+       * <code>uint32 NGIGHBFGLLO = 1;</code>
+       * @return The nGIGHBFGLLO.
        */
-      public java.lang.String getXuid() {
-        java.lang.Object ref = Xuid_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          Xuid_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getNGIGHBFGLLO() {
+        return nGIGHBFGLLO_;
       }
       /**
-       * <code>string _xuid = 879;</code>
-       * @return The bytes for xuid.
-       */
-      public com.google.protobuf.ByteString
-          getXuidBytes() {
-        java.lang.Object ref = Xuid_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          Xuid_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _xuid = 879;</code>
-       * @param value The xuid to set.
+       * <code>uint32 NGIGHBFGLLO = 1;</code>
+       * @param value The nGIGHBFGLLO to set.
        * @return This builder for chaining.
        */
-      public Builder setXuid(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        Xuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xuid = 879;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearXuid() {
-        Xuid_ = getDefaultInstance().getXuid();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xuid = 879;</code>
-       * @param value The bytes for xuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXuidBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        Xuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
+      public Builder setNGIGHBFGLLO(int value) {
 
-      private java.lang.Object psnId_ = "";
-      /**
-       * <code>string psn_id = 110;</code>
-       * @return The psnId.
-       */
-      public java.lang.String getPsnId() {
-        java.lang.Object ref = psnId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          psnId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string psn_id = 110;</code>
-       * @return The bytes for psnId.
-       */
-      public com.google.protobuf.ByteString
-          getPsnIdBytes() {
-        java.lang.Object ref = psnId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          psnId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string psn_id = 110;</code>
-       * @param value The psnId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPsnId(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        psnId_ = value;
-        bitField0_ |= 0x00000002;
+        nGIGHBFGLLO_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string psn_id = 110;</code>
+       * <code>uint32 NGIGHBFGLLO = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPsnId() {
-        psnId_ = getDefaultInstance().getPsnId();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string psn_id = 110;</code>
-       * @param value The bytes for psnId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPsnIdBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        psnId_ = value;
-        bitField0_ |= 0x00000002;
+      public Builder clearNGIGHBFGLLO() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nGIGHBFGLLO_ = 0;
         onChanged();
         return this;
       }
@@ -1627,14 +1515,14 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial, emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.Builder, emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocialOrBuilder> socialBuilder_;
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        * @return Whether the social field is set.
        */
       public boolean hasSocial() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        * @return The social.
        */
       public emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial getSocial() {
@@ -1645,7 +1533,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public Builder setSocial(emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial value) {
         if (socialBuilder_ == null) {
@@ -1654,12 +1542,12 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         } else {
           socialBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public Builder setSocial(
           emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.Builder builderForValue) {
@@ -1668,16 +1556,16 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         } else {
           socialBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public Builder mergeSocial(emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial value) {
         if (socialBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             social_ != null &&
             social_ != emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.getDefaultInstance()) {
             getSocialBuilder().mergeFrom(value);
@@ -1688,16 +1576,16 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
           socialBuilder_.mergeFrom(value);
         }
         if (social_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public Builder clearSocial() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         social_ = null;
         if (socialBuilder_ != null) {
           socialBuilder_.dispose();
@@ -1707,15 +1595,15 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.Builder getSocialBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetSocialFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       public emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocialOrBuilder getSocialOrBuilder() {
         if (socialBuilder_ != null) {
@@ -1726,7 +1614,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._MusicGameSocial social = 4;</code>
+       * <code>._MusicGameSocial social = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial, emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.Builder, emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocialOrBuilder> 
@@ -1742,9 +1630,201 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return socialBuilder_;
       }
 
+      private int lGIBPIIDFDA_ ;
+      /**
+       * <code>uint32 LGIBPIIDFDA = 3;</code>
+       * @return The lGIBPIIDFDA.
+       */
+      @java.lang.Override
+      public int getLGIBPIIDFDA() {
+        return lGIBPIIDFDA_;
+      }
+      /**
+       * <code>uint32 LGIBPIIDFDA = 3;</code>
+       * @param value The lGIBPIIDFDA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLGIBPIIDFDA(int value) {
+
+        lGIBPIIDFDA_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 LGIBPIIDFDA = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLGIBPIIDFDA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        lGIBPIIDFDA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int noteCount_ ;
+      /**
+       * <code>uint32 note_count = 4;</code>
+       * @return The noteCount.
+       */
+      @java.lang.Override
+      public int getNoteCount() {
+        return noteCount_;
+      }
+      /**
+       * <code>uint32 note_count = 4;</code>
+       * @param value The noteCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNoteCount(int value) {
+
+        noteCount_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 note_count = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNoteCount() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        noteCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isStored_ ;
+      /**
+       * <code>bool is_stored = 5;</code>
+       * @return The isStored.
+       */
+      @java.lang.Override
+      public boolean getIsStored() {
+        return isStored_;
+      }
+      /**
+       * <code>bool is_stored = 5;</code>
+       * @param value The isStored to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsStored(boolean value) {
+
+        isStored_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_stored = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsStored() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isStored_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int maxScore_ ;
+      /**
+       * <code>uint32 max_score = 6;</code>
+       * @return The maxScore.
+       */
+      @java.lang.Override
+      public int getMaxScore() {
+        return maxScore_;
+      }
+      /**
+       * <code>uint32 max_score = 6;</code>
+       * @param value The maxScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxScore(int value) {
+
+        maxScore_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_score = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxScore() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        maxScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int musicId_ ;
+      /**
+       * <code>uint32 music_id = 7;</code>
+       * @return The musicId.
+       */
+      @java.lang.Override
+      public int getMusicId() {
+        return musicId_;
+      }
+      /**
+       * <code>uint32 music_id = 7;</code>
+       * @param value The musicId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMusicId(int value) {
+
+        musicId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 music_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMusicId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        musicId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isPlayed_ ;
+      /**
+       * <code>bool is_played = 8;</code>
+       * @return The isPlayed.
+       */
+      @java.lang.Override
+      public boolean getIsPlayed() {
+        return isPlayed_;
+      }
+      /**
+       * <code>bool is_played = 8;</code>
+       * @param value The isPlayed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPlayed(boolean value) {
+
+        isPlayed_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_played = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsPlayed() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        isPlayed_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object creatorNickname_ = "";
       /**
-       * <code>string creator_nickname = 7;</code>
+       * <code>string creator_nickname = 9;</code>
        * @return The creatorNickname.
        */
       public java.lang.String getCreatorNickname() {
@@ -1760,7 +1840,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string creator_nickname = 7;</code>
+       * <code>string creator_nickname = 9;</code>
        * @return The bytes for creatorNickname.
        */
       public com.google.protobuf.ByteString
@@ -1777,7 +1857,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string creator_nickname = 7;</code>
+       * <code>string creator_nickname = 9;</code>
        * @param value The creatorNickname to set.
        * @return This builder for chaining.
        */
@@ -1785,22 +1865,22 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         creatorNickname_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>string creator_nickname = 7;</code>
+       * <code>string creator_nickname = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreatorNickname() {
         creatorNickname_ = getDefaultInstance().getCreatorNickname();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
-       * <code>string creator_nickname = 7;</code>
+       * <code>string creator_nickname = 9;</code>
        * @param value The bytes for creatorNickname to set.
        * @return This builder for chaining.
        */
@@ -1809,310 +1889,46 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         creatorNickname_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList BeatmapCategoryIdList_ = emptyIntList();
-      private void ensureBeatmapCategoryIdListIsMutable() {
-        if (!BeatmapCategoryIdList_.isModifiable()) {
-          BeatmapCategoryIdList_ = makeMutableCopy(BeatmapCategoryIdList_);
-        }
-        bitField0_ |= 0x00000010;
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @return A list containing the beatmapCategoryIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getBeatmapCategoryIdListList() {
-        BeatmapCategoryIdList_.makeImmutable();
-        return BeatmapCategoryIdList_;
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @return The count of beatmapCategoryIdList.
-       */
-      public int getBeatmapCategoryIdListCount() {
-        return BeatmapCategoryIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @param index The index of the element to return.
-       * @return The beatmapCategoryIdList at the given index.
-       */
-      public int getBeatmapCategoryIdList(int index) {
-        return BeatmapCategoryIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @param index The index to set the value at.
-       * @param value The beatmapCategoryIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeatmapCategoryIdList(
-          int index, int value) {
-
-        ensureBeatmapCategoryIdListIsMutable();
-        BeatmapCategoryIdList_.setInt(index, value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @param value The beatmapCategoryIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBeatmapCategoryIdList(int value) {
-
-        ensureBeatmapCategoryIdListIsMutable();
-        BeatmapCategoryIdList_.addInt(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @param values The beatmapCategoryIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBeatmapCategoryIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureBeatmapCategoryIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, BeatmapCategoryIdList_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _beatmap_category_id_list = 478;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeatmapCategoryIdList() {
-        BeatmapCategoryIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList mELMIHMGOHF_ = emptyIntList();
-      private void ensureMELMIHMGOHFIsMutable() {
-        if (!mELMIHMGOHF_.isModifiable()) {
-          mELMIHMGOHF_ = makeMutableCopy(mELMIHMGOHF_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @return A list containing the mELMIHMGOHF.
-       */
-      public java.util.List<java.lang.Integer>
-          getMELMIHMGOHFList() {
-        mELMIHMGOHF_.makeImmutable();
-        return mELMIHMGOHF_;
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @return The count of mELMIHMGOHF.
-       */
-      public int getMELMIHMGOHFCount() {
-        return mELMIHMGOHF_.size();
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The mELMIHMGOHF at the given index.
-       */
-      public int getMELMIHMGOHF(int index) {
-        return mELMIHMGOHF_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The mELMIHMGOHF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMELMIHMGOHF(
-          int index, int value) {
-
-        ensureMELMIHMGOHFIsMutable();
-        mELMIHMGOHF_.setInt(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @param value The mELMIHMGOHF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addMELMIHMGOHF(int value) {
-
-        ensureMELMIHMGOHFIsMutable();
-        mELMIHMGOHF_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @param values The mELMIHMGOHF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMELMIHMGOHF(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMELMIHMGOHFIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mELMIHMGOHF_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MELMIHMGOHF = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMELMIHMGOHF() {
-        mELMIHMGOHF_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-
-      private int maxScore_ ;
-      /**
-       * <code>uint32 max_score = 12;</code>
-       * @return The maxScore.
-       */
-      @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
-      }
-      /**
-       * <code>uint32 max_score = 12;</code>
-       * @param value The maxScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxScore(int value) {
-
-        maxScore_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_score = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        maxScore_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int BeatmapEntryType_ ;
-      /**
-       * <code>uint32 _beatmap_entry_type = 775;</code>
-       * @return The beatmapEntryType.
-       */
-      @java.lang.Override
-      public int getBeatmapEntryType() {
-        return BeatmapEntryType_;
-      }
-      /**
-       * <code>uint32 _beatmap_entry_type = 775;</code>
-       * @param value The beatmapEntryType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeatmapEntryType(int value) {
-
-        BeatmapEntryType_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _beatmap_entry_type = 775;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeatmapEntryType() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        BeatmapEntryType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long ugcGuid_ ;
-      /**
-       * <code>uint64 ugc_guid = 3;</code>
-       * @return The ugcGuid.
-       */
-      @java.lang.Override
-      public long getUgcGuid() {
-        return ugcGuid_;
-      }
-      /**
-       * <code>uint64 ugc_guid = 3;</code>
-       * @param value The ugcGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUgcGuid(long value) {
-
-        ugcGuid_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
-      /**
-       * <code>uint64 ugc_guid = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUgcGuid() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        ugcGuid_ = 0L;
-        onChanged();
-        return this;
-      }
 
-      private int mLAJCIMGINA_ ;
+      private int publishTime_ ;
       /**
-       * <code>uint32 MLAJCIMGINA = 1697;</code>
-       * @return The mLAJCIMGINA.
+       * <code>uint32 publish_time = 10;</code>
+       * @return The publishTime.
        */
       @java.lang.Override
-      public int getMLAJCIMGINA() {
-        return mLAJCIMGINA_;
+      public int getPublishTime() {
+        return publishTime_;
       }
       /**
-       * <code>uint32 MLAJCIMGINA = 1697;</code>
-       * @param value The mLAJCIMGINA to set.
+       * <code>uint32 publish_time = 10;</code>
+       * @param value The publishTime to set.
        * @return This builder for chaining.
        */
-      public Builder setMLAJCIMGINA(int value) {
+      public Builder setPublishTime(int value) {
 
-        mLAJCIMGINA_ = value;
+        publishTime_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MLAJCIMGINA = 1697;</code>
+       * <code>uint32 publish_time = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMLAJCIMGINA() {
+      public Builder clearPublishTime() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        mLAJCIMGINA_ = 0;
+        publishTime_ = 0;
         onChanged();
         return this;
       }
 
       private boolean IsAllowImport_ ;
       /**
-       * <code>bool _is_allow_import = 8;</code>
+       * <code>bool _is_allow_import = 11;</code>
        * @return The isAllowImport.
        */
       @java.lang.Override
@@ -2120,7 +1936,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return IsAllowImport_;
       }
       /**
-       * <code>bool _is_allow_import = 8;</code>
+       * <code>bool _is_allow_import = 11;</code>
        * @param value The isAllowImport to set.
        * @return This builder for chaining.
        */
@@ -2132,7 +1948,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool _is_allow_import = 8;</code>
+       * <code>bool _is_allow_import = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAllowImport() {
@@ -2144,7 +1960,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
 
       private boolean isPsnPlatform_ ;
       /**
-       * <code>bool is_psn_platform = 14;</code>
+       * <code>bool is_psn_platform = 12;</code>
        * @return The isPsnPlatform.
        */
       @java.lang.Override
@@ -2152,7 +1968,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return isPsnPlatform_;
       }
       /**
-       * <code>bool is_psn_platform = 14;</code>
+       * <code>bool is_psn_platform = 12;</code>
        * @param value The isPsnPlatform to set.
        * @return This builder for chaining.
        */
@@ -2164,7 +1980,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool is_psn_platform = 14;</code>
+       * <code>bool is_psn_platform = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPsnPlatform() {
@@ -2174,290 +1990,474 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private boolean isStored_ ;
+      private int pCADGEBDCKM_ ;
       /**
-       * <code>bool is_stored = 9;</code>
-       * @return The isStored.
+       * <code>uint32 PCADGEBDCKM = 13;</code>
+       * @return The pCADGEBDCKM.
        */
       @java.lang.Override
-      public boolean getIsStored() {
-        return isStored_;
+      public int getPCADGEBDCKM() {
+        return pCADGEBDCKM_;
       }
       /**
-       * <code>bool is_stored = 9;</code>
-       * @param value The isStored to set.
+       * <code>uint32 PCADGEBDCKM = 13;</code>
+       * @param value The pCADGEBDCKM to set.
        * @return This builder for chaining.
        */
-      public Builder setIsStored(boolean value) {
+      public Builder setPCADGEBDCKM(int value) {
 
-        isStored_ = value;
+        pCADGEBDCKM_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_stored = 9;</code>
+       * <code>uint32 PCADGEBDCKM = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsStored() {
+      public Builder clearPCADGEBDCKM() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        isStored_ = false;
+        pCADGEBDCKM_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean isPlayed_ ;
+      private int dIFKFDIOLLP_ ;
       /**
-       * <code>bool is_played = 11;</code>
-       * @return The isPlayed.
+       * <code>uint32 DIFKFDIOLLP = 14;</code>
+       * @return The dIFKFDIOLLP.
        */
       @java.lang.Override
-      public boolean getIsPlayed() {
-        return isPlayed_;
+      public int getDIFKFDIOLLP() {
+        return dIFKFDIOLLP_;
       }
       /**
-       * <code>bool is_played = 11;</code>
-       * @param value The isPlayed to set.
+       * <code>uint32 DIFKFDIOLLP = 14;</code>
+       * @param value The dIFKFDIOLLP to set.
        * @return This builder for chaining.
        */
-      public Builder setIsPlayed(boolean value) {
+      public Builder setDIFKFDIOLLP(int value) {
 
-        isPlayed_ = value;
+        dIFKFDIOLLP_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_played = 11;</code>
+       * <code>uint32 DIFKFDIOLLP = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsPlayed() {
+      public Builder clearDIFKFDIOLLP() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        isPlayed_ = false;
+        dIFKFDIOLLP_ = 0;
         onChanged();
         return this;
       }
 
-      private int selfMaxScore_ ;
+      private long ugcGuid_ ;
       /**
-       * <code>uint32 self_max_score = 20002;</code>
-       * @return The selfMaxScore.
+       * <code>uint64 ugc_guid = 15;</code>
+       * @return The ugcGuid.
        */
       @java.lang.Override
-      public int getSelfMaxScore() {
-        return selfMaxScore_;
+      public long getUgcGuid() {
+        return ugcGuid_;
       }
       /**
-       * <code>uint32 self_max_score = 20002;</code>
-       * @param value The selfMaxScore to set.
+       * <code>uint64 ugc_guid = 15;</code>
+       * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
-      public Builder setSelfMaxScore(int value) {
+      public Builder setUgcGuid(long value) {
 
-        selfMaxScore_ = value;
+        ugcGuid_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 self_max_score = 20002;</code>
+       * <code>uint64 ugc_guid = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSelfMaxScore() {
+      public Builder clearUgcGuid() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        selfMaxScore_ = 0;
+        ugcGuid_ = 0L;
         onChanged();
         return this;
       }
 
-      private int pGHGCGNLNPG_ ;
+      private int starLevel_ ;
       /**
-       * <code>uint32 PGHGCGNLNPG = 15;</code>
-       * @return The pGHGCGNLNPG.
+       * <code>uint32 star_level = 520;</code>
+       * @return The starLevel.
        */
       @java.lang.Override
-      public int getPGHGCGNLNPG() {
-        return pGHGCGNLNPG_;
+      public int getStarLevel() {
+        return starLevel_;
       }
       /**
-       * <code>uint32 PGHGCGNLNPG = 15;</code>
-       * @param value The pGHGCGNLNPG to set.
+       * <code>uint32 star_level = 520;</code>
+       * @param value The starLevel to set.
        * @return This builder for chaining.
        */
-      public Builder setPGHGCGNLNPG(int value) {
+      public Builder setStarLevel(int value) {
 
-        pGHGCGNLNPG_ = value;
+        starLevel_ = value;
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PGHGCGNLNPG = 15;</code>
+       * <code>uint32 star_level = 520;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPGHGCGNLNPG() {
+      public Builder clearStarLevel() {
         bitField0_ = (bitField0_ & ~0x00008000);
-        pGHGCGNLNPG_ = 0;
+        starLevel_ = 0;
         onChanged();
         return this;
       }
 
-      private int musicId_ ;
-      /**
-       * <code>uint32 music_id = 5;</code>
-       * @return The musicId.
-       */
-      @java.lang.Override
-      public int getMusicId() {
-        return musicId_;
+      private com.google.protobuf.Internal.IntList BeatmapCategoryIdList_ = emptyIntList();
+      private void ensureBeatmapCategoryIdListIsMutable() {
+        if (!BeatmapCategoryIdList_.isModifiable()) {
+          BeatmapCategoryIdList_ = makeMutableCopy(BeatmapCategoryIdList_);
+        }
+        bitField0_ |= 0x00010000;
       }
       /**
-       * <code>uint32 music_id = 5;</code>
-       * @param value The musicId to set.
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @return A list containing the beatmapCategoryIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getBeatmapCategoryIdListList() {
+        BeatmapCategoryIdList_.makeImmutable();
+        return BeatmapCategoryIdList_;
+      }
+      /**
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @return The count of beatmapCategoryIdList.
+       */
+      public int getBeatmapCategoryIdListCount() {
+        return BeatmapCategoryIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @param index The index of the element to return.
+       * @return The beatmapCategoryIdList at the given index.
+       */
+      public int getBeatmapCategoryIdList(int index) {
+        return BeatmapCategoryIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @param index The index to set the value at.
+       * @param value The beatmapCategoryIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setMusicId(int value) {
+      public Builder setBeatmapCategoryIdList(
+          int index, int value) {
 
-        musicId_ = value;
+        ensureBeatmapCategoryIdListIsMutable();
+        BeatmapCategoryIdList_.setInt(index, value);
         bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 music_id = 5;</code>
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @param value The beatmapCategoryIdList to add.
        * @return This builder for chaining.
        */
-      public Builder clearMusicId() {
+      public Builder addBeatmapCategoryIdList(int value) {
+
+        ensureBeatmapCategoryIdListIsMutable();
+        BeatmapCategoryIdList_.addInt(value);
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @param values The beatmapCategoryIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBeatmapCategoryIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBeatmapCategoryIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, BeatmapCategoryIdList_);
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _beatmap_category_id_list = 555;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeatmapCategoryIdList() {
+        BeatmapCategoryIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
-        musicId_ = 0;
         onChanged();
         return this;
       }
 
-      private int publishTime_ ;
+      private java.lang.Object psnId_ = "";
       /**
-       * <code>uint32 publish_time = 6;</code>
-       * @return The publishTime.
+       * <code>string psn_id = 707;</code>
+       * @return The psnId.
        */
-      @java.lang.Override
-      public int getPublishTime() {
-        return publishTime_;
+      public java.lang.String getPsnId() {
+        java.lang.Object ref = psnId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          psnId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 publish_time = 6;</code>
-       * @param value The publishTime to set.
+       * <code>string psn_id = 707;</code>
+       * @return The bytes for psnId.
+       */
+      public com.google.protobuf.ByteString
+          getPsnIdBytes() {
+        java.lang.Object ref = psnId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          psnId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string psn_id = 707;</code>
+       * @param value The psnId to set.
        * @return This builder for chaining.
        */
-      public Builder setPublishTime(int value) {
-
-        publishTime_ = value;
+      public Builder setPsnId(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        psnId_ = value;
         bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 publish_time = 6;</code>
+       * <code>string psn_id = 707;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPublishTime() {
+      public Builder clearPsnId() {
+        psnId_ = getDefaultInstance().getPsnId();
         bitField0_ = (bitField0_ & ~0x00020000);
-        publishTime_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string psn_id = 707;</code>
+       * @param value The bytes for psnId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPsnIdBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        psnId_ = value;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
 
-      private int noteCount_ ;
-      /**
-       * <code>uint32 note_count = 20004;</code>
-       * @return The noteCount.
-       */
-      @java.lang.Override
-      public int getNoteCount() {
-        return noteCount_;
+      private com.google.protobuf.Internal.IntList oOLLFHBLLKB_ = emptyIntList();
+      private void ensureOOLLFHBLLKBIsMutable() {
+        if (!oOLLFHBLLKB_.isModifiable()) {
+          oOLLFHBLLKB_ = makeMutableCopy(oOLLFHBLLKB_);
+        }
+        bitField0_ |= 0x00040000;
       }
       /**
-       * <code>uint32 note_count = 20004;</code>
-       * @param value The noteCount to set.
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @return A list containing the oOLLFHBLLKB.
+       */
+      public java.util.List<java.lang.Integer>
+          getOOLLFHBLLKBList() {
+        oOLLFHBLLKB_.makeImmutable();
+        return oOLLFHBLLKB_;
+      }
+      /**
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @return The count of oOLLFHBLLKB.
+       */
+      public int getOOLLFHBLLKBCount() {
+        return oOLLFHBLLKB_.size();
+      }
+      /**
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @param index The index of the element to return.
+       * @return The oOLLFHBLLKB at the given index.
+       */
+      public int getOOLLFHBLLKB(int index) {
+        return oOLLFHBLLKB_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @param index The index to set the value at.
+       * @param value The oOLLFHBLLKB to set.
        * @return This builder for chaining.
        */
-      public Builder setNoteCount(int value) {
+      public Builder setOOLLFHBLLKB(
+          int index, int value) {
 
-        noteCount_ = value;
+        ensureOOLLFHBLLKBIsMutable();
+        oOLLFHBLLKB_.setInt(index, value);
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 note_count = 20004;</code>
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @param value The oOLLFHBLLKB to add.
        * @return This builder for chaining.
        */
-      public Builder clearNoteCount() {
+      public Builder addOOLLFHBLLKB(int value) {
+
+        ensureOOLLFHBLLKBIsMutable();
+        oOLLFHBLLKB_.addInt(value);
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @param values The oOLLFHBLLKB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllOOLLFHBLLKB(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureOOLLFHBLLKBIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, oOLLFHBLLKB_);
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 OOLLFHBLLKB = 932;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOOLLFHBLLKB() {
+        oOLLFHBLLKB_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00040000);
-        noteCount_ = 0;
         onChanged();
         return this;
       }
 
-      private int mOIDOMCHPFG_ ;
+      private int BeatmapEntryType_ ;
       /**
-       * <code>uint32 MOIDOMCHPFG = 20005;</code>
-       * @return The mOIDOMCHPFG.
+       * <code>uint32 _beatmap_entry_type = 1200;</code>
+       * @return The beatmapEntryType.
        */
       @java.lang.Override
-      public int getMOIDOMCHPFG() {
-        return mOIDOMCHPFG_;
+      public int getBeatmapEntryType() {
+        return BeatmapEntryType_;
       }
       /**
-       * <code>uint32 MOIDOMCHPFG = 20005;</code>
-       * @param value The mOIDOMCHPFG to set.
+       * <code>uint32 _beatmap_entry_type = 1200;</code>
+       * @param value The beatmapEntryType to set.
        * @return This builder for chaining.
        */
-      public Builder setMOIDOMCHPFG(int value) {
+      public Builder setBeatmapEntryType(int value) {
 
-        mOIDOMCHPFG_ = value;
+        BeatmapEntryType_ = value;
         bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MOIDOMCHPFG = 20005;</code>
+       * <code>uint32 _beatmap_entry_type = 1200;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMOIDOMCHPFG() {
+      public Builder clearBeatmapEntryType() {
         bitField0_ = (bitField0_ & ~0x00080000);
-        mOIDOMCHPFG_ = 0;
+        BeatmapEntryType_ = 0;
         onChanged();
         return this;
       }
 
-      private int pNLPELDJLFL_ ;
+      private java.lang.Object Xuid_ = "";
       /**
-       * <code>uint32 PNLPELDJLFL = 13;</code>
-       * @return The pNLPELDJLFL.
+       * <code>string _xuid = 1291;</code>
+       * @return The xuid.
        */
-      @java.lang.Override
-      public int getPNLPELDJLFL() {
-        return pNLPELDJLFL_;
+      public java.lang.String getXuid() {
+        java.lang.Object ref = Xuid_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          Xuid_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 PNLPELDJLFL = 13;</code>
-       * @param value The pNLPELDJLFL to set.
+       * <code>string _xuid = 1291;</code>
+       * @return The bytes for xuid.
+       */
+      public com.google.protobuf.ByteString
+          getXuidBytes() {
+        java.lang.Object ref = Xuid_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          Xuid_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _xuid = 1291;</code>
+       * @param value The xuid to set.
        * @return This builder for chaining.
        */
-      public Builder setPNLPELDJLFL(int value) {
-
-        pNLPELDJLFL_ = value;
+      public Builder setXuid(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        Xuid_ = value;
         bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PNLPELDJLFL = 13;</code>
+       * <code>string _xuid = 1291;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPNLPELDJLFL() {
+      public Builder clearXuid() {
+        Xuid_ = getDefaultInstance().getXuid();
         bitField0_ = (bitField0_ & ~0x00100000);
-        pNLPELDJLFL_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xuid = 1291;</code>
+       * @param value The bytes for xuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXuidBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        Xuid_ = value;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -2528,20 +2528,20 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_MusicBriefInfo.proto\032\026_MusicGameSocia" +
-      "l.proto\"\364\003\n\017_MusicBriefInfo\022\016\n\005_xuid\030\357\006 " +
-      "\001(\t\022\016\n\006psn_id\030n \001(\t\022!\n\006social\030\004 \001(\0132\021._M" +
-      "usicGameSocial\022\030\n\020creator_nickname\030\007 \001(\t" +
-      "\022\"\n\031_beatmap_category_id_list\030\336\003 \003(\r\022\025\n\013" +
-      "MELMIHMGOHF\030\240\234\001 \003(\r\022\021\n\tmax_score\030\014 \001(\r\022\034" +
-      "\n\023_beatmap_entry_type\030\207\006 \001(\r\022\020\n\010ugc_guid" +
-      "\030\003 \001(\004\022\024\n\013MLAJCIMGINA\030\241\r \001(\r\022\030\n\020_is_allo" +
-      "w_import\030\010 \001(\010\022\027\n\017is_psn_platform\030\016 \001(\010\022" +
-      "\021\n\tis_stored\030\t \001(\010\022\021\n\tis_played\030\013 \001(\010\022\030\n" +
-      "\016self_max_score\030\242\234\001 \001(\r\022\023\n\013PGHGCGNLNPG\030\017" +
-      " \001(\r\022\020\n\010music_id\030\005 \001(\r\022\024\n\014publish_time\030\006" +
-      " \001(\r\022\024\n\nnote_count\030\244\234\001 \001(\r\022\025\n\013MOIDOMCHPF" +
-      "G\030\245\234\001 \001(\r\022\023\n\013PNLPELDJLFL\030\r \001(\rB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "l.proto\"\352\003\n\017_MusicBriefInfo\022\023\n\013NGIGHBFGL" +
+      "LO\030\001 \001(\r\022!\n\006social\030\002 \001(\0132\021._MusicGameSoc" +
+      "ial\022\023\n\013LGIBPIIDFDA\030\003 \001(\r\022\022\n\nnote_count\030\004" +
+      " \001(\r\022\021\n\tis_stored\030\005 \001(\010\022\021\n\tmax_score\030\006 \001" +
+      "(\r\022\020\n\010music_id\030\007 \001(\r\022\021\n\tis_played\030\010 \001(\010\022" +
+      "\030\n\020creator_nickname\030\t \001(\t\022\024\n\014publish_tim" +
+      "e\030\n \001(\r\022\030\n\020_is_allow_import\030\013 \001(\010\022\027\n\017is_" +
+      "psn_platform\030\014 \001(\010\022\023\n\013PCADGEBDCKM\030\r \001(\r\022" +
+      "\023\n\013DIFKFDIOLLP\030\016 \001(\r\022\020\n\010ugc_guid\030\017 \001(\004\022\023" +
+      "\n\nstar_level\030\210\004 \001(\r\022\"\n\031_beatmap_category" +
+      "_id_list\030\253\004 \003(\r\022\017\n\006psn_id\030\303\005 \001(\t\022\024\n\013OOLL" +
+      "FHBLLKB\030\244\007 \003(\r\022\034\n\023_beatmap_entry_type\030\260\t" +
+      " \001(\r\022\016\n\005_xuid\030\213\n \001(\tB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2553,7 +2553,7 @@ public final class MusicBriefInfo extends com.google.protobuf.GeneratedFile {
     internal_static__MusicBriefInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MusicBriefInfo_descriptor,
-        new java.lang.String[] { "Xuid", "PsnId", "Social", "CreatorNickname", "BeatmapCategoryIdList", "MELMIHMGOHF", "MaxScore", "BeatmapEntryType", "UgcGuid", "MLAJCIMGINA", "IsAllowImport", "IsPsnPlatform", "IsStored", "IsPlayed", "SelfMaxScore", "PGHGCGNLNPG", "MusicId", "PublishTime", "NoteCount", "MOIDOMCHPFG", "PNLPELDJLFL", });
+        new java.lang.String[] { "NGIGHBFGLLO", "Social", "LGIBPIIDFDA", "NoteCount", "IsStored", "MaxScore", "MusicId", "IsPlayed", "CreatorNickname", "PublishTime", "IsAllowImport", "IsPsnPlatform", "PCADGEBDCKM", "DIFKFDIOLLP", "UgcGuid", "StarLevel", "BeatmapCategoryIdList", "PsnId", "OOLLFHBLLKB", "BeatmapEntryType", "Xuid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MusicGameSocial.getDescriptor();
   }

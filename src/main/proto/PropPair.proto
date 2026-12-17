@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "PropValue.proto";
 
 message PropPair {
-  PropValue prop_value = 2;
   uint32 type = 1;
+  PropValue prop_value = 2;
 }

@@ -31,28 +31,28 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_round = 3;</code>
-     * @return The maxRound.
-     */
-    int getMaxRound();
-
-    /**
      * <code>uint32 difficulty = 1;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 finish_time = 4;</code>
-     * @return The finishTime.
-     */
-    int getFinishTime();
-
-    /**
      * <code>bool is_finish = 2;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
+
+    /**
+     * <code>uint32 max_round = 3;</code>
+     * @return The maxRound.
+     */
+    int getMaxRound();
+
+    /**
+     * <code>uint32 finish_time = 4;</code>
+     * @return The finishTime.
+     */
+    int getFinishTime();
   }
   /**
    * Protobuf type {@code RogueDiaryDungeonRecord}
@@ -96,17 +96,6 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.class, emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.Builder.class);
     }
 
-    public static final int MAX_ROUND_FIELD_NUMBER = 3;
-    private int maxRound_ = 0;
-    /**
-     * <code>uint32 max_round = 3;</code>
-     * @return The maxRound.
-     */
-    @java.lang.Override
-    public int getMaxRound() {
-      return maxRound_;
-    }
-
     public static final int DIFFICULTY_FIELD_NUMBER = 1;
     private int difficulty_ = 0;
     /**
@@ -118,17 +107,6 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       return difficulty_;
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 4;
-    private int finishTime_ = 0;
-    /**
-     * <code>uint32 finish_time = 4;</code>
-     * @return The finishTime.
-     */
-    @java.lang.Override
-    public int getFinishTime() {
-      return finishTime_;
-    }
-
     public static final int IS_FINISH_FIELD_NUMBER = 2;
     private boolean isFinish_ = false;
     /**
@@ -138,6 +116,28 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
     @java.lang.Override
     public boolean getIsFinish() {
       return isFinish_;
+    }
+
+    public static final int MAX_ROUND_FIELD_NUMBER = 3;
+    private int maxRound_ = 0;
+    /**
+     * <code>uint32 max_round = 3;</code>
+     * @return The maxRound.
+     */
+    @java.lang.Override
+    public int getMaxRound() {
+      return maxRound_;
+    }
+
+    public static final int FINISH_TIME_FIELD_NUMBER = 4;
+    private int finishTime_ = 0;
+    /**
+     * <code>uint32 finish_time = 4;</code>
+     * @return The finishTime.
+     */
+    @java.lang.Override
+    public int getFinishTime() {
+      return finishTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord other = (emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord) obj;
 
-      if (getMaxRound()
-          != other.getMaxRound()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
-      if (getFinishTime()
-          != other.getFinishTime()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
+      if (getMaxRound()
+          != other.getMaxRound()) return false;
+      if (getFinishTime()
+          != other.getFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAX_ROUND_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxRound();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getFinishTime();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
+      hash = (37 * hash) + MAX_ROUND_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxRound();
+      hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        maxRound_ = 0;
         difficulty_ = 0;
-        finishTime_ = 0;
         isFinish_ = false;
+        maxRound_ = 0;
+        finishTime_ = 0;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxRound_ = maxRound_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficulty_ = difficulty_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isFinish_ = isFinish_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.finishTime_ = finishTime_;
+          result.maxRound_ = maxRound_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.finishTime_ = finishTime_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord other) {
         if (other == emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.getDefaultInstance()) return this;
-        if (other.getMaxRound() != 0) {
-          setMaxRound(other.getMaxRound());
-        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
         }
-        if (other.getFinishTime() != 0) {
-          setFinishTime(other.getFinishTime());
-        }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
+        }
+        if (other.getMaxRound() != 0) {
+          setMaxRound(other.getMaxRound());
+        }
+        if (other.getFinishTime() != 0) {
+          setFinishTime(other.getFinishTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -470,22 +470,22 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 maxRound_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 finishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -505,38 +505,6 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int maxRound_ ;
-      /**
-       * <code>uint32 max_round = 3;</code>
-       * @return The maxRound.
-       */
-      @java.lang.Override
-      public int getMaxRound() {
-        return maxRound_;
-      }
-      /**
-       * <code>uint32 max_round = 3;</code>
-       * @param value The maxRound to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxRound(int value) {
-
-        maxRound_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_round = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxRound() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        maxRound_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int difficulty_ ;
       /**
        * <code>uint32 difficulty = 1;</code>
@@ -554,7 +522,7 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -563,40 +531,8 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         difficulty_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int finishTime_ ;
-      /**
-       * <code>uint32 finish_time = 4;</code>
-       * @return The finishTime.
-       */
-      @java.lang.Override
-      public int getFinishTime() {
-        return finishTime_;
-      }
-      /**
-       * <code>uint32 finish_time = 4;</code>
-       * @param value The finishTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFinishTime(int value) {
-
-        finishTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 finish_time = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFinishTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        finishTime_ = 0;
         onChanged();
         return this;
       }
@@ -618,7 +554,7 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -627,8 +563,72 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isFinish_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int maxRound_ ;
+      /**
+       * <code>uint32 max_round = 3;</code>
+       * @return The maxRound.
+       */
+      @java.lang.Override
+      public int getMaxRound() {
+        return maxRound_;
+      }
+      /**
+       * <code>uint32 max_round = 3;</code>
+       * @param value The maxRound to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxRound(int value) {
+
+        maxRound_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_round = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxRound() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        maxRound_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int finishTime_ ;
+      /**
+       * <code>uint32 finish_time = 4;</code>
+       * @return The finishTime.
+       */
+      @java.lang.Override
+      public int getFinishTime() {
+        return finishTime_;
+      }
+      /**
+       * <code>uint32 finish_time = 4;</code>
+       * @param value The finishTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinishTime(int value) {
+
+        finishTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 finish_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        finishTime_ = 0;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035RogueDiaryDungeonRecord.proto\"h\n\027Rogue" +
-      "DiaryDungeonRecord\022\021\n\tmax_round\030\003 \001(\r\022\022\n" +
-      "\ndifficulty\030\001 \001(\r\022\023\n\013finish_time\030\004 \001(\r\022\021" +
-      "\n\tis_finish\030\002 \001(\010B\033\n\031emu.grasscutter.net" +
+      "DiaryDungeonRecord\022\022\n\ndifficulty\030\001 \001(\r\022\021" +
+      "\n\tis_finish\030\002 \001(\010\022\021\n\tmax_round\030\003 \001(\r\022\023\n\013" +
+      "finish_time\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class RogueDiaryDungeonRecordOuterClass extends com.google.protobuf
     internal_static_RogueDiaryDungeonRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueDiaryDungeonRecord_descriptor,
-        new java.lang.String[] { "MaxRound", "Difficulty", "FinishTime", "IsFinish", });
+        new java.lang.String[] { "Difficulty", "IsFinish", "MaxRound", "FinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

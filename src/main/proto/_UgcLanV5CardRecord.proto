@@ -1,9 +1,10 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UgcLanV5CardRecordOuterClass";
 
-import "LanV5CardEntry.proto";
+import "NAHPFLPEMGO.proto";
 
 message _UgcLanV5CardRecord {
-  repeated LanV5CardEntry card_list = 20000;
+  repeated NAHPFLPEMGO IPPLNFDNGDK = 5;
 }

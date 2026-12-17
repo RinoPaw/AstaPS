@@ -4,11 +4,12 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "MailData.proto";
 
+// CmdId: 6091
 message GetAllMailResultNotify {
-  string transaction = 2;
-  repeated MailData mail_list = 6;
-  uint32 total_page_count = 20000;
-  bool is_collected = 12;
-  uint32 page_index = 20001;
-  int32 retcode = 5;
+  uint32 page_index = 2;
+  bool is_collected = 3;
+  uint32 total_page_count = 4;
+  repeated MailData mail_list = 5;
+  string transaction = 6;
+  int32 retcode = 11;
 }

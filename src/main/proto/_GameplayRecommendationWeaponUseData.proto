@@ -1,11 +1,12 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "_GameplayRecommendationWeaponSourceType.proto";
 import "_GameplayRecommendationWeaponUsageRate.proto";
 
 message _GameplayRecommendationWeaponUseData {
-  _GameplayRecommendationWeaponSourceType.Value source = 11;
-  _GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;
+  _GameplayRecommendationWeaponUsageRate _usage_rate = 6;
+  _GameplayRecommendationWeaponSourceType source = 13;
   uint32 _use_weapon_id = 15;
 }

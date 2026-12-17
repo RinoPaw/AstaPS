@@ -31,22 +31,22 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 JJAJJAMGHLA = 2;</code>
-     * @return The jJAJJAMGHLA.
+     * <code>int32 FNHHPDCMLIN = 1;</code>
+     * @return The fNHHPDCMLIN.
      */
-    int getJJAJJAMGHLA();
+    int getFNHHPDCMLIN();
 
     /**
-     * <code>int32 EFNELBEGNJO = 1;</code>
-     * @return The eFNELBEGNJO.
+     * <code>int32 HDNDFCHDPED = 2;</code>
+     * @return The hDNDFCHDPED.
      */
-    int getEFNELBEGNJO();
+    int getHDNDFCHDPED();
 
     /**
-     * <code>int32 HEIOKEEONME = 3;</code>
-     * @return The hEIOKEEONME.
+     * <code>int32 DMNLOPGICCA = 3;</code>
+     * @return The dMNLOPGICCA.
      */
-    int getHEIOKEEONME();
+    int getDMNLOPGICCA();
   }
   /**
    * Protobuf type {@code MonsterPatrolComp}
@@ -90,37 +90,37 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.class, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder.class);
     }
 
-    public static final int JJAJJAMGHLA_FIELD_NUMBER = 2;
-    private int jJAJJAMGHLA_ = 0;
+    public static final int FNHHPDCMLIN_FIELD_NUMBER = 1;
+    private int fNHHPDCMLIN_ = 0;
     /**
-     * <code>int32 JJAJJAMGHLA = 2;</code>
-     * @return The jJAJJAMGHLA.
+     * <code>int32 FNHHPDCMLIN = 1;</code>
+     * @return The fNHHPDCMLIN.
      */
     @java.lang.Override
-    public int getJJAJJAMGHLA() {
-      return jJAJJAMGHLA_;
+    public int getFNHHPDCMLIN() {
+      return fNHHPDCMLIN_;
     }
 
-    public static final int EFNELBEGNJO_FIELD_NUMBER = 1;
-    private int eFNELBEGNJO_ = 0;
+    public static final int HDNDFCHDPED_FIELD_NUMBER = 2;
+    private int hDNDFCHDPED_ = 0;
     /**
-     * <code>int32 EFNELBEGNJO = 1;</code>
-     * @return The eFNELBEGNJO.
+     * <code>int32 HDNDFCHDPED = 2;</code>
+     * @return The hDNDFCHDPED.
      */
     @java.lang.Override
-    public int getEFNELBEGNJO() {
-      return eFNELBEGNJO_;
+    public int getHDNDFCHDPED() {
+      return hDNDFCHDPED_;
     }
 
-    public static final int HEIOKEEONME_FIELD_NUMBER = 3;
-    private int hEIOKEEONME_ = 0;
+    public static final int DMNLOPGICCA_FIELD_NUMBER = 3;
+    private int dMNLOPGICCA_ = 0;
     /**
-     * <code>int32 HEIOKEEONME = 3;</code>
-     * @return The hEIOKEEONME.
+     * <code>int32 DMNLOPGICCA = 3;</code>
+     * @return The dMNLOPGICCA.
      */
     @java.lang.Override
-    public int getHEIOKEEONME() {
-      return hEIOKEEONME_;
+    public int getDMNLOPGICCA() {
+      return dMNLOPGICCA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eFNELBEGNJO_ != 0) {
-        output.writeInt32(1, eFNELBEGNJO_);
+      if (fNHHPDCMLIN_ != 0) {
+        output.writeInt32(1, fNHHPDCMLIN_);
       }
-      if (jJAJJAMGHLA_ != 0) {
-        output.writeInt32(2, jJAJJAMGHLA_);
+      if (hDNDFCHDPED_ != 0) {
+        output.writeInt32(2, hDNDFCHDPED_);
       }
-      if (hEIOKEEONME_ != 0) {
-        output.writeInt32(3, hEIOKEEONME_);
+      if (dMNLOPGICCA_ != 0) {
+        output.writeInt32(3, dMNLOPGICCA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eFNELBEGNJO_ != 0) {
+      if (fNHHPDCMLIN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, eFNELBEGNJO_);
+          .computeInt32Size(1, fNHHPDCMLIN_);
       }
-      if (jJAJJAMGHLA_ != 0) {
+      if (hDNDFCHDPED_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, jJAJJAMGHLA_);
+          .computeInt32Size(2, hDNDFCHDPED_);
       }
-      if (hEIOKEEONME_ != 0) {
+      if (dMNLOPGICCA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, hEIOKEEONME_);
+          .computeInt32Size(3, dMNLOPGICCA_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp other = (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) obj;
 
-      if (getJJAJJAMGHLA()
-          != other.getJJAJJAMGHLA()) return false;
-      if (getEFNELBEGNJO()
-          != other.getEFNELBEGNJO()) return false;
-      if (getHEIOKEEONME()
-          != other.getHEIOKEEONME()) return false;
+      if (getFNHHPDCMLIN()
+          != other.getFNHHPDCMLIN()) return false;
+      if (getHDNDFCHDPED()
+          != other.getHDNDFCHDPED()) return false;
+      if (getDMNLOPGICCA()
+          != other.getDMNLOPGICCA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JJAJJAMGHLA_FIELD_NUMBER;
-      hash = (53 * hash) + getJJAJJAMGHLA();
-      hash = (37 * hash) + EFNELBEGNJO_FIELD_NUMBER;
-      hash = (53 * hash) + getEFNELBEGNJO();
-      hash = (37 * hash) + HEIOKEEONME_FIELD_NUMBER;
-      hash = (53 * hash) + getHEIOKEEONME();
+      hash = (37 * hash) + FNHHPDCMLIN_FIELD_NUMBER;
+      hash = (53 * hash) + getFNHHPDCMLIN();
+      hash = (37 * hash) + HDNDFCHDPED_FIELD_NUMBER;
+      hash = (53 * hash) + getHDNDFCHDPED();
+      hash = (37 * hash) + DMNLOPGICCA_FIELD_NUMBER;
+      hash = (53 * hash) + getDMNLOPGICCA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jJAJJAMGHLA_ = 0;
-        eFNELBEGNJO_ = 0;
-        hEIOKEEONME_ = 0;
+        fNHHPDCMLIN_ = 0;
+        hDNDFCHDPED_ = 0;
+        dMNLOPGICCA_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jJAJJAMGHLA_ = jJAJJAMGHLA_;
+          result.fNHHPDCMLIN_ = fNHHPDCMLIN_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.eFNELBEGNJO_ = eFNELBEGNJO_;
+          result.hDNDFCHDPED_ = hDNDFCHDPED_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hEIOKEEONME_ = hEIOKEEONME_;
+          result.dMNLOPGICCA_ = dMNLOPGICCA_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp other) {
         if (other == emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance()) return this;
-        if (other.getJJAJJAMGHLA() != 0) {
-          setJJAJJAMGHLA(other.getJJAJJAMGHLA());
+        if (other.getFNHHPDCMLIN() != 0) {
+          setFNHHPDCMLIN(other.getFNHHPDCMLIN());
         }
-        if (other.getEFNELBEGNJO() != 0) {
-          setEFNELBEGNJO(other.getEFNELBEGNJO());
+        if (other.getHDNDFCHDPED() != 0) {
+          setHDNDFCHDPED(other.getHDNDFCHDPED());
         }
-        if (other.getHEIOKEEONME() != 0) {
-          setHEIOKEEONME(other.getHEIOKEEONME());
+        if (other.getDMNLOPGICCA() != 0) {
+          setDMNLOPGICCA(other.getDMNLOPGICCA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,17 +433,17 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
                 done = true;
                 break;
               case 8: {
-                eFNELBEGNJO_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                fNHHPDCMLIN_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                jJAJJAMGHLA_ = input.readInt32();
-                bitField0_ |= 0x00000001;
+                hDNDFCHDPED_ = input.readInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                hEIOKEEONME_ = input.readInt32();
+                dMNLOPGICCA_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
@@ -464,98 +464,98 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int jJAJJAMGHLA_ ;
+      private int fNHHPDCMLIN_ ;
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
-       * @return The jJAJJAMGHLA.
+       * <code>int32 FNHHPDCMLIN = 1;</code>
+       * @return The fNHHPDCMLIN.
        */
       @java.lang.Override
-      public int getJJAJJAMGHLA() {
-        return jJAJJAMGHLA_;
+      public int getFNHHPDCMLIN() {
+        return fNHHPDCMLIN_;
       }
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
-       * @param value The jJAJJAMGHLA to set.
+       * <code>int32 FNHHPDCMLIN = 1;</code>
+       * @param value The fNHHPDCMLIN to set.
        * @return This builder for chaining.
        */
-      public Builder setJJAJJAMGHLA(int value) {
+      public Builder setFNHHPDCMLIN(int value) {
 
-        jJAJJAMGHLA_ = value;
+        fNHHPDCMLIN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
+       * <code>int32 FNHHPDCMLIN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJJAJJAMGHLA() {
+      public Builder clearFNHHPDCMLIN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jJAJJAMGHLA_ = 0;
+        fNHHPDCMLIN_ = 0;
         onChanged();
         return this;
       }
 
-      private int eFNELBEGNJO_ ;
+      private int hDNDFCHDPED_ ;
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
-       * @return The eFNELBEGNJO.
+       * <code>int32 HDNDFCHDPED = 2;</code>
+       * @return The hDNDFCHDPED.
        */
       @java.lang.Override
-      public int getEFNELBEGNJO() {
-        return eFNELBEGNJO_;
+      public int getHDNDFCHDPED() {
+        return hDNDFCHDPED_;
       }
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
-       * @param value The eFNELBEGNJO to set.
+       * <code>int32 HDNDFCHDPED = 2;</code>
+       * @param value The hDNDFCHDPED to set.
        * @return This builder for chaining.
        */
-      public Builder setEFNELBEGNJO(int value) {
+      public Builder setHDNDFCHDPED(int value) {
 
-        eFNELBEGNJO_ = value;
+        hDNDFCHDPED_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
+       * <code>int32 HDNDFCHDPED = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEFNELBEGNJO() {
+      public Builder clearHDNDFCHDPED() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        eFNELBEGNJO_ = 0;
+        hDNDFCHDPED_ = 0;
         onChanged();
         return this;
       }
 
-      private int hEIOKEEONME_ ;
+      private int dMNLOPGICCA_ ;
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
-       * @return The hEIOKEEONME.
+       * <code>int32 DMNLOPGICCA = 3;</code>
+       * @return The dMNLOPGICCA.
        */
       @java.lang.Override
-      public int getHEIOKEEONME() {
-        return hEIOKEEONME_;
+      public int getDMNLOPGICCA() {
+        return dMNLOPGICCA_;
       }
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
-       * @param value The hEIOKEEONME to set.
+       * <code>int32 DMNLOPGICCA = 3;</code>
+       * @param value The dMNLOPGICCA to set.
        * @return This builder for chaining.
        */
-      public Builder setHEIOKEEONME(int value) {
+      public Builder setDMNLOPGICCA(int value) {
 
-        hEIOKEEONME_ = value;
+        dMNLOPGICCA_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
+       * <code>int32 DMNLOPGICCA = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHEIOKEEONME() {
+      public Builder clearDMNLOPGICCA() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        hEIOKEEONME_ = 0;
+        dMNLOPGICCA_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027MonsterPatrolComp.proto\"R\n\021MonsterPatr" +
-      "olComp\022\023\n\013JJAJJAMGHLA\030\002 \001(\005\022\023\n\013EFNELBEGN" +
-      "JO\030\001 \001(\005\022\023\n\013HEIOKEEONME\030\003 \001(\005B\033\n\031emu.gra" +
+      "olComp\022\023\n\013FNHHPDCMLIN\030\001 \001(\005\022\023\n\013HDNDFCHDP" +
+      "ED\030\002 \001(\005\022\023\n\013DMNLOPGICCA\030\003 \001(\005B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
     internal_static_MonsterPatrolComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MonsterPatrolComp_descriptor,
-        new java.lang.String[] { "JJAJJAMGHLA", "EFNELBEGNJO", "HEIOKEEONME", });
+        new java.lang.String[] { "FNHHPDCMLIN", "HDNDFCHDPED", "DMNLOPGICCA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalSkillPreTargetingRangeBasicSettingsData.proto";
+import "BeyondLocalSkillPreTargetingTargetFilterData.proto";
+
+message BeyondLocalSkillPreTargetingRangeInfoData {
+  BeyondLocalSkillPreTargetingRangeBasicSettingsData range_basic_settings = 501;
+  BeyondLocalSkillPreTargetingTargetFilterData target_filter = 502;
+}

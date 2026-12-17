@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalClientEnvironmentWeatherConfigData.proto";
+
+message BeyondLocalClientEnvironmentWeatherInfoData {
+  uint32 init_weather_id = 1;
+  repeated BeyondLocalClientEnvironmentWeatherConfigData weather_list = 2;
+  bool KMOBFLFDBHP = 501;
+}

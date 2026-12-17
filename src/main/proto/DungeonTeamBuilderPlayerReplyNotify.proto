@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonTeamBuilderType.proto";
+
+// CmdId: 3084
+message DungeonTeamBuilderPlayerReplyNotify {
+  bool is_accept = 4;
+  bool NLMKFHDCHBD = 7;
+  DungeonTeamBuilderType builder_type = 12;
+  uint32 MJPOGCHLMGA = 13;
+}

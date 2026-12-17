@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GHGJCMPJKHF.proto";
+
+message PFKJMIKKBNA {
+  repeated GHGJCMPJKHF level_info_list = 1;
+}

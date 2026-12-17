@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26843
+message SceneWeatherForcastReq {
+  uint32 weather_area_id = 15;
+}

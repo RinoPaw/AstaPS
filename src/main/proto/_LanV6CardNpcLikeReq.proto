@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV6CardNpcLikeReqOuterClass";
+
+import "_LanV6CardNpcLikeRecord.proto";
+
+// CmdId: 7214
+message _LanV6CardNpcLikeReq {
+  repeated _LanV6CardNpcLikeRecord record_list = 4;
+}

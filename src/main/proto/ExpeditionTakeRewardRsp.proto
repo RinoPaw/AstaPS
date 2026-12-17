@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ExpeditionTakeRewardRsp {
+  int32 retcode = 1;
+  uint32 path_id = 2;
+  bool is_bonus = 3;
+  uint32 reward_level = 4;
+}

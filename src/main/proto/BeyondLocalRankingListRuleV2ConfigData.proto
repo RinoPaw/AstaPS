@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BeyondLocalRankingListRuleV2ConfigDataOuterClass";
+
+import "BeyondLocalSubRankingListRuleConfigData.proto";
+
+message BeyondLocalRankingListRuleV2ConfigData {
+  bool is_active = 1;
+  bool is_valid_when_enter_by_room = 2;
+  repeated BeyondLocalSubRankingListRuleConfigData EIMMIHMLEOJ = 3;
+}

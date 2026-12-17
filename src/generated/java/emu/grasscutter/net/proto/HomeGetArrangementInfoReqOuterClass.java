@@ -31,23 +31,27 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @return A list containing the sceneIdList.
      */
     java.util.List<java.lang.Integer> getSceneIdListList();
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @return The count of sceneIdList.
      */
     int getSceneIdListCount();
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The sceneIdList at the given index.
      */
     int getSceneIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 8779
+   * </pre>
+   *
    * Protobuf type {@code HomeGetArrangementInfoReq}
    */
   public static final class HomeGetArrangementInfoReq extends
@@ -90,12 +94,12 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.HomeGetArrangementInfoReqOuterClass.HomeGetArrangementInfoReq.class, emu.grasscutter.net.proto.HomeGetArrangementInfoReqOuterClass.HomeGetArrangementInfoReq.Builder.class);
     }
 
-    public static final int SCENE_ID_LIST_FIELD_NUMBER = 3;
+    public static final int SCENE_ID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList sceneIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @return A list containing the sceneIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       return sceneIdList_;
     }
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @return The count of sceneIdList.
      */
     public int getSceneIdListCount() {
       return sceneIdList_.size();
     }
     /**
-     * <code>repeated uint32 scene_id_list = 3;</code>
+     * <code>repeated uint32 scene_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The sceneIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
                         throws java.io.IOException {
       getSerializedSize();
       if (getSceneIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(sceneIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < sceneIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8779
+     * </pre>
+     *
      * Protobuf type {@code HomeGetArrangementInfoReq}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 88: {
                 int v = input.readUInt32();
                 ensureSceneIdListIsMutable();
                 sceneIdList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSceneIdListIsMutable();
@@ -434,7 +442,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @return A list containing the sceneIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         return sceneIdList_;
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @return The count of sceneIdList.
        */
       public int getSceneIdListCount() {
         return sceneIdList_.size();
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @param index The index of the element to return.
        * @return The sceneIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         return sceneIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The sceneIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @param value The sceneIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @param values The sceneIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 scene_id_list = 3;</code>
+       * <code>repeated uint32 scene_id_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneIdList() {
@@ -603,7 +611,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037HomeGetArrangementInfoReq.proto\"2\n\031Hom" +
       "eGetArrangementInfoReq\022\025\n\rscene_id_list\030" +
-      "\003 \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "\013 \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

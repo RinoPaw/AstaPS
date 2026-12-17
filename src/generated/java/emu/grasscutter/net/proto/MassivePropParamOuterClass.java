@@ -31,6 +31,12 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int32 type = 1;</code>
+     * @return The type.
+     */
+    int getType();
+
+    /**
      * <code>repeated uint32 reaction_info_list = 2;</code>
      * @return A list containing the reactionInfoList.
      */
@@ -69,12 +75,6 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
      * @return The syncFlag.
      */
     int getSyncFlag();
-
-    /**
-     * <code>int32 type = 1;</code>
-     * @return The type.
-     */
-    int getType();
   }
   /**
    * Protobuf type {@code MassivePropParam}
@@ -118,6 +118,17 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       return emu.grasscutter.net.proto.MassivePropParamOuterClass.internal_static_MassivePropParam_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class, emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.Builder.class);
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 1;
+    private int type_ = 0;
+    /**
+     * <code>int32 type = 1;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
     }
 
     public static final int REACTION_INFO_LIST_FIELD_NUMBER = 2;
@@ -189,17 +200,6 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getSyncFlag() {
       return syncFlag_;
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 1;
-    private int type_ = 0;
-    /**
-     * <code>int32 type = 1;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public int getType() {
-      return type_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -298,14 +298,14 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam other = (emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam) obj;
 
+      if (getType()
+          != other.getType()) return false;
       if (!getReactionInfoListList()
           .equals(other.getReactionInfoListList())) return false;
       if (!getParamListList()
           .equals(other.getParamListList())) return false;
       if (getSyncFlag()
           != other.getSyncFlag()) return false;
-      if (getType()
-          != other.getType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -317,6 +317,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
       if (getReactionInfoListCount() > 0) {
         hash = (37 * hash) + REACTION_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getReactionInfoListList().hashCode();
@@ -327,8 +329,6 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       }
       hash = (37 * hash) + SYNC_FLAG_FIELD_NUMBER;
       hash = (53 * hash) + getSyncFlag();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -460,10 +460,10 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        type_ = 0;
         reactionInfoList_ = emptyIntList();
         paramList_ = emptyFloatList();
         syncFlag_ = 0;
-        type_ = 0;
         return this;
       }
 
@@ -498,18 +498,18 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           reactionInfoList_.makeImmutable();
           result.reactionInfoList_ = reactionInfoList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.syncFlag_ = syncFlag_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
+          result.syncFlag_ = syncFlag_;
         }
       }
 
@@ -525,11 +525,14 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam other) {
         if (other == emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.getDefaultInstance()) return this;
+        if (other.getType() != 0) {
+          setType(other.getType());
+        }
         if (!other.reactionInfoList_.isEmpty()) {
           if (reactionInfoList_.isEmpty()) {
             reactionInfoList_ = other.reactionInfoList_;
             reactionInfoList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureReactionInfoListIsMutable();
             reactionInfoList_.addAll(other.reactionInfoList_);
@@ -540,7 +543,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
           if (paramList_.isEmpty()) {
             paramList_ = other.paramList_;
             paramList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000004;
           } else {
             ensureParamListIsMutable();
             paramList_.addAll(other.paramList_);
@@ -549,9 +552,6 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         }
         if (other.getSyncFlag() != 0) {
           setSyncFlag(other.getSyncFlag());
-        }
-        if (other.getType() != 0) {
-          setType(other.getType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -579,7 +579,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 type_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -617,7 +617,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
               } // case 26
               case 32: {
                 syncFlag_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -637,12 +637,44 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int type_ ;
+      /**
+       * <code>int32 type = 1;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+      /**
+       * <code>int32 type = 1;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(int value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList reactionInfoList_ = emptyIntList();
       private void ensureReactionInfoListIsMutable() {
         if (!reactionInfoList_.isModifiable()) {
           reactionInfoList_ = makeMutableCopy(reactionInfoList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 reaction_info_list = 2;</code>
@@ -679,7 +711,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
 
         ensureReactionInfoListIsMutable();
         reactionInfoList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -692,7 +724,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
 
         ensureReactionInfoListIsMutable();
         reactionInfoList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -706,7 +738,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         ensureReactionInfoListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, reactionInfoList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -716,7 +748,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearReactionInfoList() {
         reactionInfoList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -726,13 +758,13 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         if (!paramList_.isModifiable()) {
           paramList_ = makeMutableCopy(paramList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
           paramList_ = makeMutableCopy(paramList_, capacity);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated float param_list = 3;</code>
@@ -769,7 +801,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
 
         ensureParamListIsMutable();
         paramList_.setFloat(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -782,7 +814,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
 
         ensureParamListIsMutable();
         paramList_.addFloat(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -796,7 +828,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         ensureParamListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, paramList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -806,7 +838,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearParamList() {
         paramList_ = emptyFloatList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -828,7 +860,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       public Builder setSyncFlag(int value) {
 
         syncFlag_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -837,40 +869,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearSyncFlag() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        syncFlag_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int type_ ;
-      /**
-       * <code>int32 type = 1;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public int getType() {
-        return type_;
-      }
-      /**
-       * <code>int32 type = 1;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(int value) {
-
-        type_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0;
+        syncFlag_ = 0;
         onChanged();
         return this;
       }
@@ -941,9 +941,9 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026MassivePropParam.proto\"c\n\020MassivePropP" +
-      "aram\022\032\n\022reaction_info_list\030\002 \003(\r\022\022\n\npara" +
-      "m_list\030\003 \003(\002\022\021\n\tsync_flag\030\004 \001(\r\022\014\n\004type\030" +
-      "\001 \001(\005B\033\n\031emu.grasscutter.net.protob\006prot" +
+      "aram\022\014\n\004type\030\001 \001(\005\022\032\n\022reaction_info_list" +
+      "\030\002 \003(\r\022\022\n\nparam_list\030\003 \003(\002\022\021\n\tsync_flag\030" +
+      "\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -955,7 +955,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
     internal_static_MassivePropParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MassivePropParam_descriptor,
-        new java.lang.String[] { "ReactionInfoList", "ParamList", "SyncFlag", "Type", });
+        new java.lang.String[] { "Type", "ReactionInfoList", "ParamList", "SyncFlag", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

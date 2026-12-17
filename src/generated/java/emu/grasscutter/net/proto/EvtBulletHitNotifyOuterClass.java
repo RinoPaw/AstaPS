@@ -31,88 +31,92 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector hit_point = 14;</code>
-     * @return Whether the hitPoint field is set.
-     */
-    boolean hasHitPoint();
-    /**
-     * <code>.Vector hit_point = 14;</code>
-     * @return The hitPoint.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint();
-    /**
-     * <code>.Vector hit_point = 14;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder();
-
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     * @return Whether the hitNormal field is set.
-     */
-    boolean hasHitNormal();
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     * @return The hitNormal.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitNormal();
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitNormalOrBuilder();
-
-    /**
-     * <code>.HitColliderType hit_collider_type = 3;</code>
-     * @return The enum numeric value on the wire for hitColliderType.
-     */
-    int getHitColliderTypeValue();
-    /**
-     * <code>.HitColliderType hit_collider_type = 3;</code>
-     * @return The hitColliderType.
-     */
-    emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType();
-
-    /**
-     * <code>.ForwardType forward_type = 2;</code>
+     * <code>.ForwardType forward_type = 1;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 2;</code>
+     * <code>.ForwardType forward_type = 1;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>int32 hit_box_index = 4;</code>
-     * @return The hitBoxIndex.
+     * <code>.Vector hit_point = 5;</code>
+     * @return Whether the hitPoint field is set.
      */
-    int getHitBoxIndex();
+    boolean hasHitPoint();
+    /**
+     * <code>.Vector hit_point = 5;</code>
+     * @return The hitPoint.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint();
+    /**
+     * <code>.Vector hit_point = 5;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder();
 
     /**
-     * <code>uint32 forward_peer = 9;</code>
-     * @return The forwardPeer.
+     * <code>uint32 hit_entity_id = 6;</code>
+     * @return The hitEntityId.
      */
-    int getForwardPeer();
+    int getHitEntityId();
 
     /**
-     * <code>uint32 single_bullet_id = 20000;</code>
-     * @return The singleBulletId.
+     * <code>.HitColliderType hit_collider_type = 9;</code>
+     * @return The enum numeric value on the wire for hitColliderType.
      */
-    int getSingleBulletId();
+    int getHitColliderTypeValue();
+    /**
+     * <code>.HitColliderType hit_collider_type = 9;</code>
+     * @return The hitColliderType.
+     */
+    emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType();
 
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 hit_entity_id = 20001;</code>
-     * @return The hitEntityId.
+     * <code>.Vector hit_normal = 11;</code>
+     * @return Whether the hitNormal field is set.
      */
-    int getHitEntityId();
+    boolean hasHitNormal();
+    /**
+     * <code>.Vector hit_normal = 11;</code>
+     * @return The hitNormal.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getHitNormal();
+    /**
+     * <code>.Vector hit_normal = 11;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitNormalOrBuilder();
+
+    /**
+     * <code>uint32 single_bullet_id = 12;</code>
+     * @return The singleBulletId.
+     */
+    int getSingleBulletId();
+
+    /**
+     * <code>uint32 forward_peer = 13;</code>
+     * @return The forwardPeer.
+     */
+    int getForwardPeer();
+
+    /**
+     * <code>int32 hit_box_index = 14;</code>
+     * @return The hitBoxIndex.
+     */
+    int getHitBoxIndex();
   }
   /**
+   * <pre>
+   * CmdId: 690
+   * </pre>
+   *
    * Protobuf type {@code EvtBulletHitNotify}
    */
   public static final class EvtBulletHitNotify extends
@@ -134,8 +138,8 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private EvtBulletHitNotify() {
-      hitColliderType_ = 0;
       forwardType_ = 0;
+      hitColliderType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -157,87 +161,17 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int HIT_POINT_FIELD_NUMBER = 14;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
-    /**
-     * <code>.Vector hit_point = 14;</code>
-     * @return Whether the hitPoint field is set.
-     */
-    @java.lang.Override
-    public boolean hasHitPoint() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector hit_point = 14;</code>
-     * @return The hitPoint.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
-      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
-    }
-    /**
-     * <code>.Vector hit_point = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
-      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
-    }
-
-    public static final int HIT_NORMAL_FIELD_NUMBER = 5;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitNormal_;
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     * @return Whether the hitNormal field is set.
-     */
-    @java.lang.Override
-    public boolean hasHitNormal() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     * @return The hitNormal.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitNormal() {
-      return hitNormal_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitNormal_;
-    }
-    /**
-     * <code>.Vector hit_normal = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitNormalOrBuilder() {
-      return hitNormal_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitNormal_;
-    }
-
-    public static final int HIT_COLLIDER_TYPE_FIELD_NUMBER = 3;
-    private int hitColliderType_ = 0;
-    /**
-     * <code>.HitColliderType hit_collider_type = 3;</code>
-     * @return The enum numeric value on the wire for hitColliderType.
-     */
-    @java.lang.Override public int getHitColliderTypeValue() {
-      return hitColliderType_;
-    }
-    /**
-     * <code>.HitColliderType hit_collider_type = 3;</code>
-     * @return The hitColliderType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
-      emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
-      return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
-    }
-
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 2;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 1;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 2;</code>
+     * <code>.ForwardType forward_type = 1;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 2;</code>
+     * <code>.ForwardType forward_type = 1;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -245,43 +179,65 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int HIT_BOX_INDEX_FIELD_NUMBER = 4;
-    private int hitBoxIndex_ = 0;
+    public static final int HIT_POINT_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
     /**
-     * <code>int32 hit_box_index = 4;</code>
-     * @return The hitBoxIndex.
+     * <code>.Vector hit_point = 5;</code>
+     * @return Whether the hitPoint field is set.
      */
     @java.lang.Override
-    public int getHitBoxIndex() {
-      return hitBoxIndex_;
+    public boolean hasHitPoint() {
+      return ((bitField0_ & 0x00000001) != 0);
     }
-
-    public static final int FORWARD_PEER_FIELD_NUMBER = 9;
-    private int forwardPeer_ = 0;
     /**
-     * <code>uint32 forward_peer = 9;</code>
-     * @return The forwardPeer.
+     * <code>.Vector hit_point = 5;</code>
+     * @return The hitPoint.
      */
     @java.lang.Override
-    public int getForwardPeer() {
-      return forwardPeer_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
+      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
     }
-
-    public static final int SINGLE_BULLET_ID_FIELD_NUMBER = 20000;
-    private int singleBulletId_ = 0;
     /**
-     * <code>uint32 single_bullet_id = 20000;</code>
-     * @return The singleBulletId.
+     * <code>.Vector hit_point = 5;</code>
      */
     @java.lang.Override
-    public int getSingleBulletId() {
-      return singleBulletId_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
+      return hitPoint_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitPoint_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 12;
+    public static final int HIT_ENTITY_ID_FIELD_NUMBER = 6;
+    private int hitEntityId_ = 0;
+    /**
+     * <code>uint32 hit_entity_id = 6;</code>
+     * @return The hitEntityId.
+     */
+    @java.lang.Override
+    public int getHitEntityId() {
+      return hitEntityId_;
+    }
+
+    public static final int HIT_COLLIDER_TYPE_FIELD_NUMBER = 9;
+    private int hitColliderType_ = 0;
+    /**
+     * <code>.HitColliderType hit_collider_type = 9;</code>
+     * @return The enum numeric value on the wire for hitColliderType.
+     */
+    @java.lang.Override public int getHitColliderTypeValue() {
+      return hitColliderType_;
+    }
+    /**
+     * <code>.HitColliderType hit_collider_type = 9;</code>
+     * @return The hitColliderType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
+      emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
+      return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -289,15 +245,63 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       return entityId_;
     }
 
-    public static final int HIT_ENTITY_ID_FIELD_NUMBER = 20001;
-    private int hitEntityId_ = 0;
+    public static final int HIT_NORMAL_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector hitNormal_;
     /**
-     * <code>uint32 hit_entity_id = 20001;</code>
-     * @return The hitEntityId.
+     * <code>.Vector hit_normal = 11;</code>
+     * @return Whether the hitNormal field is set.
      */
     @java.lang.Override
-    public int getHitEntityId() {
-      return hitEntityId_;
+    public boolean hasHitNormal() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector hit_normal = 11;</code>
+     * @return The hitNormal.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitNormal() {
+      return hitNormal_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitNormal_;
+    }
+    /**
+     * <code>.Vector hit_normal = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitNormalOrBuilder() {
+      return hitNormal_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hitNormal_;
+    }
+
+    public static final int SINGLE_BULLET_ID_FIELD_NUMBER = 12;
+    private int singleBulletId_ = 0;
+    /**
+     * <code>uint32 single_bullet_id = 12;</code>
+     * @return The singleBulletId.
+     */
+    @java.lang.Override
+    public int getSingleBulletId() {
+      return singleBulletId_;
+    }
+
+    public static final int FORWARD_PEER_FIELD_NUMBER = 13;
+    private int forwardPeer_ = 0;
+    /**
+     * <code>uint32 forward_peer = 13;</code>
+     * @return The forwardPeer.
+     */
+    @java.lang.Override
+    public int getForwardPeer() {
+      return forwardPeer_;
+    }
+
+    public static final int HIT_BOX_INDEX_FIELD_NUMBER = 14;
+    private int hitBoxIndex_ = 0;
+    /**
+     * <code>int32 hit_box_index = 14;</code>
+     * @return The hitBoxIndex.
+     */
+    @java.lang.Override
+    public int getHitBoxIndex() {
+      return hitBoxIndex_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -315,31 +319,31 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(2, forwardType_);
-      }
-      if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
-        output.writeEnum(3, hitColliderType_);
-      }
-      if (hitBoxIndex_ != 0) {
-        output.writeInt32(4, hitBoxIndex_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(5, getHitNormal());
-      }
-      if (forwardPeer_ != 0) {
-        output.writeUInt32(9, forwardPeer_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(12, entityId_);
+        output.writeEnum(1, forwardType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getHitPoint());
-      }
-      if (singleBulletId_ != 0) {
-        output.writeUInt32(20000, singleBulletId_);
+        output.writeMessage(5, getHitPoint());
       }
       if (hitEntityId_ != 0) {
-        output.writeUInt32(20001, hitEntityId_);
+        output.writeUInt32(6, hitEntityId_);
+      }
+      if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
+        output.writeEnum(9, hitColliderType_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(10, entityId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(11, getHitNormal());
+      }
+      if (singleBulletId_ != 0) {
+        output.writeUInt32(12, singleBulletId_);
+      }
+      if (forwardPeer_ != 0) {
+        output.writeUInt32(13, forwardPeer_);
+      }
+      if (hitBoxIndex_ != 0) {
+        output.writeInt32(14, hitBoxIndex_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -347,39 +351,39 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, forwardType_);
-      }
-      if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, hitColliderType_);
-      }
-      if (hitBoxIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, hitBoxIndex_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getHitNormal());
-      }
-      if (forwardPeer_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, forwardPeer_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, entityId_);
+          .computeEnumSize(1, forwardType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getHitPoint());
-      }
-      if (singleBulletId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, singleBulletId_);
+          .computeMessageSize(5, getHitPoint());
       }
       if (hitEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, hitEntityId_);
+          .computeUInt32Size(6, hitEntityId_);
+      }
+      if (hitColliderType_ != emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.HitColliderType_HIT_COLLIDER_INVALID.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, hitColliderType_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, entityId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getHitNormal());
+      }
+      if (singleBulletId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, singleBulletId_);
+      }
+      if (forwardPeer_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, forwardPeer_);
+      }
+      if (hitBoxIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, hitBoxIndex_);
       }
       return size;
     }
@@ -405,28 +409,28 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.EvtBulletHitNotifyOuterClass.EvtBulletHitNotify other = (emu.grasscutter.net.proto.EvtBulletHitNotifyOuterClass.EvtBulletHitNotify) obj;
 
+      if (forwardType_ != other.forwardType_) return false;
       if (hasHitPoint() != other.hasHitPoint()) return false;
       if (hasHitPoint()) {
         if (!getHitPoint()
             .equals(other.getHitPoint())) return false;
       }
+      if (getHitEntityId()
+          != other.getHitEntityId()) return false;
+      if (hitColliderType_ != other.hitColliderType_) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasHitNormal() != other.hasHitNormal()) return false;
       if (hasHitNormal()) {
         if (!getHitNormal()
             .equals(other.getHitNormal())) return false;
       }
-      if (hitColliderType_ != other.hitColliderType_) return false;
-      if (forwardType_ != other.forwardType_) return false;
-      if (getHitBoxIndex()
-          != other.getHitBoxIndex()) return false;
-      if (getForwardPeer()
-          != other.getForwardPeer()) return false;
       if (getSingleBulletId()
           != other.getSingleBulletId()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getHitEntityId()
-          != other.getHitEntityId()) return false;
+      if (getForwardPeer()
+          != other.getForwardPeer()) return false;
+      if (getHitBoxIndex()
+          != other.getHitBoxIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -438,28 +442,28 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + forwardType_;
       if (hasHitPoint()) {
         hash = (37 * hash) + HIT_POINT_FIELD_NUMBER;
         hash = (53 * hash) + getHitPoint().hashCode();
       }
+      hash = (37 * hash) + HIT_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getHitEntityId();
+      hash = (37 * hash) + HIT_COLLIDER_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + hitColliderType_;
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (hasHitNormal()) {
         hash = (37 * hash) + HIT_NORMAL_FIELD_NUMBER;
         hash = (53 * hash) + getHitNormal().hashCode();
       }
-      hash = (37 * hash) + HIT_COLLIDER_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + hitColliderType_;
-      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + forwardType_;
-      hash = (37 * hash) + HIT_BOX_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getHitBoxIndex();
-      hash = (37 * hash) + FORWARD_PEER_FIELD_NUMBER;
-      hash = (53 * hash) + getForwardPeer();
       hash = (37 * hash) + SINGLE_BULLET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSingleBulletId();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + HIT_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getHitEntityId();
+      hash = (37 * hash) + FORWARD_PEER_FIELD_NUMBER;
+      hash = (53 * hash) + getForwardPeer();
+      hash = (37 * hash) + HIT_BOX_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getHitBoxIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -558,6 +562,10 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 690
+     * </pre>
+     *
      * Protobuf type {@code EvtBulletHitNotify}
      */
     public static final class Builder extends
@@ -598,23 +606,23 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        forwardType_ = 0;
         hitPoint_ = null;
         if (hitPointBuilder_ != null) {
           hitPointBuilder_.dispose();
           hitPointBuilder_ = null;
         }
+        hitEntityId_ = 0;
+        hitColliderType_ = 0;
+        entityId_ = 0;
         hitNormal_ = null;
         if (hitNormalBuilder_ != null) {
           hitNormalBuilder_.dispose();
           hitNormalBuilder_ = null;
         }
-        hitColliderType_ = 0;
-        forwardType_ = 0;
-        hitBoxIndex_ = 0;
-        forwardPeer_ = 0;
         singleBulletId_ = 0;
-        entityId_ = 0;
-        hitEntityId_ = 0;
+        forwardPeer_ = 0;
+        hitBoxIndex_ = 0;
         return this;
       }
 
@@ -648,39 +656,39 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtBulletHitNotifyOuterClass.EvtBulletHitNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.forwardType_ = forwardType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.hitPoint_ = hitPointBuilder_ == null
               ? hitPoint_
               : hitPointBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.hitEntityId_ = hitEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.hitColliderType_ = hitColliderType_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.hitNormal_ = hitNormalBuilder_ == null
               ? hitNormal_
               : hitNormalBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hitColliderType_ = hitColliderType_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.forwardType_ = forwardType_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.hitBoxIndex_ = hitBoxIndex_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.forwardPeer_ = forwardPeer_;
-        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.singleBulletId_ = singleBulletId_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.entityId_ = entityId_;
+          result.forwardPeer_ = forwardPeer_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.hitEntityId_ = hitEntityId_;
+          result.hitBoxIndex_ = hitBoxIndex_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -697,32 +705,32 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtBulletHitNotifyOuterClass.EvtBulletHitNotify other) {
         if (other == emu.grasscutter.net.proto.EvtBulletHitNotifyOuterClass.EvtBulletHitNotify.getDefaultInstance()) return this;
+        if (other.forwardType_ != 0) {
+          setForwardTypeValue(other.getForwardTypeValue());
+        }
         if (other.hasHitPoint()) {
           mergeHitPoint(other.getHitPoint());
         }
-        if (other.hasHitNormal()) {
-          mergeHitNormal(other.getHitNormal());
+        if (other.getHitEntityId() != 0) {
+          setHitEntityId(other.getHitEntityId());
         }
         if (other.hitColliderType_ != 0) {
           setHitColliderTypeValue(other.getHitColliderTypeValue());
         }
-        if (other.forwardType_ != 0) {
-          setForwardTypeValue(other.getForwardTypeValue());
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
         }
-        if (other.getHitBoxIndex() != 0) {
-          setHitBoxIndex(other.getHitBoxIndex());
-        }
-        if (other.getForwardPeer() != 0) {
-          setForwardPeer(other.getForwardPeer());
+        if (other.hasHitNormal()) {
+          mergeHitNormal(other.getHitNormal());
         }
         if (other.getSingleBulletId() != 0) {
           setSingleBulletId(other.getSingleBulletId());
         }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.getForwardPeer() != 0) {
+          setForwardPeer(other.getForwardPeer());
         }
-        if (other.getHitEntityId() != 0) {
-          setHitEntityId(other.getHitEntityId());
+        if (other.getHitBoxIndex() != 0) {
+          setHitBoxIndex(other.getHitBoxIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -748,55 +756,55 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
-                hitColliderType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
-                hitBoxIndex_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
+              } // case 8
               case 42: {
                 input.readMessage(
-                    internalGetHitNormalFieldBuilder().getBuilder(),
+                    internalGetHitPointFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
               } // case 42
+              case 48: {
+                hitEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
               case 72: {
-                forwardPeer_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                hitColliderType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 72
-              case 96: {
+              case 80: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 114: {
+              } // case 80
+              case 90: {
                 input.readMessage(
-                    internalGetHitPointFieldBuilder().getBuilder(),
+                    internalGetHitNormalFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 114
-              case 160000: {
+              } // case 90
+              case 96: {
                 singleBulletId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160000
-              case 160008: {
-                hitEntityId_ = input.readUInt32();
+              } // case 96
+              case 104: {
+                forwardPeer_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 104
+              case 112: {
+                hitBoxIndex_ = input.readInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160008
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -814,18 +822,70 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int forwardType_ = 0;
+      /**
+       * <code>.ForwardType forward_type = 1;</code>
+       * @return The enum numeric value on the wire for forwardType.
+       */
+      @java.lang.Override public int getForwardTypeValue() {
+        return forwardType_;
+      }
+      /**
+       * <code>.ForwardType forward_type = 1;</code>
+       * @param value The enum numeric value on the wire for forwardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardTypeValue(int value) {
+        forwardType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 1;</code>
+       * @return The forwardType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ForwardType forward_type = 1;</code>
+       * @param value The forwardType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        forwardType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearForwardType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        forwardType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector hitPoint_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hitPointBuilder_;
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        * @return Whether the hitPoint field is set.
        */
       public boolean hasHitPoint() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        * @return The hitPoint.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitPoint() {
@@ -836,7 +896,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public Builder setHitPoint(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitPointBuilder_ == null) {
@@ -845,12 +905,12 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           hitPointBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public Builder setHitPoint(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -859,16 +919,16 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           hitPointBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public Builder mergeHitPoint(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitPointBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             hitPoint_ != null &&
             hitPoint_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getHitPointBuilder().mergeFrom(value);
@@ -879,16 +939,16 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
           hitPointBuilder_.mergeFrom(value);
         }
         if (hitPoint_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public Builder clearHitPoint() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         hitPoint_ = null;
         if (hitPointBuilder_ != null) {
           hitPointBuilder_.dispose();
@@ -898,15 +958,15 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHitPointBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetHitPointFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitPointOrBuilder() {
         if (hitPointBuilder_ != null) {
@@ -917,7 +977,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector hit_point = 14;</code>
+       * <code>.Vector hit_point = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -933,18 +993,134 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return hitPointBuilder_;
       }
 
+      private int hitEntityId_ ;
+      /**
+       * <code>uint32 hit_entity_id = 6;</code>
+       * @return The hitEntityId.
+       */
+      @java.lang.Override
+      public int getHitEntityId() {
+        return hitEntityId_;
+      }
+      /**
+       * <code>uint32 hit_entity_id = 6;</code>
+       * @param value The hitEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitEntityId(int value) {
+
+        hitEntityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 hit_entity_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        hitEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hitColliderType_ = 0;
+      /**
+       * <code>.HitColliderType hit_collider_type = 9;</code>
+       * @return The enum numeric value on the wire for hitColliderType.
+       */
+      @java.lang.Override public int getHitColliderTypeValue() {
+        return hitColliderType_;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 9;</code>
+       * @param value The enum numeric value on the wire for hitColliderType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHitColliderTypeValue(int value) {
+        hitColliderType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 9;</code>
+       * @return The hitColliderType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
+        emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
+        return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 9;</code>
+       * @param value The hitColliderType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setHitColliderType(emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000008;
+        hitColliderType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.HitColliderType hit_collider_type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHitColliderType() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        hitColliderType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector hitNormal_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hitNormalBuilder_;
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        * @return Whether the hitNormal field is set.
        */
       public boolean hasHitNormal() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        * @return The hitNormal.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHitNormal() {
@@ -955,7 +1131,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public Builder setHitNormal(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitNormalBuilder_ == null) {
@@ -964,12 +1140,12 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           hitNormalBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public Builder setHitNormal(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -978,16 +1154,16 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           hitNormalBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public Builder mergeHitNormal(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hitNormalBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000020) != 0) &&
             hitNormal_ != null &&
             hitNormal_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getHitNormalBuilder().mergeFrom(value);
@@ -998,16 +1174,16 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
           hitNormalBuilder_.mergeFrom(value);
         }
         if (hitNormal_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public Builder clearHitNormal() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000020);
         hitNormal_ = null;
         if (hitNormalBuilder_ != null) {
           hitNormalBuilder_.dispose();
@@ -1017,15 +1193,15 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHitNormalBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return internalGetHitNormalFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHitNormalOrBuilder() {
         if (hitNormalBuilder_ != null) {
@@ -1036,7 +1212,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector hit_normal = 5;</code>
+       * <code>.Vector hit_normal = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1052,177 +1228,9 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return hitNormalBuilder_;
       }
 
-      private int hitColliderType_ = 0;
-      /**
-       * <code>.HitColliderType hit_collider_type = 3;</code>
-       * @return The enum numeric value on the wire for hitColliderType.
-       */
-      @java.lang.Override public int getHitColliderTypeValue() {
-        return hitColliderType_;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 3;</code>
-       * @param value The enum numeric value on the wire for hitColliderType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHitColliderTypeValue(int value) {
-        hitColliderType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 3;</code>
-       * @return The hitColliderType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType getHitColliderType() {
-        emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType result = emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.forNumber(hitColliderType_);
-        return result == null ? emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 3;</code>
-       * @param value The hitColliderType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setHitColliderType(emu.grasscutter.net.proto.HitColliderTypeOuterClass.HitColliderType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        hitColliderType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HitColliderType hit_collider_type = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHitColliderType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hitColliderType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int forwardType_ = 0;
-      /**
-       * <code>.ForwardType forward_type = 2;</code>
-       * @return The enum numeric value on the wire for forwardType.
-       */
-      @java.lang.Override public int getForwardTypeValue() {
-        return forwardType_;
-      }
-      /**
-       * <code>.ForwardType forward_type = 2;</code>
-       * @param value The enum numeric value on the wire for forwardType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardTypeValue(int value) {
-        forwardType_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 2;</code>
-       * @return The forwardType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.ForwardType forward_type = 2;</code>
-       * @param value The forwardType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000008;
-        forwardType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearForwardType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        forwardType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hitBoxIndex_ ;
-      /**
-       * <code>int32 hit_box_index = 4;</code>
-       * @return The hitBoxIndex.
-       */
-      @java.lang.Override
-      public int getHitBoxIndex() {
-        return hitBoxIndex_;
-      }
-      /**
-       * <code>int32 hit_box_index = 4;</code>
-       * @param value The hitBoxIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHitBoxIndex(int value) {
-
-        hitBoxIndex_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 hit_box_index = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHitBoxIndex() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        hitBoxIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int forwardPeer_ ;
-      /**
-       * <code>uint32 forward_peer = 9;</code>
-       * @return The forwardPeer.
-       */
-      @java.lang.Override
-      public int getForwardPeer() {
-        return forwardPeer_;
-      }
-      /**
-       * <code>uint32 forward_peer = 9;</code>
-       * @param value The forwardPeer to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardPeer(int value) {
-
-        forwardPeer_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 forward_peer = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearForwardPeer() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        forwardPeer_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int singleBulletId_ ;
       /**
-       * <code>uint32 single_bullet_id = 20000;</code>
+       * <code>uint32 single_bullet_id = 12;</code>
        * @return The singleBulletId.
        */
       @java.lang.Override
@@ -1230,7 +1238,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return singleBulletId_;
       }
       /**
-       * <code>uint32 single_bullet_id = 20000;</code>
+       * <code>uint32 single_bullet_id = 12;</code>
        * @param value The singleBulletId to set.
        * @return This builder for chaining.
        */
@@ -1242,7 +1250,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 single_bullet_id = 20000;</code>
+       * <code>uint32 single_bullet_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearSingleBulletId() {
@@ -1252,66 +1260,66 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private int entityId_ ;
+      private int forwardPeer_ ;
       /**
-       * <code>uint32 entity_id = 12;</code>
-       * @return The entityId.
+       * <code>uint32 forward_peer = 13;</code>
+       * @return The forwardPeer.
        */
       @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
+      public int getForwardPeer() {
+        return forwardPeer_;
       }
       /**
-       * <code>uint32 entity_id = 12;</code>
-       * @param value The entityId to set.
+       * <code>uint32 forward_peer = 13;</code>
+       * @param value The forwardPeer to set.
        * @return This builder for chaining.
        */
-      public Builder setEntityId(int value) {
+      public Builder setForwardPeer(int value) {
 
-        entityId_ = value;
+        forwardPeer_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 12;</code>
+       * <code>uint32 forward_peer = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
+      public Builder clearForwardPeer() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        entityId_ = 0;
+        forwardPeer_ = 0;
         onChanged();
         return this;
       }
 
-      private int hitEntityId_ ;
+      private int hitBoxIndex_ ;
       /**
-       * <code>uint32 hit_entity_id = 20001;</code>
-       * @return The hitEntityId.
+       * <code>int32 hit_box_index = 14;</code>
+       * @return The hitBoxIndex.
        */
       @java.lang.Override
-      public int getHitEntityId() {
-        return hitEntityId_;
+      public int getHitBoxIndex() {
+        return hitBoxIndex_;
       }
       /**
-       * <code>uint32 hit_entity_id = 20001;</code>
-       * @param value The hitEntityId to set.
+       * <code>int32 hit_box_index = 14;</code>
+       * @param value The hitBoxIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setHitEntityId(int value) {
+      public Builder setHitBoxIndex(int value) {
 
-        hitEntityId_ = value;
+        hitBoxIndex_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 hit_entity_id = 20001;</code>
+       * <code>int32 hit_box_index = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHitEntityId() {
+      public Builder clearHitBoxIndex() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        hitEntityId_ = 0;
+        hitBoxIndex_ = 0;
         onChanged();
         return this;
       }
@@ -1383,14 +1391,14 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030EvtBulletHitNotify.proto\032\021ForwardType." +
       "proto\032\025HitColliderType.proto\032\014Vector.pro" +
-      "to\"\223\002\n\022EvtBulletHitNotify\022\032\n\thit_point\030\016" +
-      " \001(\0132\007.Vector\022\033\n\nhit_normal\030\005 \001(\0132\007.Vect" +
-      "or\022+\n\021hit_collider_type\030\003 \001(\0162\020.HitColli" +
-      "derType\022\"\n\014forward_type\030\002 \001(\0162\014.ForwardT" +
-      "ype\022\025\n\rhit_box_index\030\004 \001(\005\022\024\n\014forward_pe" +
-      "er\030\t \001(\r\022\032\n\020single_bullet_id\030\240\234\001 \001(\r\022\021\n\t" +
-      "entity_id\030\014 \001(\r\022\027\n\rhit_entity_id\030\241\234\001 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "to\"\217\002\n\022EvtBulletHitNotify\022\"\n\014forward_typ" +
+      "e\030\001 \001(\0162\014.ForwardType\022\032\n\thit_point\030\005 \001(\013" +
+      "2\007.Vector\022\025\n\rhit_entity_id\030\006 \001(\r\022+\n\021hit_" +
+      "collider_type\030\t \001(\0162\020.HitColliderType\022\021\n" +
+      "\tentity_id\030\n \001(\r\022\033\n\nhit_normal\030\013 \001(\0132\007.V" +
+      "ector\022\030\n\020single_bullet_id\030\014 \001(\r\022\024\n\014forwa" +
+      "rd_peer\030\r \001(\r\022\025\n\rhit_box_index\030\016 \001(\005B\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1404,7 +1412,7 @@ public final class EvtBulletHitNotifyOuterClass extends com.google.protobuf.Gene
     internal_static_EvtBulletHitNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtBulletHitNotify_descriptor,
-        new java.lang.String[] { "HitPoint", "HitNormal", "HitColliderType", "ForwardType", "HitBoxIndex", "ForwardPeer", "SingleBulletId", "EntityId", "HitEntityId", });
+        new java.lang.String[] { "ForwardType", "HitPoint", "HitEntityId", "HitColliderType", "EntityId", "HitNormal", "SingleBulletId", "ForwardPeer", "HitBoxIndex", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.HitColliderTypeOuterClass.getDescriptor();

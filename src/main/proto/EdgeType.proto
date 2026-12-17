@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum EdgeType {
+  EdgeType_INNER = 0;
+  EdgeType_TILE_BOUND = 1;
+  EdgeType_TILE_BOUND_UNCONNECT = 2;
+  EdgeType_TILE_BOUND_OVERIDE = 3;
+}

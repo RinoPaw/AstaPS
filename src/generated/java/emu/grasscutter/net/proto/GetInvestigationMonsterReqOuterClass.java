@@ -31,29 +31,33 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @return A list containing the cityIdList.
      */
     java.util.List<java.lang.Integer> getCityIdListList();
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @return The count of cityIdList.
      */
     int getCityIdListCount();
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The cityIdList at the given index.
      */
     int getCityIdList(int index);
 
     /**
-     * <code>bool is_for_mark = 4;</code>
+     * <code>bool is_for_mark = 15;</code>
      * @return The isForMark.
      */
     boolean getIsForMark();
   }
   /**
+   * <pre>
+   * CmdId: 2563
+   * </pre>
+   *
    * Protobuf type {@code GetInvestigationMonsterReq}
    */
   public static final class GetInvestigationMonsterReq extends
@@ -96,12 +100,12 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.GetInvestigationMonsterReqOuterClass.GetInvestigationMonsterReq.class, emu.grasscutter.net.proto.GetInvestigationMonsterReqOuterClass.GetInvestigationMonsterReq.Builder.class);
     }
 
-    public static final int CITY_ID_LIST_FIELD_NUMBER = 13;
+    public static final int CITY_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList cityIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @return A list containing the cityIdList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
       return cityIdList_;
     }
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @return The count of cityIdList.
      */
     public int getCityIdListCount() {
       return cityIdList_.size();
     }
     /**
-     * <code>repeated uint32 city_id_list = 13;</code>
+     * <code>repeated uint32 city_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The cityIdList at the given index.
      */
@@ -126,10 +130,10 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
     }
     private int cityIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_FOR_MARK_FIELD_NUMBER = 4;
+    public static final int IS_FOR_MARK_FIELD_NUMBER = 15;
     private boolean isForMark_ = false;
     /**
-     * <code>bool is_for_mark = 4;</code>
+     * <code>bool is_for_mark = 15;</code>
      * @return The isForMark.
      */
     @java.lang.Override
@@ -152,24 +156,20 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (isForMark_ != false) {
-        output.writeBool(4, isForMark_);
-      }
       if (getCityIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(cityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < cityIdList_.size(); i++) {
         output.writeUInt32NoTag(cityIdList_.getInt(i));
       }
+      if (isForMark_ != false) {
+        output.writeBool(15, isForMark_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isForMark_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isForMark_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < cityIdList_.size(); i++) {
@@ -183,6 +183,10 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
               .computeInt32SizeNoTag(dataSize);
         }
         cityIdListMemoizedSerializedSize = dataSize;
+      }
+      if (isForMark_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isForMark_);
       }
       return size;
     }
@@ -328,6 +332,10 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2563
+     * </pre>
+     *
      * Protobuf type {@code GetInvestigationMonsterReq}
      */
     public static final class Builder extends
@@ -455,18 +463,13 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 32: {
-                isForMark_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 104: {
+              case 64: {
                 int v = input.readUInt32();
                 ensureCityIdListIsMutable();
                 cityIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCityIdListIsMutable();
@@ -475,7 +478,12 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 66
+              case 120: {
+                isForMark_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +509,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @return A list containing the cityIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +518,14 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return cityIdList_;
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @return The count of cityIdList.
        */
       public int getCityIdListCount() {
         return cityIdList_.size();
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The cityIdList at the given index.
        */
@@ -525,7 +533,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return cityIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The cityIdList to set.
        * @return This builder for chaining.
@@ -540,7 +548,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @param value The cityIdList to add.
        * @return This builder for chaining.
        */
@@ -553,7 +561,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @param values The cityIdList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +575,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 city_id_list = 13;</code>
+       * <code>repeated uint32 city_id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityIdList() {
@@ -579,7 +587,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
 
       private boolean isForMark_ ;
       /**
-       * <code>bool is_for_mark = 4;</code>
+       * <code>bool is_for_mark = 15;</code>
        * @return The isForMark.
        */
       @java.lang.Override
@@ -587,7 +595,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return isForMark_;
       }
       /**
-       * <code>bool is_for_mark = 4;</code>
+       * <code>bool is_for_mark = 15;</code>
        * @param value The isForMark to set.
        * @return This builder for chaining.
        */
@@ -599,7 +607,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>bool is_for_mark = 4;</code>
+       * <code>bool is_for_mark = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsForMark() {
@@ -676,7 +684,7 @@ public final class GetInvestigationMonsterReqOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n GetInvestigationMonsterReq.proto\"G\n\032Ge" +
       "tInvestigationMonsterReq\022\024\n\014city_id_list" +
-      "\030\r \003(\r\022\023\n\013is_for_mark\030\004 \001(\010B\033\n\031emu.grass" +
+      "\030\010 \003(\r\022\023\n\013is_for_mark\030\017 \001(\010B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

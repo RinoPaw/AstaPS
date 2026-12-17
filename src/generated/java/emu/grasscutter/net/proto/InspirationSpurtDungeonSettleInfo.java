@@ -31,12 +31,6 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
@@ -47,6 +41,12 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
      * @return The useTime.
      */
     int getUseTime();
+
+    /**
+     * <code>bool is_new_record = 3;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
 
     /**
      * <code>uint32 kill_monster_num = 4;</code>
@@ -102,17 +102,6 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
               emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo.class, emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -133,6 +122,17 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
     @java.lang.Override
     public int getUseTime() {
       return useTime_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 3;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     public static final int KILL_MONSTER_NUM_FIELD_NUMBER = 4;
@@ -234,12 +234,12 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       }
       emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo other = (emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo) obj;
 
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getUseTime()
           != other.getUseTime()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (getKillMonsterNum()
           != other.getKillMonsterNum()) return false;
       if (getScore()
@@ -255,13 +255,13 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsNewRecord());
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUseTime();
+      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsNewRecord());
       hash = (37 * hash) + KILL_MONSTER_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getKillMonsterNum();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
@@ -397,9 +397,9 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isNewRecord_ = false;
         levelId_ = 0;
         useTime_ = 0;
+        isNewRecord_ = false;
         killMonsterNum_ = 0;
         score_ = 0;
         return this;
@@ -436,13 +436,13 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.useTime_ = useTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.killMonsterNum_ = killMonsterNum_;
@@ -464,14 +464,14 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.InspirationSpurtDungeonSettleInfo._InspirationSpurtDungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
         if (other.getUseTime() != 0) {
           setUseTime(other.getUseTime());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         if (other.getKillMonsterNum() != 0) {
           setKillMonsterNum(other.getKillMonsterNum());
@@ -505,17 +505,17 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -545,38 +545,6 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       }
       private int bitField0_;
 
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
        * <code>uint32 level_id = 1;</code>
@@ -594,7 +562,7 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -603,7 +571,7 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
         onChanged();
         return this;
@@ -626,7 +594,7 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
       public Builder setUseTime(int value) {
 
         useTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -635,8 +603,40 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         useTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 3;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 3;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -772,8 +772,8 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n(_InspirationSpurtDungeonSettleInfo.pro" +
       "to\"\210\001\n\"_InspirationSpurtDungeonSettleInf" +
-      "o\022\025\n\ris_new_record\030\003 \001(\010\022\020\n\010level_id\030\001 \001" +
-      "(\r\022\020\n\010use_time\030\002 \001(\r\022\030\n\020kill_monster_num" +
+      "o\022\020\n\010level_id\030\001 \001(\r\022\020\n\010use_time\030\002 \001(\r\022\025\n" +
+      "\ris_new_record\030\003 \001(\010\022\030\n\020kill_monster_num" +
       "\030\004 \001(\r\022\r\n\005score\030\005 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
@@ -786,7 +786,7 @@ public final class InspirationSpurtDungeonSettleInfo extends com.google.protobuf
     internal_static__InspirationSpurtDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__InspirationSpurtDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "IsNewRecord", "LevelId", "UseTime", "KillMonsterNum", "Score", });
+        new java.lang.String[] { "LevelId", "UseTime", "IsNewRecord", "KillMonsterNum", "Score", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

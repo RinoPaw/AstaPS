@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NBBNPNFIFKJ.proto";
+
+// CmdId: 6388
+message AbyssWarAccountRsp {
+  repeated NBBNPNFIFKJ MINPDJOEMAN = 1;
+  int32 retcode = 10;
+}

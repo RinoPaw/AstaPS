@@ -27,7 +27,7 @@ public class PacketDungeonEntryInfoRsp extends BasePacket {
     public PacketDungeonEntryInfoRsp(
             Map<ScenePointEntry, List<Integer>> entries, int playerLevel, boolean entryList) {
         super(PacketOpcodes.DungeonEntryInfoRsp);
-        var response = DungeonEntryInfoRsp.newBuilder().setHGBKKNDDABP(entryList);
+        var response = DungeonEntryInfoRsp.newBuilder().setIsFromMap(entryList);
         for (var entry : entries.entrySet()) {
             var point =
                     buildEntryPoint(

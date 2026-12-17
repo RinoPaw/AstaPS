@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LeyLineChallengeDifficultyInfo {
+  uint32 difficulty = 10;
+  repeated uint32 POEAKOCJOEG = 12;
+  repeated uint32 NPPIMFJJLJO = 15;
+}

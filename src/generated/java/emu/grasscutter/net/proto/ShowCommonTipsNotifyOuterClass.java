@@ -31,36 +31,40 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string content = 13;</code>
+     * <code>string content = 7;</code>
      * @return The content.
      */
     java.lang.String getContent();
     /**
-     * <code>string content = 13;</code>
+     * <code>string content = 7;</code>
      * @return The bytes for content.
      */
     com.google.protobuf.ByteString
         getContentBytes();
 
     /**
-     * <code>string title = 7;</code>
+     * <code>string title = 8;</code>
      * @return The title.
      */
     java.lang.String getTitle();
     /**
-     * <code>string title = 7;</code>
+     * <code>string title = 8;</code>
      * @return The bytes for title.
      */
     com.google.protobuf.ByteString
         getTitleBytes();
 
     /**
-     * <code>uint32 close_time = 14;</code>
+     * <code>uint32 close_time = 9;</code>
      * @return The closeTime.
      */
     int getCloseTime();
   }
   /**
+   * <pre>
+   * CmdId: 29091
+   * </pre>
+   *
    * Protobuf type {@code ShowCommonTipsNotify}
    */
   public static final class ShowCommonTipsNotify extends
@@ -104,11 +108,11 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ShowCommonTipsNotifyOuterClass.ShowCommonTipsNotify.class, emu.grasscutter.net.proto.ShowCommonTipsNotifyOuterClass.ShowCommonTipsNotify.Builder.class);
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 13;
+    public static final int CONTENT_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object content_ = "";
     /**
-     * <code>string content = 13;</code>
+     * <code>string content = 7;</code>
      * @return The content.
      */
     @java.lang.Override
@@ -125,7 +129,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       }
     }
     /**
-     * <code>string content = 13;</code>
+     * <code>string content = 7;</code>
      * @return The bytes for content.
      */
     @java.lang.Override
@@ -143,11 +147,11 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       }
     }
 
-    public static final int TITLE_FIELD_NUMBER = 7;
+    public static final int TITLE_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object title_ = "";
     /**
-     * <code>string title = 7;</code>
+     * <code>string title = 8;</code>
      * @return The title.
      */
     @java.lang.Override
@@ -164,7 +168,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       }
     }
     /**
-     * <code>string title = 7;</code>
+     * <code>string title = 8;</code>
      * @return The bytes for title.
      */
     @java.lang.Override
@@ -182,10 +186,10 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       }
     }
 
-    public static final int CLOSE_TIME_FIELD_NUMBER = 14;
+    public static final int CLOSE_TIME_FIELD_NUMBER = 9;
     private int closeTime_ = 0;
     /**
-     * <code>uint32 close_time = 14;</code>
+     * <code>uint32 close_time = 9;</code>
      * @return The closeTime.
      */
     @java.lang.Override
@@ -207,28 +211,28 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(title_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, title_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(content_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, content_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 7, content_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(title_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, title_);
       }
       if (closeTime_ != 0) {
-        output.writeUInt32(14, closeTime_);
+        output.writeUInt32(9, closeTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(title_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, title_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(content_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, content_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, content_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(title_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, title_);
       }
       if (closeTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, closeTime_);
+          .computeUInt32Size(9, closeTime_);
       }
       return size;
     }
@@ -375,6 +379,10 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29091
+     * </pre>
+     *
      * Protobuf type {@code ShowCommonTipsNotify}
      */
     public static final class Builder extends
@@ -505,20 +513,20 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
                 done = true;
                 break;
               case 58: {
-                title_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 58
-              case 106: {
                 content_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
-              case 112: {
+              } // case 58
+              case 66: {
+                title_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 66
+              case 72: {
                 closeTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -538,7 +546,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
 
       private java.lang.Object content_ = "";
       /**
-       * <code>string content = 13;</code>
+       * <code>string content = 7;</code>
        * @return The content.
        */
       public java.lang.String getContent() {
@@ -554,7 +562,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string content = 13;</code>
+       * <code>string content = 7;</code>
        * @return The bytes for content.
        */
       public com.google.protobuf.ByteString
@@ -571,7 +579,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string content = 13;</code>
+       * <code>string content = 7;</code>
        * @param value The content to set.
        * @return This builder for chaining.
        */
@@ -584,7 +592,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string content = 13;</code>
+       * <code>string content = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearContent() {
@@ -594,7 +602,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string content = 13;</code>
+       * <code>string content = 7;</code>
        * @param value The bytes for content to set.
        * @return This builder for chaining.
        */
@@ -610,7 +618,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
 
       private java.lang.Object title_ = "";
       /**
-       * <code>string title = 7;</code>
+       * <code>string title = 8;</code>
        * @return The title.
        */
       public java.lang.String getTitle() {
@@ -626,7 +634,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string title = 7;</code>
+       * <code>string title = 8;</code>
        * @return The bytes for title.
        */
       public com.google.protobuf.ByteString
@@ -643,7 +651,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string title = 7;</code>
+       * <code>string title = 8;</code>
        * @param value The title to set.
        * @return This builder for chaining.
        */
@@ -656,7 +664,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string title = 7;</code>
+       * <code>string title = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearTitle() {
@@ -666,7 +674,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string title = 7;</code>
+       * <code>string title = 8;</code>
        * @param value The bytes for title to set.
        * @return This builder for chaining.
        */
@@ -682,7 +690,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
 
       private int closeTime_ ;
       /**
-       * <code>uint32 close_time = 14;</code>
+       * <code>uint32 close_time = 9;</code>
        * @return The closeTime.
        */
       @java.lang.Override
@@ -690,7 +698,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return closeTime_;
       }
       /**
-       * <code>uint32 close_time = 14;</code>
+       * <code>uint32 close_time = 9;</code>
        * @param value The closeTime to set.
        * @return This builder for chaining.
        */
@@ -702,7 +710,7 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 close_time = 14;</code>
+       * <code>uint32 close_time = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCloseTime() {
@@ -778,8 +786,8 @@ public final class ShowCommonTipsNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032ShowCommonTipsNotify.proto\"J\n\024ShowComm" +
-      "onTipsNotify\022\017\n\007content\030\r \001(\t\022\r\n\005title\030\007" +
-      " \001(\t\022\022\n\nclose_time\030\016 \001(\rB\033\n\031emu.grasscut" +
+      "onTipsNotify\022\017\n\007content\030\007 \001(\t\022\r\n\005title\030\010" +
+      " \001(\t\022\022\n\nclose_time\030\t \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

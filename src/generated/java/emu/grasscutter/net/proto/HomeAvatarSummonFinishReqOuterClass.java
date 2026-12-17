@@ -31,12 +31,16 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 event_id = 10;</code>
+     * <code>uint32 event_id = 12;</code>
      * @return The eventId.
      */
     int getEventId();
   }
   /**
+   * <pre>
+   * CmdId: 4723
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarSummonFinishReq}
    */
   public static final class HomeAvatarSummonFinishReq extends
@@ -78,10 +82,10 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.HomeAvatarSummonFinishReqOuterClass.HomeAvatarSummonFinishReq.class, emu.grasscutter.net.proto.HomeAvatarSummonFinishReqOuterClass.HomeAvatarSummonFinishReq.Builder.class);
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 10;
+    public static final int EVENT_ID_FIELD_NUMBER = 12;
     private int eventId_ = 0;
     /**
-     * <code>uint32 event_id = 10;</code>
+     * <code>uint32 event_id = 12;</code>
      * @return The eventId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eventId_ != 0) {
-        output.writeUInt32(10, eventId_);
+        output.writeUInt32(12, eventId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
       int size = 0;
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, eventId_);
+          .computeUInt32Size(12, eventId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4723
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarSummonFinishReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 96: {
                 eventId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 12;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 12;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -482,7 +490,7 @@ public final class HomeAvatarSummonFinishReqOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037HomeAvatarSummonFinishReq.proto\"-\n\031Hom" +
-      "eAvatarSummonFinishReq\022\020\n\010event_id\030\n \001(\r" +
+      "eAvatarSummonFinishReq\022\020\n\010event_id\030\014 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -442,7 +442,7 @@ public class GameItem {
         return createSceneWeaponInfo(0);
     }
 
-    /** {@code weaponSkinId} is the avatar's equipped weapon skin (7.1 SceneWeaponInfo field 11). */
+    /** {@code weaponSkinId} is the avatar's equipped weapon skin. */
     public SceneWeaponInfo createSceneWeaponInfo(int weaponSkinId) {
         var weaponInfo =
                 SceneWeaponInfo.newBuilder()
@@ -508,9 +508,12 @@ public class GameItem {
         // for them - that bit opens a broken StarUp enhance UI on current clients.
         boolean defined =
                 this.purchasedAppendPropIdList != null && !this.purchasedAppendPropIdList.isEmpty();
-        ReliquaryProtoCompat.applyStarred(relic, !defined && this.isRelicStarred());
-        return ReliquaryProtoCompat.finish(
-                relic, this.purchasedAppendPropIdList, this.definiteAppendPropIdList);
+        relic.setIsRelicStarred(!defined && this.isRelicStarred());
+        if (defined) relic.addAllPurchasedAppendPropIdList(this.purchasedAppendPropIdList);
+        if (this.definiteAppendPropIdList != null) {
+            relic.addAllDefiniteAppendPropIdList(this.definiteAppendPropIdList);
+        }
+        return relic.build();
     }
 
     public Item toProto() {

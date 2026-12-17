@@ -31,19 +31,19 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      * @return Whether the data field is set.
      */
     boolean hasData();
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      * @return The data.
      */
-    emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN getData();
+    emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData getData();
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      */
-    emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder();
+    emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder getDataOrBuilder();
   }
   /**
    * Protobuf type {@code _AchievementData}
@@ -89,9 +89,9 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
 
     private int bitField0_;
     public static final int DATA_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN data_;
+    private emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData data_;
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      * @return Whether the data field is set.
      */
     @java.lang.Override
@@ -99,19 +99,19 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      * @return The data.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN getData() {
-      return data_ == null ? emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance() : data_;
+    public emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData getData() {
+      return data_ == null ? emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.getDefaultInstance() : data_;
     }
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder() {
-      return data_ == null ? emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance() : data_;
+    public emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder getDataOrBuilder() {
+      return data_ == null ? emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.getDefaultInstance() : data_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -431,31 +431,31 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN data_;
+      private emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData data_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder> dataBuilder_;
+          emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.Builder, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder> dataBuilder_;
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        * @return Whether the data field is set.
        */
       public boolean hasData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        * @return The data.
        */
-      public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN getData() {
+      public emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData getData() {
         if (dataBuilder_ == null) {
-          return data_ == null ? emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance() : data_;
+          return data_ == null ? emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.getDefaultInstance() : data_;
         } else {
           return dataBuilder_.getMessage();
         }
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
-      public Builder setData(emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN value) {
+      public Builder setData(emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData value) {
         if (dataBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           data_ = value;
@@ -467,10 +467,10 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
       public Builder setData(
-          emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.Builder builderForValue) {
         if (dataBuilder_ == null) {
           data_ = builderForValue.build();
         } else {
@@ -481,13 +481,13 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
-      public Builder mergeData(emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN value) {
+      public Builder mergeData(emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData value) {
         if (dataBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
             data_ != null &&
-            data_ != emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance()) {
+            data_ != emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.getDefaultInstance()) {
             getDataBuilder().mergeFrom(value);
           } else {
             data_ = value;
@@ -502,7 +502,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
       public Builder clearData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,33 +515,33 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
-      public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder getDataBuilder() {
+      public emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.Builder getDataBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
         return internalGetDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
-      public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder getDataOrBuilder() {
         if (dataBuilder_ != null) {
           return dataBuilder_.getMessageOrBuilder();
         } else {
           return data_ == null ?
-              emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance() : data_;
+              emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.getDefaultInstance() : data_;
         }
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.BeyondLocalChipAchievementTrialData data = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder> 
+          emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.Builder, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder> 
           internalGetDataFieldBuilder() {
         if (dataBuilder_ == null) {
           dataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder>(
+              emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialData.Builder, emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.BeyondLocalChipAchievementTrialDataOrBuilder>(
                   getData(),
                   getParentForChildren(),
                   isClean());
@@ -615,15 +615,16 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026_AchievementData.proto\032\021DBMABEGBDEN.pr" +
-      "oto\".\n\020_AchievementData\022\032\n\004data\030\001 \001(\0132\014." +
-      "DBMABEGBDENB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\026_AchievementData.proto\032)BeyondLocalChi" +
+      "pAchievementTrialData.proto\"F\n\020_Achievem" +
+      "entData\0222\n\004data\030\001 \001(\0132$.BeyondLocalChipA" +
+      "chievementTrialDataB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.DBMABEGBDENOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.getDescriptor(),
         });
     internal_static__AchievementData_descriptor =
       getDescriptor().getMessageType(0);
@@ -632,7 +633,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         internal_static__AchievementData_descriptor,
         new java.lang.String[] { "Data", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.DBMABEGBDENOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondLocalChipAchievementTrialDataOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

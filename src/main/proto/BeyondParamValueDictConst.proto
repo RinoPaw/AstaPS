@@ -2,16 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "AABLEDJBAKK.proto";
-import "APIBGNMPLHD.proto";
-import "BeyondParamValueArmyList.proto";
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEntityReferenceConfig.proto";
+import "BeyondEnumType.proto";
+import "BeyondParamEnumType.proto";
+import "BeyondParamTypeConfig.proto";
 import "BeyondParamValueCategoryType.proto";
-import "BeyondParamValueConfigReference.proto";
-import "BeyondParamValueConfigReferenceList.proto";
-import "BeyondParamValueCustomValueSnapshot.proto";
-import "BeyondParamValueEntityReference.proto";
-import "BeyondParamValueEntityReferenceList.proto";
-import "HJCCKJNLDEC.proto";
 import "_BeyondParamValueArmy.proto";
 import "_BeyondParamValueBool.proto";
 import "_BeyondParamValueBoolList.proto";
@@ -27,25 +23,49 @@ import "_BeyondParamValueInt.proto";
 import "_BeyondParamValueIntList.proto";
 import "_BeyondParamValueString.proto";
 import "_BeyondParamValueStringList.proto";
+import "_BeyondParamValueUid.proto";
 import "_BeyondParamValueVariable.proto";
 import "_BeyondParamValueVector3.proto";
 import "_BeyondParamValueVector3List.proto";
 
 message BeyondParamValueDictConst {
-  repeated ABFMGNFBCOK FACMDMDINJO = 1;
-}
-
-message BeyondParamValueStructListConst {
-  repeated ABFMGNFBCOK PGOCCPDHGNH = 1;
+  repeated BeyondServerParamValue JBNCMPJEBHE = 1;
 }
 
 message BeyondParamValueStructConst {
-  repeated ABFMGNFBCOK member_list = 1;
+  repeated BeyondServerParamValue member_list = 1;
 }
 
-message ABFMGNFBCOK {
-  AABLEDJBAKK KGEKOKKHFMG = 2;
-  APIBGNMPLHD IMBIHDBGJHK = 1;
+message BeyondParamValueStructListConst {
+  repeated BeyondServerParamValue struct_list = 1;
+}
+
+message BeyondServerParamValue {
+  message BeyondParamValueArmyList {
+    repeated uint32 value_list = 1;
+  }
+  message BeyondParamValueConfigReference {
+    BeyondConfigReferenceConfig value = 1;
+  }
+  message BeyondParamValueConfigReferenceList {
+    repeated BeyondConfigReferenceConfig value_list = 1;
+  }
+  message BeyondParamValueCustomValueSnapshot {
+  }
+  message BeyondParamValueEntityReference {
+    BeyondEntityReferenceConfig value = 1;
+  }
+  message BeyondParamValueEntityReferenceList {
+    repeated BeyondEntityReferenceConfig value_list = 1;
+  }
+  message BeyondParamValueEnumList {
+    repeated BeyondEnumType value_list = 1;
+  }
+  message BeyondParamValueUidList {
+    repeated uint32 value_list = 1;
+  }
+  BeyondParamEnumType param_type = 1;
+  BeyondParamTypeConfig PMHEHOMNGDK = 2;
   oneof detail {
     _BeyondParamValueEntity beyond_param_value_entity = 11;
     _BeyondParamValueGuid beyond_param_value_guid = 12;
@@ -58,23 +78,25 @@ message ABFMGNFBCOK {
     _BeyondParamValueBoolList beyond_param_value_bool_list = 19;
     _BeyondParamValueFloatList beyond_param_value_float_list = 20;
     _BeyondParamValueStringList beyond_param_value_string_list = 21;
-    _BeyondParamValueVector3 beyond_param_value_vector_3 = 22;
+    _BeyondParamValueVector3 beyond_param_value_vector3 = 22;
     _BeyondParamValueEntityList beyond_param_value_entity_list = 23;
     _BeyondParamValueEnum beyond_param_value_enum = 24;
-    _BeyondParamValueVector3List beyond_param_value_vector_3_list = 25;
+    _BeyondParamValueVector3List beyond_param_value_vector3_list = 25;
     _BeyondParamValueVariable beyond_param_value_variable = 26;
     _BeyondParamValueArmy beyond_param_value_army = 27;
     _BeyondParamValueCompType beyond_param_value_comp_type = 28;
     BeyondParamValueCategoryType beyond_param_value_category_type = 29;
-    BeyondParamValueConfigReference beyond_param_value_config_reference = 30;
-    BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;
-    BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;
-    BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;
-    BeyondParamValueArmyList beyond_param_value_army_list = 34;
+    BeyondServerParamValue.BeyondParamValueConfigReference beyond_param_value_config_reference = 30;
+    BeyondServerParamValue.BeyondParamValueEntityReference beyond_param_value_entity_reference = 31;
+    BeyondServerParamValue.BeyondParamValueConfigReferenceList beyond_param_value_config_reference_list = 32;
+    BeyondServerParamValue.BeyondParamValueEntityReferenceList beyond_param_value_entity_reference_list = 33;
+    BeyondServerParamValue.BeyondParamValueArmyList beyond_param_value_army_list = 34;
     BeyondParamValueStructConst beyond_param_value_struct_const = 35;
     BeyondParamValueStructListConst beyond_param_value_struct_list_const = 36;
     BeyondParamValueDictConst beyond_param_value_dict_const = 37;
-    BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;
-    HJCCKJNLDEC beyond_param_value_enum_list = 39;
+    BeyondServerParamValue.BeyondParamValueCustomValueSnapshot beyond_param_value_custom_value_snapshot = 38;
+    BeyondServerParamValue.BeyondParamValueEnumList beyond_param_value_enum_list = 39;
+    _BeyondParamValueUid beyond_param_value_uid = 40;
+    BeyondServerParamValue.BeyondParamValueUidList beyond_param_value_uid_list = 41;
   }
 }

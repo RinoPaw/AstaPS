@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5107
+message PlayerQuitDungeonRsp {
+  uint32 point_id = 12;
+  int32 retcode = 14;
+}

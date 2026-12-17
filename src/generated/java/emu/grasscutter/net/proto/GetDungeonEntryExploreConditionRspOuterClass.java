@@ -31,27 +31,31 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      * @return Whether the dungeonEntryCond field is set.
      */
     boolean hasDungeonEntryCond();
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      * @return The dungeonEntryCond.
      */
     emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond getDungeonEntryCond();
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      */
     emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCondOrBuilder getDungeonEntryCondOrBuilder();
-
-    /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 2969
+   * </pre>
+   *
    * Protobuf type {@code GetDungeonEntryExploreConditionRsp}
    */
   public static final class GetDungeonEntryExploreConditionRsp extends
@@ -94,10 +98,21 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
     }
 
     private int bitField0_;
-    public static final int DUNGEON_ENTRY_COND_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int DUNGEON_ENTRY_COND_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond dungeonEntryCond_;
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      * @return Whether the dungeonEntryCond field is set.
      */
     @java.lang.Override
@@ -105,7 +120,7 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      * @return The dungeonEntryCond.
      */
     @java.lang.Override
@@ -113,22 +128,11 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       return dungeonEntryCond_ == null ? emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.getDefaultInstance() : dungeonEntryCond_;
     }
     /**
-     * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+     * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCondOrBuilder getDungeonEntryCondOrBuilder() {
       return dungeonEntryCond_ == null ? emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.getDefaultInstance() : dungeonEntryCond_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 12;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +149,23 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getDungeonEntryCond());
-      }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(1, retcode_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getDungeonEntryCond());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getDungeonEntryCond());
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(1, retcode_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getDungeonEntryCond());
       }
       return size;
     }
@@ -187,13 +191,13 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       }
       emu.grasscutter.net.proto.GetDungeonEntryExploreConditionRspOuterClass.GetDungeonEntryExploreConditionRsp other = (emu.grasscutter.net.proto.GetDungeonEntryExploreConditionRspOuterClass.GetDungeonEntryExploreConditionRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (hasDungeonEntryCond() != other.hasDungeonEntryCond()) return false;
       if (hasDungeonEntryCond()) {
         if (!getDungeonEntryCond()
             .equals(other.getDungeonEntryCond())) return false;
       }
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +209,12 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (hasDungeonEntryCond()) {
         hash = (37 * hash) + DUNGEON_ENTRY_COND_FIELD_NUMBER;
         hash = (53 * hash) + getDungeonEntryCond().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +313,10 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2969
+     * </pre>
+     *
      * Protobuf type {@code GetDungeonEntryExploreConditionRsp}
      */
     public static final class Builder extends
@@ -348,12 +356,12 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         dungeonEntryCond_ = null;
         if (dungeonEntryCondBuilder_ != null) {
           dungeonEntryCondBuilder_.dispose();
           dungeonEntryCondBuilder_ = null;
         }
-        retcode_ = 0;
         return this;
       }
 
@@ -387,15 +395,15 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
 
       private void buildPartial0(emu.grasscutter.net.proto.GetDungeonEntryExploreConditionRspOuterClass.GetDungeonEntryExploreConditionRsp result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dungeonEntryCond_ = dungeonEntryCondBuilder_ == null
               ? dungeonEntryCond_
               : dungeonEntryCondBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +420,11 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetDungeonEntryExploreConditionRspOuterClass.GetDungeonEntryExploreConditionRsp other) {
         if (other == emu.grasscutter.net.proto.GetDungeonEntryExploreConditionRspOuterClass.GetDungeonEntryExploreConditionRsp.getDefaultInstance()) return this;
-        if (other.hasDungeonEntryCond()) {
-          mergeDungeonEntryCond(other.getDungeonEntryCond());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.hasDungeonEntryCond()) {
+          mergeDungeonEntryCond(other.getDungeonEntryCond());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +450,18 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 8: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 34: {
                 input.readMessage(
                     internalGetDungeonEntryCondFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 96: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,18 +479,50 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond dungeonEntryCond_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond, emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.Builder, emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCondOrBuilder> dungeonEntryCondBuilder_;
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        * @return Whether the dungeonEntryCond field is set.
        */
       public boolean hasDungeonEntryCond() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        * @return The dungeonEntryCond.
        */
       public emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond getDungeonEntryCond() {
@@ -493,7 +533,7 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
         }
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public Builder setDungeonEntryCond(emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond value) {
         if (dungeonEntryCondBuilder_ == null) {
@@ -502,12 +542,12 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
         } else {
           dungeonEntryCondBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public Builder setDungeonEntryCond(
           emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.Builder builderForValue) {
@@ -516,16 +556,16 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
         } else {
           dungeonEntryCondBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public Builder mergeDungeonEntryCond(emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond value) {
         if (dungeonEntryCondBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             dungeonEntryCond_ != null &&
             dungeonEntryCond_ != emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.getDefaultInstance()) {
             getDungeonEntryCondBuilder().mergeFrom(value);
@@ -536,16 +576,16 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
           dungeonEntryCondBuilder_.mergeFrom(value);
         }
         if (dungeonEntryCond_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public Builder clearDungeonEntryCond() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         dungeonEntryCond_ = null;
         if (dungeonEntryCondBuilder_ != null) {
           dungeonEntryCondBuilder_.dispose();
@@ -555,15 +595,15 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.Builder getDungeonEntryCondBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetDungeonEntryCondFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCondOrBuilder getDungeonEntryCondOrBuilder() {
         if (dungeonEntryCondBuilder_ != null) {
@@ -574,7 +614,7 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
         }
       }
       /**
-       * <code>.DungeonEntryCond dungeon_entry_cond = 3;</code>
+       * <code>.DungeonEntryCond dungeon_entry_cond = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond, emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.Builder, emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCondOrBuilder> 
@@ -588,38 +628,6 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
           dungeonEntryCond_ = null;
         }
         return dungeonEntryCondBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:GetDungeonEntryExploreConditionRsp)
@@ -689,9 +697,9 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(GetDungeonEntryExploreConditionRsp.pro" +
       "to\032\026DungeonEntryCond.proto\"d\n\"GetDungeon" +
-      "EntryExploreConditionRsp\022-\n\022dungeon_entr" +
-      "y_cond\030\003 \001(\0132\021.DungeonEntryCond\022\017\n\007retco" +
-      "de\030\014 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
+      "EntryExploreConditionRsp\022\017\n\007retcode\030\001 \001(" +
+      "\005\022-\n\022dungeon_entry_cond\030\004 \001(\0132\021.DungeonE" +
+      "ntryCondB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -704,7 +712,7 @@ public final class GetDungeonEntryExploreConditionRspOuterClass extends com.goog
     internal_static_GetDungeonEntryExploreConditionRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetDungeonEntryExploreConditionRsp_descriptor,
-        new java.lang.String[] { "DungeonEntryCond", "Retcode", });
+        new java.lang.String[] { "Retcode", "DungeonEntryCond", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.DungeonEntryCondOuterClass.getDescriptor();
   }

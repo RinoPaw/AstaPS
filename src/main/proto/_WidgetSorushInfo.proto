@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _WidgetSorushInfo {
+  Vector rot = 1;
+  Vector pos = 6;
+  bool OJCMMKAJIAD = 9;
+  bool LOICEGIJLCL = 12;
+  bool AEFPMOGOADL = 13;
+  uint32 slot = 15;
+}

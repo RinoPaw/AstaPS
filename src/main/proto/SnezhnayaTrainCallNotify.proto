@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28608
 message SnezhnayaTrainCallNotify {
-  uint32 station_id = 8;
+  uint32 track_id = 11;
 }

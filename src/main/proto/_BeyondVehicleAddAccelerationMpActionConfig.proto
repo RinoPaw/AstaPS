@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message _BeyondVehicleAddAccelerationMpActionConfig {
+  float acceleration = 1;
+  BeyondVector3Config direction = 2;
+  float DPGFMLEEEIG = 3;
+}

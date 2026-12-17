@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondNameplateIconConfig.proto";
+import "BeyondNameplateTextFrameConfig.proto";
+
+message BeyondNameplateIndicatorConfig {
+  int32 content_type = 1;
+  BeyondNameplateTextFrameConfig text_frame = 2;
+  BeyondNameplateIconConfig icon = 3;
+}

@@ -31,12 +31,16 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 13;</code>
+     * <code>uint32 point_id = 5;</code>
      * @return The pointId.
      */
     int getPointId();
   }
   /**
+   * <pre>
+   * CmdId: 9407
+   * </pre>
+   *
    * Protobuf type {@code PersonalSceneJumpReq}
    */
   public static final class PersonalSceneJumpReq extends
@@ -78,10 +82,10 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.PersonalSceneJumpReqOuterClass.PersonalSceneJumpReq.class, emu.grasscutter.net.proto.PersonalSceneJumpReqOuterClass.PersonalSceneJumpReq.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 13;
+    public static final int POINT_ID_FIELD_NUMBER = 5;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 13;</code>
+     * <code>uint32 point_id = 5;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pointId_ != 0) {
-        output.writeUInt32(13, pointId_);
+        output.writeUInt32(5, pointId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pointId_);
+          .computeUInt32Size(5, pointId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9407
+     * </pre>
+     *
      * Protobuf type {@code PersonalSceneJumpReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 40: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 13;</code>
+       * <code>uint32 point_id = 5;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 13;</code>
+       * <code>uint32 point_id = 5;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 point_id = 13;</code>
+       * <code>uint32 point_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -482,7 +490,7 @@ public final class PersonalSceneJumpReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032PersonalSceneJumpReq.proto\"(\n\024Personal" +
-      "SceneJumpReq\022\020\n\010point_id\030\r \001(\rB\033\n\031emu.gr" +
+      "SceneJumpReq\022\020\n\010point_id\030\005 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

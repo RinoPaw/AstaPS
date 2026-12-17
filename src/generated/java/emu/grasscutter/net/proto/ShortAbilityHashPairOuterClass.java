@@ -31,16 +31,16 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>sfixed32 ability_config_hash = 5;</code>
+     * @return The abilityConfigHash.
+     */
+    int getAbilityConfigHash();
+
+    /**
      * <code>sfixed32 ability_name_hash = 15;</code>
      * @return The abilityNameHash.
      */
     int getAbilityNameHash();
-
-    /**
-     * <code>sfixed32 ability_config_hash = 13;</code>
-     * @return The abilityConfigHash.
-     */
-    int getAbilityConfigHash();
   }
   /**
    * Protobuf type {@code ShortAbilityHashPair}
@@ -84,6 +84,17 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder.class);
     }
 
+    public static final int ABILITY_CONFIG_HASH_FIELD_NUMBER = 5;
+    private int abilityConfigHash_ = 0;
+    /**
+     * <code>sfixed32 ability_config_hash = 5;</code>
+     * @return The abilityConfigHash.
+     */
+    @java.lang.Override
+    public int getAbilityConfigHash() {
+      return abilityConfigHash_;
+    }
+
     public static final int ABILITY_NAME_HASH_FIELD_NUMBER = 15;
     private int abilityNameHash_ = 0;
     /**
@@ -93,17 +104,6 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getAbilityNameHash() {
       return abilityNameHash_;
-    }
-
-    public static final int ABILITY_CONFIG_HASH_FIELD_NUMBER = 13;
-    private int abilityConfigHash_ = 0;
-    /**
-     * <code>sfixed32 ability_config_hash = 13;</code>
-     * @return The abilityConfigHash.
-     */
-    @java.lang.Override
-    public int getAbilityConfigHash() {
-      return abilityConfigHash_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,7 +121,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (abilityConfigHash_ != 0) {
-        output.writeSFixed32(13, abilityConfigHash_);
+        output.writeSFixed32(5, abilityConfigHash_);
       }
       if (abilityNameHash_ != 0) {
         output.writeSFixed32(15, abilityNameHash_);
@@ -132,7 +132,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (abilityConfigHash_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeSFixed32Size(13, abilityConfigHash_);
+          .computeSFixed32Size(5, abilityConfigHash_);
       }
       if (abilityNameHash_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -162,10 +162,10 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair other = (emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair) obj;
 
-      if (getAbilityNameHash()
-          != other.getAbilityNameHash()) return false;
       if (getAbilityConfigHash()
           != other.getAbilityConfigHash()) return false;
+      if (getAbilityNameHash()
+          != other.getAbilityNameHash()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ABILITY_NAME_HASH_FIELD_NUMBER;
-      hash = (53 * hash) + getAbilityNameHash();
       hash = (37 * hash) + ABILITY_CONFIG_HASH_FIELD_NUMBER;
       hash = (53 * hash) + getAbilityConfigHash();
+      hash = (37 * hash) + ABILITY_NAME_HASH_FIELD_NUMBER;
+      hash = (53 * hash) + getAbilityNameHash();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        abilityNameHash_ = 0;
         abilityConfigHash_ = 0;
+        abilityNameHash_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.abilityNameHash_ = abilityNameHash_;
+          result.abilityConfigHash_ = abilityConfigHash_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.abilityConfigHash_ = abilityConfigHash_;
+          result.abilityNameHash_ = abilityNameHash_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair other) {
         if (other == emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.getDefaultInstance()) return this;
-        if (other.getAbilityNameHash() != 0) {
-          setAbilityNameHash(other.getAbilityNameHash());
-        }
         if (other.getAbilityConfigHash() != 0) {
           setAbilityConfigHash(other.getAbilityConfigHash());
+        }
+        if (other.getAbilityNameHash() != 0) {
+          setAbilityNameHash(other.getAbilityNameHash());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,14 +397,14 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 109: {
+              case 45: {
                 abilityConfigHash_ = input.readSFixed32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 109
+              } // case 45
               case 125: {
                 abilityNameHash_ = input.readSFixed32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 125
               default: {
@@ -424,6 +424,38 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int abilityConfigHash_ ;
+      /**
+       * <code>sfixed32 ability_config_hash = 5;</code>
+       * @return The abilityConfigHash.
+       */
+      @java.lang.Override
+      public int getAbilityConfigHash() {
+        return abilityConfigHash_;
+      }
+      /**
+       * <code>sfixed32 ability_config_hash = 5;</code>
+       * @param value The abilityConfigHash to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAbilityConfigHash(int value) {
+
+        abilityConfigHash_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>sfixed32 ability_config_hash = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAbilityConfigHash() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        abilityConfigHash_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int abilityNameHash_ ;
       /**
        * <code>sfixed32 ability_name_hash = 15;</code>
@@ -441,7 +473,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       public Builder setAbilityNameHash(int value) {
 
         abilityNameHash_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -450,40 +482,8 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearAbilityNameHash() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        abilityNameHash_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int abilityConfigHash_ ;
-      /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
-       * @return The abilityConfigHash.
-       */
-      @java.lang.Override
-      public int getAbilityConfigHash() {
-        return abilityConfigHash_;
-      }
-      /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
-       * @param value The abilityConfigHash to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAbilityConfigHash(int value) {
-
-        abilityConfigHash_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAbilityConfigHash() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        abilityConfigHash_ = 0;
+        abilityNameHash_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032ShortAbilityHashPair.proto\"N\n\024ShortAbi" +
-      "lityHashPair\022\031\n\021ability_name_hash\030\017 \001(\017\022" +
-      "\033\n\023ability_config_hash\030\r \001(\017B\033\n\031emu.gras" +
+      "lityHashPair\022\033\n\023ability_config_hash\030\005 \001(" +
+      "\017\022\031\n\021ability_name_hash\030\017 \001(\017B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     internal_static_ShortAbilityHashPair_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShortAbilityHashPair_descriptor,
-        new java.lang.String[] { "AbilityNameHash", "AbilityConfigHash", });
+        new java.lang.String[] { "AbilityConfigHash", "AbilityNameHash", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,18 +31,6 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string resource_url_bak = 12;</code>
-     * @return The resourceUrlBak.
-     */
-    java.lang.String getResourceUrlBak();
-    /**
-     * <code>string resource_url_bak = 12;</code>
-     * @return The bytes for resourceUrlBak.
-     */
-    com.google.protobuf.ByteString
-        getResourceUrlBakBytes();
-
-    /**
      * <code>string gateserver_ip = 1;</code>
      * @return The gateserverIp.
      */
@@ -55,31 +43,112 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getGateserverIpBytes();
 
     /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     * @return Whether the nextResVersionConfig field is set.
+     * <code>uint32 gateserver_port = 2;</code>
+     * @return The gateserverPort.
      */
-    boolean hasNextResVersionConfig();
-    /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     * @return The nextResVersionConfig.
-     */
-    emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig();
-    /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     */
-    emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder();
+    int getGateserverPort();
 
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
-     * @return The pNMHGJPJPPF.
+     * <code>string pay_callback_url = 3;</code>
+     * @return The payCallbackUrl.
      */
-    java.lang.String getPNMHGJPJPPF();
+    java.lang.String getPayCallbackUrl();
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
-     * @return The bytes for pNMHGJPJPPF.
+     * <code>string pay_callback_url = 3;</code>
+     * @return The bytes for payCallbackUrl.
      */
     com.google.protobuf.ByteString
-        getPNMHGJPJPPFBytes();
+        getPayCallbackUrlBytes();
+
+    /**
+     * <code>string area_type = 7;</code>
+     * @return The areaType.
+     */
+    java.lang.String getAreaType();
+    /**
+     * <code>string area_type = 7;</code>
+     * @return The bytes for areaType.
+     */
+    com.google.protobuf.ByteString
+        getAreaTypeBytes();
+
+    /**
+     * <code>string resource_url = 8;</code>
+     * @return The resourceUrl.
+     */
+    java.lang.String getResourceUrl();
+    /**
+     * <code>string resource_url = 8;</code>
+     * @return The bytes for resourceUrl.
+     */
+    com.google.protobuf.ByteString
+        getResourceUrlBytes();
+
+    /**
+     * <code>string data_url = 9;</code>
+     * @return The dataUrl.
+     */
+    java.lang.String getDataUrl();
+    /**
+     * <code>string data_url = 9;</code>
+     * @return The bytes for dataUrl.
+     */
+    com.google.protobuf.ByteString
+        getDataUrlBytes();
+
+    /**
+     * <code>string feedback_url = 10;</code>
+     * @return The feedbackUrl.
+     */
+    java.lang.String getFeedbackUrl();
+    /**
+     * <code>string feedback_url = 10;</code>
+     * @return The bytes for feedbackUrl.
+     */
+    com.google.protobuf.ByteString
+        getFeedbackUrlBytes();
+
+    /**
+     * <code>string bulletin_url = 11;</code>
+     * @return The bulletinUrl.
+     */
+    java.lang.String getBulletinUrl();
+    /**
+     * <code>string bulletin_url = 11;</code>
+     * @return The bytes for bulletinUrl.
+     */
+    com.google.protobuf.ByteString
+        getBulletinUrlBytes();
+
+    /**
+     * <code>string resource_url_bak = 12;</code>
+     * @return The resourceUrlBak.
+     */
+    java.lang.String getResourceUrlBak();
+    /**
+     * <code>string resource_url_bak = 12;</code>
+     * @return The bytes for resourceUrlBak.
+     */
+    com.google.protobuf.ByteString
+        getResourceUrlBakBytes();
+
+    /**
+     * <code>string data_url_bak = 13;</code>
+     * @return The dataUrlBak.
+     */
+    java.lang.String getDataUrlBak();
+    /**
+     * <code>string data_url_bak = 13;</code>
+     * @return The bytes for dataUrlBak.
+     */
+    com.google.protobuf.ByteString
+        getDataUrlBakBytes();
+
+    /**
+     * <code>uint32 client_data_version = 14;</code>
+     * @return The clientDataVersion.
+     */
+    int getClientDataVersion();
 
     /**
      * <code>string handbook_url = 16;</code>
@@ -94,28 +163,34 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getHandbookUrlBytes();
 
     /**
-     * <code>string GPLMEKCGBIL = 40;</code>
-     * @return The gPLMEKCGBIL.
+     * <code>uint32 client_silence_data_version = 18;</code>
+     * @return The clientSilenceDataVersion.
      */
-    java.lang.String getGPLMEKCGBIL();
-    /**
-     * <code>string GPLMEKCGBIL = 40;</code>
-     * @return The bytes for gPLMEKCGBIL.
-     */
-    com.google.protobuf.ByteString
-        getGPLMEKCGBILBytes();
+    int getClientSilenceDataVersion();
 
     /**
-     * <code>string client_silence_version_suffix = 27;</code>
-     * @return The clientSilenceVersionSuffix.
+     * <code>string client_data_md5 = 19;</code>
+     * @return The clientDataMd5.
      */
-    java.lang.String getClientSilenceVersionSuffix();
+    java.lang.String getClientDataMd5();
     /**
-     * <code>string client_silence_version_suffix = 27;</code>
-     * @return The bytes for clientSilenceVersionSuffix.
+     * <code>string client_data_md5 = 19;</code>
+     * @return The bytes for clientDataMd5.
      */
     com.google.protobuf.ByteString
-        getClientSilenceVersionSuffixBytes();
+        getClientDataMd5Bytes();
+
+    /**
+     * <code>string client_silence_data_md5 = 20;</code>
+     * @return The clientSilenceDataMd5.
+     */
+    java.lang.String getClientSilenceDataMd5();
+    /**
+     * <code>string client_silence_data_md5 = 20;</code>
+     * @return The bytes for clientSilenceDataMd5.
+     */
+    com.google.protobuf.ByteString
+        getClientSilenceDataMd5Bytes();
 
     /**
      * <code>.ResVersionConfig res_version_config = 22;</code>
@@ -133,112 +208,10 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder();
 
     /**
-     * <code>string client_version_suffix = 26;</code>
-     * @return The clientVersionSuffix.
+     * <code>bytes secret_key = 23;</code>
+     * @return The secretKey.
      */
-    java.lang.String getClientVersionSuffix();
-    /**
-     * <code>string client_version_suffix = 26;</code>
-     * @return The bytes for clientVersionSuffix.
-     */
-    com.google.protobuf.ByteString
-        getClientVersionSuffixBytes();
-
-    /**
-     * <code>string area_type = 7;</code>
-     * @return The areaType.
-     */
-    java.lang.String getAreaType();
-    /**
-     * <code>string area_type = 7;</code>
-     * @return The bytes for areaType.
-     */
-    com.google.protobuf.ByteString
-        getAreaTypeBytes();
-
-    /**
-     * <code>string pay_callback_url = 3;</code>
-     * @return The payCallbackUrl.
-     */
-    java.lang.String getPayCallbackUrl();
-    /**
-     * <code>string pay_callback_url = 3;</code>
-     * @return The bytes for payCallbackUrl.
-     */
-    com.google.protobuf.ByteString
-        getPayCallbackUrlBytes();
-
-    /**
-     * <code>string data_url = 9;</code>
-     * @return The dataUrl.
-     */
-    java.lang.String getDataUrl();
-    /**
-     * <code>string data_url = 9;</code>
-     * @return The bytes for dataUrl.
-     */
-    com.google.protobuf.ByteString
-        getDataUrlBytes();
-
-    /**
-     * <code>string bulletin_url = 11;</code>
-     * @return The bulletinUrl.
-     */
-    java.lang.String getBulletinUrl();
-    /**
-     * <code>string bulletin_url = 11;</code>
-     * @return The bytes for bulletinUrl.
-     */
-    com.google.protobuf.ByteString
-        getBulletinUrlBytes();
-
-    /**
-     * <code>string client_silence_data_md5 = 20;</code>
-     * @return The clientSilenceDataMd5.
-     */
-    java.lang.String getClientSilenceDataMd5();
-    /**
-     * <code>string client_silence_data_md5 = 20;</code>
-     * @return The bytes for clientSilenceDataMd5.
-     */
-    com.google.protobuf.ByteString
-        getClientSilenceDataMd5Bytes();
-
-    /**
-     * <code>string KJNKNEHJMDA = 46;</code>
-     * @return The kJNKNEHJMDA.
-     */
-    java.lang.String getKJNKNEHJMDA();
-    /**
-     * <code>string KJNKNEHJMDA = 46;</code>
-     * @return The bytes for kJNKNEHJMDA.
-     */
-    com.google.protobuf.ByteString
-        getKJNKNEHJMDABytes();
-
-    /**
-     * <code>string data_url_bak = 13;</code>
-     * @return The dataUrlBak.
-     */
-    java.lang.String getDataUrlBak();
-    /**
-     * <code>string data_url_bak = 13;</code>
-     * @return The bytes for dataUrlBak.
-     */
-    com.google.protobuf.ByteString
-        getDataUrlBakBytes();
-
-    /**
-     * <code>string privacy_policy_url = 33;</code>
-     * @return The privacyPolicyUrl.
-     */
-    java.lang.String getPrivacyPolicyUrl();
-    /**
-     * <code>string privacy_policy_url = 33;</code>
-     * @return The bytes for privacyPolicyUrl.
-     */
-    com.google.protobuf.ByteString
-        getPrivacyPolicyUrlBytes();
+    com.google.protobuf.ByteString getSecretKey();
 
     /**
      * <code>string official_community_url = 24;</code>
@@ -253,6 +226,48 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getOfficialCommunityUrlBytes();
 
     /**
+     * <code>string client_version_suffix = 26;</code>
+     * @return The clientVersionSuffix.
+     */
+    java.lang.String getClientVersionSuffix();
+    /**
+     * <code>string client_version_suffix = 26;</code>
+     * @return The bytes for clientVersionSuffix.
+     */
+    com.google.protobuf.ByteString
+        getClientVersionSuffixBytes();
+
+    /**
+     * <code>string client_silence_version_suffix = 27;</code>
+     * @return The clientSilenceVersionSuffix.
+     */
+    java.lang.String getClientSilenceVersionSuffix();
+    /**
+     * <code>string client_silence_version_suffix = 27;</code>
+     * @return The bytes for clientSilenceVersionSuffix.
+     */
+    com.google.protobuf.ByteString
+        getClientSilenceVersionSuffixBytes();
+
+    /**
+     * <code>bool use_gateserver_domain_name = 28;</code>
+     * @return The useGateserverDomainName.
+     */
+    boolean getUseGateserverDomainName();
+
+    /**
+     * <code>string gateserver_domain_name = 29;</code>
+     * @return The gateserverDomainName.
+     */
+    java.lang.String getGateserverDomainName();
+    /**
+     * <code>string gateserver_domain_name = 29;</code>
+     * @return The bytes for gateserverDomainName.
+     */
+    com.google.protobuf.ByteString
+        getGateserverDomainNameBytes();
+
+    /**
      * <code>string user_center_url = 30;</code>
      * @return The userCenterUrl.
      */
@@ -263,156 +278,6 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
      */
     com.google.protobuf.ByteString
         getUserCenterUrlBytes();
-
-    /**
-     * <code>string NKEJHLNPODC = 44;</code>
-     * @return The nKEJHLNPODC.
-     */
-    java.lang.String getNKEJHLNPODC();
-    /**
-     * <code>string NKEJHLNPODC = 44;</code>
-     * @return The bytes for nKEJHLNPODC.
-     */
-    com.google.protobuf.ByteString
-        getNKEJHLNPODCBytes();
-
-    /**
-     * <code>string game_biz = 36;</code>
-     * @return The gameBiz.
-     */
-    java.lang.String getGameBiz();
-    /**
-     * <code>string game_biz = 36;</code>
-     * @return The bytes for gameBiz.
-     */
-    com.google.protobuf.ByteString
-        getGameBizBytes();
-
-    /**
-     * <code>string KNPIODMJIID = 42;</code>
-     * @return The kNPIODMJIID.
-     */
-    java.lang.String getKNPIODMJIID();
-    /**
-     * <code>string KNPIODMJIID = 42;</code>
-     * @return The bytes for kNPIODMJIID.
-     */
-    com.google.protobuf.ByteString
-        getKNPIODMJIIDBytes();
-
-    /**
-     * <code>string client_data_md5 = 19;</code>
-     * @return The clientDataMd5.
-     */
-    java.lang.String getClientDataMd5();
-    /**
-     * <code>string client_data_md5 = 19;</code>
-     * @return The bytes for clientDataMd5.
-     */
-    com.google.protobuf.ByteString
-        getClientDataMd5Bytes();
-
-    /**
-     * <code>string GEHCCAFMAML = 45;</code>
-     * @return The gEHCCAFMAML.
-     */
-    java.lang.String getGEHCCAFMAML();
-    /**
-     * <code>string GEHCCAFMAML = 45;</code>
-     * @return The bytes for gEHCCAFMAML.
-     */
-    com.google.protobuf.ByteString
-        getGEHCCAFMAMLBytes();
-
-    /**
-     * <code>string feedback_url = 10;</code>
-     * @return The feedbackUrl.
-     */
-    java.lang.String getFeedbackUrl();
-    /**
-     * <code>string feedback_url = 10;</code>
-     * @return The bytes for feedbackUrl.
-     */
-    com.google.protobuf.ByteString
-        getFeedbackUrlBytes();
-
-    /**
-     * <code>string BHHDFKBGHIL = 41;</code>
-     * @return The bHHDFKBGHIL.
-     */
-    java.lang.String getBHHDFKBGHIL();
-    /**
-     * <code>string BHHDFKBGHIL = 41;</code>
-     * @return The bytes for bHHDFKBGHIL.
-     */
-    com.google.protobuf.ByteString
-        getBHHDFKBGHILBytes();
-
-    /**
-     * <code>string PEPKNNPODEB = 39;</code>
-     * @return The pEPKNNPODEB.
-     */
-    java.lang.String getPEPKNNPODEB();
-    /**
-     * <code>string PEPKNNPODEB = 39;</code>
-     * @return The bytes for pEPKNNPODEB.
-     */
-    com.google.protobuf.ByteString
-        getPEPKNNPODEBBytes();
-
-    /**
-     * <code>bytes secret_key = 23;</code>
-     * @return The secretKey.
-     */
-    com.google.protobuf.ByteString getSecretKey();
-
-    /**
-     * <code>string GEFKKPHEPJE = 43;</code>
-     * @return The gEFKKPHEPJE.
-     */
-    java.lang.String getGEFKKPHEPJE();
-    /**
-     * <code>string GEFKKPHEPJE = 43;</code>
-     * @return The bytes for gEFKKPHEPJE.
-     */
-    com.google.protobuf.ByteString
-        getGEFKKPHEPJEBytes();
-
-    /**
-     * <code>string next_resource_url = 34;</code>
-     * @return The nextResourceUrl.
-     */
-    java.lang.String getNextResourceUrl();
-    /**
-     * <code>string next_resource_url = 34;</code>
-     * @return The bytes for nextResourceUrl.
-     */
-    com.google.protobuf.ByteString
-        getNextResourceUrlBytes();
-
-    /**
-     * <code>string IJJPBBCJFKN = 47;</code>
-     * @return The iJJPBBCJFKN.
-     */
-    java.lang.String getIJJPBBCJFKN();
-    /**
-     * <code>string IJJPBBCJFKN = 47;</code>
-     * @return The bytes for iJJPBBCJFKN.
-     */
-    com.google.protobuf.ByteString
-        getIJJPBBCJFKNBytes();
-
-    /**
-     * <code>string resource_url = 8;</code>
-     * @return The resourceUrl.
-     */
-    java.lang.String getResourceUrl();
-    /**
-     * <code>string resource_url = 8;</code>
-     * @return The bytes for resourceUrl.
-     */
-    com.google.protobuf.ByteString
-        getResourceUrlBytes();
 
     /**
      * <code>string account_bind_url = 31;</code>
@@ -439,52 +304,187 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getCdkeyUrlBytes();
 
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
-     * @return The lMIPNFIMJNA.
+     * <code>string privacy_policy_url = 33;</code>
+     * @return The privacyPolicyUrl.
      */
-    java.lang.String getLMIPNFIMJNA();
+    java.lang.String getPrivacyPolicyUrl();
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
-     * @return The bytes for lMIPNFIMJNA.
+     * <code>string privacy_policy_url = 33;</code>
+     * @return The bytes for privacyPolicyUrl.
      */
     com.google.protobuf.ByteString
-        getLMIPNFIMJNABytes();
+        getPrivacyPolicyUrlBytes();
 
     /**
-     * <code>string gateserver_domain_name = 29;</code>
-     * @return The gateserverDomainName.
+     * <code>string next_resource_url = 34;</code>
+     * @return The nextResourceUrl.
      */
-    java.lang.String getGateserverDomainName();
+    java.lang.String getNextResourceUrl();
     /**
-     * <code>string gateserver_domain_name = 29;</code>
-     * @return The bytes for gateserverDomainName.
+     * <code>string next_resource_url = 34;</code>
+     * @return The bytes for nextResourceUrl.
      */
     com.google.protobuf.ByteString
-        getGateserverDomainNameBytes();
+        getNextResourceUrlBytes();
 
     /**
-     * <code>uint32 client_silence_data_version = 18;</code>
-     * @return The clientSilenceDataVersion.
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     * @return Whether the nextResVersionConfig field is set.
      */
-    int getClientSilenceDataVersion();
+    boolean hasNextResVersionConfig();
+    /**
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     * @return The nextResVersionConfig.
+     */
+    emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig();
+    /**
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     */
+    emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder();
 
     /**
-     * <code>uint32 gateserver_port = 2;</code>
-     * @return The gateserverPort.
+     * <code>string game_biz = 36;</code>
+     * @return The gameBiz.
      */
-    int getGateserverPort();
+    java.lang.String getGameBiz();
+    /**
+     * <code>string game_biz = 36;</code>
+     * @return The bytes for gameBiz.
+     */
+    com.google.protobuf.ByteString
+        getGameBizBytes();
 
     /**
-     * <code>bool use_gateserver_domain_name = 28;</code>
-     * @return The useGateserverDomainName.
+     * <code>string gateserver_ipv6_ip = 37;</code>
+     * @return The gateserverIpv6Ip.
      */
-    boolean getUseGateserverDomainName();
+    java.lang.String getGateserverIpv6Ip();
+    /**
+     * <code>string gateserver_ipv6_ip = 37;</code>
+     * @return The bytes for gateserverIpv6Ip.
+     */
+    com.google.protobuf.ByteString
+        getGateserverIpv6IpBytes();
 
     /**
-     * <code>uint32 client_data_version = 14;</code>
-     * @return The clientDataVersion.
+     * <code>string beyond_download_url = 38;</code>
+     * @return The beyondDownloadUrl.
      */
-    int getClientDataVersion();
+    java.lang.String getBeyondDownloadUrl();
+    /**
+     * <code>string beyond_download_url = 38;</code>
+     * @return The bytes for beyondDownloadUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondDownloadUrlBytes();
+
+    /**
+     * <code>string beyond_fileserver_url = 39;</code>
+     * @return The beyondFileserverUrl.
+     */
+    java.lang.String getBeyondFileserverUrl();
+    /**
+     * <code>string beyond_fileserver_url = 39;</code>
+     * @return The bytes for beyondFileserverUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondFileserverUrlBytes();
+
+    /**
+     * <code>string beyond_profile_picture_url = 40;</code>
+     * @return The beyondProfilePictureUrl.
+     */
+    java.lang.String getBeyondProfilePictureUrl();
+    /**
+     * <code>string beyond_profile_picture_url = 40;</code>
+     * @return The bytes for beyondProfilePictureUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondProfilePictureUrlBytes();
+
+    /**
+     * <code>string beyond_client_front_url = 41;</code>
+     * @return The beyondClientFrontUrl.
+     */
+    java.lang.String getBeyondClientFrontUrl();
+    /**
+     * <code>string beyond_client_front_url = 41;</code>
+     * @return The bytes for beyondClientFrontUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondClientFrontUrlBytes();
+
+    /**
+     * <code>string beyond_client_back_url = 42;</code>
+     * @return The beyondClientBackUrl.
+     */
+    java.lang.String getBeyondClientBackUrl();
+    /**
+     * <code>string beyond_client_back_url = 42;</code>
+     * @return The bytes for beyondClientBackUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondClientBackUrlBytes();
+
+    /**
+     * <code>string beyond_client_static_url = 43;</code>
+     * @return The beyondClientStaticUrl.
+     */
+    java.lang.String getBeyondClientStaticUrl();
+    /**
+     * <code>string beyond_client_static_url = 43;</code>
+     * @return The bytes for beyondClientStaticUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondClientStaticUrlBytes();
+
+    /**
+     * <code>string beyond_client_feedback_url = 44;</code>
+     * @return The beyondClientFeedbackUrl.
+     */
+    java.lang.String getBeyondClientFeedbackUrl();
+    /**
+     * <code>string beyond_client_feedback_url = 44;</code>
+     * @return The bytes for beyondClientFeedbackUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondClientFeedbackUrlBytes();
+
+    /**
+     * <code>string beyond_client_creator_feedback_url = 45;</code>
+     * @return The beyondClientCreatorFeedbackUrl.
+     */
+    java.lang.String getBeyondClientCreatorFeedbackUrl();
+    /**
+     * <code>string beyond_client_creator_feedback_url = 45;</code>
+     * @return The bytes for beyondClientCreatorFeedbackUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondClientCreatorFeedbackUrlBytes();
+
+    /**
+     * <code>string beyond_community_url = 46;</code>
+     * @return The beyondCommunityUrl.
+     */
+    java.lang.String getBeyondCommunityUrl();
+    /**
+     * <code>string beyond_community_url = 46;</code>
+     * @return The bytes for beyondCommunityUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondCommunityUrlBytes();
+
+    /**
+     * <code>string beyond_version_highlight_url = 47;</code>
+     * @return The beyondVersionHighlightUrl.
+     */
+    java.lang.String getBeyondVersionHighlightUrl();
+    /**
+     * <code>string beyond_version_highlight_url = 47;</code>
+     * @return The bytes for beyondVersionHighlightUrl.
+     */
+    com.google.protobuf.ByteString
+        getBeyondVersionHighlightUrlBytes();
   }
   /**
    * Protobuf type {@code RegionInfo}
@@ -508,40 +508,40 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private RegionInfo() {
-      resourceUrlBak_ = "";
       gateserverIp_ = "";
-      pNMHGJPJPPF_ = "";
-      handbookUrl_ = "";
-      gPLMEKCGBIL_ = "";
-      clientSilenceVersionSuffix_ = "";
-      clientVersionSuffix_ = "";
-      areaType_ = "";
       payCallbackUrl_ = "";
-      dataUrl_ = "";
-      bulletinUrl_ = "";
-      clientSilenceDataMd5_ = "";
-      kJNKNEHJMDA_ = "";
-      dataUrlBak_ = "";
-      privacyPolicyUrl_ = "";
-      officialCommunityUrl_ = "";
-      userCenterUrl_ = "";
-      nKEJHLNPODC_ = "";
-      gameBiz_ = "";
-      kNPIODMJIID_ = "";
-      clientDataMd5_ = "";
-      gEHCCAFMAML_ = "";
-      feedbackUrl_ = "";
-      bHHDFKBGHIL_ = "";
-      pEPKNNPODEB_ = "";
-      secretKey_ = com.google.protobuf.ByteString.EMPTY;
-      gEFKKPHEPJE_ = "";
-      nextResourceUrl_ = "";
-      iJJPBBCJFKN_ = "";
+      areaType_ = "";
       resourceUrl_ = "";
+      dataUrl_ = "";
+      feedbackUrl_ = "";
+      bulletinUrl_ = "";
+      resourceUrlBak_ = "";
+      dataUrlBak_ = "";
+      handbookUrl_ = "";
+      clientDataMd5_ = "";
+      clientSilenceDataMd5_ = "";
+      secretKey_ = com.google.protobuf.ByteString.EMPTY;
+      officialCommunityUrl_ = "";
+      clientVersionSuffix_ = "";
+      clientSilenceVersionSuffix_ = "";
+      gateserverDomainName_ = "";
+      userCenterUrl_ = "";
       accountBindUrl_ = "";
       cdkeyUrl_ = "";
-      lMIPNFIMJNA_ = "";
-      gateserverDomainName_ = "";
+      privacyPolicyUrl_ = "";
+      nextResourceUrl_ = "";
+      gameBiz_ = "";
+      gateserverIpv6Ip_ = "";
+      beyondDownloadUrl_ = "";
+      beyondFileserverUrl_ = "";
+      beyondProfilePictureUrl_ = "";
+      beyondClientFrontUrl_ = "";
+      beyondClientBackUrl_ = "";
+      beyondClientStaticUrl_ = "";
+      beyondClientFeedbackUrl_ = "";
+      beyondClientCreatorFeedbackUrl_ = "";
+      beyondCommunityUrl_ = "";
+      beyondVersionHighlightUrl_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -563,45 +563,6 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int RESOURCE_URL_BAK_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object resourceUrlBak_ = "";
-    /**
-     * <code>string resource_url_bak = 12;</code>
-     * @return The resourceUrlBak.
-     */
-    @java.lang.Override
-    public java.lang.String getResourceUrlBak() {
-      java.lang.Object ref = resourceUrlBak_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        resourceUrlBak_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string resource_url_bak = 12;</code>
-     * @return The bytes for resourceUrlBak.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getResourceUrlBakBytes() {
-      java.lang.Object ref = resourceUrlBak_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        resourceUrlBak_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     public static final int GATESERVER_IP_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gateserverIp_ = "";
@@ -641,247 +602,50 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int NEXT_RES_VERSION_CONFIG_FIELD_NUMBER = 35;
-    private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig nextResVersionConfig_;
+    public static final int GATESERVER_PORT_FIELD_NUMBER = 2;
+    private int gateserverPort_ = 0;
     /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     * @return Whether the nextResVersionConfig field is set.
+     * <code>uint32 gateserver_port = 2;</code>
+     * @return The gateserverPort.
      */
     @java.lang.Override
-    public boolean hasNextResVersionConfig() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     * @return The nextResVersionConfig.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig() {
-      return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
-    }
-    /**
-     * <code>.ResVersionConfig next_res_version_config = 35;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
-      return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
+    public int getGateserverPort() {
+      return gateserverPort_;
     }
 
-    public static final int PNMHGJPJPPF_FIELD_NUMBER = 37;
+    public static final int PAY_CALLBACK_URL_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object pNMHGJPJPPF_ = "";
+    private volatile java.lang.Object payCallbackUrl_ = "";
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
-     * @return The pNMHGJPJPPF.
+     * <code>string pay_callback_url = 3;</code>
+     * @return The payCallbackUrl.
      */
     @java.lang.Override
-    public java.lang.String getPNMHGJPJPPF() {
-      java.lang.Object ref = pNMHGJPJPPF_;
+    public java.lang.String getPayCallbackUrl() {
+      java.lang.Object ref = payCallbackUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        pNMHGJPJPPF_ = s;
+        payCallbackUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
-     * @return The bytes for pNMHGJPJPPF.
+     * <code>string pay_callback_url = 3;</code>
+     * @return The bytes for payCallbackUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPNMHGJPJPPFBytes() {
-      java.lang.Object ref = pNMHGJPJPPF_;
+        getPayCallbackUrlBytes() {
+      java.lang.Object ref = payCallbackUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        pNMHGJPJPPF_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int HANDBOOK_URL_FIELD_NUMBER = 16;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object handbookUrl_ = "";
-    /**
-     * <code>string handbook_url = 16;</code>
-     * @return The handbookUrl.
-     */
-    @java.lang.Override
-    public java.lang.String getHandbookUrl() {
-      java.lang.Object ref = handbookUrl_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        handbookUrl_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string handbook_url = 16;</code>
-     * @return The bytes for handbookUrl.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getHandbookUrlBytes() {
-      java.lang.Object ref = handbookUrl_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        handbookUrl_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int GPLMEKCGBIL_FIELD_NUMBER = 40;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object gPLMEKCGBIL_ = "";
-    /**
-     * <code>string GPLMEKCGBIL = 40;</code>
-     * @return The gPLMEKCGBIL.
-     */
-    @java.lang.Override
-    public java.lang.String getGPLMEKCGBIL() {
-      java.lang.Object ref = gPLMEKCGBIL_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        gPLMEKCGBIL_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string GPLMEKCGBIL = 40;</code>
-     * @return The bytes for gPLMEKCGBIL.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getGPLMEKCGBILBytes() {
-      java.lang.Object ref = gPLMEKCGBIL_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        gPLMEKCGBIL_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER = 27;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object clientSilenceVersionSuffix_ = "";
-    /**
-     * <code>string client_silence_version_suffix = 27;</code>
-     * @return The clientSilenceVersionSuffix.
-     */
-    @java.lang.Override
-    public java.lang.String getClientSilenceVersionSuffix() {
-      java.lang.Object ref = clientSilenceVersionSuffix_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        clientSilenceVersionSuffix_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string client_silence_version_suffix = 27;</code>
-     * @return The bytes for clientSilenceVersionSuffix.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getClientSilenceVersionSuffixBytes() {
-      java.lang.Object ref = clientSilenceVersionSuffix_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        clientSilenceVersionSuffix_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int RES_VERSION_CONFIG_FIELD_NUMBER = 22;
-    private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig resVersionConfig_;
-    /**
-     * <code>.ResVersionConfig res_version_config = 22;</code>
-     * @return Whether the resVersionConfig field is set.
-     */
-    @java.lang.Override
-    public boolean hasResVersionConfig() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.ResVersionConfig res_version_config = 22;</code>
-     * @return The resVersionConfig.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig() {
-      return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
-    }
-    /**
-     * <code>.ResVersionConfig res_version_config = 22;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
-      return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
-    }
-
-    public static final int CLIENT_VERSION_SUFFIX_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object clientVersionSuffix_ = "";
-    /**
-     * <code>string client_version_suffix = 26;</code>
-     * @return The clientVersionSuffix.
-     */
-    @java.lang.Override
-    public java.lang.String getClientVersionSuffix() {
-      java.lang.Object ref = clientVersionSuffix_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        clientVersionSuffix_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string client_version_suffix = 26;</code>
-     * @return The bytes for clientVersionSuffix.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getClientVersionSuffixBytes() {
-      java.lang.Object ref = clientVersionSuffix_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        clientVersionSuffix_ = b;
+        payCallbackUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -927,39 +691,39 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int PAY_CALLBACK_URL_FIELD_NUMBER = 3;
+    public static final int RESOURCE_URL_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object payCallbackUrl_ = "";
+    private volatile java.lang.Object resourceUrl_ = "";
     /**
-     * <code>string pay_callback_url = 3;</code>
-     * @return The payCallbackUrl.
+     * <code>string resource_url = 8;</code>
+     * @return The resourceUrl.
      */
     @java.lang.Override
-    public java.lang.String getPayCallbackUrl() {
-      java.lang.Object ref = payCallbackUrl_;
+    public java.lang.String getResourceUrl() {
+      java.lang.Object ref = resourceUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        payCallbackUrl_ = s;
+        resourceUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string pay_callback_url = 3;</code>
-     * @return The bytes for payCallbackUrl.
+     * <code>string resource_url = 8;</code>
+     * @return The bytes for resourceUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPayCallbackUrlBytes() {
-      java.lang.Object ref = payCallbackUrl_;
+        getResourceUrlBytes() {
+      java.lang.Object ref = resourceUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        payCallbackUrl_ = b;
+        resourceUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1005,6 +769,45 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
+    public static final int FEEDBACK_URL_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object feedbackUrl_ = "";
+    /**
+     * <code>string feedback_url = 10;</code>
+     * @return The feedbackUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getFeedbackUrl() {
+      java.lang.Object ref = feedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        feedbackUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string feedback_url = 10;</code>
+     * @return The bytes for feedbackUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFeedbackUrlBytes() {
+      java.lang.Object ref = feedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        feedbackUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int BULLETIN_URL_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bulletinUrl_ = "";
@@ -1044,78 +847,39 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int CLIENT_SILENCE_DATA_MD5_FIELD_NUMBER = 20;
+    public static final int RESOURCE_URL_BAK_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object clientSilenceDataMd5_ = "";
+    private volatile java.lang.Object resourceUrlBak_ = "";
     /**
-     * <code>string client_silence_data_md5 = 20;</code>
-     * @return The clientSilenceDataMd5.
+     * <code>string resource_url_bak = 12;</code>
+     * @return The resourceUrlBak.
      */
     @java.lang.Override
-    public java.lang.String getClientSilenceDataMd5() {
-      java.lang.Object ref = clientSilenceDataMd5_;
+    public java.lang.String getResourceUrlBak() {
+      java.lang.Object ref = resourceUrlBak_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        clientSilenceDataMd5_ = s;
+        resourceUrlBak_ = s;
         return s;
       }
     }
     /**
-     * <code>string client_silence_data_md5 = 20;</code>
-     * @return The bytes for clientSilenceDataMd5.
+     * <code>string resource_url_bak = 12;</code>
+     * @return The bytes for resourceUrlBak.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getClientSilenceDataMd5Bytes() {
-      java.lang.Object ref = clientSilenceDataMd5_;
+        getResourceUrlBakBytes() {
+      java.lang.Object ref = resourceUrlBak_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        clientSilenceDataMd5_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int KJNKNEHJMDA_FIELD_NUMBER = 46;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object kJNKNEHJMDA_ = "";
-    /**
-     * <code>string KJNKNEHJMDA = 46;</code>
-     * @return The kJNKNEHJMDA.
-     */
-    @java.lang.Override
-    public java.lang.String getKJNKNEHJMDA() {
-      java.lang.Object ref = kJNKNEHJMDA_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        kJNKNEHJMDA_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string KJNKNEHJMDA = 46;</code>
-     * @return The bytes for kJNKNEHJMDA.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getKJNKNEHJMDABytes() {
-      java.lang.Object ref = kJNKNEHJMDA_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        kJNKNEHJMDA_ = b;
+        resourceUrlBak_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1161,238 +925,65 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int PRIVACY_POLICY_URL_FIELD_NUMBER = 33;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object privacyPolicyUrl_ = "";
+    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 14;
+    private int clientDataVersion_ = 0;
     /**
-     * <code>string privacy_policy_url = 33;</code>
-     * @return The privacyPolicyUrl.
+     * <code>uint32 client_data_version = 14;</code>
+     * @return The clientDataVersion.
      */
     @java.lang.Override
-    public java.lang.String getPrivacyPolicyUrl() {
-      java.lang.Object ref = privacyPolicyUrl_;
+    public int getClientDataVersion() {
+      return clientDataVersion_;
+    }
+
+    public static final int HANDBOOK_URL_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object handbookUrl_ = "";
+    /**
+     * <code>string handbook_url = 16;</code>
+     * @return The handbookUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getHandbookUrl() {
+      java.lang.Object ref = handbookUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        privacyPolicyUrl_ = s;
+        handbookUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string privacy_policy_url = 33;</code>
-     * @return The bytes for privacyPolicyUrl.
+     * <code>string handbook_url = 16;</code>
+     * @return The bytes for handbookUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPrivacyPolicyUrlBytes() {
-      java.lang.Object ref = privacyPolicyUrl_;
+        getHandbookUrlBytes() {
+      java.lang.Object ref = handbookUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        privacyPolicyUrl_ = b;
+        handbookUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int OFFICIAL_COMMUNITY_URL_FIELD_NUMBER = 24;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object officialCommunityUrl_ = "";
+    public static final int CLIENT_SILENCE_DATA_VERSION_FIELD_NUMBER = 18;
+    private int clientSilenceDataVersion_ = 0;
     /**
-     * <code>string official_community_url = 24;</code>
-     * @return The officialCommunityUrl.
+     * <code>uint32 client_silence_data_version = 18;</code>
+     * @return The clientSilenceDataVersion.
      */
     @java.lang.Override
-    public java.lang.String getOfficialCommunityUrl() {
-      java.lang.Object ref = officialCommunityUrl_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        officialCommunityUrl_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string official_community_url = 24;</code>
-     * @return The bytes for officialCommunityUrl.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOfficialCommunityUrlBytes() {
-      java.lang.Object ref = officialCommunityUrl_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        officialCommunityUrl_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int USER_CENTER_URL_FIELD_NUMBER = 30;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object userCenterUrl_ = "";
-    /**
-     * <code>string user_center_url = 30;</code>
-     * @return The userCenterUrl.
-     */
-    @java.lang.Override
-    public java.lang.String getUserCenterUrl() {
-      java.lang.Object ref = userCenterUrl_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        userCenterUrl_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string user_center_url = 30;</code>
-     * @return The bytes for userCenterUrl.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getUserCenterUrlBytes() {
-      java.lang.Object ref = userCenterUrl_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        userCenterUrl_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int NKEJHLNPODC_FIELD_NUMBER = 44;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object nKEJHLNPODC_ = "";
-    /**
-     * <code>string NKEJHLNPODC = 44;</code>
-     * @return The nKEJHLNPODC.
-     */
-    @java.lang.Override
-    public java.lang.String getNKEJHLNPODC() {
-      java.lang.Object ref = nKEJHLNPODC_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        nKEJHLNPODC_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string NKEJHLNPODC = 44;</code>
-     * @return The bytes for nKEJHLNPODC.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNKEJHLNPODCBytes() {
-      java.lang.Object ref = nKEJHLNPODC_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        nKEJHLNPODC_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int GAME_BIZ_FIELD_NUMBER = 36;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object gameBiz_ = "";
-    /**
-     * <code>string game_biz = 36;</code>
-     * @return The gameBiz.
-     */
-    @java.lang.Override
-    public java.lang.String getGameBiz() {
-      java.lang.Object ref = gameBiz_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        gameBiz_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string game_biz = 36;</code>
-     * @return The bytes for gameBiz.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getGameBizBytes() {
-      java.lang.Object ref = gameBiz_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        gameBiz_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int KNPIODMJIID_FIELD_NUMBER = 42;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object kNPIODMJIID_ = "";
-    /**
-     * <code>string KNPIODMJIID = 42;</code>
-     * @return The kNPIODMJIID.
-     */
-    @java.lang.Override
-    public java.lang.String getKNPIODMJIID() {
-      java.lang.Object ref = kNPIODMJIID_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        kNPIODMJIID_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string KNPIODMJIID = 42;</code>
-     * @return The bytes for kNPIODMJIID.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getKNPIODMJIIDBytes() {
-      java.lang.Object ref = kNPIODMJIID_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        kNPIODMJIID_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getClientSilenceDataVersion() {
+      return clientSilenceDataVersion_;
     }
 
     public static final int CLIENT_DATA_MD5_FIELD_NUMBER = 19;
@@ -1434,160 +1025,69 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int GEHCCAFMAML_FIELD_NUMBER = 45;
+    public static final int CLIENT_SILENCE_DATA_MD5_FIELD_NUMBER = 20;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object gEHCCAFMAML_ = "";
+    private volatile java.lang.Object clientSilenceDataMd5_ = "";
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
-     * @return The gEHCCAFMAML.
+     * <code>string client_silence_data_md5 = 20;</code>
+     * @return The clientSilenceDataMd5.
      */
     @java.lang.Override
-    public java.lang.String getGEHCCAFMAML() {
-      java.lang.Object ref = gEHCCAFMAML_;
+    public java.lang.String getClientSilenceDataMd5() {
+      java.lang.Object ref = clientSilenceDataMd5_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        gEHCCAFMAML_ = s;
+        clientSilenceDataMd5_ = s;
         return s;
       }
     }
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
-     * @return The bytes for gEHCCAFMAML.
+     * <code>string client_silence_data_md5 = 20;</code>
+     * @return The bytes for clientSilenceDataMd5.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getGEHCCAFMAMLBytes() {
-      java.lang.Object ref = gEHCCAFMAML_;
+        getClientSilenceDataMd5Bytes() {
+      java.lang.Object ref = clientSilenceDataMd5_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        gEHCCAFMAML_ = b;
+        clientSilenceDataMd5_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int FEEDBACK_URL_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object feedbackUrl_ = "";
+    public static final int RES_VERSION_CONFIG_FIELD_NUMBER = 22;
+    private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig resVersionConfig_;
     /**
-     * <code>string feedback_url = 10;</code>
-     * @return The feedbackUrl.
+     * <code>.ResVersionConfig res_version_config = 22;</code>
+     * @return Whether the resVersionConfig field is set.
      */
     @java.lang.Override
-    public java.lang.String getFeedbackUrl() {
-      java.lang.Object ref = feedbackUrl_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        feedbackUrl_ = s;
-        return s;
-      }
+    public boolean hasResVersionConfig() {
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>string feedback_url = 10;</code>
-     * @return The bytes for feedbackUrl.
+     * <code>.ResVersionConfig res_version_config = 22;</code>
+     * @return The resVersionConfig.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getFeedbackUrlBytes() {
-      java.lang.Object ref = feedbackUrl_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        feedbackUrl_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int BHHDFKBGHIL_FIELD_NUMBER = 41;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object bHHDFKBGHIL_ = "";
-    /**
-     * <code>string BHHDFKBGHIL = 41;</code>
-     * @return The bHHDFKBGHIL.
-     */
-    @java.lang.Override
-    public java.lang.String getBHHDFKBGHIL() {
-      java.lang.Object ref = bHHDFKBGHIL_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        bHHDFKBGHIL_ = s;
-        return s;
-      }
+    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig() {
+      return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
     }
     /**
-     * <code>string BHHDFKBGHIL = 41;</code>
-     * @return The bytes for bHHDFKBGHIL.
+     * <code>.ResVersionConfig res_version_config = 22;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getBHHDFKBGHILBytes() {
-      java.lang.Object ref = bHHDFKBGHIL_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        bHHDFKBGHIL_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int PEPKNNPODEB_FIELD_NUMBER = 39;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object pEPKNNPODEB_ = "";
-    /**
-     * <code>string PEPKNNPODEB = 39;</code>
-     * @return The pEPKNNPODEB.
-     */
-    @java.lang.Override
-    public java.lang.String getPEPKNNPODEB() {
-      java.lang.Object ref = pEPKNNPODEB_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        pEPKNNPODEB_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string PEPKNNPODEB = 39;</code>
-     * @return The bytes for pEPKNNPODEB.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPEPKNNPODEBBytes() {
-      java.lang.Object ref = pEPKNNPODEB_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        pEPKNNPODEB_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
+      return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
     }
 
     public static final int SECRET_KEY_FIELD_NUMBER = 23;
@@ -1601,156 +1101,206 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       return secretKey_;
     }
 
-    public static final int GEFKKPHEPJE_FIELD_NUMBER = 43;
+    public static final int OFFICIAL_COMMUNITY_URL_FIELD_NUMBER = 24;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object gEFKKPHEPJE_ = "";
+    private volatile java.lang.Object officialCommunityUrl_ = "";
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
-     * @return The gEFKKPHEPJE.
+     * <code>string official_community_url = 24;</code>
+     * @return The officialCommunityUrl.
      */
     @java.lang.Override
-    public java.lang.String getGEFKKPHEPJE() {
-      java.lang.Object ref = gEFKKPHEPJE_;
+    public java.lang.String getOfficialCommunityUrl() {
+      java.lang.Object ref = officialCommunityUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        gEFKKPHEPJE_ = s;
+        officialCommunityUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
-     * @return The bytes for gEFKKPHEPJE.
+     * <code>string official_community_url = 24;</code>
+     * @return The bytes for officialCommunityUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getGEFKKPHEPJEBytes() {
-      java.lang.Object ref = gEFKKPHEPJE_;
+        getOfficialCommunityUrlBytes() {
+      java.lang.Object ref = officialCommunityUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        gEFKKPHEPJE_ = b;
+        officialCommunityUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int NEXT_RESOURCE_URL_FIELD_NUMBER = 34;
+    public static final int CLIENT_VERSION_SUFFIX_FIELD_NUMBER = 26;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object nextResourceUrl_ = "";
+    private volatile java.lang.Object clientVersionSuffix_ = "";
     /**
-     * <code>string next_resource_url = 34;</code>
-     * @return The nextResourceUrl.
+     * <code>string client_version_suffix = 26;</code>
+     * @return The clientVersionSuffix.
      */
     @java.lang.Override
-    public java.lang.String getNextResourceUrl() {
-      java.lang.Object ref = nextResourceUrl_;
+    public java.lang.String getClientVersionSuffix() {
+      java.lang.Object ref = clientVersionSuffix_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        nextResourceUrl_ = s;
+        clientVersionSuffix_ = s;
         return s;
       }
     }
     /**
-     * <code>string next_resource_url = 34;</code>
-     * @return The bytes for nextResourceUrl.
+     * <code>string client_version_suffix = 26;</code>
+     * @return The bytes for clientVersionSuffix.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNextResourceUrlBytes() {
-      java.lang.Object ref = nextResourceUrl_;
+        getClientVersionSuffixBytes() {
+      java.lang.Object ref = clientVersionSuffix_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        nextResourceUrl_ = b;
+        clientVersionSuffix_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int IJJPBBCJFKN_FIELD_NUMBER = 47;
+    public static final int CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER = 27;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object iJJPBBCJFKN_ = "";
+    private volatile java.lang.Object clientSilenceVersionSuffix_ = "";
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
-     * @return The iJJPBBCJFKN.
+     * <code>string client_silence_version_suffix = 27;</code>
+     * @return The clientSilenceVersionSuffix.
      */
     @java.lang.Override
-    public java.lang.String getIJJPBBCJFKN() {
-      java.lang.Object ref = iJJPBBCJFKN_;
+    public java.lang.String getClientSilenceVersionSuffix() {
+      java.lang.Object ref = clientSilenceVersionSuffix_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        iJJPBBCJFKN_ = s;
+        clientSilenceVersionSuffix_ = s;
         return s;
       }
     }
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
-     * @return The bytes for iJJPBBCJFKN.
+     * <code>string client_silence_version_suffix = 27;</code>
+     * @return The bytes for clientSilenceVersionSuffix.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getIJJPBBCJFKNBytes() {
-      java.lang.Object ref = iJJPBBCJFKN_;
+        getClientSilenceVersionSuffixBytes() {
+      java.lang.Object ref = clientSilenceVersionSuffix_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        iJJPBBCJFKN_ = b;
+        clientSilenceVersionSuffix_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int RESOURCE_URL_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object resourceUrl_ = "";
+    public static final int USE_GATESERVER_DOMAIN_NAME_FIELD_NUMBER = 28;
+    private boolean useGateserverDomainName_ = false;
     /**
-     * <code>string resource_url = 8;</code>
-     * @return The resourceUrl.
+     * <code>bool use_gateserver_domain_name = 28;</code>
+     * @return The useGateserverDomainName.
      */
     @java.lang.Override
-    public java.lang.String getResourceUrl() {
-      java.lang.Object ref = resourceUrl_;
+    public boolean getUseGateserverDomainName() {
+      return useGateserverDomainName_;
+    }
+
+    public static final int GATESERVER_DOMAIN_NAME_FIELD_NUMBER = 29;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gateserverDomainName_ = "";
+    /**
+     * <code>string gateserver_domain_name = 29;</code>
+     * @return The gateserverDomainName.
+     */
+    @java.lang.Override
+    public java.lang.String getGateserverDomainName() {
+      java.lang.Object ref = gateserverDomainName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        resourceUrl_ = s;
+        gateserverDomainName_ = s;
         return s;
       }
     }
     /**
-     * <code>string resource_url = 8;</code>
-     * @return The bytes for resourceUrl.
+     * <code>string gateserver_domain_name = 29;</code>
+     * @return The bytes for gateserverDomainName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getResourceUrlBytes() {
-      java.lang.Object ref = resourceUrl_;
+        getGateserverDomainNameBytes() {
+      java.lang.Object ref = gateserverDomainName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        resourceUrl_ = b;
+        gateserverDomainName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_CENTER_URL_FIELD_NUMBER = 30;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userCenterUrl_ = "";
+    /**
+     * <code>string user_center_url = 30;</code>
+     * @return The userCenterUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getUserCenterUrl() {
+      java.lang.Object ref = userCenterUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userCenterUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_center_url = 30;</code>
+     * @return The bytes for userCenterUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserCenterUrlBytes() {
+      java.lang.Object ref = userCenterUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userCenterUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1835,126 +1385,576 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int LMIPNFIMJNA_FIELD_NUMBER = 38;
+    public static final int PRIVACY_POLICY_URL_FIELD_NUMBER = 33;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object lMIPNFIMJNA_ = "";
+    private volatile java.lang.Object privacyPolicyUrl_ = "";
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
-     * @return The lMIPNFIMJNA.
+     * <code>string privacy_policy_url = 33;</code>
+     * @return The privacyPolicyUrl.
      */
     @java.lang.Override
-    public java.lang.String getLMIPNFIMJNA() {
-      java.lang.Object ref = lMIPNFIMJNA_;
+    public java.lang.String getPrivacyPolicyUrl() {
+      java.lang.Object ref = privacyPolicyUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        lMIPNFIMJNA_ = s;
+        privacyPolicyUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
-     * @return The bytes for lMIPNFIMJNA.
+     * <code>string privacy_policy_url = 33;</code>
+     * @return The bytes for privacyPolicyUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getLMIPNFIMJNABytes() {
-      java.lang.Object ref = lMIPNFIMJNA_;
+        getPrivacyPolicyUrlBytes() {
+      java.lang.Object ref = privacyPolicyUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        lMIPNFIMJNA_ = b;
+        privacyPolicyUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int GATESERVER_DOMAIN_NAME_FIELD_NUMBER = 29;
+    public static final int NEXT_RESOURCE_URL_FIELD_NUMBER = 34;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object gateserverDomainName_ = "";
+    private volatile java.lang.Object nextResourceUrl_ = "";
     /**
-     * <code>string gateserver_domain_name = 29;</code>
-     * @return The gateserverDomainName.
+     * <code>string next_resource_url = 34;</code>
+     * @return The nextResourceUrl.
      */
     @java.lang.Override
-    public java.lang.String getGateserverDomainName() {
-      java.lang.Object ref = gateserverDomainName_;
+    public java.lang.String getNextResourceUrl() {
+      java.lang.Object ref = nextResourceUrl_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        gateserverDomainName_ = s;
+        nextResourceUrl_ = s;
         return s;
       }
     }
     /**
-     * <code>string gateserver_domain_name = 29;</code>
-     * @return The bytes for gateserverDomainName.
+     * <code>string next_resource_url = 34;</code>
+     * @return The bytes for nextResourceUrl.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getGateserverDomainNameBytes() {
-      java.lang.Object ref = gateserverDomainName_;
+        getNextResourceUrlBytes() {
+      java.lang.Object ref = nextResourceUrl_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        gateserverDomainName_ = b;
+        nextResourceUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CLIENT_SILENCE_DATA_VERSION_FIELD_NUMBER = 18;
-    private int clientSilenceDataVersion_ = 0;
+    public static final int NEXT_RES_VERSION_CONFIG_FIELD_NUMBER = 35;
+    private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig nextResVersionConfig_;
     /**
-     * <code>uint32 client_silence_data_version = 18;</code>
-     * @return The clientSilenceDataVersion.
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     * @return Whether the nextResVersionConfig field is set.
      */
     @java.lang.Override
-    public int getClientSilenceDataVersion() {
-      return clientSilenceDataVersion_;
+    public boolean hasNextResVersionConfig() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     * @return The nextResVersionConfig.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig() {
+      return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
+    }
+    /**
+     * <code>.ResVersionConfig next_res_version_config = 35;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
+      return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
     }
 
-    public static final int GATESERVER_PORT_FIELD_NUMBER = 2;
-    private int gateserverPort_ = 0;
+    public static final int GAME_BIZ_FIELD_NUMBER = 36;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gameBiz_ = "";
     /**
-     * <code>uint32 gateserver_port = 2;</code>
-     * @return The gateserverPort.
+     * <code>string game_biz = 36;</code>
+     * @return The gameBiz.
      */
     @java.lang.Override
-    public int getGateserverPort() {
-      return gateserverPort_;
+    public java.lang.String getGameBiz() {
+      java.lang.Object ref = gameBiz_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gameBiz_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string game_biz = 36;</code>
+     * @return The bytes for gameBiz.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGameBizBytes() {
+      java.lang.Object ref = gameBiz_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gameBiz_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int USE_GATESERVER_DOMAIN_NAME_FIELD_NUMBER = 28;
-    private boolean useGateserverDomainName_ = false;
+    public static final int GATESERVER_IPV6_IP_FIELD_NUMBER = 37;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gateserverIpv6Ip_ = "";
     /**
-     * <code>bool use_gateserver_domain_name = 28;</code>
-     * @return The useGateserverDomainName.
+     * <code>string gateserver_ipv6_ip = 37;</code>
+     * @return The gateserverIpv6Ip.
      */
     @java.lang.Override
-    public boolean getUseGateserverDomainName() {
-      return useGateserverDomainName_;
+    public java.lang.String getGateserverIpv6Ip() {
+      java.lang.Object ref = gateserverIpv6Ip_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gateserverIpv6Ip_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string gateserver_ipv6_ip = 37;</code>
+     * @return The bytes for gateserverIpv6Ip.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGateserverIpv6IpBytes() {
+      java.lang.Object ref = gateserverIpv6Ip_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gateserverIpv6Ip_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 14;
-    private int clientDataVersion_ = 0;
+    public static final int BEYOND_DOWNLOAD_URL_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondDownloadUrl_ = "";
     /**
-     * <code>uint32 client_data_version = 14;</code>
-     * @return The clientDataVersion.
+     * <code>string beyond_download_url = 38;</code>
+     * @return The beyondDownloadUrl.
      */
     @java.lang.Override
-    public int getClientDataVersion() {
-      return clientDataVersion_;
+    public java.lang.String getBeyondDownloadUrl() {
+      java.lang.Object ref = beyondDownloadUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondDownloadUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_download_url = 38;</code>
+     * @return The bytes for beyondDownloadUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondDownloadUrlBytes() {
+      java.lang.Object ref = beyondDownloadUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondDownloadUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_FILESERVER_URL_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondFileserverUrl_ = "";
+    /**
+     * <code>string beyond_fileserver_url = 39;</code>
+     * @return The beyondFileserverUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondFileserverUrl() {
+      java.lang.Object ref = beyondFileserverUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondFileserverUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_fileserver_url = 39;</code>
+     * @return The bytes for beyondFileserverUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondFileserverUrlBytes() {
+      java.lang.Object ref = beyondFileserverUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondFileserverUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_PROFILE_PICTURE_URL_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondProfilePictureUrl_ = "";
+    /**
+     * <code>string beyond_profile_picture_url = 40;</code>
+     * @return The beyondProfilePictureUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondProfilePictureUrl() {
+      java.lang.Object ref = beyondProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondProfilePictureUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_profile_picture_url = 40;</code>
+     * @return The bytes for beyondProfilePictureUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondProfilePictureUrlBytes() {
+      java.lang.Object ref = beyondProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondProfilePictureUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_CLIENT_FRONT_URL_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondClientFrontUrl_ = "";
+    /**
+     * <code>string beyond_client_front_url = 41;</code>
+     * @return The beyondClientFrontUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondClientFrontUrl() {
+      java.lang.Object ref = beyondClientFrontUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondClientFrontUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_client_front_url = 41;</code>
+     * @return The bytes for beyondClientFrontUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondClientFrontUrlBytes() {
+      java.lang.Object ref = beyondClientFrontUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondClientFrontUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_CLIENT_BACK_URL_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondClientBackUrl_ = "";
+    /**
+     * <code>string beyond_client_back_url = 42;</code>
+     * @return The beyondClientBackUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondClientBackUrl() {
+      java.lang.Object ref = beyondClientBackUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondClientBackUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_client_back_url = 42;</code>
+     * @return The bytes for beyondClientBackUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondClientBackUrlBytes() {
+      java.lang.Object ref = beyondClientBackUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondClientBackUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_CLIENT_STATIC_URL_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondClientStaticUrl_ = "";
+    /**
+     * <code>string beyond_client_static_url = 43;</code>
+     * @return The beyondClientStaticUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondClientStaticUrl() {
+      java.lang.Object ref = beyondClientStaticUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondClientStaticUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_client_static_url = 43;</code>
+     * @return The bytes for beyondClientStaticUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondClientStaticUrlBytes() {
+      java.lang.Object ref = beyondClientStaticUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondClientStaticUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_CLIENT_FEEDBACK_URL_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondClientFeedbackUrl_ = "";
+    /**
+     * <code>string beyond_client_feedback_url = 44;</code>
+     * @return The beyondClientFeedbackUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondClientFeedbackUrl() {
+      java.lang.Object ref = beyondClientFeedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondClientFeedbackUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_client_feedback_url = 44;</code>
+     * @return The bytes for beyondClientFeedbackUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondClientFeedbackUrlBytes() {
+      java.lang.Object ref = beyondClientFeedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondClientFeedbackUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_CLIENT_CREATOR_FEEDBACK_URL_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondClientCreatorFeedbackUrl_ = "";
+    /**
+     * <code>string beyond_client_creator_feedback_url = 45;</code>
+     * @return The beyondClientCreatorFeedbackUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondClientCreatorFeedbackUrl() {
+      java.lang.Object ref = beyondClientCreatorFeedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondClientCreatorFeedbackUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_client_creator_feedback_url = 45;</code>
+     * @return The bytes for beyondClientCreatorFeedbackUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondClientCreatorFeedbackUrlBytes() {
+      java.lang.Object ref = beyondClientCreatorFeedbackUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondClientCreatorFeedbackUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_COMMUNITY_URL_FIELD_NUMBER = 46;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondCommunityUrl_ = "";
+    /**
+     * <code>string beyond_community_url = 46;</code>
+     * @return The beyondCommunityUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondCommunityUrl() {
+      java.lang.Object ref = beyondCommunityUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondCommunityUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_community_url = 46;</code>
+     * @return The bytes for beyondCommunityUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondCommunityUrlBytes() {
+      java.lang.Object ref = beyondCommunityUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondCommunityUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BEYOND_VERSION_HIGHLIGHT_URL_FIELD_NUMBER = 47;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object beyondVersionHighlightUrl_ = "";
+    /**
+     * <code>string beyond_version_highlight_url = 47;</code>
+     * @return The beyondVersionHighlightUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getBeyondVersionHighlightUrl() {
+      java.lang.Object ref = beyondVersionHighlightUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        beyondVersionHighlightUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string beyond_version_highlight_url = 47;</code>
+     * @return The bytes for beyondVersionHighlightUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBeyondVersionHighlightUrlBytes() {
+      java.lang.Object ref = beyondVersionHighlightUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        beyondVersionHighlightUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2016,7 +2016,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientSilenceDataMd5_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 20, clientSilenceDataMd5_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(22, getResVersionConfig());
       }
       if (!secretKey_.isEmpty()) {
@@ -2052,44 +2052,44 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nextResourceUrl_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 34, nextResourceUrl_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(35, getNextResVersionConfig());
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gameBiz_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 36, gameBiz_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pNMHGJPJPPF_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 37, pNMHGJPJPPF_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gateserverIpv6Ip_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 37, gateserverIpv6Ip_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 38, lMIPNFIMJNA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondDownloadUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 38, beyondDownloadUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 39, pEPKNNPODEB_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondFileserverUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 39, beyondFileserverUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gPLMEKCGBIL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 40, gPLMEKCGBIL_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondProfilePictureUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 40, beyondProfilePictureUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 41, bHHDFKBGHIL_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientFrontUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 41, beyondClientFrontUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kNPIODMJIID_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 42, kNPIODMJIID_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientBackUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 42, beyondClientBackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 43, gEFKKPHEPJE_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientStaticUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 43, beyondClientStaticUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 44, nKEJHLNPODC_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientFeedbackUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 44, beyondClientFeedbackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEHCCAFMAML_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 45, gEHCCAFMAML_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientCreatorFeedbackUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 45, beyondClientCreatorFeedbackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kJNKNEHJMDA_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 46, kJNKNEHJMDA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondCommunityUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 46, beyondCommunityUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iJJPBBCJFKN_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 47, iJJPBBCJFKN_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondVersionHighlightUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 47, beyondVersionHighlightUrl_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2143,7 +2143,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientSilenceDataMd5_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(20, clientSilenceDataMd5_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(22, getResVersionConfig());
       }
@@ -2182,49 +2182,49 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nextResourceUrl_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(34, nextResourceUrl_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(35, getNextResVersionConfig());
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gameBiz_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(36, gameBiz_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pNMHGJPJPPF_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(37, pNMHGJPJPPF_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gateserverIpv6Ip_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(37, gateserverIpv6Ip_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(38, lMIPNFIMJNA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondDownloadUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(38, beyondDownloadUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(39, pEPKNNPODEB_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondFileserverUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(39, beyondFileserverUrl_);
       }
       return size;
     }
     private int computeSerializedSize_1() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gPLMEKCGBIL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(40, gPLMEKCGBIL_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondProfilePictureUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(40, beyondProfilePictureUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(41, bHHDFKBGHIL_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientFrontUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(41, beyondClientFrontUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kNPIODMJIID_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(42, kNPIODMJIID_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientBackUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(42, beyondClientBackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(43, gEFKKPHEPJE_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientStaticUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(43, beyondClientStaticUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(44, nKEJHLNPODC_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientFeedbackUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(44, beyondClientFeedbackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEHCCAFMAML_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(45, gEHCCAFMAML_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondClientCreatorFeedbackUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(45, beyondClientCreatorFeedbackUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kJNKNEHJMDA_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(46, kJNKNEHJMDA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondCommunityUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(46, beyondCommunityUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iJJPBBCJFKN_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(47, iJJPBBCJFKN_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(beyondVersionHighlightUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(47, beyondVersionHighlightUrl_);
       }
       return size;
     }
@@ -2251,92 +2251,92 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo other = (emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo) obj;
 
-      if (!getResourceUrlBak()
-          .equals(other.getResourceUrlBak())) return false;
       if (!getGateserverIp()
           .equals(other.getGateserverIp())) return false;
-      if (hasNextResVersionConfig() != other.hasNextResVersionConfig()) return false;
-      if (hasNextResVersionConfig()) {
-        if (!getNextResVersionConfig()
-            .equals(other.getNextResVersionConfig())) return false;
-      }
-      if (!getPNMHGJPJPPF()
-          .equals(other.getPNMHGJPJPPF())) return false;
+      if (getGateserverPort()
+          != other.getGateserverPort()) return false;
+      if (!getPayCallbackUrl()
+          .equals(other.getPayCallbackUrl())) return false;
+      if (!getAreaType()
+          .equals(other.getAreaType())) return false;
+      if (!getResourceUrl()
+          .equals(other.getResourceUrl())) return false;
+      if (!getDataUrl()
+          .equals(other.getDataUrl())) return false;
+      if (!getFeedbackUrl()
+          .equals(other.getFeedbackUrl())) return false;
+      if (!getBulletinUrl()
+          .equals(other.getBulletinUrl())) return false;
+      if (!getResourceUrlBak()
+          .equals(other.getResourceUrlBak())) return false;
+      if (!getDataUrlBak()
+          .equals(other.getDataUrlBak())) return false;
+      if (getClientDataVersion()
+          != other.getClientDataVersion()) return false;
       if (!getHandbookUrl()
           .equals(other.getHandbookUrl())) return false;
-      if (!getGPLMEKCGBIL()
-          .equals(other.getGPLMEKCGBIL())) return false;
-      if (!getClientSilenceVersionSuffix()
-          .equals(other.getClientSilenceVersionSuffix())) return false;
+      if (getClientSilenceDataVersion()
+          != other.getClientSilenceDataVersion()) return false;
+      if (!getClientDataMd5()
+          .equals(other.getClientDataMd5())) return false;
+      if (!getClientSilenceDataMd5()
+          .equals(other.getClientSilenceDataMd5())) return false;
       if (hasResVersionConfig() != other.hasResVersionConfig()) return false;
       if (hasResVersionConfig()) {
         if (!getResVersionConfig()
             .equals(other.getResVersionConfig())) return false;
       }
-      if (!getClientVersionSuffix()
-          .equals(other.getClientVersionSuffix())) return false;
-      if (!getAreaType()
-          .equals(other.getAreaType())) return false;
-      if (!getPayCallbackUrl()
-          .equals(other.getPayCallbackUrl())) return false;
-      if (!getDataUrl()
-          .equals(other.getDataUrl())) return false;
-      if (!getBulletinUrl()
-          .equals(other.getBulletinUrl())) return false;
-      if (!getClientSilenceDataMd5()
-          .equals(other.getClientSilenceDataMd5())) return false;
-      if (!getKJNKNEHJMDA()
-          .equals(other.getKJNKNEHJMDA())) return false;
-      if (!getDataUrlBak()
-          .equals(other.getDataUrlBak())) return false;
-      if (!getPrivacyPolicyUrl()
-          .equals(other.getPrivacyPolicyUrl())) return false;
-      if (!getOfficialCommunityUrl()
-          .equals(other.getOfficialCommunityUrl())) return false;
-      if (!getUserCenterUrl()
-          .equals(other.getUserCenterUrl())) return false;
-      if (!getNKEJHLNPODC()
-          .equals(other.getNKEJHLNPODC())) return false;
-      if (!getGameBiz()
-          .equals(other.getGameBiz())) return false;
-      if (!getKNPIODMJIID()
-          .equals(other.getKNPIODMJIID())) return false;
-      if (!getClientDataMd5()
-          .equals(other.getClientDataMd5())) return false;
-      if (!getGEHCCAFMAML()
-          .equals(other.getGEHCCAFMAML())) return false;
-      if (!getFeedbackUrl()
-          .equals(other.getFeedbackUrl())) return false;
-      if (!getBHHDFKBGHIL()
-          .equals(other.getBHHDFKBGHIL())) return false;
-      if (!getPEPKNNPODEB()
-          .equals(other.getPEPKNNPODEB())) return false;
       if (!getSecretKey()
           .equals(other.getSecretKey())) return false;
-      if (!getGEFKKPHEPJE()
-          .equals(other.getGEFKKPHEPJE())) return false;
-      if (!getNextResourceUrl()
-          .equals(other.getNextResourceUrl())) return false;
-      if (!getIJJPBBCJFKN()
-          .equals(other.getIJJPBBCJFKN())) return false;
-      if (!getResourceUrl()
-          .equals(other.getResourceUrl())) return false;
+      if (!getOfficialCommunityUrl()
+          .equals(other.getOfficialCommunityUrl())) return false;
+      if (!getClientVersionSuffix()
+          .equals(other.getClientVersionSuffix())) return false;
+      if (!getClientSilenceVersionSuffix()
+          .equals(other.getClientSilenceVersionSuffix())) return false;
+      if (getUseGateserverDomainName()
+          != other.getUseGateserverDomainName()) return false;
+      if (!getGateserverDomainName()
+          .equals(other.getGateserverDomainName())) return false;
+      if (!getUserCenterUrl()
+          .equals(other.getUserCenterUrl())) return false;
       if (!getAccountBindUrl()
           .equals(other.getAccountBindUrl())) return false;
       if (!getCdkeyUrl()
           .equals(other.getCdkeyUrl())) return false;
-      if (!getLMIPNFIMJNA()
-          .equals(other.getLMIPNFIMJNA())) return false;
-      if (!getGateserverDomainName()
-          .equals(other.getGateserverDomainName())) return false;
-      if (getClientSilenceDataVersion()
-          != other.getClientSilenceDataVersion()) return false;
-      if (getGateserverPort()
-          != other.getGateserverPort()) return false;
-      if (getUseGateserverDomainName()
-          != other.getUseGateserverDomainName()) return false;
-      if (getClientDataVersion()
-          != other.getClientDataVersion()) return false;
+      if (!getPrivacyPolicyUrl()
+          .equals(other.getPrivacyPolicyUrl())) return false;
+      if (!getNextResourceUrl()
+          .equals(other.getNextResourceUrl())) return false;
+      if (hasNextResVersionConfig() != other.hasNextResVersionConfig()) return false;
+      if (hasNextResVersionConfig()) {
+        if (!getNextResVersionConfig()
+            .equals(other.getNextResVersionConfig())) return false;
+      }
+      if (!getGameBiz()
+          .equals(other.getGameBiz())) return false;
+      if (!getGateserverIpv6Ip()
+          .equals(other.getGateserverIpv6Ip())) return false;
+      if (!getBeyondDownloadUrl()
+          .equals(other.getBeyondDownloadUrl())) return false;
+      if (!getBeyondFileserverUrl()
+          .equals(other.getBeyondFileserverUrl())) return false;
+      if (!getBeyondProfilePictureUrl()
+          .equals(other.getBeyondProfilePictureUrl())) return false;
+      if (!getBeyondClientFrontUrl()
+          .equals(other.getBeyondClientFrontUrl())) return false;
+      if (!getBeyondClientBackUrl()
+          .equals(other.getBeyondClientBackUrl())) return false;
+      if (!getBeyondClientStaticUrl()
+          .equals(other.getBeyondClientStaticUrl())) return false;
+      if (!getBeyondClientFeedbackUrl()
+          .equals(other.getBeyondClientFeedbackUrl())) return false;
+      if (!getBeyondClientCreatorFeedbackUrl()
+          .equals(other.getBeyondClientCreatorFeedbackUrl())) return false;
+      if (!getBeyondCommunityUrl()
+          .equals(other.getBeyondCommunityUrl())) return false;
+      if (!getBeyondVersionHighlightUrl()
+          .equals(other.getBeyondVersionHighlightUrl())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2348,91 +2348,91 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RESOURCE_URL_BAK_FIELD_NUMBER;
-      hash = (53 * hash) + getResourceUrlBak().hashCode();
       hash = (37 * hash) + GATESERVER_IP_FIELD_NUMBER;
       hash = (53 * hash) + getGateserverIp().hashCode();
-      if (hasNextResVersionConfig()) {
-        hash = (37 * hash) + NEXT_RES_VERSION_CONFIG_FIELD_NUMBER;
-        hash = (53 * hash) + getNextResVersionConfig().hashCode();
-      }
-      hash = (37 * hash) + PNMHGJPJPPF_FIELD_NUMBER;
-      hash = (53 * hash) + getPNMHGJPJPPF().hashCode();
+      hash = (37 * hash) + GATESERVER_PORT_FIELD_NUMBER;
+      hash = (53 * hash) + getGateserverPort();
+      hash = (37 * hash) + PAY_CALLBACK_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getPayCallbackUrl().hashCode();
+      hash = (37 * hash) + AREA_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaType().hashCode();
+      hash = (37 * hash) + RESOURCE_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getResourceUrl().hashCode();
+      hash = (37 * hash) + DATA_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getDataUrl().hashCode();
+      hash = (37 * hash) + FEEDBACK_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getFeedbackUrl().hashCode();
+      hash = (37 * hash) + BULLETIN_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBulletinUrl().hashCode();
+      hash = (37 * hash) + RESOURCE_URL_BAK_FIELD_NUMBER;
+      hash = (53 * hash) + getResourceUrlBak().hashCode();
+      hash = (37 * hash) + DATA_URL_BAK_FIELD_NUMBER;
+      hash = (53 * hash) + getDataUrlBak().hashCode();
+      hash = (37 * hash) + CLIENT_DATA_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getClientDataVersion();
       hash = (37 * hash) + HANDBOOK_URL_FIELD_NUMBER;
       hash = (53 * hash) + getHandbookUrl().hashCode();
-      hash = (37 * hash) + GPLMEKCGBIL_FIELD_NUMBER;
-      hash = (53 * hash) + getGPLMEKCGBIL().hashCode();
-      hash = (37 * hash) + CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSilenceVersionSuffix().hashCode();
+      hash = (37 * hash) + CLIENT_SILENCE_DATA_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSilenceDataVersion();
+      hash = (37 * hash) + CLIENT_DATA_MD5_FIELD_NUMBER;
+      hash = (53 * hash) + getClientDataMd5().hashCode();
+      hash = (37 * hash) + CLIENT_SILENCE_DATA_MD5_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSilenceDataMd5().hashCode();
       if (hasResVersionConfig()) {
         hash = (37 * hash) + RES_VERSION_CONFIG_FIELD_NUMBER;
         hash = (53 * hash) + getResVersionConfig().hashCode();
       }
-      hash = (37 * hash) + CLIENT_VERSION_SUFFIX_FIELD_NUMBER;
-      hash = (53 * hash) + getClientVersionSuffix().hashCode();
-      hash = (37 * hash) + AREA_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getAreaType().hashCode();
-      hash = (37 * hash) + PAY_CALLBACK_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getPayCallbackUrl().hashCode();
-      hash = (37 * hash) + DATA_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getDataUrl().hashCode();
-      hash = (37 * hash) + BULLETIN_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getBulletinUrl().hashCode();
-      hash = (37 * hash) + CLIENT_SILENCE_DATA_MD5_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSilenceDataMd5().hashCode();
-      hash = (37 * hash) + KJNKNEHJMDA_FIELD_NUMBER;
-      hash = (53 * hash) + getKJNKNEHJMDA().hashCode();
-      hash = (37 * hash) + DATA_URL_BAK_FIELD_NUMBER;
-      hash = (53 * hash) + getDataUrlBak().hashCode();
-      hash = (37 * hash) + PRIVACY_POLICY_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getPrivacyPolicyUrl().hashCode();
-      hash = (37 * hash) + OFFICIAL_COMMUNITY_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getOfficialCommunityUrl().hashCode();
-      hash = (37 * hash) + USER_CENTER_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getUserCenterUrl().hashCode();
-      hash = (37 * hash) + NKEJHLNPODC_FIELD_NUMBER;
-      hash = (53 * hash) + getNKEJHLNPODC().hashCode();
-      hash = (37 * hash) + GAME_BIZ_FIELD_NUMBER;
-      hash = (53 * hash) + getGameBiz().hashCode();
-      hash = (37 * hash) + KNPIODMJIID_FIELD_NUMBER;
-      hash = (53 * hash) + getKNPIODMJIID().hashCode();
-      hash = (37 * hash) + CLIENT_DATA_MD5_FIELD_NUMBER;
-      hash = (53 * hash) + getClientDataMd5().hashCode();
-      hash = (37 * hash) + GEHCCAFMAML_FIELD_NUMBER;
-      hash = (53 * hash) + getGEHCCAFMAML().hashCode();
-      hash = (37 * hash) + FEEDBACK_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getFeedbackUrl().hashCode();
-      hash = (37 * hash) + BHHDFKBGHIL_FIELD_NUMBER;
-      hash = (53 * hash) + getBHHDFKBGHIL().hashCode();
-      hash = (37 * hash) + PEPKNNPODEB_FIELD_NUMBER;
-      hash = (53 * hash) + getPEPKNNPODEB().hashCode();
       hash = (37 * hash) + SECRET_KEY_FIELD_NUMBER;
       hash = (53 * hash) + getSecretKey().hashCode();
-      hash = (37 * hash) + GEFKKPHEPJE_FIELD_NUMBER;
-      hash = (53 * hash) + getGEFKKPHEPJE().hashCode();
-      hash = (37 * hash) + NEXT_RESOURCE_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getNextResourceUrl().hashCode();
-      hash = (37 * hash) + IJJPBBCJFKN_FIELD_NUMBER;
-      hash = (53 * hash) + getIJJPBBCJFKN().hashCode();
-      hash = (37 * hash) + RESOURCE_URL_FIELD_NUMBER;
-      hash = (53 * hash) + getResourceUrl().hashCode();
+      hash = (37 * hash) + OFFICIAL_COMMUNITY_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getOfficialCommunityUrl().hashCode();
+      hash = (37 * hash) + CLIENT_VERSION_SUFFIX_FIELD_NUMBER;
+      hash = (53 * hash) + getClientVersionSuffix().hashCode();
+      hash = (37 * hash) + CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSilenceVersionSuffix().hashCode();
+      hash = (37 * hash) + USE_GATESERVER_DOMAIN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getUseGateserverDomainName());
+      hash = (37 * hash) + GATESERVER_DOMAIN_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getGateserverDomainName().hashCode();
+      hash = (37 * hash) + USER_CENTER_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getUserCenterUrl().hashCode();
       hash = (37 * hash) + ACCOUNT_BIND_URL_FIELD_NUMBER;
       hash = (53 * hash) + getAccountBindUrl().hashCode();
       hash = (37 * hash) + CDKEY_URL_FIELD_NUMBER;
       hash = (53 * hash) + getCdkeyUrl().hashCode();
-      hash = (37 * hash) + LMIPNFIMJNA_FIELD_NUMBER;
-      hash = (53 * hash) + getLMIPNFIMJNA().hashCode();
-      hash = (37 * hash) + GATESERVER_DOMAIN_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getGateserverDomainName().hashCode();
-      hash = (37 * hash) + CLIENT_SILENCE_DATA_VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSilenceDataVersion();
-      hash = (37 * hash) + GATESERVER_PORT_FIELD_NUMBER;
-      hash = (53 * hash) + getGateserverPort();
-      hash = (37 * hash) + USE_GATESERVER_DOMAIN_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getUseGateserverDomainName());
-      hash = (37 * hash) + CLIENT_DATA_VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getClientDataVersion();
+      hash = (37 * hash) + PRIVACY_POLICY_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getPrivacyPolicyUrl().hashCode();
+      hash = (37 * hash) + NEXT_RESOURCE_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getNextResourceUrl().hashCode();
+      if (hasNextResVersionConfig()) {
+        hash = (37 * hash) + NEXT_RES_VERSION_CONFIG_FIELD_NUMBER;
+        hash = (53 * hash) + getNextResVersionConfig().hashCode();
+      }
+      hash = (37 * hash) + GAME_BIZ_FIELD_NUMBER;
+      hash = (53 * hash) + getGameBiz().hashCode();
+      hash = (37 * hash) + GATESERVER_IPV6_IP_FIELD_NUMBER;
+      hash = (53 * hash) + getGateserverIpv6Ip().hashCode();
+      hash = (37 * hash) + BEYOND_DOWNLOAD_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondDownloadUrl().hashCode();
+      hash = (37 * hash) + BEYOND_FILESERVER_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondFileserverUrl().hashCode();
+      hash = (37 * hash) + BEYOND_PROFILE_PICTURE_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondProfilePictureUrl().hashCode();
+      hash = (37 * hash) + BEYOND_CLIENT_FRONT_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondClientFrontUrl().hashCode();
+      hash = (37 * hash) + BEYOND_CLIENT_BACK_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondClientBackUrl().hashCode();
+      hash = (37 * hash) + BEYOND_CLIENT_STATIC_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondClientStaticUrl().hashCode();
+      hash = (37 * hash) + BEYOND_CLIENT_FEEDBACK_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondClientFeedbackUrl().hashCode();
+      hash = (37 * hash) + BEYOND_CLIENT_CREATOR_FEEDBACK_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondClientCreatorFeedbackUrl().hashCode();
+      hash = (37 * hash) + BEYOND_COMMUNITY_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondCommunityUrl().hashCode();
+      hash = (37 * hash) + BEYOND_VERSION_HIGHLIGHT_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondVersionHighlightUrl().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2563,8 +2563,8 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetNextResVersionConfigFieldBuilder();
           internalGetResVersionConfigFieldBuilder();
+          internalGetNextResVersionConfigFieldBuilder();
         }
       }
       @java.lang.Override
@@ -2572,54 +2572,54 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
-        resourceUrlBak_ = "";
         gateserverIp_ = "";
-        nextResVersionConfig_ = null;
-        if (nextResVersionConfigBuilder_ != null) {
-          nextResVersionConfigBuilder_.dispose();
-          nextResVersionConfigBuilder_ = null;
-        }
-        pNMHGJPJPPF_ = "";
+        gateserverPort_ = 0;
+        payCallbackUrl_ = "";
+        areaType_ = "";
+        resourceUrl_ = "";
+        dataUrl_ = "";
+        feedbackUrl_ = "";
+        bulletinUrl_ = "";
+        resourceUrlBak_ = "";
+        dataUrlBak_ = "";
+        clientDataVersion_ = 0;
         handbookUrl_ = "";
-        gPLMEKCGBIL_ = "";
-        clientSilenceVersionSuffix_ = "";
+        clientSilenceDataVersion_ = 0;
+        clientDataMd5_ = "";
+        clientSilenceDataMd5_ = "";
         resVersionConfig_ = null;
         if (resVersionConfigBuilder_ != null) {
           resVersionConfigBuilder_.dispose();
           resVersionConfigBuilder_ = null;
         }
-        clientVersionSuffix_ = "";
-        areaType_ = "";
-        payCallbackUrl_ = "";
-        dataUrl_ = "";
-        bulletinUrl_ = "";
-        clientSilenceDataMd5_ = "";
-        kJNKNEHJMDA_ = "";
-        dataUrlBak_ = "";
-        privacyPolicyUrl_ = "";
-        officialCommunityUrl_ = "";
-        userCenterUrl_ = "";
-        nKEJHLNPODC_ = "";
-        gameBiz_ = "";
-        kNPIODMJIID_ = "";
-        clientDataMd5_ = "";
-        gEHCCAFMAML_ = "";
-        feedbackUrl_ = "";
-        bHHDFKBGHIL_ = "";
-        pEPKNNPODEB_ = "";
         secretKey_ = com.google.protobuf.ByteString.EMPTY;
-        gEFKKPHEPJE_ = "";
-        nextResourceUrl_ = "";
-        iJJPBBCJFKN_ = "";
-        resourceUrl_ = "";
+        officialCommunityUrl_ = "";
+        clientVersionSuffix_ = "";
+        clientSilenceVersionSuffix_ = "";
+        useGateserverDomainName_ = false;
+        gateserverDomainName_ = "";
+        userCenterUrl_ = "";
         accountBindUrl_ = "";
         cdkeyUrl_ = "";
-        lMIPNFIMJNA_ = "";
-        gateserverDomainName_ = "";
-        clientSilenceDataVersion_ = 0;
-        gateserverPort_ = 0;
-        useGateserverDomainName_ = false;
-        clientDataVersion_ = 0;
+        privacyPolicyUrl_ = "";
+        nextResourceUrl_ = "";
+        nextResVersionConfig_ = null;
+        if (nextResVersionConfigBuilder_ != null) {
+          nextResVersionConfigBuilder_.dispose();
+          nextResVersionConfigBuilder_ = null;
+        }
+        gameBiz_ = "";
+        gateserverIpv6Ip_ = "";
+        beyondDownloadUrl_ = "";
+        beyondFileserverUrl_ = "";
+        beyondProfilePictureUrl_ = "";
+        beyondClientFrontUrl_ = "";
+        beyondClientBackUrl_ = "";
+        beyondClientStaticUrl_ = "";
+        beyondClientFeedbackUrl_ = "";
+        beyondClientCreatorFeedbackUrl_ = "";
+        beyondCommunityUrl_ = "";
+        beyondVersionHighlightUrl_ = "";
         return this;
       }
 
@@ -2655,107 +2655,107 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.resourceUrlBak_ = resourceUrlBak_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.gateserverIp_ = gateserverIp_;
         }
-        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gateserverPort_ = gateserverPort_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nextResVersionConfig_ = nextResVersionConfigBuilder_ == null
-              ? nextResVersionConfig_
-              : nextResVersionConfigBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.payCallbackUrl_ = payCallbackUrl_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.pNMHGJPJPPF_ = pNMHGJPJPPF_;
+          result.areaType_ = areaType_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.handbookUrl_ = handbookUrl_;
+          result.resourceUrl_ = resourceUrl_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.gPLMEKCGBIL_ = gPLMEKCGBIL_;
+          result.dataUrl_ = dataUrl_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.clientSilenceVersionSuffix_ = clientSilenceVersionSuffix_;
+          result.feedbackUrl_ = feedbackUrl_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.bulletinUrl_ = bulletinUrl_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.resourceUrlBak_ = resourceUrlBak_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.dataUrlBak_ = dataUrlBak_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.clientDataVersion_ = clientDataVersion_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.handbookUrl_ = handbookUrl_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.clientSilenceDataVersion_ = clientSilenceDataVersion_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.clientDataMd5_ = clientDataMd5_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.clientSilenceDataMd5_ = clientSilenceDataMd5_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.resVersionConfig_ = resVersionConfigBuilder_ == null
               ? resVersionConfig_
               : resVersionConfigBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.clientVersionSuffix_ = clientVersionSuffix_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.areaType_ = areaType_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.payCallbackUrl_ = payCallbackUrl_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.dataUrl_ = dataUrl_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.bulletinUrl_ = bulletinUrl_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.clientSilenceDataMd5_ = clientSilenceDataMd5_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.kJNKNEHJMDA_ = kJNKNEHJMDA_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.dataUrlBak_ = dataUrlBak_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.privacyPolicyUrl_ = privacyPolicyUrl_;
+          result.secretKey_ = secretKey_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
           result.officialCommunityUrl_ = officialCommunityUrl_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.userCenterUrl_ = userCenterUrl_;
+          result.clientVersionSuffix_ = clientVersionSuffix_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.nKEJHLNPODC_ = nKEJHLNPODC_;
+          result.clientSilenceVersionSuffix_ = clientSilenceVersionSuffix_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.gameBiz_ = gameBiz_;
+          result.useGateserverDomainName_ = useGateserverDomainName_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.kNPIODMJIID_ = kNPIODMJIID_;
+          result.gateserverDomainName_ = gateserverDomainName_;
         }
         if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.clientDataMd5_ = clientDataMd5_;
+          result.userCenterUrl_ = userCenterUrl_;
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.gEHCCAFMAML_ = gEHCCAFMAML_;
+          result.accountBindUrl_ = accountBindUrl_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.feedbackUrl_ = feedbackUrl_;
+          result.cdkeyUrl_ = cdkeyUrl_;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.bHHDFKBGHIL_ = bHHDFKBGHIL_;
+          result.privacyPolicyUrl_ = privacyPolicyUrl_;
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.pEPKNNPODEB_ = pEPKNNPODEB_;
-        }
-        if (((from_bitField0_ & 0x08000000) != 0)) {
-          result.secretKey_ = secretKey_;
-        }
-        if (((from_bitField0_ & 0x10000000) != 0)) {
-          result.gEFKKPHEPJE_ = gEFKKPHEPJE_;
-        }
-        if (((from_bitField0_ & 0x20000000) != 0)) {
           result.nextResourceUrl_ = nextResourceUrl_;
         }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.nextResVersionConfig_ = nextResVersionConfigBuilder_ == null
+              ? nextResVersionConfig_
+              : nextResVersionConfigBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          result.gameBiz_ = gameBiz_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          result.gateserverIpv6Ip_ = gateserverIpv6Ip_;
+        }
         if (((from_bitField0_ & 0x40000000) != 0)) {
-          result.iJJPBBCJFKN_ = iJJPBBCJFKN_;
+          result.beyondDownloadUrl_ = beyondDownloadUrl_;
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
-          result.resourceUrl_ = resourceUrl_;
+          result.beyondFileserverUrl_ = beyondFileserverUrl_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -2763,28 +2763,28 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial1(emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo result) {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
-          result.accountBindUrl_ = accountBindUrl_;
+          result.beyondProfilePictureUrl_ = beyondProfilePictureUrl_;
         }
         if (((from_bitField1_ & 0x00000002) != 0)) {
-          result.cdkeyUrl_ = cdkeyUrl_;
+          result.beyondClientFrontUrl_ = beyondClientFrontUrl_;
         }
         if (((from_bitField1_ & 0x00000004) != 0)) {
-          result.lMIPNFIMJNA_ = lMIPNFIMJNA_;
+          result.beyondClientBackUrl_ = beyondClientBackUrl_;
         }
         if (((from_bitField1_ & 0x00000008) != 0)) {
-          result.gateserverDomainName_ = gateserverDomainName_;
+          result.beyondClientStaticUrl_ = beyondClientStaticUrl_;
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {
-          result.clientSilenceDataVersion_ = clientSilenceDataVersion_;
+          result.beyondClientFeedbackUrl_ = beyondClientFeedbackUrl_;
         }
         if (((from_bitField1_ & 0x00000020) != 0)) {
-          result.gateserverPort_ = gateserverPort_;
+          result.beyondClientCreatorFeedbackUrl_ = beyondClientCreatorFeedbackUrl_;
         }
         if (((from_bitField1_ & 0x00000040) != 0)) {
-          result.useGateserverDomainName_ = useGateserverDomainName_;
+          result.beyondCommunityUrl_ = beyondCommunityUrl_;
         }
         if (((from_bitField1_ & 0x00000080) != 0)) {
-          result.clientDataVersion_ = clientDataVersion_;
+          result.beyondVersionHighlightUrl_ = beyondVersionHighlightUrl_;
         }
       }
 
@@ -2800,191 +2800,191 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo other) {
         if (other == emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo.getDefaultInstance()) return this;
-        if (!other.getResourceUrlBak().isEmpty()) {
-          resourceUrlBak_ = other.resourceUrlBak_;
+        if (!other.getGateserverIp().isEmpty()) {
+          gateserverIp_ = other.gateserverIp_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getGateserverIp().isEmpty()) {
-          gateserverIp_ = other.gateserverIp_;
-          bitField0_ |= 0x00000002;
+        if (other.getGateserverPort() != 0) {
+          setGateserverPort(other.getGateserverPort());
+        }
+        if (!other.getPayCallbackUrl().isEmpty()) {
+          payCallbackUrl_ = other.payCallbackUrl_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.hasNextResVersionConfig()) {
-          mergeNextResVersionConfig(other.getNextResVersionConfig());
-        }
-        if (!other.getPNMHGJPJPPF().isEmpty()) {
-          pNMHGJPJPPF_ = other.pNMHGJPJPPF_;
+        if (!other.getAreaType().isEmpty()) {
+          areaType_ = other.areaType_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getHandbookUrl().isEmpty()) {
-          handbookUrl_ = other.handbookUrl_;
+        if (!other.getResourceUrl().isEmpty()) {
+          resourceUrl_ = other.resourceUrl_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getGPLMEKCGBIL().isEmpty()) {
-          gPLMEKCGBIL_ = other.gPLMEKCGBIL_;
+        if (!other.getDataUrl().isEmpty()) {
+          dataUrl_ = other.dataUrl_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getClientSilenceVersionSuffix().isEmpty()) {
-          clientSilenceVersionSuffix_ = other.clientSilenceVersionSuffix_;
+        if (!other.getFeedbackUrl().isEmpty()) {
+          feedbackUrl_ = other.feedbackUrl_;
           bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getBulletinUrl().isEmpty()) {
+          bulletinUrl_ = other.bulletinUrl_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getResourceUrlBak().isEmpty()) {
+          resourceUrlBak_ = other.resourceUrlBak_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getDataUrlBak().isEmpty()) {
+          dataUrlBak_ = other.dataUrlBak_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.getClientDataVersion() != 0) {
+          setClientDataVersion(other.getClientDataVersion());
+        }
+        if (!other.getHandbookUrl().isEmpty()) {
+          handbookUrl_ = other.handbookUrl_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (other.getClientSilenceDataVersion() != 0) {
+          setClientSilenceDataVersion(other.getClientSilenceDataVersion());
+        }
+        if (!other.getClientDataMd5().isEmpty()) {
+          clientDataMd5_ = other.clientDataMd5_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getClientSilenceDataMd5().isEmpty()) {
+          clientSilenceDataMd5_ = other.clientSilenceDataMd5_;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (other.hasResVersionConfig()) {
           mergeResVersionConfig(other.getResVersionConfig());
         }
-        if (!other.getClientVersionSuffix().isEmpty()) {
-          clientVersionSuffix_ = other.clientVersionSuffix_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        if (!other.getAreaType().isEmpty()) {
-          areaType_ = other.areaType_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        if (!other.getPayCallbackUrl().isEmpty()) {
-          payCallbackUrl_ = other.payCallbackUrl_;
-          bitField0_ |= 0x00000400;
-          onChanged();
-        }
-        if (!other.getDataUrl().isEmpty()) {
-          dataUrl_ = other.dataUrl_;
-          bitField0_ |= 0x00000800;
-          onChanged();
-        }
-        if (!other.getBulletinUrl().isEmpty()) {
-          bulletinUrl_ = other.bulletinUrl_;
-          bitField0_ |= 0x00001000;
-          onChanged();
-        }
-        if (!other.getClientSilenceDataMd5().isEmpty()) {
-          clientSilenceDataMd5_ = other.clientSilenceDataMd5_;
-          bitField0_ |= 0x00002000;
-          onChanged();
-        }
-        if (!other.getKJNKNEHJMDA().isEmpty()) {
-          kJNKNEHJMDA_ = other.kJNKNEHJMDA_;
-          bitField0_ |= 0x00004000;
-          onChanged();
-        }
-        if (!other.getDataUrlBak().isEmpty()) {
-          dataUrlBak_ = other.dataUrlBak_;
-          bitField0_ |= 0x00008000;
-          onChanged();
-        }
-        if (!other.getPrivacyPolicyUrl().isEmpty()) {
-          privacyPolicyUrl_ = other.privacyPolicyUrl_;
-          bitField0_ |= 0x00010000;
-          onChanged();
+        if (!other.getSecretKey().isEmpty()) {
+          setSecretKey(other.getSecretKey());
         }
         if (!other.getOfficialCommunityUrl().isEmpty()) {
           officialCommunityUrl_ = other.officialCommunityUrl_;
           bitField0_ |= 0x00020000;
           onChanged();
         }
-        if (!other.getUserCenterUrl().isEmpty()) {
-          userCenterUrl_ = other.userCenterUrl_;
+        if (!other.getClientVersionSuffix().isEmpty()) {
+          clientVersionSuffix_ = other.clientVersionSuffix_;
           bitField0_ |= 0x00040000;
           onChanged();
         }
-        if (!other.getNKEJHLNPODC().isEmpty()) {
-          nKEJHLNPODC_ = other.nKEJHLNPODC_;
+        if (!other.getClientSilenceVersionSuffix().isEmpty()) {
+          clientSilenceVersionSuffix_ = other.clientSilenceVersionSuffix_;
           bitField0_ |= 0x00080000;
           onChanged();
-        }
-        if (!other.getGameBiz().isEmpty()) {
-          gameBiz_ = other.gameBiz_;
-          bitField0_ |= 0x00100000;
-          onChanged();
-        }
-        if (!other.getKNPIODMJIID().isEmpty()) {
-          kNPIODMJIID_ = other.kNPIODMJIID_;
-          bitField0_ |= 0x00200000;
-          onChanged();
-        }
-        if (!other.getClientDataMd5().isEmpty()) {
-          clientDataMd5_ = other.clientDataMd5_;
-          bitField0_ |= 0x00400000;
-          onChanged();
-        }
-        if (!other.getGEHCCAFMAML().isEmpty()) {
-          gEHCCAFMAML_ = other.gEHCCAFMAML_;
-          bitField0_ |= 0x00800000;
-          onChanged();
-        }
-        if (!other.getFeedbackUrl().isEmpty()) {
-          feedbackUrl_ = other.feedbackUrl_;
-          bitField0_ |= 0x01000000;
-          onChanged();
-        }
-        if (!other.getBHHDFKBGHIL().isEmpty()) {
-          bHHDFKBGHIL_ = other.bHHDFKBGHIL_;
-          bitField0_ |= 0x02000000;
-          onChanged();
-        }
-        if (!other.getPEPKNNPODEB().isEmpty()) {
-          pEPKNNPODEB_ = other.pEPKNNPODEB_;
-          bitField0_ |= 0x04000000;
-          onChanged();
-        }
-        if (!other.getSecretKey().isEmpty()) {
-          setSecretKey(other.getSecretKey());
-        }
-        if (!other.getGEFKKPHEPJE().isEmpty()) {
-          gEFKKPHEPJE_ = other.gEFKKPHEPJE_;
-          bitField0_ |= 0x10000000;
-          onChanged();
-        }
-        if (!other.getNextResourceUrl().isEmpty()) {
-          nextResourceUrl_ = other.nextResourceUrl_;
-          bitField0_ |= 0x20000000;
-          onChanged();
-        }
-        if (!other.getIJJPBBCJFKN().isEmpty()) {
-          iJJPBBCJFKN_ = other.iJJPBBCJFKN_;
-          bitField0_ |= 0x40000000;
-          onChanged();
-        }
-        if (!other.getResourceUrl().isEmpty()) {
-          resourceUrl_ = other.resourceUrl_;
-          bitField0_ |= 0x80000000;
-          onChanged();
-        }
-        if (!other.getAccountBindUrl().isEmpty()) {
-          accountBindUrl_ = other.accountBindUrl_;
-          bitField1_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getCdkeyUrl().isEmpty()) {
-          cdkeyUrl_ = other.cdkeyUrl_;
-          bitField1_ |= 0x00000002;
-          onChanged();
-        }
-        if (!other.getLMIPNFIMJNA().isEmpty()) {
-          lMIPNFIMJNA_ = other.lMIPNFIMJNA_;
-          bitField1_ |= 0x00000004;
-          onChanged();
-        }
-        if (!other.getGateserverDomainName().isEmpty()) {
-          gateserverDomainName_ = other.gateserverDomainName_;
-          bitField1_ |= 0x00000008;
-          onChanged();
-        }
-        if (other.getClientSilenceDataVersion() != 0) {
-          setClientSilenceDataVersion(other.getClientSilenceDataVersion());
-        }
-        if (other.getGateserverPort() != 0) {
-          setGateserverPort(other.getGateserverPort());
         }
         if (other.getUseGateserverDomainName() != false) {
           setUseGateserverDomainName(other.getUseGateserverDomainName());
         }
-        if (other.getClientDataVersion() != 0) {
-          setClientDataVersion(other.getClientDataVersion());
+        if (!other.getGateserverDomainName().isEmpty()) {
+          gateserverDomainName_ = other.gateserverDomainName_;
+          bitField0_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getUserCenterUrl().isEmpty()) {
+          userCenterUrl_ = other.userCenterUrl_;
+          bitField0_ |= 0x00400000;
+          onChanged();
+        }
+        if (!other.getAccountBindUrl().isEmpty()) {
+          accountBindUrl_ = other.accountBindUrl_;
+          bitField0_ |= 0x00800000;
+          onChanged();
+        }
+        if (!other.getCdkeyUrl().isEmpty()) {
+          cdkeyUrl_ = other.cdkeyUrl_;
+          bitField0_ |= 0x01000000;
+          onChanged();
+        }
+        if (!other.getPrivacyPolicyUrl().isEmpty()) {
+          privacyPolicyUrl_ = other.privacyPolicyUrl_;
+          bitField0_ |= 0x02000000;
+          onChanged();
+        }
+        if (!other.getNextResourceUrl().isEmpty()) {
+          nextResourceUrl_ = other.nextResourceUrl_;
+          bitField0_ |= 0x04000000;
+          onChanged();
+        }
+        if (other.hasNextResVersionConfig()) {
+          mergeNextResVersionConfig(other.getNextResVersionConfig());
+        }
+        if (!other.getGameBiz().isEmpty()) {
+          gameBiz_ = other.gameBiz_;
+          bitField0_ |= 0x10000000;
+          onChanged();
+        }
+        if (!other.getGateserverIpv6Ip().isEmpty()) {
+          gateserverIpv6Ip_ = other.gateserverIpv6Ip_;
+          bitField0_ |= 0x20000000;
+          onChanged();
+        }
+        if (!other.getBeyondDownloadUrl().isEmpty()) {
+          beyondDownloadUrl_ = other.beyondDownloadUrl_;
+          bitField0_ |= 0x40000000;
+          onChanged();
+        }
+        if (!other.getBeyondFileserverUrl().isEmpty()) {
+          beyondFileserverUrl_ = other.beyondFileserverUrl_;
+          bitField0_ |= 0x80000000;
+          onChanged();
+        }
+        if (!other.getBeyondProfilePictureUrl().isEmpty()) {
+          beyondProfilePictureUrl_ = other.beyondProfilePictureUrl_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getBeyondClientFrontUrl().isEmpty()) {
+          beyondClientFrontUrl_ = other.beyondClientFrontUrl_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getBeyondClientBackUrl().isEmpty()) {
+          beyondClientBackUrl_ = other.beyondClientBackUrl_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getBeyondClientStaticUrl().isEmpty()) {
+          beyondClientStaticUrl_ = other.beyondClientStaticUrl_;
+          bitField1_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getBeyondClientFeedbackUrl().isEmpty()) {
+          beyondClientFeedbackUrl_ = other.beyondClientFeedbackUrl_;
+          bitField1_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getBeyondClientCreatorFeedbackUrl().isEmpty()) {
+          beyondClientCreatorFeedbackUrl_ = other.beyondClientCreatorFeedbackUrl_;
+          bitField1_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getBeyondCommunityUrl().isEmpty()) {
+          beyondCommunityUrl_ = other.beyondCommunityUrl_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getBeyondVersionHighlightUrl().isEmpty()) {
+          beyondVersionHighlightUrl_ = other.beyondVersionHighlightUrl_;
+          bitField1_ |= 0x00000080;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3012,89 +3012,89 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
                 break;
               case 10: {
                 gateserverIp_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 16: {
                 gateserverPort_ = input.readUInt32();
-                bitField1_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 payCallbackUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 58: {
                 areaType_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 58
               case 66: {
                 resourceUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x80000000;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 66
               case 74: {
                 dataUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 74
               case 82: {
                 feedbackUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 82
               case 90: {
                 bulletinUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 90
               case 98: {
                 resourceUrlBak_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 98
               case 106: {
                 dataUrlBak_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 106
               case 112: {
                 clientDataVersion_ = input.readUInt32();
-                bitField1_ |= 0x00000080;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 112
               case 130: {
                 handbookUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 130
               case 144: {
                 clientSilenceDataVersion_ = input.readUInt32();
-                bitField1_ |= 0x00000010;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 144
               case 154: {
                 clientDataMd5_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 154
               case 162: {
                 clientSilenceDataMd5_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 162
               case 178: {
                 input.readMessage(
                     internalGetResVersionConfigFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 178
               case 186: {
                 secretKey_ = input.readBytes();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 186
               case 194: {
@@ -3104,114 +3104,114 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
               } // case 194
               case 210: {
                 clientVersionSuffix_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 210
               case 218: {
                 clientSilenceVersionSuffix_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 218
               case 224: {
                 useGateserverDomainName_ = input.readBool();
-                bitField1_ |= 0x00000040;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 224
               case 234: {
                 gateserverDomainName_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000008;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 234
               case 242: {
                 userCenterUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 242
               case 250: {
                 accountBindUrl_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000001;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 250
               case 258: {
                 cdkeyUrl_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000002;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 258
               case 266: {
                 privacyPolicyUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x02000000;
                 break;
               } // case 266
               case 274: {
                 nextResourceUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x20000000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 274
               case 282: {
                 input.readMessage(
                     internalGetNextResVersionConfigFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 282
               case 290: {
                 gameBiz_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x10000000;
                 break;
               } // case 290
               case 298: {
-                pNMHGJPJPPF_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                gateserverIpv6Ip_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x20000000;
                 break;
               } // case 298
               case 306: {
-                lMIPNFIMJNA_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000004;
+                beyondDownloadUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x40000000;
                 break;
               } // case 306
               case 314: {
-                pEPKNNPODEB_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x04000000;
+                beyondFileserverUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x80000000;
                 break;
               } // case 314
               case 322: {
-                gPLMEKCGBIL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                beyondProfilePictureUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
                 break;
               } // case 322
               case 330: {
-                bHHDFKBGHIL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x02000000;
+                beyondClientFrontUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
                 break;
               } // case 330
               case 338: {
-                kNPIODMJIID_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00200000;
+                beyondClientBackUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
                 break;
               } // case 338
               case 346: {
-                gEFKKPHEPJE_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x10000000;
+                beyondClientStaticUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000008;
                 break;
               } // case 346
               case 354: {
-                nKEJHLNPODC_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
+                beyondClientFeedbackUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000010;
                 break;
               } // case 354
               case 362: {
-                gEHCCAFMAML_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
+                beyondClientCreatorFeedbackUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000020;
                 break;
               } // case 362
               case 370: {
-                kJNKNEHJMDA_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                beyondCommunityUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
                 break;
               } // case 370
               case 378: {
-                iJJPBBCJFKN_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x40000000;
+                beyondVersionHighlightUrl_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
                 break;
               } // case 378
               default: {
@@ -3231,78 +3231,6 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
       private int bitField1_;
-
-      private java.lang.Object resourceUrlBak_ = "";
-      /**
-       * <code>string resource_url_bak = 12;</code>
-       * @return The resourceUrlBak.
-       */
-      public java.lang.String getResourceUrlBak() {
-        java.lang.Object ref = resourceUrlBak_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          resourceUrlBak_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string resource_url_bak = 12;</code>
-       * @return The bytes for resourceUrlBak.
-       */
-      public com.google.protobuf.ByteString
-          getResourceUrlBakBytes() {
-        java.lang.Object ref = resourceUrlBak_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          resourceUrlBak_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string resource_url_bak = 12;</code>
-       * @param value The resourceUrlBak to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResourceUrlBak(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        resourceUrlBak_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string resource_url_bak = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearResourceUrlBak() {
-        resourceUrlBak_ = getDefaultInstance().getResourceUrlBak();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string resource_url_bak = 12;</code>
-       * @param value The bytes for resourceUrlBak to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResourceUrlBakBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        resourceUrlBak_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object gateserverIp_ = "";
       /**
@@ -3347,7 +3275,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         gateserverIp_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -3357,7 +3285,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearGateserverIp() {
         gateserverIp_ = getDefaultInstance().getGateserverIp();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -3371,677 +3299,39 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         gateserverIp_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int gateserverPort_ ;
+      /**
+       * <code>uint32 gateserver_port = 2;</code>
+       * @return The gateserverPort.
+       */
+      @java.lang.Override
+      public int getGateserverPort() {
+        return gateserverPort_;
+      }
+      /**
+       * <code>uint32 gateserver_port = 2;</code>
+       * @param value The gateserverPort to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGateserverPort(int value) {
+
+        gateserverPort_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
-
-      private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig nextResVersionConfig_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> nextResVersionConfigBuilder_;
       /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       * @return Whether the nextResVersionConfig field is set.
-       */
-      public boolean hasNextResVersionConfig() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       * @return The nextResVersionConfig.
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig() {
-        if (nextResVersionConfigBuilder_ == null) {
-          return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
-        } else {
-          return nextResVersionConfigBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public Builder setNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
-        if (nextResVersionConfigBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          nextResVersionConfig_ = value;
-        } else {
-          nextResVersionConfigBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public Builder setNextResVersionConfig(
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
-        if (nextResVersionConfigBuilder_ == null) {
-          nextResVersionConfig_ = builderForValue.build();
-        } else {
-          nextResVersionConfigBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public Builder mergeNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
-        if (nextResVersionConfigBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            nextResVersionConfig_ != null &&
-            nextResVersionConfig_ != emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance()) {
-            getNextResVersionConfigBuilder().mergeFrom(value);
-          } else {
-            nextResVersionConfig_ = value;
-          }
-        } else {
-          nextResVersionConfigBuilder_.mergeFrom(value);
-        }
-        if (nextResVersionConfig_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public Builder clearNextResVersionConfig() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        nextResVersionConfig_ = null;
-        if (nextResVersionConfigBuilder_ != null) {
-          nextResVersionConfigBuilder_.dispose();
-          nextResVersionConfigBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getNextResVersionConfigBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetNextResVersionConfigFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
-        if (nextResVersionConfigBuilder_ != null) {
-          return nextResVersionConfigBuilder_.getMessageOrBuilder();
-        } else {
-          return nextResVersionConfig_ == null ?
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
-        }
-      }
-      /**
-       * <code>.ResVersionConfig next_res_version_config = 35;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
-          internalGetNextResVersionConfigFieldBuilder() {
-        if (nextResVersionConfigBuilder_ == null) {
-          nextResVersionConfigBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder>(
-                  getNextResVersionConfig(),
-                  getParentForChildren(),
-                  isClean());
-          nextResVersionConfig_ = null;
-        }
-        return nextResVersionConfigBuilder_;
-      }
-
-      private java.lang.Object pNMHGJPJPPF_ = "";
-      /**
-       * <code>string PNMHGJPJPPF = 37;</code>
-       * @return The pNMHGJPJPPF.
-       */
-      public java.lang.String getPNMHGJPJPPF() {
-        java.lang.Object ref = pNMHGJPJPPF_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          pNMHGJPJPPF_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string PNMHGJPJPPF = 37;</code>
-       * @return The bytes for pNMHGJPJPPF.
-       */
-      public com.google.protobuf.ByteString
-          getPNMHGJPJPPFBytes() {
-        java.lang.Object ref = pNMHGJPJPPF_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          pNMHGJPJPPF_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string PNMHGJPJPPF = 37;</code>
-       * @param value The pNMHGJPJPPF to set.
+       * <code>uint32 gateserver_port = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder setPNMHGJPJPPF(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        pNMHGJPJPPF_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string PNMHGJPJPPF = 37;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPNMHGJPJPPF() {
-        pNMHGJPJPPF_ = getDefaultInstance().getPNMHGJPJPPF();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string PNMHGJPJPPF = 37;</code>
-       * @param value The bytes for pNMHGJPJPPF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPNMHGJPJPPFBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        pNMHGJPJPPF_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object handbookUrl_ = "";
-      /**
-       * <code>string handbook_url = 16;</code>
-       * @return The handbookUrl.
-       */
-      public java.lang.String getHandbookUrl() {
-        java.lang.Object ref = handbookUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          handbookUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string handbook_url = 16;</code>
-       * @return The bytes for handbookUrl.
-       */
-      public com.google.protobuf.ByteString
-          getHandbookUrlBytes() {
-        java.lang.Object ref = handbookUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          handbookUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string handbook_url = 16;</code>
-       * @param value The handbookUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHandbookUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        handbookUrl_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string handbook_url = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHandbookUrl() {
-        handbookUrl_ = getDefaultInstance().getHandbookUrl();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string handbook_url = 16;</code>
-       * @param value The bytes for handbookUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHandbookUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        handbookUrl_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object gPLMEKCGBIL_ = "";
-      /**
-       * <code>string GPLMEKCGBIL = 40;</code>
-       * @return The gPLMEKCGBIL.
-       */
-      public java.lang.String getGPLMEKCGBIL() {
-        java.lang.Object ref = gPLMEKCGBIL_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gPLMEKCGBIL_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string GPLMEKCGBIL = 40;</code>
-       * @return The bytes for gPLMEKCGBIL.
-       */
-      public com.google.protobuf.ByteString
-          getGPLMEKCGBILBytes() {
-        java.lang.Object ref = gPLMEKCGBIL_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gPLMEKCGBIL_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string GPLMEKCGBIL = 40;</code>
-       * @param value The gPLMEKCGBIL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGPLMEKCGBIL(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gPLMEKCGBIL_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GPLMEKCGBIL = 40;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGPLMEKCGBIL() {
-        gPLMEKCGBIL_ = getDefaultInstance().getGPLMEKCGBIL();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GPLMEKCGBIL = 40;</code>
-       * @param value The bytes for gPLMEKCGBIL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGPLMEKCGBILBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gPLMEKCGBIL_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object clientSilenceVersionSuffix_ = "";
-      /**
-       * <code>string client_silence_version_suffix = 27;</code>
-       * @return The clientSilenceVersionSuffix.
-       */
-      public java.lang.String getClientSilenceVersionSuffix() {
-        java.lang.Object ref = clientSilenceVersionSuffix_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          clientSilenceVersionSuffix_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string client_silence_version_suffix = 27;</code>
-       * @return The bytes for clientSilenceVersionSuffix.
-       */
-      public com.google.protobuf.ByteString
-          getClientSilenceVersionSuffixBytes() {
-        java.lang.Object ref = clientSilenceVersionSuffix_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          clientSilenceVersionSuffix_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string client_silence_version_suffix = 27;</code>
-       * @param value The clientSilenceVersionSuffix to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientSilenceVersionSuffix(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        clientSilenceVersionSuffix_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_silence_version_suffix = 27;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientSilenceVersionSuffix() {
-        clientSilenceVersionSuffix_ = getDefaultInstance().getClientSilenceVersionSuffix();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_silence_version_suffix = 27;</code>
-       * @param value The bytes for clientSilenceVersionSuffix to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientSilenceVersionSuffixBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        clientSilenceVersionSuffix_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig resVersionConfig_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> resVersionConfigBuilder_;
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       * @return Whether the resVersionConfig field is set.
-       */
-      public boolean hasResVersionConfig() {
-        return ((bitField0_ & 0x00000080) != 0);
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       * @return The resVersionConfig.
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig() {
-        if (resVersionConfigBuilder_ == null) {
-          return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
-        } else {
-          return resVersionConfigBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public Builder setResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
-        if (resVersionConfigBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          resVersionConfig_ = value;
-        } else {
-          resVersionConfigBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public Builder setResVersionConfig(
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
-        if (resVersionConfigBuilder_ == null) {
-          resVersionConfig_ = builderForValue.build();
-        } else {
-          resVersionConfigBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public Builder mergeResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
-        if (resVersionConfigBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0) &&
-            resVersionConfig_ != null &&
-            resVersionConfig_ != emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance()) {
-            getResVersionConfigBuilder().mergeFrom(value);
-          } else {
-            resVersionConfig_ = value;
-          }
-        } else {
-          resVersionConfigBuilder_.mergeFrom(value);
-        }
-        if (resVersionConfig_ != null) {
-          bitField0_ |= 0x00000080;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public Builder clearResVersionConfig() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        resVersionConfig_ = null;
-        if (resVersionConfigBuilder_ != null) {
-          resVersionConfigBuilder_.dispose();
-          resVersionConfigBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getResVersionConfigBuilder() {
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return internalGetResVersionConfigFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
-        if (resVersionConfigBuilder_ != null) {
-          return resVersionConfigBuilder_.getMessageOrBuilder();
-        } else {
-          return resVersionConfig_ == null ?
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
-        }
-      }
-      /**
-       * <code>.ResVersionConfig res_version_config = 22;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
-          internalGetResVersionConfigFieldBuilder() {
-        if (resVersionConfigBuilder_ == null) {
-          resVersionConfigBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder>(
-                  getResVersionConfig(),
-                  getParentForChildren(),
-                  isClean());
-          resVersionConfig_ = null;
-        }
-        return resVersionConfigBuilder_;
-      }
-
-      private java.lang.Object clientVersionSuffix_ = "";
-      /**
-       * <code>string client_version_suffix = 26;</code>
-       * @return The clientVersionSuffix.
-       */
-      public java.lang.String getClientVersionSuffix() {
-        java.lang.Object ref = clientVersionSuffix_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          clientVersionSuffix_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string client_version_suffix = 26;</code>
-       * @return The bytes for clientVersionSuffix.
-       */
-      public com.google.protobuf.ByteString
-          getClientVersionSuffixBytes() {
-        java.lang.Object ref = clientVersionSuffix_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          clientVersionSuffix_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string client_version_suffix = 26;</code>
-       * @param value The clientVersionSuffix to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientVersionSuffix(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        clientVersionSuffix_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_version_suffix = 26;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientVersionSuffix() {
-        clientVersionSuffix_ = getDefaultInstance().getClientVersionSuffix();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_version_suffix = 26;</code>
-       * @param value The bytes for clientVersionSuffix to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientVersionSuffixBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        clientVersionSuffix_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object areaType_ = "";
-      /**
-       * <code>string area_type = 7;</code>
-       * @return The areaType.
-       */
-      public java.lang.String getAreaType() {
-        java.lang.Object ref = areaType_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          areaType_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string area_type = 7;</code>
-       * @return The bytes for areaType.
-       */
-      public com.google.protobuf.ByteString
-          getAreaTypeBytes() {
-        java.lang.Object ref = areaType_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          areaType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string area_type = 7;</code>
-       * @param value The areaType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaType(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        areaType_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string area_type = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaType() {
-        areaType_ = getDefaultInstance().getAreaType();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string area_type = 7;</code>
-       * @param value The bytes for areaType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaTypeBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        areaType_ = value;
-        bitField0_ |= 0x00000200;
+      public Builder clearGateserverPort() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gateserverPort_ = 0;
         onChanged();
         return this;
       }
@@ -4089,7 +3379,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         payCallbackUrl_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4099,7 +3389,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearPayCallbackUrl() {
         payCallbackUrl_ = getDefaultInstance().getPayCallbackUrl();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -4113,7 +3403,151 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         payCallbackUrl_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object areaType_ = "";
+      /**
+       * <code>string area_type = 7;</code>
+       * @return The areaType.
+       */
+      public java.lang.String getAreaType() {
+        java.lang.Object ref = areaType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          areaType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string area_type = 7;</code>
+       * @return The bytes for areaType.
+       */
+      public com.google.protobuf.ByteString
+          getAreaTypeBytes() {
+        java.lang.Object ref = areaType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          areaType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string area_type = 7;</code>
+       * @param value The areaType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaType(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        areaType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string area_type = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAreaType() {
+        areaType_ = getDefaultInstance().getAreaType();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string area_type = 7;</code>
+       * @param value The bytes for areaType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaTypeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        areaType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object resourceUrl_ = "";
+      /**
+       * <code>string resource_url = 8;</code>
+       * @return The resourceUrl.
+       */
+      public java.lang.String getResourceUrl() {
+        java.lang.Object ref = resourceUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          resourceUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string resource_url = 8;</code>
+       * @return The bytes for resourceUrl.
+       */
+      public com.google.protobuf.ByteString
+          getResourceUrlBytes() {
+        java.lang.Object ref = resourceUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          resourceUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string resource_url = 8;</code>
+       * @param value The resourceUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResourceUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        resourceUrl_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string resource_url = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResourceUrl() {
+        resourceUrl_ = getDefaultInstance().getResourceUrl();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string resource_url = 8;</code>
+       * @param value The bytes for resourceUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResourceUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        resourceUrl_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -4161,7 +3595,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         dataUrl_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -4171,7 +3605,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearDataUrl() {
         dataUrl_ = getDefaultInstance().getDataUrl();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -4185,7 +3619,79 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         dataUrl_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object feedbackUrl_ = "";
+      /**
+       * <code>string feedback_url = 10;</code>
+       * @return The feedbackUrl.
+       */
+      public java.lang.String getFeedbackUrl() {
+        java.lang.Object ref = feedbackUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          feedbackUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string feedback_url = 10;</code>
+       * @return The bytes for feedbackUrl.
+       */
+      public com.google.protobuf.ByteString
+          getFeedbackUrlBytes() {
+        java.lang.Object ref = feedbackUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          feedbackUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string feedback_url = 10;</code>
+       * @param value The feedbackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFeedbackUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        feedbackUrl_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string feedback_url = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFeedbackUrl() {
+        feedbackUrl_ = getDefaultInstance().getFeedbackUrl();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string feedback_url = 10;</code>
+       * @param value The bytes for feedbackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFeedbackUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        feedbackUrl_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4233,7 +3739,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         bulletinUrl_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4243,7 +3749,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearBulletinUrl() {
         bulletinUrl_ = getDefaultInstance().getBulletinUrl();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -4257,151 +3763,79 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         bulletinUrl_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
 
-      private java.lang.Object clientSilenceDataMd5_ = "";
+      private java.lang.Object resourceUrlBak_ = "";
       /**
-       * <code>string client_silence_data_md5 = 20;</code>
-       * @return The clientSilenceDataMd5.
+       * <code>string resource_url_bak = 12;</code>
+       * @return The resourceUrlBak.
        */
-      public java.lang.String getClientSilenceDataMd5() {
-        java.lang.Object ref = clientSilenceDataMd5_;
+      public java.lang.String getResourceUrlBak() {
+        java.lang.Object ref = resourceUrlBak_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          clientSilenceDataMd5_ = s;
+          resourceUrlBak_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string client_silence_data_md5 = 20;</code>
-       * @return The bytes for clientSilenceDataMd5.
+       * <code>string resource_url_bak = 12;</code>
+       * @return The bytes for resourceUrlBak.
        */
       public com.google.protobuf.ByteString
-          getClientSilenceDataMd5Bytes() {
-        java.lang.Object ref = clientSilenceDataMd5_;
+          getResourceUrlBakBytes() {
+        java.lang.Object ref = resourceUrlBak_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          clientSilenceDataMd5_ = b;
+          resourceUrlBak_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string client_silence_data_md5 = 20;</code>
-       * @param value The clientSilenceDataMd5 to set.
+       * <code>string resource_url_bak = 12;</code>
+       * @param value The resourceUrlBak to set.
        * @return This builder for chaining.
        */
-      public Builder setClientSilenceDataMd5(
+      public Builder setResourceUrlBak(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        clientSilenceDataMd5_ = value;
-        bitField0_ |= 0x00002000;
+        resourceUrlBak_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>string client_silence_data_md5 = 20;</code>
+       * <code>string resource_url_bak = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearClientSilenceDataMd5() {
-        clientSilenceDataMd5_ = getDefaultInstance().getClientSilenceDataMd5();
-        bitField0_ = (bitField0_ & ~0x00002000);
+      public Builder clearResourceUrlBak() {
+        resourceUrlBak_ = getDefaultInstance().getResourceUrlBak();
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
-       * <code>string client_silence_data_md5 = 20;</code>
-       * @param value The bytes for clientSilenceDataMd5 to set.
+       * <code>string resource_url_bak = 12;</code>
+       * @param value The bytes for resourceUrlBak to set.
        * @return This builder for chaining.
        */
-      public Builder setClientSilenceDataMd5Bytes(
+      public Builder setResourceUrlBakBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        clientSilenceDataMd5_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object kJNKNEHJMDA_ = "";
-      /**
-       * <code>string KJNKNEHJMDA = 46;</code>
-       * @return The kJNKNEHJMDA.
-       */
-      public java.lang.String getKJNKNEHJMDA() {
-        java.lang.Object ref = kJNKNEHJMDA_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          kJNKNEHJMDA_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string KJNKNEHJMDA = 46;</code>
-       * @return The bytes for kJNKNEHJMDA.
-       */
-      public com.google.protobuf.ByteString
-          getKJNKNEHJMDABytes() {
-        java.lang.Object ref = kJNKNEHJMDA_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          kJNKNEHJMDA_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string KJNKNEHJMDA = 46;</code>
-       * @param value The kJNKNEHJMDA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKJNKNEHJMDA(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        kJNKNEHJMDA_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string KJNKNEHJMDA = 46;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKJNKNEHJMDA() {
-        kJNKNEHJMDA_ = getDefaultInstance().getKJNKNEHJMDA();
-        bitField0_ = (bitField0_ & ~0x00004000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string KJNKNEHJMDA = 46;</code>
-       * @param value The bytes for kJNKNEHJMDA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKJNKNEHJMDABytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        kJNKNEHJMDA_ = value;
-        bitField0_ |= 0x00004000;
+        resourceUrlBak_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4449,7 +3883,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         dataUrlBak_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4459,7 +3893,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearDataUrlBak() {
         dataUrlBak_ = getDefaultInstance().getDataUrlBak();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -4473,79 +3907,438 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         dataUrlBak_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
 
-      private java.lang.Object privacyPolicyUrl_ = "";
+      private int clientDataVersion_ ;
       /**
-       * <code>string privacy_policy_url = 33;</code>
-       * @return The privacyPolicyUrl.
+       * <code>uint32 client_data_version = 14;</code>
+       * @return The clientDataVersion.
        */
-      public java.lang.String getPrivacyPolicyUrl() {
-        java.lang.Object ref = privacyPolicyUrl_;
+      @java.lang.Override
+      public int getClientDataVersion() {
+        return clientDataVersion_;
+      }
+      /**
+       * <code>uint32 client_data_version = 14;</code>
+       * @param value The clientDataVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientDataVersion(int value) {
+
+        clientDataVersion_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 client_data_version = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientDataVersion() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        clientDataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object handbookUrl_ = "";
+      /**
+       * <code>string handbook_url = 16;</code>
+       * @return The handbookUrl.
+       */
+      public java.lang.String getHandbookUrl() {
+        java.lang.Object ref = handbookUrl_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          privacyPolicyUrl_ = s;
+          handbookUrl_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string privacy_policy_url = 33;</code>
-       * @return The bytes for privacyPolicyUrl.
+       * <code>string handbook_url = 16;</code>
+       * @return The bytes for handbookUrl.
        */
       public com.google.protobuf.ByteString
-          getPrivacyPolicyUrlBytes() {
-        java.lang.Object ref = privacyPolicyUrl_;
+          getHandbookUrlBytes() {
+        java.lang.Object ref = handbookUrl_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          privacyPolicyUrl_ = b;
+          handbookUrl_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string privacy_policy_url = 33;</code>
-       * @param value The privacyPolicyUrl to set.
+       * <code>string handbook_url = 16;</code>
+       * @param value The handbookUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setPrivacyPolicyUrl(
+      public Builder setHandbookUrl(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        privacyPolicyUrl_ = value;
-        bitField0_ |= 0x00010000;
+        handbookUrl_ = value;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>string privacy_policy_url = 33;</code>
+       * <code>string handbook_url = 16;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPrivacyPolicyUrl() {
-        privacyPolicyUrl_ = getDefaultInstance().getPrivacyPolicyUrl();
-        bitField0_ = (bitField0_ & ~0x00010000);
+      public Builder clearHandbookUrl() {
+        handbookUrl_ = getDefaultInstance().getHandbookUrl();
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
       /**
-       * <code>string privacy_policy_url = 33;</code>
-       * @param value The bytes for privacyPolicyUrl to set.
+       * <code>string handbook_url = 16;</code>
+       * @param value The bytes for handbookUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setPrivacyPolicyUrlBytes(
+      public Builder setHandbookUrlBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        privacyPolicyUrl_ = value;
+        handbookUrl_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private int clientSilenceDataVersion_ ;
+      /**
+       * <code>uint32 client_silence_data_version = 18;</code>
+       * @return The clientSilenceDataVersion.
+       */
+      @java.lang.Override
+      public int getClientSilenceDataVersion() {
+        return clientSilenceDataVersion_;
+      }
+      /**
+       * <code>uint32 client_silence_data_version = 18;</code>
+       * @param value The clientSilenceDataVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientSilenceDataVersion(int value) {
+
+        clientSilenceDataVersion_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 client_silence_data_version = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientSilenceDataVersion() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        clientSilenceDataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clientDataMd5_ = "";
+      /**
+       * <code>string client_data_md5 = 19;</code>
+       * @return The clientDataMd5.
+       */
+      public java.lang.String getClientDataMd5() {
+        java.lang.Object ref = clientDataMd5_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clientDataMd5_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string client_data_md5 = 19;</code>
+       * @return The bytes for clientDataMd5.
+       */
+      public com.google.protobuf.ByteString
+          getClientDataMd5Bytes() {
+        java.lang.Object ref = clientDataMd5_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clientDataMd5_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string client_data_md5 = 19;</code>
+       * @param value The clientDataMd5 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientDataMd5(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        clientDataMd5_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string client_data_md5 = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientDataMd5() {
+        clientDataMd5_ = getDefaultInstance().getClientDataMd5();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string client_data_md5 = 19;</code>
+       * @param value The bytes for clientDataMd5 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientDataMd5Bytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        clientDataMd5_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clientSilenceDataMd5_ = "";
+      /**
+       * <code>string client_silence_data_md5 = 20;</code>
+       * @return The clientSilenceDataMd5.
+       */
+      public java.lang.String getClientSilenceDataMd5() {
+        java.lang.Object ref = clientSilenceDataMd5_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clientSilenceDataMd5_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string client_silence_data_md5 = 20;</code>
+       * @return The bytes for clientSilenceDataMd5.
+       */
+      public com.google.protobuf.ByteString
+          getClientSilenceDataMd5Bytes() {
+        java.lang.Object ref = clientSilenceDataMd5_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clientSilenceDataMd5_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string client_silence_data_md5 = 20;</code>
+       * @param value The clientSilenceDataMd5 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientSilenceDataMd5(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        clientSilenceDataMd5_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string client_silence_data_md5 = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientSilenceDataMd5() {
+        clientSilenceDataMd5_ = getDefaultInstance().getClientSilenceDataMd5();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string client_silence_data_md5 = 20;</code>
+       * @param value The bytes for clientSilenceDataMd5 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientSilenceDataMd5Bytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        clientSilenceDataMd5_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig resVersionConfig_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> resVersionConfigBuilder_;
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       * @return Whether the resVersionConfig field is set.
+       */
+      public boolean hasResVersionConfig() {
+        return ((bitField0_ & 0x00008000) != 0);
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       * @return The resVersionConfig.
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig() {
+        if (resVersionConfigBuilder_ == null) {
+          return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
+        } else {
+          return resVersionConfigBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public Builder setResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
+        if (resVersionConfigBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          resVersionConfig_ = value;
+        } else {
+          resVersionConfigBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public Builder setResVersionConfig(
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
+        if (resVersionConfigBuilder_ == null) {
+          resVersionConfig_ = builderForValue.build();
+        } else {
+          resVersionConfigBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public Builder mergeResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
+        if (resVersionConfigBuilder_ == null) {
+          if (((bitField0_ & 0x00008000) != 0) &&
+            resVersionConfig_ != null &&
+            resVersionConfig_ != emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance()) {
+            getResVersionConfigBuilder().mergeFrom(value);
+          } else {
+            resVersionConfig_ = value;
+          }
+        } else {
+          resVersionConfigBuilder_.mergeFrom(value);
+        }
+        if (resVersionConfig_ != null) {
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public Builder clearResVersionConfig() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        resVersionConfig_ = null;
+        if (resVersionConfigBuilder_ != null) {
+          resVersionConfigBuilder_.dispose();
+          resVersionConfigBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getResVersionConfigBuilder() {
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return internalGetResVersionConfigFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
+        if (resVersionConfigBuilder_ != null) {
+          return resVersionConfigBuilder_.getMessageOrBuilder();
+        } else {
+          return resVersionConfig_ == null ?
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
+        }
+      }
+      /**
+       * <code>.ResVersionConfig res_version_config = 22;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
+          internalGetResVersionConfigFieldBuilder() {
+        if (resVersionConfigBuilder_ == null) {
+          resVersionConfigBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder>(
+                  getResVersionConfig(),
+                  getParentForChildren(),
+                  isClean());
+          resVersionConfig_ = null;
+        }
+        return resVersionConfigBuilder_;
+      }
+
+      private com.google.protobuf.ByteString secretKey_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>bytes secret_key = 23;</code>
+       * @return The secretKey.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getSecretKey() {
+        return secretKey_;
+      }
+      /**
+       * <code>bytes secret_key = 23;</code>
+       * @param value The secretKey to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSecretKey(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        secretKey_ = value;
         bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes secret_key = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSecretKey() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        secretKey_ = getDefaultInstance().getSecretKey();
         onChanged();
         return this;
       }
@@ -4622,1186 +4415,178 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private java.lang.Object userCenterUrl_ = "";
+      private java.lang.Object clientVersionSuffix_ = "";
       /**
-       * <code>string user_center_url = 30;</code>
-       * @return The userCenterUrl.
+       * <code>string client_version_suffix = 26;</code>
+       * @return The clientVersionSuffix.
        */
-      public java.lang.String getUserCenterUrl() {
-        java.lang.Object ref = userCenterUrl_;
+      public java.lang.String getClientVersionSuffix() {
+        java.lang.Object ref = clientVersionSuffix_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          userCenterUrl_ = s;
+          clientVersionSuffix_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string user_center_url = 30;</code>
-       * @return The bytes for userCenterUrl.
+       * <code>string client_version_suffix = 26;</code>
+       * @return The bytes for clientVersionSuffix.
        */
       public com.google.protobuf.ByteString
-          getUserCenterUrlBytes() {
-        java.lang.Object ref = userCenterUrl_;
+          getClientVersionSuffixBytes() {
+        java.lang.Object ref = clientVersionSuffix_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          userCenterUrl_ = b;
+          clientVersionSuffix_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string user_center_url = 30;</code>
-       * @param value The userCenterUrl to set.
+       * <code>string client_version_suffix = 26;</code>
+       * @param value The clientVersionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setUserCenterUrl(
+      public Builder setClientVersionSuffix(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        userCenterUrl_ = value;
+        clientVersionSuffix_ = value;
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>string user_center_url = 30;</code>
+       * <code>string client_version_suffix = 26;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUserCenterUrl() {
-        userCenterUrl_ = getDefaultInstance().getUserCenterUrl();
+      public Builder clearClientVersionSuffix() {
+        clientVersionSuffix_ = getDefaultInstance().getClientVersionSuffix();
         bitField0_ = (bitField0_ & ~0x00040000);
         onChanged();
         return this;
       }
       /**
-       * <code>string user_center_url = 30;</code>
-       * @param value The bytes for userCenterUrl to set.
+       * <code>string client_version_suffix = 26;</code>
+       * @param value The bytes for clientVersionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setUserCenterUrlBytes(
+      public Builder setClientVersionSuffixBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        userCenterUrl_ = value;
+        clientVersionSuffix_ = value;
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
 
-      private java.lang.Object nKEJHLNPODC_ = "";
+      private java.lang.Object clientSilenceVersionSuffix_ = "";
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
-       * @return The nKEJHLNPODC.
+       * <code>string client_silence_version_suffix = 27;</code>
+       * @return The clientSilenceVersionSuffix.
        */
-      public java.lang.String getNKEJHLNPODC() {
-        java.lang.Object ref = nKEJHLNPODC_;
+      public java.lang.String getClientSilenceVersionSuffix() {
+        java.lang.Object ref = clientSilenceVersionSuffix_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          nKEJHLNPODC_ = s;
+          clientSilenceVersionSuffix_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
-       * @return The bytes for nKEJHLNPODC.
+       * <code>string client_silence_version_suffix = 27;</code>
+       * @return The bytes for clientSilenceVersionSuffix.
        */
       public com.google.protobuf.ByteString
-          getNKEJHLNPODCBytes() {
-        java.lang.Object ref = nKEJHLNPODC_;
+          getClientSilenceVersionSuffixBytes() {
+        java.lang.Object ref = clientSilenceVersionSuffix_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          nKEJHLNPODC_ = b;
+          clientSilenceVersionSuffix_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
-       * @param value The nKEJHLNPODC to set.
+       * <code>string client_silence_version_suffix = 27;</code>
+       * @param value The clientSilenceVersionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setNKEJHLNPODC(
+      public Builder setClientSilenceVersionSuffix(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        nKEJHLNPODC_ = value;
+        clientSilenceVersionSuffix_ = value;
         bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string client_silence_version_suffix = 27;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNKEJHLNPODC() {
-        nKEJHLNPODC_ = getDefaultInstance().getNKEJHLNPODC();
+      public Builder clearClientSilenceVersionSuffix() {
+        clientSilenceVersionSuffix_ = getDefaultInstance().getClientSilenceVersionSuffix();
         bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
-       * @param value The bytes for nKEJHLNPODC to set.
+       * <code>string client_silence_version_suffix = 27;</code>
+       * @param value The bytes for clientSilenceVersionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setNKEJHLNPODCBytes(
+      public Builder setClientSilenceVersionSuffixBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        nKEJHLNPODC_ = value;
+        clientSilenceVersionSuffix_ = value;
         bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
 
-      private java.lang.Object gameBiz_ = "";
+      private boolean useGateserverDomainName_ ;
       /**
-       * <code>string game_biz = 36;</code>
-       * @return The gameBiz.
-       */
-      public java.lang.String getGameBiz() {
-        java.lang.Object ref = gameBiz_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gameBiz_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string game_biz = 36;</code>
-       * @return The bytes for gameBiz.
-       */
-      public com.google.protobuf.ByteString
-          getGameBizBytes() {
-        java.lang.Object ref = gameBiz_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gameBiz_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string game_biz = 36;</code>
-       * @param value The gameBiz to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGameBiz(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gameBiz_ = value;
-        bitField0_ |= 0x00100000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string game_biz = 36;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGameBiz() {
-        gameBiz_ = getDefaultInstance().getGameBiz();
-        bitField0_ = (bitField0_ & ~0x00100000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string game_biz = 36;</code>
-       * @param value The bytes for gameBiz to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGameBizBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gameBiz_ = value;
-        bitField0_ |= 0x00100000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object kNPIODMJIID_ = "";
-      /**
-       * <code>string KNPIODMJIID = 42;</code>
-       * @return The kNPIODMJIID.
-       */
-      public java.lang.String getKNPIODMJIID() {
-        java.lang.Object ref = kNPIODMJIID_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          kNPIODMJIID_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string KNPIODMJIID = 42;</code>
-       * @return The bytes for kNPIODMJIID.
-       */
-      public com.google.protobuf.ByteString
-          getKNPIODMJIIDBytes() {
-        java.lang.Object ref = kNPIODMJIID_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          kNPIODMJIID_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string KNPIODMJIID = 42;</code>
-       * @param value The kNPIODMJIID to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKNPIODMJIID(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        kNPIODMJIID_ = value;
-        bitField0_ |= 0x00200000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string KNPIODMJIID = 42;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKNPIODMJIID() {
-        kNPIODMJIID_ = getDefaultInstance().getKNPIODMJIID();
-        bitField0_ = (bitField0_ & ~0x00200000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string KNPIODMJIID = 42;</code>
-       * @param value The bytes for kNPIODMJIID to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKNPIODMJIIDBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        kNPIODMJIID_ = value;
-        bitField0_ |= 0x00200000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object clientDataMd5_ = "";
-      /**
-       * <code>string client_data_md5 = 19;</code>
-       * @return The clientDataMd5.
-       */
-      public java.lang.String getClientDataMd5() {
-        java.lang.Object ref = clientDataMd5_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          clientDataMd5_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string client_data_md5 = 19;</code>
-       * @return The bytes for clientDataMd5.
-       */
-      public com.google.protobuf.ByteString
-          getClientDataMd5Bytes() {
-        java.lang.Object ref = clientDataMd5_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          clientDataMd5_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string client_data_md5 = 19;</code>
-       * @param value The clientDataMd5 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientDataMd5(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        clientDataMd5_ = value;
-        bitField0_ |= 0x00400000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_data_md5 = 19;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientDataMd5() {
-        clientDataMd5_ = getDefaultInstance().getClientDataMd5();
-        bitField0_ = (bitField0_ & ~0x00400000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string client_data_md5 = 19;</code>
-       * @param value The bytes for clientDataMd5 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientDataMd5Bytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        clientDataMd5_ = value;
-        bitField0_ |= 0x00400000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object gEHCCAFMAML_ = "";
-      /**
-       * <code>string GEHCCAFMAML = 45;</code>
-       * @return The gEHCCAFMAML.
-       */
-      public java.lang.String getGEHCCAFMAML() {
-        java.lang.Object ref = gEHCCAFMAML_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gEHCCAFMAML_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string GEHCCAFMAML = 45;</code>
-       * @return The bytes for gEHCCAFMAML.
-       */
-      public com.google.protobuf.ByteString
-          getGEHCCAFMAMLBytes() {
-        java.lang.Object ref = gEHCCAFMAML_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gEHCCAFMAML_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string GEHCCAFMAML = 45;</code>
-       * @param value The gEHCCAFMAML to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGEHCCAFMAML(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gEHCCAFMAML_ = value;
-        bitField0_ |= 0x00800000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GEHCCAFMAML = 45;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGEHCCAFMAML() {
-        gEHCCAFMAML_ = getDefaultInstance().getGEHCCAFMAML();
-        bitField0_ = (bitField0_ & ~0x00800000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GEHCCAFMAML = 45;</code>
-       * @param value The bytes for gEHCCAFMAML to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGEHCCAFMAMLBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gEHCCAFMAML_ = value;
-        bitField0_ |= 0x00800000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object feedbackUrl_ = "";
-      /**
-       * <code>string feedback_url = 10;</code>
-       * @return The feedbackUrl.
-       */
-      public java.lang.String getFeedbackUrl() {
-        java.lang.Object ref = feedbackUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          feedbackUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string feedback_url = 10;</code>
-       * @return The bytes for feedbackUrl.
-       */
-      public com.google.protobuf.ByteString
-          getFeedbackUrlBytes() {
-        java.lang.Object ref = feedbackUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          feedbackUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string feedback_url = 10;</code>
-       * @param value The feedbackUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFeedbackUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        feedbackUrl_ = value;
-        bitField0_ |= 0x01000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string feedback_url = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFeedbackUrl() {
-        feedbackUrl_ = getDefaultInstance().getFeedbackUrl();
-        bitField0_ = (bitField0_ & ~0x01000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string feedback_url = 10;</code>
-       * @param value The bytes for feedbackUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFeedbackUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        feedbackUrl_ = value;
-        bitField0_ |= 0x01000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object bHHDFKBGHIL_ = "";
-      /**
-       * <code>string BHHDFKBGHIL = 41;</code>
-       * @return The bHHDFKBGHIL.
-       */
-      public java.lang.String getBHHDFKBGHIL() {
-        java.lang.Object ref = bHHDFKBGHIL_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          bHHDFKBGHIL_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string BHHDFKBGHIL = 41;</code>
-       * @return The bytes for bHHDFKBGHIL.
-       */
-      public com.google.protobuf.ByteString
-          getBHHDFKBGHILBytes() {
-        java.lang.Object ref = bHHDFKBGHIL_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          bHHDFKBGHIL_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string BHHDFKBGHIL = 41;</code>
-       * @param value The bHHDFKBGHIL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBHHDFKBGHIL(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        bHHDFKBGHIL_ = value;
-        bitField0_ |= 0x02000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string BHHDFKBGHIL = 41;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBHHDFKBGHIL() {
-        bHHDFKBGHIL_ = getDefaultInstance().getBHHDFKBGHIL();
-        bitField0_ = (bitField0_ & ~0x02000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string BHHDFKBGHIL = 41;</code>
-       * @param value The bytes for bHHDFKBGHIL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBHHDFKBGHILBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        bHHDFKBGHIL_ = value;
-        bitField0_ |= 0x02000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object pEPKNNPODEB_ = "";
-      /**
-       * <code>string PEPKNNPODEB = 39;</code>
-       * @return The pEPKNNPODEB.
-       */
-      public java.lang.String getPEPKNNPODEB() {
-        java.lang.Object ref = pEPKNNPODEB_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          pEPKNNPODEB_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string PEPKNNPODEB = 39;</code>
-       * @return The bytes for pEPKNNPODEB.
-       */
-      public com.google.protobuf.ByteString
-          getPEPKNNPODEBBytes() {
-        java.lang.Object ref = pEPKNNPODEB_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          pEPKNNPODEB_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string PEPKNNPODEB = 39;</code>
-       * @param value The pEPKNNPODEB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPEPKNNPODEB(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        pEPKNNPODEB_ = value;
-        bitField0_ |= 0x04000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string PEPKNNPODEB = 39;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPEPKNNPODEB() {
-        pEPKNNPODEB_ = getDefaultInstance().getPEPKNNPODEB();
-        bitField0_ = (bitField0_ & ~0x04000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string PEPKNNPODEB = 39;</code>
-       * @param value The bytes for pEPKNNPODEB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPEPKNNPODEBBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        pEPKNNPODEB_ = value;
-        bitField0_ |= 0x04000000;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.ByteString secretKey_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes secret_key = 23;</code>
-       * @return The secretKey.
+       * <code>bool use_gateserver_domain_name = 28;</code>
+       * @return The useGateserverDomainName.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getSecretKey() {
-        return secretKey_;
+      public boolean getUseGateserverDomainName() {
+        return useGateserverDomainName_;
       }
       /**
-       * <code>bytes secret_key = 23;</code>
-       * @param value The secretKey to set.
+       * <code>bool use_gateserver_domain_name = 28;</code>
+       * @param value The useGateserverDomainName to set.
        * @return This builder for chaining.
        */
-      public Builder setSecretKey(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        secretKey_ = value;
-        bitField0_ |= 0x08000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes secret_key = 23;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSecretKey() {
-        bitField0_ = (bitField0_ & ~0x08000000);
-        secretKey_ = getDefaultInstance().getSecretKey();
-        onChanged();
-        return this;
-      }
+      public Builder setUseGateserverDomainName(boolean value) {
 
-      private java.lang.Object gEFKKPHEPJE_ = "";
-      /**
-       * <code>string GEFKKPHEPJE = 43;</code>
-       * @return The gEFKKPHEPJE.
-       */
-      public java.lang.String getGEFKKPHEPJE() {
-        java.lang.Object ref = gEFKKPHEPJE_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gEFKKPHEPJE_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string GEFKKPHEPJE = 43;</code>
-       * @return The bytes for gEFKKPHEPJE.
-       */
-      public com.google.protobuf.ByteString
-          getGEFKKPHEPJEBytes() {
-        java.lang.Object ref = gEFKKPHEPJE_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gEFKKPHEPJE_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string GEFKKPHEPJE = 43;</code>
-       * @param value The gEFKKPHEPJE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGEFKKPHEPJE(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gEFKKPHEPJE_ = value;
-        bitField0_ |= 0x10000000;
+        useGateserverDomainName_ = value;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>bool use_gateserver_domain_name = 28;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGEFKKPHEPJE() {
-        gEFKKPHEPJE_ = getDefaultInstance().getGEFKKPHEPJE();
-        bitField0_ = (bitField0_ & ~0x10000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GEFKKPHEPJE = 43;</code>
-       * @param value The bytes for gEFKKPHEPJE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGEFKKPHEPJEBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gEFKKPHEPJE_ = value;
-        bitField0_ |= 0x10000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object nextResourceUrl_ = "";
-      /**
-       * <code>string next_resource_url = 34;</code>
-       * @return The nextResourceUrl.
-       */
-      public java.lang.String getNextResourceUrl() {
-        java.lang.Object ref = nextResourceUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          nextResourceUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string next_resource_url = 34;</code>
-       * @return The bytes for nextResourceUrl.
-       */
-      public com.google.protobuf.ByteString
-          getNextResourceUrlBytes() {
-        java.lang.Object ref = nextResourceUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          nextResourceUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string next_resource_url = 34;</code>
-       * @param value The nextResourceUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextResourceUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        nextResourceUrl_ = value;
-        bitField0_ |= 0x20000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string next_resource_url = 34;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNextResourceUrl() {
-        nextResourceUrl_ = getDefaultInstance().getNextResourceUrl();
-        bitField0_ = (bitField0_ & ~0x20000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string next_resource_url = 34;</code>
-       * @param value The bytes for nextResourceUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextResourceUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        nextResourceUrl_ = value;
-        bitField0_ |= 0x20000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object iJJPBBCJFKN_ = "";
-      /**
-       * <code>string IJJPBBCJFKN = 47;</code>
-       * @return The iJJPBBCJFKN.
-       */
-      public java.lang.String getIJJPBBCJFKN() {
-        java.lang.Object ref = iJJPBBCJFKN_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          iJJPBBCJFKN_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string IJJPBBCJFKN = 47;</code>
-       * @return The bytes for iJJPBBCJFKN.
-       */
-      public com.google.protobuf.ByteString
-          getIJJPBBCJFKNBytes() {
-        java.lang.Object ref = iJJPBBCJFKN_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          iJJPBBCJFKN_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string IJJPBBCJFKN = 47;</code>
-       * @param value The iJJPBBCJFKN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIJJPBBCJFKN(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        iJJPBBCJFKN_ = value;
-        bitField0_ |= 0x40000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string IJJPBBCJFKN = 47;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIJJPBBCJFKN() {
-        iJJPBBCJFKN_ = getDefaultInstance().getIJJPBBCJFKN();
-        bitField0_ = (bitField0_ & ~0x40000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string IJJPBBCJFKN = 47;</code>
-       * @param value The bytes for iJJPBBCJFKN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIJJPBBCJFKNBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        iJJPBBCJFKN_ = value;
-        bitField0_ |= 0x40000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object resourceUrl_ = "";
-      /**
-       * <code>string resource_url = 8;</code>
-       * @return The resourceUrl.
-       */
-      public java.lang.String getResourceUrl() {
-        java.lang.Object ref = resourceUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          resourceUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string resource_url = 8;</code>
-       * @return The bytes for resourceUrl.
-       */
-      public com.google.protobuf.ByteString
-          getResourceUrlBytes() {
-        java.lang.Object ref = resourceUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          resourceUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string resource_url = 8;</code>
-       * @param value The resourceUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResourceUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        resourceUrl_ = value;
-        bitField0_ |= 0x80000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string resource_url = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearResourceUrl() {
-        resourceUrl_ = getDefaultInstance().getResourceUrl();
-        bitField0_ = (bitField0_ & ~0x80000000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string resource_url = 8;</code>
-       * @param value The bytes for resourceUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResourceUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        resourceUrl_ = value;
-        bitField0_ |= 0x80000000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object accountBindUrl_ = "";
-      /**
-       * <code>string account_bind_url = 31;</code>
-       * @return The accountBindUrl.
-       */
-      public java.lang.String getAccountBindUrl() {
-        java.lang.Object ref = accountBindUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          accountBindUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string account_bind_url = 31;</code>
-       * @return The bytes for accountBindUrl.
-       */
-      public com.google.protobuf.ByteString
-          getAccountBindUrlBytes() {
-        java.lang.Object ref = accountBindUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          accountBindUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string account_bind_url = 31;</code>
-       * @param value The accountBindUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAccountBindUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        accountBindUrl_ = value;
-        bitField1_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string account_bind_url = 31;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAccountBindUrl() {
-        accountBindUrl_ = getDefaultInstance().getAccountBindUrl();
-        bitField1_ = (bitField1_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string account_bind_url = 31;</code>
-       * @param value The bytes for accountBindUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAccountBindUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        accountBindUrl_ = value;
-        bitField1_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object cdkeyUrl_ = "";
-      /**
-       * <code>string cdkey_url = 32;</code>
-       * @return The cdkeyUrl.
-       */
-      public java.lang.String getCdkeyUrl() {
-        java.lang.Object ref = cdkeyUrl_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          cdkeyUrl_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string cdkey_url = 32;</code>
-       * @return The bytes for cdkeyUrl.
-       */
-      public com.google.protobuf.ByteString
-          getCdkeyUrlBytes() {
-        java.lang.Object ref = cdkeyUrl_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          cdkeyUrl_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string cdkey_url = 32;</code>
-       * @param value The cdkeyUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCdkeyUrl(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        cdkeyUrl_ = value;
-        bitField1_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string cdkey_url = 32;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCdkeyUrl() {
-        cdkeyUrl_ = getDefaultInstance().getCdkeyUrl();
-        bitField1_ = (bitField1_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string cdkey_url = 32;</code>
-       * @param value The bytes for cdkeyUrl to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCdkeyUrlBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        cdkeyUrl_ = value;
-        bitField1_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object lMIPNFIMJNA_ = "";
-      /**
-       * <code>string LMIPNFIMJNA = 38;</code>
-       * @return The lMIPNFIMJNA.
-       */
-      public java.lang.String getLMIPNFIMJNA() {
-        java.lang.Object ref = lMIPNFIMJNA_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          lMIPNFIMJNA_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string LMIPNFIMJNA = 38;</code>
-       * @return The bytes for lMIPNFIMJNA.
-       */
-      public com.google.protobuf.ByteString
-          getLMIPNFIMJNABytes() {
-        java.lang.Object ref = lMIPNFIMJNA_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          lMIPNFIMJNA_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string LMIPNFIMJNA = 38;</code>
-       * @param value The lMIPNFIMJNA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLMIPNFIMJNA(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        lMIPNFIMJNA_ = value;
-        bitField1_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LMIPNFIMJNA = 38;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLMIPNFIMJNA() {
-        lMIPNFIMJNA_ = getDefaultInstance().getLMIPNFIMJNA();
-        bitField1_ = (bitField1_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LMIPNFIMJNA = 38;</code>
-       * @param value The bytes for lMIPNFIMJNA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLMIPNFIMJNABytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        lMIPNFIMJNA_ = value;
-        bitField1_ |= 0x00000004;
+      public Builder clearUseGateserverDomainName() {
+        bitField0_ = (bitField0_ & ~0x00100000);
+        useGateserverDomainName_ = false;
         onChanged();
         return this;
       }
@@ -5849,7 +4634,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         gateserverDomainName_ = value;
-        bitField1_ |= 0x00000008;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -5859,7 +4644,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearGateserverDomainName() {
         gateserverDomainName_ = getDefaultInstance().getGateserverDomainName();
-        bitField1_ = (bitField1_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -5873,135 +4658,1350 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         gateserverDomainName_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userCenterUrl_ = "";
+      /**
+       * <code>string user_center_url = 30;</code>
+       * @return The userCenterUrl.
+       */
+      public java.lang.String getUserCenterUrl() {
+        java.lang.Object ref = userCenterUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userCenterUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_center_url = 30;</code>
+       * @return The bytes for userCenterUrl.
+       */
+      public com.google.protobuf.ByteString
+          getUserCenterUrlBytes() {
+        java.lang.Object ref = userCenterUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userCenterUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_center_url = 30;</code>
+       * @param value The userCenterUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCenterUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        userCenterUrl_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_center_url = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserCenterUrl() {
+        userCenterUrl_ = getDefaultInstance().getUserCenterUrl();
+        bitField0_ = (bitField0_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_center_url = 30;</code>
+       * @param value The bytes for userCenterUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCenterUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        userCenterUrl_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object accountBindUrl_ = "";
+      /**
+       * <code>string account_bind_url = 31;</code>
+       * @return The accountBindUrl.
+       */
+      public java.lang.String getAccountBindUrl() {
+        java.lang.Object ref = accountBindUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          accountBindUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string account_bind_url = 31;</code>
+       * @return The bytes for accountBindUrl.
+       */
+      public com.google.protobuf.ByteString
+          getAccountBindUrlBytes() {
+        java.lang.Object ref = accountBindUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          accountBindUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string account_bind_url = 31;</code>
+       * @param value The accountBindUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAccountBindUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        accountBindUrl_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string account_bind_url = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAccountBindUrl() {
+        accountBindUrl_ = getDefaultInstance().getAccountBindUrl();
+        bitField0_ = (bitField0_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string account_bind_url = 31;</code>
+       * @param value The bytes for accountBindUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAccountBindUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        accountBindUrl_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cdkeyUrl_ = "";
+      /**
+       * <code>string cdkey_url = 32;</code>
+       * @return The cdkeyUrl.
+       */
+      public java.lang.String getCdkeyUrl() {
+        java.lang.Object ref = cdkeyUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cdkeyUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string cdkey_url = 32;</code>
+       * @return The bytes for cdkeyUrl.
+       */
+      public com.google.protobuf.ByteString
+          getCdkeyUrlBytes() {
+        java.lang.Object ref = cdkeyUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cdkeyUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string cdkey_url = 32;</code>
+       * @param value The cdkeyUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCdkeyUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        cdkeyUrl_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string cdkey_url = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCdkeyUrl() {
+        cdkeyUrl_ = getDefaultInstance().getCdkeyUrl();
+        bitField0_ = (bitField0_ & ~0x01000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string cdkey_url = 32;</code>
+       * @param value The bytes for cdkeyUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCdkeyUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        cdkeyUrl_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object privacyPolicyUrl_ = "";
+      /**
+       * <code>string privacy_policy_url = 33;</code>
+       * @return The privacyPolicyUrl.
+       */
+      public java.lang.String getPrivacyPolicyUrl() {
+        java.lang.Object ref = privacyPolicyUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          privacyPolicyUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string privacy_policy_url = 33;</code>
+       * @return The bytes for privacyPolicyUrl.
+       */
+      public com.google.protobuf.ByteString
+          getPrivacyPolicyUrlBytes() {
+        java.lang.Object ref = privacyPolicyUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          privacyPolicyUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string privacy_policy_url = 33;</code>
+       * @param value The privacyPolicyUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrivacyPolicyUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        privacyPolicyUrl_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string privacy_policy_url = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrivacyPolicyUrl() {
+        privacyPolicyUrl_ = getDefaultInstance().getPrivacyPolicyUrl();
+        bitField0_ = (bitField0_ & ~0x02000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string privacy_policy_url = 33;</code>
+       * @param value The bytes for privacyPolicyUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrivacyPolicyUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        privacyPolicyUrl_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object nextResourceUrl_ = "";
+      /**
+       * <code>string next_resource_url = 34;</code>
+       * @return The nextResourceUrl.
+       */
+      public java.lang.String getNextResourceUrl() {
+        java.lang.Object ref = nextResourceUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nextResourceUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string next_resource_url = 34;</code>
+       * @return The bytes for nextResourceUrl.
+       */
+      public com.google.protobuf.ByteString
+          getNextResourceUrlBytes() {
+        java.lang.Object ref = nextResourceUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nextResourceUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string next_resource_url = 34;</code>
+       * @param value The nextResourceUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextResourceUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        nextResourceUrl_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string next_resource_url = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNextResourceUrl() {
+        nextResourceUrl_ = getDefaultInstance().getNextResourceUrl();
+        bitField0_ = (bitField0_ & ~0x04000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string next_resource_url = 34;</code>
+       * @param value The bytes for nextResourceUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextResourceUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        nextResourceUrl_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig nextResVersionConfig_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> nextResVersionConfigBuilder_;
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       * @return Whether the nextResVersionConfig field is set.
+       */
+      public boolean hasNextResVersionConfig() {
+        return ((bitField0_ & 0x08000000) != 0);
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       * @return The nextResVersionConfig.
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig() {
+        if (nextResVersionConfigBuilder_ == null) {
+          return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
+        } else {
+          return nextResVersionConfigBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public Builder setNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
+        if (nextResVersionConfigBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          nextResVersionConfig_ = value;
+        } else {
+          nextResVersionConfigBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public Builder setNextResVersionConfig(
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
+        if (nextResVersionConfigBuilder_ == null) {
+          nextResVersionConfig_ = builderForValue.build();
+        } else {
+          nextResVersionConfigBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public Builder mergeNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
+        if (nextResVersionConfigBuilder_ == null) {
+          if (((bitField0_ & 0x08000000) != 0) &&
+            nextResVersionConfig_ != null &&
+            nextResVersionConfig_ != emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance()) {
+            getNextResVersionConfigBuilder().mergeFrom(value);
+          } else {
+            nextResVersionConfig_ = value;
+          }
+        } else {
+          nextResVersionConfigBuilder_.mergeFrom(value);
+        }
+        if (nextResVersionConfig_ != null) {
+          bitField0_ |= 0x08000000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public Builder clearNextResVersionConfig() {
+        bitField0_ = (bitField0_ & ~0x08000000);
+        nextResVersionConfig_ = null;
+        if (nextResVersionConfigBuilder_ != null) {
+          nextResVersionConfigBuilder_.dispose();
+          nextResVersionConfigBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getNextResVersionConfigBuilder() {
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return internalGetNextResVersionConfigFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
+        if (nextResVersionConfigBuilder_ != null) {
+          return nextResVersionConfigBuilder_.getMessageOrBuilder();
+        } else {
+          return nextResVersionConfig_ == null ?
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
+        }
+      }
+      /**
+       * <code>.ResVersionConfig next_res_version_config = 35;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
+          internalGetNextResVersionConfigFieldBuilder() {
+        if (nextResVersionConfigBuilder_ == null) {
+          nextResVersionConfigBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder>(
+                  getNextResVersionConfig(),
+                  getParentForChildren(),
+                  isClean());
+          nextResVersionConfig_ = null;
+        }
+        return nextResVersionConfigBuilder_;
+      }
+
+      private java.lang.Object gameBiz_ = "";
+      /**
+       * <code>string game_biz = 36;</code>
+       * @return The gameBiz.
+       */
+      public java.lang.String getGameBiz() {
+        java.lang.Object ref = gameBiz_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gameBiz_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string game_biz = 36;</code>
+       * @return The bytes for gameBiz.
+       */
+      public com.google.protobuf.ByteString
+          getGameBizBytes() {
+        java.lang.Object ref = gameBiz_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gameBiz_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string game_biz = 36;</code>
+       * @param value The gameBiz to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGameBiz(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        gameBiz_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string game_biz = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGameBiz() {
+        gameBiz_ = getDefaultInstance().getGameBiz();
+        bitField0_ = (bitField0_ & ~0x10000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string game_biz = 36;</code>
+       * @param value The bytes for gameBiz to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGameBizBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        gameBiz_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gateserverIpv6Ip_ = "";
+      /**
+       * <code>string gateserver_ipv6_ip = 37;</code>
+       * @return The gateserverIpv6Ip.
+       */
+      public java.lang.String getGateserverIpv6Ip() {
+        java.lang.Object ref = gateserverIpv6Ip_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gateserverIpv6Ip_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string gateserver_ipv6_ip = 37;</code>
+       * @return The bytes for gateserverIpv6Ip.
+       */
+      public com.google.protobuf.ByteString
+          getGateserverIpv6IpBytes() {
+        java.lang.Object ref = gateserverIpv6Ip_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gateserverIpv6Ip_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string gateserver_ipv6_ip = 37;</code>
+       * @param value The gateserverIpv6Ip to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGateserverIpv6Ip(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        gateserverIpv6Ip_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string gateserver_ipv6_ip = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGateserverIpv6Ip() {
+        gateserverIpv6Ip_ = getDefaultInstance().getGateserverIpv6Ip();
+        bitField0_ = (bitField0_ & ~0x20000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string gateserver_ipv6_ip = 37;</code>
+       * @param value The bytes for gateserverIpv6Ip to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGateserverIpv6IpBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        gateserverIpv6Ip_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondDownloadUrl_ = "";
+      /**
+       * <code>string beyond_download_url = 38;</code>
+       * @return The beyondDownloadUrl.
+       */
+      public java.lang.String getBeyondDownloadUrl() {
+        java.lang.Object ref = beyondDownloadUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondDownloadUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_download_url = 38;</code>
+       * @return The bytes for beyondDownloadUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondDownloadUrlBytes() {
+        java.lang.Object ref = beyondDownloadUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondDownloadUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_download_url = 38;</code>
+       * @param value The beyondDownloadUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondDownloadUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondDownloadUrl_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_download_url = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondDownloadUrl() {
+        beyondDownloadUrl_ = getDefaultInstance().getBeyondDownloadUrl();
+        bitField0_ = (bitField0_ & ~0x40000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_download_url = 38;</code>
+       * @param value The bytes for beyondDownloadUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondDownloadUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondDownloadUrl_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondFileserverUrl_ = "";
+      /**
+       * <code>string beyond_fileserver_url = 39;</code>
+       * @return The beyondFileserverUrl.
+       */
+      public java.lang.String getBeyondFileserverUrl() {
+        java.lang.Object ref = beyondFileserverUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondFileserverUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_fileserver_url = 39;</code>
+       * @return The bytes for beyondFileserverUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondFileserverUrlBytes() {
+        java.lang.Object ref = beyondFileserverUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondFileserverUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_fileserver_url = 39;</code>
+       * @param value The beyondFileserverUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondFileserverUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondFileserverUrl_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_fileserver_url = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondFileserverUrl() {
+        beyondFileserverUrl_ = getDefaultInstance().getBeyondFileserverUrl();
+        bitField0_ = (bitField0_ & ~0x80000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_fileserver_url = 39;</code>
+       * @param value The bytes for beyondFileserverUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondFileserverUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondFileserverUrl_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondProfilePictureUrl_ = "";
+      /**
+       * <code>string beyond_profile_picture_url = 40;</code>
+       * @return The beyondProfilePictureUrl.
+       */
+      public java.lang.String getBeyondProfilePictureUrl() {
+        java.lang.Object ref = beyondProfilePictureUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondProfilePictureUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_profile_picture_url = 40;</code>
+       * @return The bytes for beyondProfilePictureUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondProfilePictureUrlBytes() {
+        java.lang.Object ref = beyondProfilePictureUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondProfilePictureUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_profile_picture_url = 40;</code>
+       * @param value The beyondProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondProfilePictureUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondProfilePictureUrl_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_profile_picture_url = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondProfilePictureUrl() {
+        beyondProfilePictureUrl_ = getDefaultInstance().getBeyondProfilePictureUrl();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_profile_picture_url = 40;</code>
+       * @param value The bytes for beyondProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondProfilePictureUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondProfilePictureUrl_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondClientFrontUrl_ = "";
+      /**
+       * <code>string beyond_client_front_url = 41;</code>
+       * @return The beyondClientFrontUrl.
+       */
+      public java.lang.String getBeyondClientFrontUrl() {
+        java.lang.Object ref = beyondClientFrontUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondClientFrontUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_front_url = 41;</code>
+       * @return The bytes for beyondClientFrontUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondClientFrontUrlBytes() {
+        java.lang.Object ref = beyondClientFrontUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondClientFrontUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_front_url = 41;</code>
+       * @param value The beyondClientFrontUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientFrontUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondClientFrontUrl_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_front_url = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondClientFrontUrl() {
+        beyondClientFrontUrl_ = getDefaultInstance().getBeyondClientFrontUrl();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_front_url = 41;</code>
+       * @param value The bytes for beyondClientFrontUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientFrontUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondClientFrontUrl_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondClientBackUrl_ = "";
+      /**
+       * <code>string beyond_client_back_url = 42;</code>
+       * @return The beyondClientBackUrl.
+       */
+      public java.lang.String getBeyondClientBackUrl() {
+        java.lang.Object ref = beyondClientBackUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondClientBackUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_back_url = 42;</code>
+       * @return The bytes for beyondClientBackUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondClientBackUrlBytes() {
+        java.lang.Object ref = beyondClientBackUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondClientBackUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_back_url = 42;</code>
+       * @param value The beyondClientBackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientBackUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondClientBackUrl_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_back_url = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondClientBackUrl() {
+        beyondClientBackUrl_ = getDefaultInstance().getBeyondClientBackUrl();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_back_url = 42;</code>
+       * @param value The bytes for beyondClientBackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientBackUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondClientBackUrl_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object beyondClientStaticUrl_ = "";
+      /**
+       * <code>string beyond_client_static_url = 43;</code>
+       * @return The beyondClientStaticUrl.
+       */
+      public java.lang.String getBeyondClientStaticUrl() {
+        java.lang.Object ref = beyondClientStaticUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondClientStaticUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_static_url = 43;</code>
+       * @return The bytes for beyondClientStaticUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondClientStaticUrlBytes() {
+        java.lang.Object ref = beyondClientStaticUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondClientStaticUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_static_url = 43;</code>
+       * @param value The beyondClientStaticUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientStaticUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondClientStaticUrl_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_static_url = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondClientStaticUrl() {
+        beyondClientStaticUrl_ = getDefaultInstance().getBeyondClientStaticUrl();
+        bitField1_ = (bitField1_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_static_url = 43;</code>
+       * @param value The bytes for beyondClientStaticUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientStaticUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondClientStaticUrl_ = value;
         bitField1_ |= 0x00000008;
         onChanged();
         return this;
       }
 
-      private int clientSilenceDataVersion_ ;
+      private java.lang.Object beyondClientFeedbackUrl_ = "";
       /**
-       * <code>uint32 client_silence_data_version = 18;</code>
-       * @return The clientSilenceDataVersion.
+       * <code>string beyond_client_feedback_url = 44;</code>
+       * @return The beyondClientFeedbackUrl.
        */
-      @java.lang.Override
-      public int getClientSilenceDataVersion() {
-        return clientSilenceDataVersion_;
+      public java.lang.String getBeyondClientFeedbackUrl() {
+        java.lang.Object ref = beyondClientFeedbackUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondClientFeedbackUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 client_silence_data_version = 18;</code>
-       * @param value The clientSilenceDataVersion to set.
+       * <code>string beyond_client_feedback_url = 44;</code>
+       * @return The bytes for beyondClientFeedbackUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondClientFeedbackUrlBytes() {
+        java.lang.Object ref = beyondClientFeedbackUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondClientFeedbackUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_feedback_url = 44;</code>
+       * @param value The beyondClientFeedbackUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setClientSilenceDataVersion(int value) {
-
-        clientSilenceDataVersion_ = value;
+      public Builder setBeyondClientFeedbackUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondClientFeedbackUrl_ = value;
         bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 client_silence_data_version = 18;</code>
+       * <code>string beyond_client_feedback_url = 44;</code>
        * @return This builder for chaining.
        */
-      public Builder clearClientSilenceDataVersion() {
+      public Builder clearBeyondClientFeedbackUrl() {
+        beyondClientFeedbackUrl_ = getDefaultInstance().getBeyondClientFeedbackUrl();
         bitField1_ = (bitField1_ & ~0x00000010);
-        clientSilenceDataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_feedback_url = 44;</code>
+       * @param value The bytes for beyondClientFeedbackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientFeedbackUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondClientFeedbackUrl_ = value;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
 
-      private int gateserverPort_ ;
+      private java.lang.Object beyondClientCreatorFeedbackUrl_ = "";
       /**
-       * <code>uint32 gateserver_port = 2;</code>
-       * @return The gateserverPort.
+       * <code>string beyond_client_creator_feedback_url = 45;</code>
+       * @return The beyondClientCreatorFeedbackUrl.
        */
-      @java.lang.Override
-      public int getGateserverPort() {
-        return gateserverPort_;
+      public java.lang.String getBeyondClientCreatorFeedbackUrl() {
+        java.lang.Object ref = beyondClientCreatorFeedbackUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondClientCreatorFeedbackUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 gateserver_port = 2;</code>
-       * @param value The gateserverPort to set.
+       * <code>string beyond_client_creator_feedback_url = 45;</code>
+       * @return The bytes for beyondClientCreatorFeedbackUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondClientCreatorFeedbackUrlBytes() {
+        java.lang.Object ref = beyondClientCreatorFeedbackUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondClientCreatorFeedbackUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_client_creator_feedback_url = 45;</code>
+       * @param value The beyondClientCreatorFeedbackUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setGateserverPort(int value) {
-
-        gateserverPort_ = value;
+      public Builder setBeyondClientCreatorFeedbackUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondClientCreatorFeedbackUrl_ = value;
         bitField1_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gateserver_port = 2;</code>
+       * <code>string beyond_client_creator_feedback_url = 45;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGateserverPort() {
+      public Builder clearBeyondClientCreatorFeedbackUrl() {
+        beyondClientCreatorFeedbackUrl_ = getDefaultInstance().getBeyondClientCreatorFeedbackUrl();
         bitField1_ = (bitField1_ & ~0x00000020);
-        gateserverPort_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_client_creator_feedback_url = 45;</code>
+       * @param value The bytes for beyondClientCreatorFeedbackUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondClientCreatorFeedbackUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondClientCreatorFeedbackUrl_ = value;
+        bitField1_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private boolean useGateserverDomainName_ ;
+      private java.lang.Object beyondCommunityUrl_ = "";
       /**
-       * <code>bool use_gateserver_domain_name = 28;</code>
-       * @return The useGateserverDomainName.
+       * <code>string beyond_community_url = 46;</code>
+       * @return The beyondCommunityUrl.
        */
-      @java.lang.Override
-      public boolean getUseGateserverDomainName() {
-        return useGateserverDomainName_;
+      public java.lang.String getBeyondCommunityUrl() {
+        java.lang.Object ref = beyondCommunityUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondCommunityUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool use_gateserver_domain_name = 28;</code>
-       * @param value The useGateserverDomainName to set.
+       * <code>string beyond_community_url = 46;</code>
+       * @return The bytes for beyondCommunityUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondCommunityUrlBytes() {
+        java.lang.Object ref = beyondCommunityUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondCommunityUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_community_url = 46;</code>
+       * @param value The beyondCommunityUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setUseGateserverDomainName(boolean value) {
-
-        useGateserverDomainName_ = value;
+      public Builder setBeyondCommunityUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondCommunityUrl_ = value;
         bitField1_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool use_gateserver_domain_name = 28;</code>
+       * <code>string beyond_community_url = 46;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUseGateserverDomainName() {
+      public Builder clearBeyondCommunityUrl() {
+        beyondCommunityUrl_ = getDefaultInstance().getBeyondCommunityUrl();
         bitField1_ = (bitField1_ & ~0x00000040);
-        useGateserverDomainName_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_community_url = 46;</code>
+       * @param value The bytes for beyondCommunityUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondCommunityUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondCommunityUrl_ = value;
+        bitField1_ |= 0x00000040;
         onChanged();
         return this;
       }
 
-      private int clientDataVersion_ ;
+      private java.lang.Object beyondVersionHighlightUrl_ = "";
       /**
-       * <code>uint32 client_data_version = 14;</code>
-       * @return The clientDataVersion.
+       * <code>string beyond_version_highlight_url = 47;</code>
+       * @return The beyondVersionHighlightUrl.
        */
-      @java.lang.Override
-      public int getClientDataVersion() {
-        return clientDataVersion_;
+      public java.lang.String getBeyondVersionHighlightUrl() {
+        java.lang.Object ref = beyondVersionHighlightUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          beyondVersionHighlightUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 client_data_version = 14;</code>
-       * @param value The clientDataVersion to set.
+       * <code>string beyond_version_highlight_url = 47;</code>
+       * @return The bytes for beyondVersionHighlightUrl.
+       */
+      public com.google.protobuf.ByteString
+          getBeyondVersionHighlightUrlBytes() {
+        java.lang.Object ref = beyondVersionHighlightUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          beyondVersionHighlightUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string beyond_version_highlight_url = 47;</code>
+       * @param value The beyondVersionHighlightUrl to set.
        * @return This builder for chaining.
        */
-      public Builder setClientDataVersion(int value) {
-
-        clientDataVersion_ = value;
+      public Builder setBeyondVersionHighlightUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        beyondVersionHighlightUrl_ = value;
         bitField1_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 client_data_version = 14;</code>
+       * <code>string beyond_version_highlight_url = 47;</code>
        * @return This builder for chaining.
        */
-      public Builder clearClientDataVersion() {
+      public Builder clearBeyondVersionHighlightUrl() {
+        beyondVersionHighlightUrl_ = getDefaultInstance().getBeyondVersionHighlightUrl();
         bitField1_ = (bitField1_ & ~0x00000080);
-        clientDataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string beyond_version_highlight_url = 47;</code>
+       * @param value The bytes for beyondVersionHighlightUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondVersionHighlightUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        beyondVersionHighlightUrl_ = value;
+        bitField1_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6072,34 +6072,37 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020RegionInfo.proto\032\026ResVersionConfig.pro" +
-      "to\"\226\010\n\nRegionInfo\022\030\n\020resource_url_bak\030\014 " +
-      "\001(\t\022\025\n\rgateserver_ip\030\001 \001(\t\0222\n\027next_res_v" +
-      "ersion_config\030# \001(\0132\021.ResVersionConfig\022\023" +
-      "\n\013PNMHGJPJPPF\030% \001(\t\022\024\n\014handbook_url\030\020 \001(" +
-      "\t\022\023\n\013GPLMEKCGBIL\030( \001(\t\022%\n\035client_silence" +
-      "_version_suffix\030\033 \001(\t\022-\n\022res_version_con" +
-      "fig\030\026 \001(\0132\021.ResVersionConfig\022\035\n\025client_v" +
-      "ersion_suffix\030\032 \001(\t\022\021\n\tarea_type\030\007 \001(\t\022\030" +
-      "\n\020pay_callback_url\030\003 \001(\t\022\020\n\010data_url\030\t \001" +
-      "(\t\022\024\n\014bulletin_url\030\013 \001(\t\022\037\n\027client_silen" +
-      "ce_data_md5\030\024 \001(\t\022\023\n\013KJNKNEHJMDA\030. \001(\t\022\024" +
-      "\n\014data_url_bak\030\r \001(\t\022\032\n\022privacy_policy_u" +
-      "rl\030! \001(\t\022\036\n\026official_community_url\030\030 \001(\t" +
-      "\022\027\n\017user_center_url\030\036 \001(\t\022\023\n\013NKEJHLNPODC" +
-      "\030, \001(\t\022\020\n\010game_biz\030$ \001(\t\022\023\n\013KNPIODMJIID\030" +
-      "* \001(\t\022\027\n\017client_data_md5\030\023 \001(\t\022\023\n\013GEHCCA" +
-      "FMAML\030- \001(\t\022\024\n\014feedback_url\030\n \001(\t\022\023\n\013BHH" +
-      "DFKBGHIL\030) \001(\t\022\023\n\013PEPKNNPODEB\030\' \001(\t\022\022\n\ns" +
-      "ecret_key\030\027 \001(\014\022\023\n\013GEFKKPHEPJE\030+ \001(\t\022\031\n\021" +
-      "next_resource_url\030\" \001(\t\022\023\n\013IJJPBBCJFKN\030/" +
-      " \001(\t\022\024\n\014resource_url\030\010 \001(\t\022\030\n\020account_bi" +
-      "nd_url\030\037 \001(\t\022\021\n\tcdkey_url\030  \001(\t\022\023\n\013LMIPN" +
-      "FIMJNA\030& \001(\t\022\036\n\026gateserver_domain_name\030\035" +
-      " \001(\t\022#\n\033client_silence_data_version\030\022 \001(" +
-      "\r\022\027\n\017gateserver_port\030\002 \001(\r\022\"\n\032use_gatese" +
-      "rver_domain_name\030\034 \001(\010\022\033\n\023client_data_ve" +
-      "rsion\030\016 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "to\"\242\t\n\nRegionInfo\022\025\n\rgateserver_ip\030\001 \001(\t" +
+      "\022\027\n\017gateserver_port\030\002 \001(\r\022\030\n\020pay_callbac" +
+      "k_url\030\003 \001(\t\022\021\n\tarea_type\030\007 \001(\t\022\024\n\014resour" +
+      "ce_url\030\010 \001(\t\022\020\n\010data_url\030\t \001(\t\022\024\n\014feedba" +
+      "ck_url\030\n \001(\t\022\024\n\014bulletin_url\030\013 \001(\t\022\030\n\020re" +
+      "source_url_bak\030\014 \001(\t\022\024\n\014data_url_bak\030\r \001" +
+      "(\t\022\033\n\023client_data_version\030\016 \001(\r\022\024\n\014handb" +
+      "ook_url\030\020 \001(\t\022#\n\033client_silence_data_ver" +
+      "sion\030\022 \001(\r\022\027\n\017client_data_md5\030\023 \001(\t\022\037\n\027c" +
+      "lient_silence_data_md5\030\024 \001(\t\022-\n\022res_vers" +
+      "ion_config\030\026 \001(\0132\021.ResVersionConfig\022\022\n\ns" +
+      "ecret_key\030\027 \001(\014\022\036\n\026official_community_ur" +
+      "l\030\030 \001(\t\022\035\n\025client_version_suffix\030\032 \001(\t\022%" +
+      "\n\035client_silence_version_suffix\030\033 \001(\t\022\"\n" +
+      "\032use_gateserver_domain_name\030\034 \001(\010\022\036\n\026gat" +
+      "eserver_domain_name\030\035 \001(\t\022\027\n\017user_center" +
+      "_url\030\036 \001(\t\022\030\n\020account_bind_url\030\037 \001(\t\022\021\n\t" +
+      "cdkey_url\030  \001(\t\022\032\n\022privacy_policy_url\030! " +
+      "\001(\t\022\031\n\021next_resource_url\030\" \001(\t\0222\n\027next_r" +
+      "es_version_config\030# \001(\0132\021.ResVersionConf" +
+      "ig\022\020\n\010game_biz\030$ \001(\t\022\032\n\022gateserver_ipv6_" +
+      "ip\030% \001(\t\022\033\n\023beyond_download_url\030& \001(\t\022\035\n" +
+      "\025beyond_fileserver_url\030\' \001(\t\022\"\n\032beyond_p" +
+      "rofile_picture_url\030( \001(\t\022\037\n\027beyond_clien" +
+      "t_front_url\030) \001(\t\022\036\n\026beyond_client_back_" +
+      "url\030* \001(\t\022 \n\030beyond_client_static_url\030+ " +
+      "\001(\t\022\"\n\032beyond_client_feedback_url\030, \001(\t\022" +
+      "*\n\"beyond_client_creator_feedback_url\030- " +
+      "\001(\t\022\034\n\024beyond_community_url\030. \001(\t\022$\n\034bey" +
+      "ond_version_highlight_url\030/ \001(\tB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6111,7 +6114,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_RegionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RegionInfo_descriptor,
-        new java.lang.String[] { "ResourceUrlBak", "GateserverIp", "NextResVersionConfig", "PNMHGJPJPPF", "HandbookUrl", "GPLMEKCGBIL", "ClientSilenceVersionSuffix", "ResVersionConfig", "ClientVersionSuffix", "AreaType", "PayCallbackUrl", "DataUrl", "BulletinUrl", "ClientSilenceDataMd5", "KJNKNEHJMDA", "DataUrlBak", "PrivacyPolicyUrl", "OfficialCommunityUrl", "UserCenterUrl", "NKEJHLNPODC", "GameBiz", "KNPIODMJIID", "ClientDataMd5", "GEHCCAFMAML", "FeedbackUrl", "BHHDFKBGHIL", "PEPKNNPODEB", "SecretKey", "GEFKKPHEPJE", "NextResourceUrl", "IJJPBBCJFKN", "ResourceUrl", "AccountBindUrl", "CdkeyUrl", "LMIPNFIMJNA", "GateserverDomainName", "ClientSilenceDataVersion", "GateserverPort", "UseGateserverDomainName", "ClientDataVersion", });
+        new java.lang.String[] { "GateserverIp", "GateserverPort", "PayCallbackUrl", "AreaType", "ResourceUrl", "DataUrl", "FeedbackUrl", "BulletinUrl", "ResourceUrlBak", "DataUrlBak", "ClientDataVersion", "HandbookUrl", "ClientSilenceDataVersion", "ClientDataMd5", "ClientSilenceDataMd5", "ResVersionConfig", "SecretKey", "OfficialCommunityUrl", "ClientVersionSuffix", "ClientSilenceVersionSuffix", "UseGateserverDomainName", "GateserverDomainName", "UserCenterUrl", "AccountBindUrl", "CdkeyUrl", "PrivacyPolicyUrl", "NextResourceUrl", "NextResVersionConfig", "GameBiz", "GateserverIpv6Ip", "BeyondDownloadUrl", "BeyondFileserverUrl", "BeyondProfilePictureUrl", "BeyondClientFrontUrl", "BeyondClientBackUrl", "BeyondClientStaticUrl", "BeyondClientFeedbackUrl", "BeyondClientCreatorFeedbackUrl", "BeyondCommunityUrl", "BeyondVersionHighlightUrl", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.getDescriptor();
   }

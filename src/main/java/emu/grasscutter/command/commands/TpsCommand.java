@@ -5,6 +5,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.tps.TpsWeaponSystem;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.packet.send.PacketStoreItemChangeNotify;
 import java.util.*;
 import picocli.CommandLine;
@@ -228,7 +229,7 @@ public final class TpsCommand implements CommandHandler {
                 case "notify" ->
                         CommandOutput.sendMessage(
                                 sender,
-                                "Sent 24371 with "
+                                "Sent " + PacketOpcodes.TpsAmmunitionChangeNotify + " with "
                                         + TpsWeaponSystem.sendAmmunitionNotify(target)
                                         + " entries.");
                 case "supply" ->

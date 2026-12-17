@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 9652
 message FurnitureMakeStartReq {
-  uint32 make_id = 5;
-  uint32 avatar_id = 3;
+  uint32 avatar_id = 1;
+  uint32 make_id = 11;
 }

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BomberV3SettleInfoPayloadOuterClass";
+
+import "_BomberV3SettleInfo.proto";
+
+message BomberV3SettleInfoPayload {
+  oneof detail {
+    _BomberV3SettleInfo bomber_v3_settle_info = 3;
+  }
+}

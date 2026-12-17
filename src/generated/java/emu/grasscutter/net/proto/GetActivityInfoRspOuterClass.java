@@ -31,77 +31,81 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @return A list containing the activatedSaleIdList.
      */
     java.util.List<java.lang.Integer> getActivatedSaleIdListList();
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @return The count of activatedSaleIdList.
      */
     int getActivatedSaleIdListCount();
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The activatedSaleIdList at the given index.
      */
     int getActivatedSaleIdList(int index);
 
     /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
      */
-    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
-        getDisableTransferPointInteractionListList();
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index);
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    int getDisableTransferPointInteractionListCount();
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getDisableTransferPointInteractionListOrBuilderList();
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
-        int index);
+    int getRetcode();
 
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> 
         getActivityInfoListList();
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo getActivityInfoList(int index);
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     int getActivityInfoListCount();
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> 
         getActivityInfoListOrBuilderList();
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
      */
-    int getRetcode();
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getDisableTransferPointInteractionListList();
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index);
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    int getDisableTransferPointInteractionListCount();
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getDisableTransferPointInteractionListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
+        int index);
   }
   /**
+   * <pre>
+   * CmdId: 24130
+   * </pre>
+   *
    * Protobuf type {@code GetActivityInfoRsp}
    */
   public static final class GetActivityInfoRsp extends
@@ -124,8 +128,8 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
     }
     private GetActivityInfoRsp() {
       activatedSaleIdList_ = emptyIntList();
-      disableTransferPointInteractionList_ = java.util.Collections.emptyList();
       activityInfoList_ = java.util.Collections.emptyList();
+      disableTransferPointInteractionList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,12 +150,12 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.GetActivityInfoRspOuterClass.GetActivityInfoRsp.class, emu.grasscutter.net.proto.GetActivityInfoRspOuterClass.GetActivityInfoRsp.Builder.class);
     }
 
-    public static final int ACTIVATED_SALE_ID_LIST_FIELD_NUMBER = 3;
+    public static final int ACTIVATED_SALE_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList activatedSaleIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @return A list containing the activatedSaleIdList.
      */
     @java.lang.Override
@@ -160,14 +164,14 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       return activatedSaleIdList_;
     }
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @return The count of activatedSaleIdList.
      */
     public int getActivatedSaleIdListCount() {
       return activatedSaleIdList_.size();
     }
     /**
-     * <code>repeated uint32 activated_sale_id_list = 3;</code>
+     * <code>repeated uint32 activated_sale_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The activatedSaleIdList at the given index.
      */
@@ -176,59 +180,29 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
     }
     private int activatedSaleIdListMemoizedSerializedSize = -1;
 
-    public static final int DISABLE_TRANSFER_POINT_INTERACTION_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_;
+    public static final int RETCODE_FIELD_NUMBER = 6;
+    private int retcode_ = 0;
     /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDisableTransferPointInteractionListList() {
-      return disableTransferPointInteractionList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getDisableTransferPointInteractionListOrBuilderList() {
-      return disableTransferPointInteractionList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    @java.lang.Override
-    public int getDisableTransferPointInteractionListCount() {
-      return disableTransferPointInteractionList_.size();
-    }
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index) {
-      return disableTransferPointInteractionList_.get(index);
-    }
-    /**
-     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
-        int index) {
-      return disableTransferPointInteractionList_.get(index);
+    public int getRetcode() {
+      return retcode_;
     }
 
-    public static final int ACTIVITY_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int ACTIVITY_INFO_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> activityInfoList_;
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> getActivityInfoListList() {
       return activityInfoList_;
     }
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> 
@@ -236,21 +210,21 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       return activityInfoList_;
     }
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     @java.lang.Override
     public int getActivityInfoListCount() {
       return activityInfoList_.size();
     }
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo getActivityInfoList(int index) {
       return activityInfoList_.get(index);
     }
     /**
-     * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+     * <code>repeated .ActivityInfo activity_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoListOrBuilder(
@@ -258,15 +232,45 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       return activityInfoList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
-    private int retcode_ = 0;
+    public static final int DISABLE_TRANSFER_POINT_INTERACTION_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_;
     /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDisableTransferPointInteractionListList() {
+      return disableTransferPointInteractionList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getDisableTransferPointInteractionListOrBuilderList() {
+      return disableTransferPointInteractionList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    @java.lang.Override
+    public int getDisableTransferPointInteractionListCount() {
+      return disableTransferPointInteractionList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index) {
+      return disableTransferPointInteractionList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
+        int index) {
+      return disableTransferPointInteractionList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -284,35 +288,26 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < activityInfoList_.size(); i++) {
-        output.writeMessage(2, activityInfoList_.get(i));
-      }
       if (getActivatedSaleIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(activatedSaleIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < activatedSaleIdList_.size(); i++) {
         output.writeUInt32NoTag(activatedSaleIdList_.getInt(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
+        output.writeInt32(6, retcode_);
+      }
+      for (int i = 0; i < activityInfoList_.size(); i++) {
+        output.writeMessage(13, activityInfoList_.get(i));
       }
       for (int i = 0; i < disableTransferPointInteractionList_.size(); i++) {
-        output.writeMessage(9, disableTransferPointInteractionList_.get(i));
+        output.writeMessage(14, disableTransferPointInteractionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = activityInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(activityInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < activatedSaleIdList_.size(); i++) {
@@ -329,8 +324,17 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeInt32Size(6, retcode_);
       }
+
+          {
+            final int count = activityInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(activityInfoList_.get(i));
+            }
+            size += 1 * count;
+          }
 
           {
             final int count = disableTransferPointInteractionList_.size();
@@ -366,12 +370,12 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
 
       if (!getActivatedSaleIdListList()
           .equals(other.getActivatedSaleIdListList())) return false;
-      if (!getDisableTransferPointInteractionListList()
-          .equals(other.getDisableTransferPointInteractionListList())) return false;
-      if (!getActivityInfoListList()
-          .equals(other.getActivityInfoListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getActivityInfoListList()
+          .equals(other.getActivityInfoListList())) return false;
+      if (!getDisableTransferPointInteractionListList()
+          .equals(other.getDisableTransferPointInteractionListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -387,16 +391,16 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         hash = (37 * hash) + ACTIVATED_SALE_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getActivatedSaleIdListList().hashCode();
       }
-      if (getDisableTransferPointInteractionListCount() > 0) {
-        hash = (37 * hash) + DISABLE_TRANSFER_POINT_INTERACTION_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getDisableTransferPointInteractionListList().hashCode();
-      }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getActivityInfoListCount() > 0) {
         hash = (37 * hash) + ACTIVITY_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getActivityInfoListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
+      if (getDisableTransferPointInteractionListCount() > 0) {
+        hash = (37 * hash) + DISABLE_TRANSFER_POINT_INTERACTION_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDisableTransferPointInteractionListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -495,6 +499,10 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24130
+     * </pre>
+     *
      * Protobuf type {@code GetActivityInfoRsp}
      */
     public static final class Builder extends
@@ -529,13 +537,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         activatedSaleIdList_ = emptyIntList();
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionList_ = java.util.Collections.emptyList();
-        } else {
-          disableTransferPointInteractionList_ = null;
-          disableTransferPointInteractionListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
         if (activityInfoListBuilder_ == null) {
           activityInfoList_ = java.util.Collections.emptyList();
         } else {
@@ -543,7 +545,13 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
           activityInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          disableTransferPointInteractionList_ = java.util.Collections.emptyList();
+        } else {
+          disableTransferPointInteractionList_ = null;
+          disableTransferPointInteractionListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -577,15 +585,6 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetActivityInfoRspOuterClass.GetActivityInfoRsp result) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
-            disableTransferPointInteractionList_ = java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
-          }
-          result.disableTransferPointInteractionList_ = disableTransferPointInteractionList_;
-        } else {
-          result.disableTransferPointInteractionList_ = disableTransferPointInteractionListBuilder_.build();
-        }
         if (activityInfoListBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
             activityInfoList_ = java.util.Collections.unmodifiableList(activityInfoList_);
@@ -595,6 +594,15 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           result.activityInfoList_ = activityInfoListBuilder_.build();
         }
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            disableTransferPointInteractionList_ = java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.disableTransferPointInteractionList_ = disableTransferPointInteractionList_;
+        } else {
+          result.disableTransferPointInteractionList_ = disableTransferPointInteractionListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.GetActivityInfoRspOuterClass.GetActivityInfoRsp result) {
@@ -603,7 +611,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
           activatedSaleIdList_.makeImmutable();
           result.activatedSaleIdList_ = activatedSaleIdList_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.retcode_ = retcode_;
         }
       }
@@ -631,31 +639,8 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
           }
           onChanged();
         }
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          if (!other.disableTransferPointInteractionList_.isEmpty()) {
-            if (disableTransferPointInteractionList_.isEmpty()) {
-              disableTransferPointInteractionList_ = other.disableTransferPointInteractionList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureDisableTransferPointInteractionListIsMutable();
-              disableTransferPointInteractionList_.addAll(other.disableTransferPointInteractionList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.disableTransferPointInteractionList_.isEmpty()) {
-            if (disableTransferPointInteractionListBuilder_.isEmpty()) {
-              disableTransferPointInteractionListBuilder_.dispose();
-              disableTransferPointInteractionListBuilder_ = null;
-              disableTransferPointInteractionList_ = other.disableTransferPointInteractionList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              disableTransferPointInteractionListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetDisableTransferPointInteractionListFieldBuilder() : null;
-            } else {
-              disableTransferPointInteractionListBuilder_.addAllMessages(other.disableTransferPointInteractionList_);
-            }
-          }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (activityInfoListBuilder_ == null) {
           if (!other.activityInfoList_.isEmpty()) {
@@ -683,8 +668,31 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
             }
           }
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          if (!other.disableTransferPointInteractionList_.isEmpty()) {
+            if (disableTransferPointInteractionList_.isEmpty()) {
+              disableTransferPointInteractionList_ = other.disableTransferPointInteractionList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureDisableTransferPointInteractionListIsMutable();
+              disableTransferPointInteractionList_.addAll(other.disableTransferPointInteractionList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.disableTransferPointInteractionList_.isEmpty()) {
+            if (disableTransferPointInteractionListBuilder_.isEmpty()) {
+              disableTransferPointInteractionListBuilder_.dispose();
+              disableTransferPointInteractionListBuilder_ = null;
+              disableTransferPointInteractionList_ = other.disableTransferPointInteractionList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              disableTransferPointInteractionListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetDisableTransferPointInteractionListFieldBuilder() : null;
+            } else {
+              disableTransferPointInteractionListBuilder_.addAllMessages(other.disableTransferPointInteractionList_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -710,7 +718,28 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 8: {
+                int v = input.readUInt32();
+                ensureActivatedSaleIdListIsMutable();
+                activatedSaleIdList_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureActivatedSaleIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  activatedSaleIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 106: {
                 emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.parser(),
@@ -722,29 +751,8 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
                   activityInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 24: {
-                int v = input.readUInt32();
-                ensureActivatedSaleIdListIsMutable();
-                activatedSaleIdList_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureActivatedSaleIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  activatedSaleIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 74: {
+              } // case 106
+              case 114: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -756,7 +764,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
                   disableTransferPointInteractionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -782,7 +790,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @return A list containing the activatedSaleIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -791,14 +799,14 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return activatedSaleIdList_;
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @return The count of activatedSaleIdList.
        */
       public int getActivatedSaleIdListCount() {
         return activatedSaleIdList_.size();
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The activatedSaleIdList at the given index.
        */
@@ -806,7 +814,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return activatedSaleIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The activatedSaleIdList to set.
        * @return This builder for chaining.
@@ -821,7 +829,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @param value The activatedSaleIdList to add.
        * @return This builder for chaining.
        */
@@ -834,7 +842,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @param values The activatedSaleIdList to add.
        * @return This builder for chaining.
        */
@@ -848,7 +856,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 activated_sale_id_list = 3;</code>
+       * <code>repeated uint32 activated_sale_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivatedSaleIdList() {
@@ -858,238 +866,36 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
-        java.util.Collections.emptyList();
-      private void ensureDisableTransferPointInteractionListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          disableTransferPointInteractionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(disableTransferPointInteractionList_);
-          bitField0_ |= 0x00000002;
-         }
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
       }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> disableTransferPointInteractionListBuilder_;
-
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDisableTransferPointInteractionListList() {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
-        } else {
-          return disableTransferPointInteractionListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public int getDisableTransferPointInteractionListCount() {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          return disableTransferPointInteractionList_.size();
-        } else {
-          return disableTransferPointInteractionListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          return disableTransferPointInteractionList_.get(index);
-        } else {
-          return disableTransferPointInteractionListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder setDisableTransferPointInteractionList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.set(index, value);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.setMessage(index, value);
-        }
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
+       * <code>int32 retcode = 6;</code>
+       * @return This builder for chaining.
        */
-      public Builder setDisableTransferPointInteractionList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder addDisableTransferPointInteractionList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.add(value);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder addDisableTransferPointInteractionList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.add(index, value);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder addDisableTransferPointInteractionList(
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder addDisableTransferPointInteractionList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder addAllDisableTransferPointInteractionList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          ensureDisableTransferPointInteractionListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, disableTransferPointInteractionList_);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder clearDisableTransferPointInteractionList() {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public Builder removeDisableTransferPointInteractionList(int index) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          ensureDisableTransferPointInteractionListIsMutable();
-          disableTransferPointInteractionList_.remove(index);
-          onChanged();
-        } else {
-          disableTransferPointInteractionListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getDisableTransferPointInteractionListBuilder(
-          int index) {
-        return internalGetDisableTransferPointInteractionListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
-          int index) {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          return disableTransferPointInteractionList_.get(index);  } else {
-          return disableTransferPointInteractionListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-           getDisableTransferPointInteractionListOrBuilderList() {
-        if (disableTransferPointInteractionListBuilder_ != null) {
-          return disableTransferPointInteractionListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDisableTransferPointInteractionListBuilder() {
-        return internalGetDisableTransferPointInteractionListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDisableTransferPointInteractionListBuilder(
-          int index) {
-        return internalGetDisableTransferPointInteractionListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 9;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
-           getDisableTransferPointInteractionListBuilderList() {
-        return internalGetDisableTransferPointInteractionListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-          internalGetDisableTransferPointInteractionListFieldBuilder() {
-        if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
-                  disableTransferPointInteractionList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          disableTransferPointInteractionList_ = null;
-        }
-        return disableTransferPointInteractionListBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> activityInfoList_ =
@@ -1105,7 +911,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> activityInfoListBuilder_;
 
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> getActivityInfoListList() {
         if (activityInfoListBuilder_ == null) {
@@ -1115,7 +921,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public int getActivityInfoListCount() {
         if (activityInfoListBuilder_ == null) {
@@ -1125,7 +931,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo getActivityInfoList(int index) {
         if (activityInfoListBuilder_ == null) {
@@ -1135,7 +941,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder setActivityInfoList(
           int index, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo value) {
@@ -1150,7 +956,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder setActivityInfoList(
           int index, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder builderForValue) {
@@ -1164,7 +970,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder addActivityInfoList(emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo value) {
         if (activityInfoListBuilder_ == null) {
@@ -1178,7 +984,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder addActivityInfoList(
           int index, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo value) {
@@ -1193,7 +999,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder addActivityInfoList(
           emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder builderForValue) {
@@ -1207,7 +1013,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder addActivityInfoList(
           int index, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder builderForValue) {
@@ -1221,7 +1027,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder addAllActivityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo> values) {
@@ -1236,7 +1042,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder clearActivityInfoList() {
         if (activityInfoListBuilder_ == null) {
@@ -1249,7 +1055,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public Builder removeActivityInfoList(int index) {
         if (activityInfoListBuilder_ == null) {
@@ -1262,14 +1068,14 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder getActivityInfoListBuilder(
           int index) {
         return internalGetActivityInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoListOrBuilder(
           int index) {
@@ -1279,7 +1085,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> 
            getActivityInfoListOrBuilderList() {
@@ -1290,14 +1096,14 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder addActivityInfoListBuilder() {
         return internalGetActivityInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder addActivityInfoListBuilder(
           int index) {
@@ -1305,7 +1111,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityInfo activity_info_list = 2;</code>
+       * <code>repeated .ActivityInfo activity_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder> 
            getActivityInfoListBuilderList() {
@@ -1326,36 +1132,238 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
         return activityInfoListBuilder_;
       }
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
+        java.util.Collections.emptyList();
+      private void ensureDisableTransferPointInteractionListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          disableTransferPointInteractionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(disableTransferPointInteractionList_);
+          bitField0_ |= 0x00000008;
+         }
       }
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
 
-        retcode_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> disableTransferPointInteractionListBuilder_;
+
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDisableTransferPointInteractionListList() {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
+        } else {
+          return disableTransferPointInteractionListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public int getDisableTransferPointInteractionListCount() {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          return disableTransferPointInteractionList_.size();
+        } else {
+          return disableTransferPointInteractionListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDisableTransferPointInteractionList(int index) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          return disableTransferPointInteractionList_.get(index);
+        } else {
+          return disableTransferPointInteractionListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder setDisableTransferPointInteractionList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.set(index, value);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
-       * @return This builder for chaining.
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
        */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
-        onChanged();
+      public Builder setDisableTransferPointInteractionList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder addDisableTransferPointInteractionList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.add(value);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder addDisableTransferPointInteractionList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.add(index, value);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder addDisableTransferPointInteractionList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder addDisableTransferPointInteractionList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder addAllDisableTransferPointInteractionList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          ensureDisableTransferPointInteractionListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, disableTransferPointInteractionList_);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder clearDisableTransferPointInteractionList() {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          disableTransferPointInteractionList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public Builder removeDisableTransferPointInteractionList(int index) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          ensureDisableTransferPointInteractionListIsMutable();
+          disableTransferPointInteractionList_.remove(index);
+          onChanged();
+        } else {
+          disableTransferPointInteractionListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getDisableTransferPointInteractionListBuilder(
+          int index) {
+        return internalGetDisableTransferPointInteractionListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDisableTransferPointInteractionListOrBuilder(
+          int index) {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          return disableTransferPointInteractionList_.get(index);  } else {
+          return disableTransferPointInteractionListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getDisableTransferPointInteractionListOrBuilderList() {
+        if (disableTransferPointInteractionListBuilder_ != null) {
+          return disableTransferPointInteractionListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(disableTransferPointInteractionList_);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDisableTransferPointInteractionListBuilder() {
+        return internalGetDisableTransferPointInteractionListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDisableTransferPointInteractionListBuilder(
+          int index) {
+        return internalGetDisableTransferPointInteractionListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 14;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getDisableTransferPointInteractionListBuilderList() {
+        return internalGetDisableTransferPointInteractionListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetDisableTransferPointInteractionListFieldBuilder() {
+        if (disableTransferPointInteractionListBuilder_ == null) {
+          disableTransferPointInteractionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  disableTransferPointInteractionList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          disableTransferPointInteractionList_ = null;
+        }
+        return disableTransferPointInteractionListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:GetActivityInfoRsp)
@@ -1425,11 +1433,11 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030GetActivityInfoRsp.proto\032\022ActivityInfo" +
       ".proto\032\020Uint32Pair.proto\"\256\001\n\022GetActivity" +
-      "InfoRsp\022\036\n\026activated_sale_id_list\030\003 \003(\r\022" +
-      "<\n\'disable_transfer_point_interaction_li" +
-      "st\030\t \003(\0132\013.Uint32Pair\022)\n\022activity_info_l" +
-      "ist\030\002 \003(\0132\r.ActivityInfo\022\017\n\007retcode\030\004 \001(" +
-      "\005B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "InfoRsp\022\036\n\026activated_sale_id_list\030\001 \003(\r\022" +
+      "\017\n\007retcode\030\006 \001(\005\022)\n\022activity_info_list\030\r" +
+      " \003(\0132\r.ActivityInfo\022<\n\'disable_transfer_" +
+      "point_interaction_list\030\016 \003(\0132\013.Uint32Pai" +
+      "rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1442,7 +1450,7 @@ public final class GetActivityInfoRspOuterClass extends com.google.protobuf.Gene
     internal_static_GetActivityInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetActivityInfoRsp_descriptor,
-        new java.lang.String[] { "ActivatedSaleIdList", "DisableTransferPointInteractionList", "ActivityInfoList", "Retcode", });
+        new java.lang.String[] { "ActivatedSaleIdList", "Retcode", "ActivityInfoList", "DisableTransferPointInteractionList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ActivityInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.Uint32PairOuterClass.getDescriptor();

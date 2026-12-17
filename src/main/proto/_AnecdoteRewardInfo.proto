@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AnecdoteRewardInfo {
+  uint32 HMCDAJEDFIA = 1;
+  repeated uint32 _completed_anecdote_id_list = 2;
+  uint32 reward_id = 3;
+  uint32 reward_index = 5;
+  uint32 progress = 7;
+  bool DGLBHOFMKDB = 11;
+  bool is_finished = 13;
+}

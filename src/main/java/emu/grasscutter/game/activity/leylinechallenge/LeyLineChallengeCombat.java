@@ -16,7 +16,7 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.net.packet.PacketOpcodes;
+import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
 import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
@@ -27,8 +27,8 @@ import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * 7.2.0 Stygian Onslaught (幽境危战) combat coordinator: preparation phase, three independent boss
- * rounds (in any unfinished order), native 7.2 Gallery / Stage / Settle notifications, retry, and
+ * Stygian Onslaught (幽境危战) combat coordinator: preparation phase, three independent boss
+ * rounds (in any unfinished order), native Gallery / Stage / Settle notifications, retry, and
  * termination.
  */
 public final class LeyLineChallengeCombat {
@@ -85,7 +85,7 @@ public final class LeyLineChallengeCombat {
             return LeyLineChallengeData.timeLimitSeconds(difficulty, LeyLineChallengeData.level(level));
         }
 
-        byte[] currentGalleryInfo() {
+        SceneGalleryInfo currentGalleryInfo() {
             boolean battle = rounds.phase() == StygianRounds.Phase.BATTLE;
             int id = StygianGalleryPackets.gallery(scene.getId(), battle);
             int stage = battle ? StygianGalleryPackets.STAGE_START : StygianGalleryPackets.STAGE_PRESTART;
@@ -133,7 +133,7 @@ public final class LeyLineChallengeCombat {
             int start = battle ? battleSceneBeginSeconds : (int) (stageBeginMillis / 1000);
             int end = battle ? battleSceneBeginSeconds + timeLimit() : 0;
 
-            var galleryBytes =
+            var galleryInfo =
                     StygianGalleryPackets.info(
                             id, owner.getUid(), scene.getPlayers().size(), stage, start, end);
             scene.broadcastPacket(
@@ -144,7 +144,7 @@ public final class LeyLineChallengeCombat {
                             rounds.round(),
                             battle,
                             stageBeginMillis,
-                            galleryBytes,
+                            galleryInfo,
                             scene.getPlayers(),
                             buildRecords()));
             if (battle) {
@@ -562,10 +562,9 @@ public final class LeyLineChallengeCombat {
     public static BasePacket galleries(Player p) {
         Run run = p == null || p.getScene() == null ? null : RUNS.get(p.getScene());
         if (run == null || run.rounds.phase() == StygianRounds.Phase.COMPLETE) {
-            return new BasePacket(PacketOpcodes.GetAllSceneGalleryInfoRsp);
+            return StygianGalleryPackets.list(null);
         }
-        return StygianGalleryPackets.nested(
-                PacketOpcodes.GetAllSceneGalleryInfoRsp, 10, run.currentGalleryInfo());
+        return StygianGalleryPackets.list(run.currentGalleryInfo());
     }
 
     public static boolean exit(Player p) {

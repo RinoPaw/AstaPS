@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiTextContentConfig.proto";
+
+message BeyondTalkContentConfig {
+  string name = 1;
+  int32 font_size = 2;
+  BeyondUiTextContentConfig content = 3;
+  float duration = 4;
+}

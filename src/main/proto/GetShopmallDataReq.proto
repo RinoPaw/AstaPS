@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29180
+message GetShopmallDataReq {
+  uint32 request_type = 3;
+  uint32 param = 7;
+}

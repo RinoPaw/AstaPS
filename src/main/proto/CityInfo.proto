@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CityInfo {
-  uint32 crystal_num = 12;
-  uint32 city_id = 14;
-  uint32 level = 7;
+  uint32 city_id = 3;
+  uint32 level = 6;
+  uint32 crystal_num = 11;
 }

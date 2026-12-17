@@ -31,12 +31,16 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 way_point_id = 14;</code>
+     * <code>uint32 way_point_id = 10;</code>
      * @return The wayPointId.
      */
     int getWayPointId();
   }
   /**
+   * <pre>
+   * CmdId: 28706
+   * </pre>
+   *
    * Protobuf type {@code DungeonWayPointActivateReq}
    */
   public static final class DungeonWayPointActivateReq extends
@@ -78,10 +82,10 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.DungeonWayPointActivateReqOuterClass.DungeonWayPointActivateReq.class, emu.grasscutter.net.proto.DungeonWayPointActivateReqOuterClass.DungeonWayPointActivateReq.Builder.class);
     }
 
-    public static final int WAY_POINT_ID_FIELD_NUMBER = 14;
+    public static final int WAY_POINT_ID_FIELD_NUMBER = 10;
     private int wayPointId_ = 0;
     /**
-     * <code>uint32 way_point_id = 14;</code>
+     * <code>uint32 way_point_id = 10;</code>
      * @return The wayPointId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (wayPointId_ != 0) {
-        output.writeUInt32(14, wayPointId_);
+        output.writeUInt32(10, wayPointId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
       int size = 0;
       if (wayPointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, wayPointId_);
+          .computeUInt32Size(10, wayPointId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28706
+     * </pre>
+     *
      * Protobuf type {@code DungeonWayPointActivateReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 112: {
+              case 80: {
                 wayPointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
 
       private int wayPointId_ ;
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @return The wayPointId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
         return wayPointId_;
       }
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @param value The wayPointId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWayPointId() {
@@ -483,7 +491,7 @@ public final class DungeonWayPointActivateReqOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n DungeonWayPointActivateReq.proto\"2\n\032Du" +
       "ngeonWayPointActivateReq\022\024\n\014way_point_id" +
-      "\030\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

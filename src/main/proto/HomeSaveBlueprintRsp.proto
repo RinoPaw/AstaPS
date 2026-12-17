@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeBlueprintSlotInfo.proto";
+
+// CmdId: 5730
+message HomeSaveBlueprintRsp {
+  HomeBlueprintSlotInfo slot_info = 1;
+  int32 retcode = 8;
+}

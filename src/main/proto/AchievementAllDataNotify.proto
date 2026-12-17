@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Achievement.proto";
 
+// CmdId: 23781
 message AchievementAllDataNotify {
-  repeated Achievement achievement_list = 9;
-  repeated uint32 reward_taken_goal_id_list = 14;
+  repeated uint32 reward_taken_goal_id_list = 3;
+  repeated Achievement achievement_list = 10;
 }

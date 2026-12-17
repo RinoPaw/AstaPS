@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25190
+message BeyondCostumeMarkRsp {
+  int32 retcode = 1;
+  uint32 GGHJOPBGLPC = 5;
+  uint32 costume_id = 6;
+  bool NMJFHEMANGK = 9;
+  uint32 DJPBDGMCMBB = 12;
+}

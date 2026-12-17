@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OKMPGCGEMJC.proto";
+import "_EffigyChallengeV5SocialInfo.proto";
+import "_VennessaEventSocialInfo.proto";
+
+message ActivitySocialRecordPayload {
+  repeated OKMPGCGEMJC MIHHIMGICMG = 10;
+  bool ENEEHHCIPEO = 11;
+  oneof detail {
+    _EffigyChallengeV5SocialInfo effigy_challenge_v5_social_info = 1379;
+    _VennessaEventSocialInfo vennessa_event_social_info = 1794;
+  }
+}

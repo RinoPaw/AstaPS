@@ -31,11 +31,17 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>uint32 monster_entity_id = 9;</code>
+     * @return The monsterEntityId.
+     */
+    int getMonsterEntityId();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     int getSummonTagMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     boolean containsSummonTagMap(
         int key);
@@ -46,29 +52,27 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSummonTagMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSummonTagMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     int getSummonTagMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     int getSummonTagMapOrThrow(
         int key);
-
-    /**
-     * <code>uint32 monster_entity_id = 4;</code>
-     * @return The monsterEntityId.
-     */
-    int getMonsterEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 3043
+   * </pre>
+   *
    * Protobuf type {@code MonsterSummonTagNotify}
    */
   public static final class MonsterSummonTagNotify extends
@@ -107,7 +111,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 11:
+        case 10:
           return internalGetSummonTagMap();
         default:
           throw new RuntimeException(
@@ -122,7 +126,18 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify.class, emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify.Builder.class);
     }
 
-    public static final int SUMMON_TAG_MAP_FIELD_NUMBER = 11;
+    public static final int MONSTER_ENTITY_ID_FIELD_NUMBER = 9;
+    private int monsterEntityId_ = 0;
+    /**
+     * <code>uint32 monster_entity_id = 9;</code>
+     * @return The monsterEntityId.
+     */
+    @java.lang.Override
+    public int getMonsterEntityId() {
+      return monsterEntityId_;
+    }
+
+    public static final int SUMMON_TAG_MAP_FIELD_NUMBER = 10;
     private static final class SummonTagMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -149,7 +164,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       return internalGetSummonTagMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     @java.lang.Override
     public boolean containsSummonTagMap(
@@ -166,14 +181,14 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       return getSummonTagMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMapMap() {
       return internalGetSummonTagMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     @java.lang.Override
     public int getSummonTagMapOrDefault(
@@ -185,7 +200,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
      */
     @java.lang.Override
     public int getSummonTagMapOrThrow(
@@ -197,17 +212,6 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
-    }
-
-    public static final int MONSTER_ENTITY_ID_FIELD_NUMBER = 4;
-    private int monsterEntityId_ = 0;
-    /**
-     * <code>uint32 monster_entity_id = 4;</code>
-     * @return The monsterEntityId.
-     */
-    @java.lang.Override
-    public int getMonsterEntityId() {
-      return monsterEntityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -225,21 +229,21 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (monsterEntityId_ != 0) {
-        output.writeUInt32(4, monsterEntityId_);
+        output.writeUInt32(9, monsterEntityId_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetSummonTagMap(),
           SummonTagMapDefaultEntryHolder.defaultEntry,
-          11);
+          10);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (monsterEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, monsterEntityId_);
+          .computeUInt32Size(9, monsterEntityId_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetSummonTagMap().getMap().entrySet()) {
@@ -249,7 +253,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, summonTagMap__);
+            .computeMessageSize(10, summonTagMap__);
       }
       return size;
     }
@@ -275,10 +279,10 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify other = (emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify) obj;
 
-      if (!internalGetSummonTagMap().equals(
-          other.internalGetSummonTagMap())) return false;
       if (getMonsterEntityId()
           != other.getMonsterEntityId()) return false;
+      if (!internalGetSummonTagMap().equals(
+          other.internalGetSummonTagMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -290,12 +294,12 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MONSTER_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMonsterEntityId();
       if (!internalGetSummonTagMap().getMap().isEmpty()) {
         hash = (37 * hash) + SUMMON_TAG_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSummonTagMap().hashCode();
       }
-      hash = (37 * hash) + MONSTER_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMonsterEntityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -394,6 +398,10 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3043
+     * </pre>
+     *
      * Protobuf type {@code MonsterSummonTagNotify}
      */
     public static final class Builder extends
@@ -409,7 +417,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 10:
             return internalGetSummonTagMap();
           default:
             throw new RuntimeException(
@@ -420,7 +428,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 10:
             return internalGetMutableSummonTagMap();
           default:
             throw new RuntimeException(
@@ -449,8 +457,8 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableSummonTagMap().clear();
         monsterEntityId_ = 0;
+        internalGetMutableSummonTagMap().clear();
         return this;
       }
 
@@ -485,11 +493,11 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.summonTagMap_ = internalGetSummonTagMap();
-          result.summonTagMap_.makeImmutable();
+          result.monsterEntityId_ = monsterEntityId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.monsterEntityId_ = monsterEntityId_;
+          result.summonTagMap_ = internalGetSummonTagMap();
+          result.summonTagMap_.makeImmutable();
         }
       }
 
@@ -505,12 +513,12 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify other) {
         if (other == emu.grasscutter.net.proto.MonsterSummonTagNotifyOuterClass.MonsterSummonTagNotify.getDefaultInstance()) return this;
-        internalGetMutableSummonTagMap().mergeFrom(
-            other.internalGetSummonTagMap());
-        bitField0_ |= 0x00000001;
         if (other.getMonsterEntityId() != 0) {
           setMonsterEntityId(other.getMonsterEntityId());
         }
+        internalGetMutableSummonTagMap().mergeFrom(
+            other.internalGetSummonTagMap());
+        bitField0_ |= 0x00000002;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -535,20 +543,20 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 72: {
                 monsterEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 90: {
+              } // case 72
+              case 82: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 summonTagMap__ = input.readMessage(
                     SummonTagMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSummonTagMap().getMutableMap().put(
                     summonTagMap__.getKey(), summonTagMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -565,6 +573,38 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       private int bitField0_;
+
+      private int monsterEntityId_ ;
+      /**
+       * <code>uint32 monster_entity_id = 9;</code>
+       * @return The monsterEntityId.
+       */
+      @java.lang.Override
+      public int getMonsterEntityId() {
+        return monsterEntityId_;
+      }
+      /**
+       * <code>uint32 monster_entity_id = 9;</code>
+       * @param value The monsterEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMonsterEntityId(int value) {
+
+        monsterEntityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 monster_entity_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMonsterEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        monsterEntityId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> summonTagMap_;
@@ -585,7 +625,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         if (!summonTagMap_.isMutable()) {
           summonTagMap_ = summonTagMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return summonTagMap_;
       }
@@ -593,7 +633,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         return internalGetSummonTagMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
       public boolean containsSummonTagMap(
@@ -610,14 +650,14 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         return getSummonTagMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMapMap() {
         return internalGetSummonTagMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
       public int getSummonTagMapOrDefault(
@@ -629,7 +669,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
       public int getSummonTagMapOrThrow(
@@ -643,13 +683,13 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
         return map.get(key);
       }
       public Builder clearSummonTagMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableSummonTagMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       public Builder removeSummonTagMap(
           int key) {
@@ -664,11 +704,11 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSummonTagMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableSummonTagMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       public Builder putSummonTagMap(
           int key,
@@ -677,49 +717,17 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
 
         internalGetMutableSummonTagMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       public Builder putAllSummonTagMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSummonTagMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int monsterEntityId_ ;
-      /**
-       * <code>uint32 monster_entity_id = 4;</code>
-       * @return The monsterEntityId.
-       */
-      @java.lang.Override
-      public int getMonsterEntityId() {
-        return monsterEntityId_;
-      }
-      /**
-       * <code>uint32 monster_entity_id = 4;</code>
-       * @param value The monsterEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMonsterEntityId(int value) {
-
-        monsterEntityId_ = value;
         bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 monster_entity_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMonsterEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        monsterEntityId_ = 0;
-        onChanged();
         return this;
       }
 
@@ -794,9 +802,9 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034MonsterSummonTagNotify.proto\"\253\001\n\026Monst" +
-      "erSummonTagNotify\022A\n\016summon_tag_map\030\013 \003(" +
-      "\0132).MonsterSummonTagNotify.SummonTagMapE" +
-      "ntry\022\031\n\021monster_entity_id\030\004 \001(\r\0323\n\021Summo" +
+      "erSummonTagNotify\022\031\n\021monster_entity_id\030\t" +
+      " \001(\r\022A\n\016summon_tag_map\030\n \003(\0132).MonsterSu" +
+      "mmonTagNotify.SummonTagMapEntry\0323\n\021Summo" +
       "nTagMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r" +
       ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
@@ -810,7 +818,7 @@ public final class MonsterSummonTagNotifyOuterClass extends com.google.protobuf.
     internal_static_MonsterSummonTagNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MonsterSummonTagNotify_descriptor,
-        new java.lang.String[] { "SummonTagMap", "MonsterEntityId", });
+        new java.lang.String[] { "MonsterEntityId", "SummonTagMap", });
     internal_static_MonsterSummonTagNotify_SummonTagMapEntry_descriptor =
       internal_static_MonsterSummonTagNotify_descriptor.getNestedType(0);
     internal_static_MonsterSummonTagNotify_SummonTagMapEntry_fieldAccessorTable = new

@@ -1,8 +1,8 @@
-// 7.2 CmdId 28530
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4767
 message UnlockPersonalLineReq {
-  uint32 personal_line_id = 13;
+  uint32 personal_line_id = 5;
 }

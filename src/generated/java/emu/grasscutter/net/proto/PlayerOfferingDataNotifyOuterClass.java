@@ -31,30 +31,34 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> 
         getOfferingDataListList();
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData getOfferingDataList(int index);
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     int getOfferingDataListCount();
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> 
         getOfferingDataListOrBuilderList();
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 22161
+   * </pre>
+   *
    * Protobuf type {@code PlayerOfferingDataNotify}
    */
   public static final class PlayerOfferingDataNotify extends
@@ -97,18 +101,18 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.PlayerOfferingDataNotifyOuterClass.PlayerOfferingDataNotify.class, emu.grasscutter.net.proto.PlayerOfferingDataNotifyOuterClass.PlayerOfferingDataNotify.Builder.class);
     }
 
-    public static final int OFFERING_DATA_LIST_FIELD_NUMBER = 13;
+    public static final int OFFERING_DATA_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> offeringDataList_;
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> getOfferingDataListList() {
       return offeringDataList_;
     }
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> 
@@ -116,21 +120,21 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       return offeringDataList_;
     }
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     @java.lang.Override
     public int getOfferingDataListCount() {
       return offeringDataList_.size();
     }
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData getOfferingDataList(int index) {
       return offeringDataList_.get(index);
     }
     /**
-     * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+     * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataListOrBuilder(
@@ -153,7 +157,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < offeringDataList_.size(); i++) {
-        output.writeMessage(13, offeringDataList_.get(i));
+        output.writeMessage(14, offeringDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22161
+     * </pre>
+     *
      * Protobuf type {@code PlayerOfferingDataNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 114: {
                 emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.parser(),
@@ -469,7 +477,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
                   offeringDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> offeringDataListBuilder_;
 
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> getOfferingDataListList() {
         if (offeringDataListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public int getOfferingDataListCount() {
         if (offeringDataListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData getOfferingDataList(int index) {
         if (offeringDataListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder setOfferingDataList(
           int index, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData value) {
@@ -545,7 +553,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder setOfferingDataList(
           int index, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder addOfferingDataList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData value) {
         if (offeringDataListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder addOfferingDataList(
           int index, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData value) {
@@ -588,7 +596,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder addOfferingDataList(
           emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder addOfferingDataList(
           int index, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder addAllOfferingDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> values) {
@@ -631,7 +639,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder clearOfferingDataList() {
         if (offeringDataListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public Builder removeOfferingDataList(int index) {
         if (offeringDataListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder getOfferingDataListBuilder(
           int index) {
         return internalGetOfferingDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> 
            getOfferingDataListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder addOfferingDataListBuilder() {
         return internalGetOfferingDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder addOfferingDataListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerOfferingData offering_data_list = 13;</code>
+       * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder> 
            getOfferingDataListBuilderList() {
@@ -788,7 +796,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036PlayerOfferingDataNotify.proto\032\030Player" +
       "OfferingData.proto\"K\n\030PlayerOfferingData" +
-      "Notify\022/\n\022offering_data_list\030\r \003(\0132\023.Pla" +
+      "Notify\022/\n\022offering_data_list\030\016 \003(\0132\023.Pla" +
       "yerOfferingDataB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

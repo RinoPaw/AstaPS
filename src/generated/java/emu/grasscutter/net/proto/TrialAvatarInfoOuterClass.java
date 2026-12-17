@@ -31,43 +31,10 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
+     * <code>uint32 trial_avatar_id = 1;</code>
+     * @return The trialAvatarId.
      */
-    java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> 
-        getGLLBGFFLBLPList();
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    emu.grasscutter.net.proto.ItemOuterClass.Item getGLLBGFFLBLP(int index);
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    int getGLLBGFFLBLPCount();
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-        getGLLBGFFLBLPOrBuilderList();
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getGLLBGFFLBLPOrBuilder(
-        int index);
-
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     * @return Whether the grantRecord field is set.
-     */
-    boolean hasGrantRecord();
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     * @return The grantRecord.
-     */
-    emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord();
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     */
-    emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder();
+    int getTrialAvatarId();
 
     /**
      * <code>repeated .Item trial_equip_list = 2;</code>
@@ -94,10 +61,43 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
         int index);
 
     /**
-     * <code>uint32 trial_avatar_id = 1;</code>
-     * @return The trialAvatarId.
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     * @return Whether the grantRecord field is set.
      */
-    int getTrialAvatarId();
+    boolean hasGrantRecord();
+    /**
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     * @return The grantRecord.
+     */
+    emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord();
+    /**
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     */
+    emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder();
+
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> 
+        getIBOJLFLMNDNList();
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    emu.grasscutter.net.proto.ItemOuterClass.Item getIBOJLFLMNDN(int index);
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    int getIBOJLFLMNDNCount();
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+        getIBOJLFLMNDNOrBuilderList();
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getIBOJLFLMNDNOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code TrialAvatarInfo}
@@ -121,8 +121,8 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private TrialAvatarInfo() {
-      gLLBGFFLBLP_ = java.util.Collections.emptyList();
       trialEquipList_ = java.util.Collections.emptyList();
+      iBOJLFLMNDN_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,71 +144,15 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int GLLBGFFLBLP_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> gLLBGFFLBLP_;
+    public static final int TRIAL_AVATAR_ID_FIELD_NUMBER = 1;
+    private int trialAvatarId_ = 0;
     /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
+     * <code>uint32 trial_avatar_id = 1;</code>
+     * @return The trialAvatarId.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getGLLBGFFLBLPList() {
-      return gLLBGFFLBLP_;
-    }
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-        getGLLBGFFLBLPOrBuilderList() {
-      return gLLBGFFLBLP_;
-    }
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    @java.lang.Override
-    public int getGLLBGFFLBLPCount() {
-      return gLLBGFFLBLP_.size();
-    }
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemOuterClass.Item getGLLBGFFLBLP(int index) {
-      return gLLBGFFLBLP_.get(index);
-    }
-    /**
-     * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getGLLBGFFLBLPOrBuilder(
-        int index) {
-      return gLLBGFFLBLP_.get(index);
-    }
-
-    public static final int GRANT_RECORD_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord grantRecord_;
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     * @return Whether the grantRecord field is set.
-     */
-    @java.lang.Override
-    public boolean hasGrantRecord() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     * @return The grantRecord.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord() {
-      return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
-    }
-    /**
-     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder() {
-      return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
+    public int getTrialAvatarId() {
+      return trialAvatarId_;
     }
 
     public static final int TRIAL_EQUIP_LIST_FIELD_NUMBER = 2;
@@ -252,15 +196,71 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       return trialEquipList_.get(index);
     }
 
-    public static final int TRIAL_AVATAR_ID_FIELD_NUMBER = 1;
-    private int trialAvatarId_ = 0;
+    public static final int GRANT_RECORD_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord grantRecord_;
     /**
-     * <code>uint32 trial_avatar_id = 1;</code>
-     * @return The trialAvatarId.
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     * @return Whether the grantRecord field is set.
      */
     @java.lang.Override
-    public int getTrialAvatarId() {
-      return trialAvatarId_;
+    public boolean hasGrantRecord() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     * @return The grantRecord.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord() {
+      return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
+    }
+    /**
+     * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder() {
+      return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
+    }
+
+    public static final int IBOJLFLMNDN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> iBOJLFLMNDN_;
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getIBOJLFLMNDNList() {
+      return iBOJLFLMNDN_;
+    }
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+        getIBOJLFLMNDNOrBuilderList() {
+      return iBOJLFLMNDN_;
+    }
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    @java.lang.Override
+    public int getIBOJLFLMNDNCount() {
+      return iBOJLFLMNDN_.size();
+    }
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemOuterClass.Item getIBOJLFLMNDN(int index) {
+      return iBOJLFLMNDN_.get(index);
+    }
+    /**
+     * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getIBOJLFLMNDNOrBuilder(
+        int index) {
+      return iBOJLFLMNDN_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -286,8 +286,8 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getGrantRecord());
       }
-      for (int i = 0; i < gLLBGFFLBLP_.size(); i++) {
-        output.writeMessage(4, gLLBGFFLBLP_.get(i));
+      for (int i = 0; i < iBOJLFLMNDN_.size(); i++) {
+        output.writeMessage(4, iBOJLFLMNDN_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -312,10 +312,10 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       }
 
           {
-            final int count = gLLBGFFLBLP_.size();
+            final int count = iBOJLFLMNDN_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(gLLBGFFLBLP_.get(i));
+                .computeMessageSizeNoTag(iBOJLFLMNDN_.get(i));
             }
             size += 1 * count;
           }
@@ -343,17 +343,17 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo other = (emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo) obj;
 
-      if (!getGLLBGFFLBLPList()
-          .equals(other.getGLLBGFFLBLPList())) return false;
+      if (getTrialAvatarId()
+          != other.getTrialAvatarId()) return false;
+      if (!getTrialEquipListList()
+          .equals(other.getTrialEquipListList())) return false;
       if (hasGrantRecord() != other.hasGrantRecord()) return false;
       if (hasGrantRecord()) {
         if (!getGrantRecord()
             .equals(other.getGrantRecord())) return false;
       }
-      if (!getTrialEquipListList()
-          .equals(other.getTrialEquipListList())) return false;
-      if (getTrialAvatarId()
-          != other.getTrialAvatarId()) return false;
+      if (!getIBOJLFLMNDNList()
+          .equals(other.getIBOJLFLMNDNList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -365,20 +365,20 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getGLLBGFFLBLPCount() > 0) {
-        hash = (37 * hash) + GLLBGFFLBLP_FIELD_NUMBER;
-        hash = (53 * hash) + getGLLBGFFLBLPList().hashCode();
+      hash = (37 * hash) + TRIAL_AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTrialAvatarId();
+      if (getTrialEquipListCount() > 0) {
+        hash = (37 * hash) + TRIAL_EQUIP_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTrialEquipListList().hashCode();
       }
       if (hasGrantRecord()) {
         hash = (37 * hash) + GRANT_RECORD_FIELD_NUMBER;
         hash = (53 * hash) + getGrantRecord().hashCode();
       }
-      if (getTrialEquipListCount() > 0) {
-        hash = (37 * hash) + TRIAL_EQUIP_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTrialEquipListList().hashCode();
+      if (getIBOJLFLMNDNCount() > 0) {
+        hash = (37 * hash) + IBOJLFLMNDN_FIELD_NUMBER;
+        hash = (53 * hash) + getIBOJLFLMNDNList().hashCode();
       }
-      hash = (37 * hash) + TRIAL_AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTrialAvatarId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -509,35 +509,35 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetGLLBGFFLBLPFieldBuilder();
-          internalGetGrantRecordFieldBuilder();
           internalGetTrialEquipListFieldBuilder();
+          internalGetGrantRecordFieldBuilder();
+          internalGetIBOJLFLMNDNFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (gLLBGFFLBLPBuilder_ == null) {
-          gLLBGFFLBLP_ = java.util.Collections.emptyList();
-        } else {
-          gLLBGFFLBLP_ = null;
-          gLLBGFFLBLPBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        grantRecord_ = null;
-        if (grantRecordBuilder_ != null) {
-          grantRecordBuilder_.dispose();
-          grantRecordBuilder_ = null;
-        }
+        trialAvatarId_ = 0;
         if (trialEquipListBuilder_ == null) {
           trialEquipList_ = java.util.Collections.emptyList();
         } else {
           trialEquipList_ = null;
           trialEquipListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        trialAvatarId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        grantRecord_ = null;
+        if (grantRecordBuilder_ != null) {
+          grantRecordBuilder_.dispose();
+          grantRecordBuilder_ = null;
+        }
+        if (iBOJLFLMNDNBuilder_ == null) {
+          iBOJLFLMNDN_ = java.util.Collections.emptyList();
+        } else {
+          iBOJLFLMNDN_ = null;
+          iBOJLFLMNDNBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -571,37 +571,37 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo result) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            gLLBGFFLBLP_ = java.util.Collections.unmodifiableList(gLLBGFFLBLP_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.gLLBGFFLBLP_ = gLLBGFFLBLP_;
-        } else {
-          result.gLLBGFFLBLP_ = gLLBGFFLBLPBuilder_.build();
-        }
         if (trialEquipListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             trialEquipList_ = java.util.Collections.unmodifiableList(trialEquipList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.trialEquipList_ = trialEquipList_;
         } else {
           result.trialEquipList_ = trialEquipListBuilder_.build();
         }
+        if (iBOJLFLMNDNBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            iBOJLFLMNDN_ = java.util.Collections.unmodifiableList(iBOJLFLMNDN_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.iBOJLFLMNDN_ = iBOJLFLMNDN_;
+        } else {
+          result.iBOJLFLMNDN_ = iBOJLFLMNDNBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.trialAvatarId_ = trialAvatarId_;
+        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.grantRecord_ = grantRecordBuilder_ == null
               ? grantRecord_
               : grantRecordBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.trialAvatarId_ = trialAvatarId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -618,40 +618,14 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo other) {
         if (other == emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo.getDefaultInstance()) return this;
-        if (gLLBGFFLBLPBuilder_ == null) {
-          if (!other.gLLBGFFLBLP_.isEmpty()) {
-            if (gLLBGFFLBLP_.isEmpty()) {
-              gLLBGFFLBLP_ = other.gLLBGFFLBLP_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureGLLBGFFLBLPIsMutable();
-              gLLBGFFLBLP_.addAll(other.gLLBGFFLBLP_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.gLLBGFFLBLP_.isEmpty()) {
-            if (gLLBGFFLBLPBuilder_.isEmpty()) {
-              gLLBGFFLBLPBuilder_.dispose();
-              gLLBGFFLBLPBuilder_ = null;
-              gLLBGFFLBLP_ = other.gLLBGFFLBLP_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              gLLBGFFLBLPBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetGLLBGFFLBLPFieldBuilder() : null;
-            } else {
-              gLLBGFFLBLPBuilder_.addAllMessages(other.gLLBGFFLBLP_);
-            }
-          }
-        }
-        if (other.hasGrantRecord()) {
-          mergeGrantRecord(other.getGrantRecord());
+        if (other.getTrialAvatarId() != 0) {
+          setTrialAvatarId(other.getTrialAvatarId());
         }
         if (trialEquipListBuilder_ == null) {
           if (!other.trialEquipList_.isEmpty()) {
             if (trialEquipList_.isEmpty()) {
               trialEquipList_ = other.trialEquipList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureTrialEquipListIsMutable();
               trialEquipList_.addAll(other.trialEquipList_);
@@ -664,7 +638,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
               trialEquipListBuilder_.dispose();
               trialEquipListBuilder_ = null;
               trialEquipList_ = other.trialEquipList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
               trialEquipListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetTrialEquipListFieldBuilder() : null;
@@ -673,8 +647,34 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
             }
           }
         }
-        if (other.getTrialAvatarId() != 0) {
-          setTrialAvatarId(other.getTrialAvatarId());
+        if (other.hasGrantRecord()) {
+          mergeGrantRecord(other.getGrantRecord());
+        }
+        if (iBOJLFLMNDNBuilder_ == null) {
+          if (!other.iBOJLFLMNDN_.isEmpty()) {
+            if (iBOJLFLMNDN_.isEmpty()) {
+              iBOJLFLMNDN_ = other.iBOJLFLMNDN_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureIBOJLFLMNDNIsMutable();
+              iBOJLFLMNDN_.addAll(other.iBOJLFLMNDN_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.iBOJLFLMNDN_.isEmpty()) {
+            if (iBOJLFLMNDNBuilder_.isEmpty()) {
+              iBOJLFLMNDNBuilder_.dispose();
+              iBOJLFLMNDNBuilder_ = null;
+              iBOJLFLMNDN_ = other.iBOJLFLMNDN_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              iBOJLFLMNDNBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetIBOJLFLMNDNFieldBuilder() : null;
+            } else {
+              iBOJLFLMNDNBuilder_.addAllMessages(other.iBOJLFLMNDN_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -702,7 +702,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 trialAvatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -722,7 +722,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
                 input.readMessage(
                     internalGetGrantRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -730,11 +730,11 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemOuterClass.Item.parser(),
                         extensionRegistry);
-                if (gLLBGFFLBLPBuilder_ == null) {
-                  ensureGLLBGFFLBLPIsMutable();
-                  gLLBGFFLBLP_.add(m);
+                if (iBOJLFLMNDNBuilder_ == null) {
+                  ensureIBOJLFLMNDNIsMutable();
+                  iBOJLFLMNDN_.add(m);
                 } else {
-                  gLLBGFFLBLPBuilder_.addMessage(m);
+                  iBOJLFLMNDNBuilder_.addMessage(m);
                 }
                 break;
               } // case 34
@@ -755,365 +755,44 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> gLLBGFFLBLP_ =
-        java.util.Collections.emptyList();
-      private void ensureGLLBGFFLBLPIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          gLLBGFFLBLP_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemOuterClass.Item>(gLLBGFFLBLP_);
-          bitField0_ |= 0x00000001;
-         }
+      private int trialAvatarId_ ;
+      /**
+       * <code>uint32 trial_avatar_id = 1;</code>
+       * @return The trialAvatarId.
+       */
+      @java.lang.Override
+      public int getTrialAvatarId() {
+        return trialAvatarId_;
       }
+      /**
+       * <code>uint32 trial_avatar_id = 1;</code>
+       * @param value The trialAvatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTrialAvatarId(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> gLLBGFFLBLPBuilder_;
-
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getGLLBGFFLBLPList() {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(gLLBGFFLBLP_);
-        } else {
-          return gLLBGFFLBLPBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public int getGLLBGFFLBLPCount() {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          return gLLBGFFLBLP_.size();
-        } else {
-          return gLLBGFFLBLPBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ItemOuterClass.Item getGLLBGFFLBLP(int index) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          return gLLBGFFLBLP_.get(index);
-        } else {
-          return gLLBGFFLBLPBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder setGLLBGFFLBLP(
-          int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.set(index, value);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder setGLLBGFFLBLP(
-          int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder addGLLBGFFLBLP(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.add(value);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder addGLLBGFFLBLP(
-          int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.add(index, value);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder addGLLBGFFLBLP(
-          emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.add(builderForValue.build());
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder addGLLBGFFLBLP(
-          int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder addAllGLLBGFFLBLP(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemOuterClass.Item> values) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          ensureGLLBGFFLBLPIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, gLLBGFFLBLP_);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder clearGLLBGFFLBLP() {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          gLLBGFFLBLP_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public Builder removeGLLBGFFLBLP(int index) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          ensureGLLBGFFLBLPIsMutable();
-          gLLBGFFLBLP_.remove(index);
-          onChanged();
-        } else {
-          gLLBGFFLBLPBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder getGLLBGFFLBLPBuilder(
-          int index) {
-        return internalGetGLLBGFFLBLPFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getGLLBGFFLBLPOrBuilder(
-          int index) {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          return gLLBGFFLBLP_.get(index);  } else {
-          return gLLBGFFLBLPBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-           getGLLBGFFLBLPOrBuilderList() {
-        if (gLLBGFFLBLPBuilder_ != null) {
-          return gLLBGFFLBLPBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(gLLBGFFLBLP_);
-        }
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addGLLBGFFLBLPBuilder() {
-        return internalGetGLLBGFFLBLPFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addGLLBGFFLBLPBuilder(
-          int index) {
-        return internalGetGLLBGFFLBLPFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Item GLLBGFFLBLP = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item.Builder> 
-           getGLLBGFFLBLPBuilderList() {
-        return internalGetGLLBGFFLBLPFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-          internalGetGLLBGFFLBLPFieldBuilder() {
-        if (gLLBGFFLBLPBuilder_ == null) {
-          gLLBGFFLBLPBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder>(
-                  gLLBGFFLBLP_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          gLLBGFFLBLP_ = null;
-        }
-        return gLLBGFFLBLPBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord grantRecord_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder> grantRecordBuilder_;
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       * @return Whether the grantRecord field is set.
-       */
-      public boolean hasGrantRecord() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       * @return The grantRecord.
-       */
-      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord() {
-        if (grantRecordBuilder_ == null) {
-          return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
-        } else {
-          return grantRecordBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      public Builder setGrantRecord(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord value) {
-        if (grantRecordBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          grantRecord_ = value;
-        } else {
-          grantRecordBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
+        trialAvatarId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       * <code>uint32 trial_avatar_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setGrantRecord(
-          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder builderForValue) {
-        if (grantRecordBuilder_ == null) {
-          grantRecord_ = builderForValue.build();
-        } else {
-          grantRecordBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
+      public Builder clearTrialAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        trialAvatarId_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      public Builder mergeGrantRecord(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord value) {
-        if (grantRecordBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            grantRecord_ != null &&
-            grantRecord_ != emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance()) {
-            getGrantRecordBuilder().mergeFrom(value);
-          } else {
-            grantRecord_ = value;
-          }
-        } else {
-          grantRecordBuilder_.mergeFrom(value);
-        }
-        if (grantRecord_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      public Builder clearGrantRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        grantRecord_ = null;
-        if (grantRecordBuilder_ != null) {
-          grantRecordBuilder_.dispose();
-          grantRecordBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder getGrantRecordBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetGrantRecordFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder() {
-        if (grantRecordBuilder_ != null) {
-          return grantRecordBuilder_.getMessageOrBuilder();
-        } else {
-          return grantRecord_ == null ?
-              emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
-        }
-      }
-      /**
-       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder> 
-          internalGetGrantRecordFieldBuilder() {
-        if (grantRecordBuilder_ == null) {
-          grantRecordBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder>(
-                  getGrantRecord(),
-                  getParentForChildren(),
-                  isClean());
-          grantRecord_ = null;
-        }
-        return grantRecordBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> trialEquipList_ =
         java.util.Collections.emptyList();
       private void ensureTrialEquipListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           trialEquipList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemOuterClass.Item>(trialEquipList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -1257,7 +936,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder clearTrialEquipList() {
         if (trialEquipListBuilder_ == null) {
           trialEquipList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           trialEquipListBuilder_.clear();
@@ -1334,7 +1013,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
           trialEquipListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder>(
                   trialEquipList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           trialEquipList_ = null;
@@ -1342,36 +1021,357 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
         return trialEquipListBuilder_;
       }
 
-      private int trialAvatarId_ ;
+      private emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord grantRecord_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder> grantRecordBuilder_;
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
-       * @return The trialAvatarId.
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       * @return Whether the grantRecord field is set.
        */
-      @java.lang.Override
-      public int getTrialAvatarId() {
-        return trialAvatarId_;
+      public boolean hasGrantRecord() {
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
-       * @param value The trialAvatarId to set.
-       * @return This builder for chaining.
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       * @return The grantRecord.
        */
-      public Builder setTrialAvatarId(int value) {
+      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord getGrantRecord() {
+        if (grantRecordBuilder_ == null) {
+          return grantRecord_ == null ? emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
+        } else {
+          return grantRecordBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public Builder setGrantRecord(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord value) {
+        if (grantRecordBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          grantRecord_ = value;
+        } else {
+          grantRecordBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public Builder setGrantRecord(
+          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder builderForValue) {
+        if (grantRecordBuilder_ == null) {
+          grantRecord_ = builderForValue.build();
+        } else {
+          grantRecordBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public Builder mergeGrantRecord(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord value) {
+        if (grantRecordBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            grantRecord_ != null &&
+            grantRecord_ != emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance()) {
+            getGrantRecordBuilder().mergeFrom(value);
+          } else {
+            grantRecord_ = value;
+          }
+        } else {
+          grantRecordBuilder_.mergeFrom(value);
+        }
+        if (grantRecord_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public Builder clearGrantRecord() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        grantRecord_ = null;
+        if (grantRecordBuilder_ != null) {
+          grantRecordBuilder_.dispose();
+          grantRecordBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder getGrantRecordBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetGrantRecordFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      public emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder getGrantRecordOrBuilder() {
+        if (grantRecordBuilder_ != null) {
+          return grantRecordBuilder_.getMessageOrBuilder();
+        } else {
+          return grantRecord_ == null ?
+              emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance() : grantRecord_;
+        }
+      }
+      /**
+       * <code>.TrialAvatarGrantRecord grant_record = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder> 
+          internalGetGrantRecordFieldBuilder() {
+        if (grantRecordBuilder_ == null) {
+          grantRecordBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecordOrBuilder>(
+                  getGrantRecord(),
+                  getParentForChildren(),
+                  isClean());
+          grantRecord_ = null;
+        }
+        return grantRecordBuilder_;
+      }
 
-        trialAvatarId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
+      private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> iBOJLFLMNDN_ =
+        java.util.Collections.emptyList();
+      private void ensureIBOJLFLMNDNIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          iBOJLFLMNDN_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemOuterClass.Item>(iBOJLFLMNDN_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> iBOJLFLMNDNBuilder_;
+
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getIBOJLFLMNDNList() {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(iBOJLFLMNDN_);
+        } else {
+          return iBOJLFLMNDNBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public int getIBOJLFLMNDNCount() {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          return iBOJLFLMNDN_.size();
+        } else {
+          return iBOJLFLMNDNBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ItemOuterClass.Item getIBOJLFLMNDN(int index) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          return iBOJLFLMNDN_.get(index);
+        } else {
+          return iBOJLFLMNDNBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder setIBOJLFLMNDN(
+          int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.set(index, value);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
-       * @return This builder for chaining.
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
        */
-      public Builder clearTrialAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        trialAvatarId_ = 0;
-        onChanged();
+      public Builder setIBOJLFLMNDN(
+          int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder addIBOJLFLMNDN(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.add(value);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder addIBOJLFLMNDN(
+          int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.add(index, value);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder addIBOJLFLMNDN(
+          emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.add(builderForValue.build());
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder addIBOJLFLMNDN(
+          int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder addAllIBOJLFLMNDN(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemOuterClass.Item> values) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          ensureIBOJLFLMNDNIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, iBOJLFLMNDN_);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder clearIBOJLFLMNDN() {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          iBOJLFLMNDN_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public Builder removeIBOJLFLMNDN(int index) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          ensureIBOJLFLMNDNIsMutable();
+          iBOJLFLMNDN_.remove(index);
+          onChanged();
+        } else {
+          iBOJLFLMNDNBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder getIBOJLFLMNDNBuilder(
+          int index) {
+        return internalGetIBOJLFLMNDNFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getIBOJLFLMNDNOrBuilder(
+          int index) {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          return iBOJLFLMNDN_.get(index);  } else {
+          return iBOJLFLMNDNBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+           getIBOJLFLMNDNOrBuilderList() {
+        if (iBOJLFLMNDNBuilder_ != null) {
+          return iBOJLFLMNDNBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(iBOJLFLMNDN_);
+        }
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addIBOJLFLMNDNBuilder() {
+        return internalGetIBOJLFLMNDNFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addIBOJLFLMNDNBuilder(
+          int index) {
+        return internalGetIBOJLFLMNDNFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Item IBOJLFLMNDN = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item.Builder> 
+           getIBOJLFLMNDNBuilderList() {
+        return internalGetIBOJLFLMNDNFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+          internalGetIBOJLFLMNDNFieldBuilder() {
+        if (iBOJLFLMNDNBuilder_ == null) {
+          iBOJLFLMNDNBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder>(
+                  iBOJLFLMNDN_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          iBOJLFLMNDN_ = null;
+        }
+        return iBOJLFLMNDNBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:TrialAvatarInfo)
@@ -1441,10 +1441,10 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
     java.lang.String[] descriptorData = {
       "\n\025TrialAvatarInfo.proto\032\nItem.proto\032\034Tri" +
       "alAvatarGrantRecord.proto\"\226\001\n\017TrialAvata" +
-      "rInfo\022\032\n\013GLLBGFFLBLP\030\004 \003(\0132\005.Item\022-\n\014gra" +
-      "nt_record\030\003 \001(\0132\027.TrialAvatarGrantRecord" +
-      "\022\037\n\020trial_equip_list\030\002 \003(\0132\005.Item\022\027\n\017tri" +
-      "al_avatar_id\030\001 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "rInfo\022\027\n\017trial_avatar_id\030\001 \001(\r\022\037\n\020trial_" +
+      "equip_list\030\002 \003(\0132\005.Item\022-\n\014grant_record\030" +
+      "\003 \001(\0132\027.TrialAvatarGrantRecord\022\032\n\013IBOJLF" +
+      "LMNDN\030\004 \003(\0132\005.ItemB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1458,7 +1458,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
     internal_static_TrialAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TrialAvatarInfo_descriptor,
-        new java.lang.String[] { "GLLBGFFLBLP", "GrantRecord", "TrialEquipList", "TrialAvatarId", });
+        new java.lang.String[] { "TrialAvatarId", "TrialEquipList", "GrantRecord", "IBOJLFLMNDN", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemOuterClass.getDescriptor();
     emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.getDescriptor();

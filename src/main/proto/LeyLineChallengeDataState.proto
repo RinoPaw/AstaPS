@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LeyLineChallengeDataState {
+  uint32 reliquary_id = 4;
+  uint32 BJDPDLCHLDF = 6;
+  uint64 next_active_time = 7;
+  uint32 NKJODNJBHLC = 9;
+  bool is_show_record = 11;
+  uint32 activity_schedule_id = 12;
+}

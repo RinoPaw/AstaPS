@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "_BeyondBattlePassMission.proto";
 
+// CmdId: 3784
 message _BeyondBattlePassMissionUpdateNotify {
-  repeated _BeyondBattlePassMission mission_list = 7;
+  repeated _BeyondBattlePassMission mission_list = 13;
 }

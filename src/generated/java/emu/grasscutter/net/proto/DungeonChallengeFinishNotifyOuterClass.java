@@ -31,11 +31,11 @@ public final class DungeonChallengeFinishNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     int getStrengthenPointDataMapCount();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     boolean containsStrengthenPointDataMap(
         int key);
@@ -46,12 +46,12 @@ public final class DungeonChallengeFinishNotifyOuterClass extends com.google.pro
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
     getStrengthenPointDataMap();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
     getStrengthenPointDataMapMap();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrDefault(
@@ -59,51 +59,45 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getS
         /* nullable */
 emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defaultValue);
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrThrow(
         int key);
 
     /**
-     * <code>uint32 challenge_record_type = 5;</code>
-     * @return The challengeRecordType.
+     * <code>.ChallengeFinishType finish_type = 6;</code>
+     * @return The enum numeric value on the wire for finishType.
      */
-    int getChallengeRecordType();
+    int getFinishTypeValue();
+    /**
+     * <code>.ChallengeFinishType finish_type = 6;</code>
+     * @return The finishType.
+     */
+    emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType getFinishType();
 
     /**
-     * <code>uint32 challenge_index = 4;</code>
-     * @return The challengeIndex.
-     */
-    int getChallengeIndex();
-
-    /**
-     * <code>bool is_success = 10;</code>
+     * <code>bool is_success = 7;</code>
      * @return The isSuccess.
      */
     boolean getIsSuccess();
 
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 9;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 time_cost = 13;</code>
+     * <code>uint32 time_cost = 10;</code>
      * @return The timeCost.
      */
     int getTimeCost();
 
     /**
-     * <code>.ChallengeFinishType finish_type = 7;</code>
-     * @return The enum numeric value on the wire for finishType.
+     * <code>uint32 challenge_record_type = 12;</code>
+     * @return The challengeRecordType.
      */
-    int getFinishTypeValue();
-    /**
-     * <code>.ChallengeFinishType finish_type = 7;</code>
-     * @return The finishType.
-     */
-    emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType getFinishType();
+    int getChallengeRecordType();
 
     /**
      * <code>uint32 current_value = 14;</code>
@@ -112,68 +106,78 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     int getCurrentValue();
 
     /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     * @return Whether the effigyChallengeDungeonResultInfo field is set.
+     * <code>uint32 challenge_index = 15;</code>
+     * @return The challengeIndex.
      */
-    boolean hasEffigyChallengeDungeonResultInfo();
-    /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     * @return The effigyChallengeDungeonResultInfo.
-     */
-    emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo();
-    /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     */
-    emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder();
+    int getChallengeIndex();
 
     /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     * @return Whether the potionDungeonResultInfo field is set.
-     */
-    boolean hasPotionDungeonResultInfo();
-    /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     * @return The potionDungeonResultInfo.
-     */
-    emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo();
-    /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     */
-    emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder();
-
-    /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      * @return Whether the channellerSlabLoopDungeonResultInfo field is set.
      */
     boolean hasChannellerSlabLoopDungeonResultInfo();
     /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      * @return The channellerSlabLoopDungeonResultInfo.
      */
     emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo getChannellerSlabLoopDungeonResultInfo();
     /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      */
     emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfoOrBuilder getChannellerSlabLoopDungeonResultInfoOrBuilder();
 
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     * @return Whether the potionDungeonResultInfo field is set.
+     */
+    boolean hasPotionDungeonResultInfo();
+    /**
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     * @return The potionDungeonResultInfo.
+     */
+    emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo();
+    /**
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     */
+    emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder();
+
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     * @return Whether the effigyChallengeDungeonResultInfo field is set.
+     */
+    boolean hasEffigyChallengeDungeonResultInfo();
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     * @return The effigyChallengeDungeonResultInfo.
+     */
+    emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo();
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     */
+    emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder();
+
+    /**
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      * @return Whether the customDungeonResultInfo field is set.
      */
     boolean hasCustomDungeonResultInfo();
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      * @return The customDungeonResultInfo.
      */
     emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo getCustomDungeonResultInfo();
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      */
     emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfoOrBuilder getCustomDungeonResultInfoOrBuilder();
 
     emu.grasscutter.net.proto.DungeonChallengeFinishNotifyOuterClass.DungeonChallengeFinishNotify.DetailCase getDetailCase();
   }
   /**
+   * <pre>
+   * CmdId: 8557
+   * </pre>
+   *
    * Protobuf type {@code DungeonChallengeFinishNotify}
    */
   public static final class DungeonChallengeFinishNotify extends
@@ -213,7 +217,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 12:
+        case 4:
           return internalGetStrengthenPointDataMap();
         default:
           throw new RuntimeException(
@@ -234,10 +238,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO(1006),
-      POTION_DUNGEON_RESULT_INFO(883),
-      CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO(990),
-      CUSTOM_DUNGEON_RESULT_INFO(1625),
+      CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO(251),
+      POTION_DUNGEON_RESULT_INFO(280),
+      EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO(840),
+      CUSTOM_DUNGEON_RESULT_INFO(1142),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -255,10 +259,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 1006: return EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO;
-          case 883: return POTION_DUNGEON_RESULT_INFO;
-          case 990: return CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO;
-          case 1625: return CUSTOM_DUNGEON_RESULT_INFO;
+          case 251: return CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO;
+          case 280: return POTION_DUNGEON_RESULT_INFO;
+          case 840: return EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO;
+          case 1142: return CUSTOM_DUNGEON_RESULT_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -274,7 +278,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           detailCase_);
     }
 
-    public static final int STRENGTHEN_POINT_DATA_MAP_FIELD_NUMBER = 12;
+    public static final int STRENGTHEN_POINT_DATA_MAP_FIELD_NUMBER = 4;
     private static final class StrengthenPointDataMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> defaultEntry =
@@ -301,7 +305,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return internalGetStrengthenPointDataMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     @java.lang.Override
     public boolean containsStrengthenPointDataMap(
@@ -318,14 +322,14 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return getStrengthenPointDataMapMap();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> getStrengthenPointDataMapMap() {
       return internalGetStrengthenPointDataMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -339,7 +343,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrThrow(
@@ -353,32 +357,28 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return map.get(key);
     }
 
-    public static final int CHALLENGE_RECORD_TYPE_FIELD_NUMBER = 5;
-    private int challengeRecordType_ = 0;
+    public static final int FINISH_TYPE_FIELD_NUMBER = 6;
+    private int finishType_ = 0;
     /**
-     * <code>uint32 challenge_record_type = 5;</code>
-     * @return The challengeRecordType.
+     * <code>.ChallengeFinishType finish_type = 6;</code>
+     * @return The enum numeric value on the wire for finishType.
      */
-    @java.lang.Override
-    public int getChallengeRecordType() {
-      return challengeRecordType_;
+    @java.lang.Override public int getFinishTypeValue() {
+      return finishType_;
+    }
+    /**
+     * <code>.ChallengeFinishType finish_type = 6;</code>
+     * @return The finishType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType getFinishType() {
+      emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType result = emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.forNumber(finishType_);
+      return result == null ? emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.UNRECOGNIZED : result;
     }
 
-    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 4;
-    private int challengeIndex_ = 0;
-    /**
-     * <code>uint32 challenge_index = 4;</code>
-     * @return The challengeIndex.
-     */
-    @java.lang.Override
-    public int getChallengeIndex() {
-      return challengeIndex_;
-    }
-
-    public static final int IS_SUCCESS_FIELD_NUMBER = 10;
+    public static final int IS_SUCCESS_FIELD_NUMBER = 7;
     private boolean isSuccess_ = false;
     /**
-     * <code>bool is_success = 10;</code>
+     * <code>bool is_success = 7;</code>
      * @return The isSuccess.
      */
     @java.lang.Override
@@ -386,10 +386,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return isSuccess_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 9;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 9;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -397,10 +397,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return isNewRecord_;
     }
 
-    public static final int TIME_COST_FIELD_NUMBER = 13;
+    public static final int TIME_COST_FIELD_NUMBER = 10;
     private int timeCost_ = 0;
     /**
-     * <code>uint32 time_cost = 13;</code>
+     * <code>uint32 time_cost = 10;</code>
      * @return The timeCost.
      */
     @java.lang.Override
@@ -408,22 +408,15 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return timeCost_;
     }
 
-    public static final int FINISH_TYPE_FIELD_NUMBER = 7;
-    private int finishType_ = 0;
+    public static final int CHALLENGE_RECORD_TYPE_FIELD_NUMBER = 12;
+    private int challengeRecordType_ = 0;
     /**
-     * <code>.ChallengeFinishType finish_type = 7;</code>
-     * @return The enum numeric value on the wire for finishType.
+     * <code>uint32 challenge_record_type = 12;</code>
+     * @return The challengeRecordType.
      */
-    @java.lang.Override public int getFinishTypeValue() {
-      return finishType_;
-    }
-    /**
-     * <code>.ChallengeFinishType finish_type = 7;</code>
-     * @return The finishType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType getFinishType() {
-      emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType result = emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.forNumber(finishType_);
-      return result == null ? emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.UNRECOGNIZED : result;
+    @java.lang.Override
+    public int getChallengeRecordType() {
+      return challengeRecordType_;
     }
 
     public static final int CURRENT_VALUE_FIELD_NUMBER = 14;
@@ -437,125 +430,136 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return currentValue_;
     }
 
-    public static final int EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO_FIELD_NUMBER = 1006;
+    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 15;
+    private int challengeIndex_ = 0;
     /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     * @return Whether the effigyChallengeDungeonResultInfo field is set.
+     * <code>uint32 challenge_index = 15;</code>
+     * @return The challengeIndex.
      */
     @java.lang.Override
-    public boolean hasEffigyChallengeDungeonResultInfo() {
-      return detailCase_ == 1006;
-    }
-    /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     * @return The effigyChallengeDungeonResultInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo() {
-      if (detailCase_ == 1006) {
-         return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
-      }
-      return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
-    }
-    /**
-     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder() {
-      if (detailCase_ == 1006) {
-         return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
-      }
-      return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+    public int getChallengeIndex() {
+      return challengeIndex_;
     }
 
-    public static final int POTION_DUNGEON_RESULT_INFO_FIELD_NUMBER = 883;
+    public static final int CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO_FIELD_NUMBER = 251;
     /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     * @return Whether the potionDungeonResultInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasPotionDungeonResultInfo() {
-      return detailCase_ == 883;
-    }
-    /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     * @return The potionDungeonResultInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo() {
-      if (detailCase_ == 883) {
-         return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
-      }
-      return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-    }
-    /**
-     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder() {
-      if (detailCase_ == 883) {
-         return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
-      }
-      return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-    }
-
-    public static final int CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO_FIELD_NUMBER = 990;
-    /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      * @return Whether the channellerSlabLoopDungeonResultInfo field is set.
      */
     @java.lang.Override
     public boolean hasChannellerSlabLoopDungeonResultInfo() {
-      return detailCase_ == 990;
+      return detailCase_ == 251;
     }
     /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      * @return The channellerSlabLoopDungeonResultInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo getChannellerSlabLoopDungeonResultInfo() {
-      if (detailCase_ == 990) {
+      if (detailCase_ == 251) {
          return (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_;
       }
       return emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
     }
     /**
-     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+     * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfoOrBuilder getChannellerSlabLoopDungeonResultInfoOrBuilder() {
-      if (detailCase_ == 990) {
+      if (detailCase_ == 251) {
          return (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_;
       }
       return emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
     }
 
-    public static final int CUSTOM_DUNGEON_RESULT_INFO_FIELD_NUMBER = 1625;
+    public static final int POTION_DUNGEON_RESULT_INFO_FIELD_NUMBER = 280;
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     * @return Whether the potionDungeonResultInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasPotionDungeonResultInfo() {
+      return detailCase_ == 280;
+    }
+    /**
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     * @return The potionDungeonResultInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo() {
+      if (detailCase_ == 280) {
+         return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
+      }
+      return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+    }
+    /**
+     * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder() {
+      if (detailCase_ == 280) {
+         return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
+      }
+      return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+    }
+
+    public static final int EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO_FIELD_NUMBER = 840;
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     * @return Whether the effigyChallengeDungeonResultInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasEffigyChallengeDungeonResultInfo() {
+      return detailCase_ == 840;
+    }
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     * @return The effigyChallengeDungeonResultInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo() {
+      if (detailCase_ == 840) {
+         return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
+      }
+      return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+    }
+    /**
+     * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder() {
+      if (detailCase_ == 840) {
+         return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
+      }
+      return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+    }
+
+    public static final int CUSTOM_DUNGEON_RESULT_INFO_FIELD_NUMBER = 1142;
+    /**
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      * @return Whether the customDungeonResultInfo field is set.
      */
     @java.lang.Override
     public boolean hasCustomDungeonResultInfo() {
-      return detailCase_ == 1625;
+      return detailCase_ == 1142;
     }
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      * @return The customDungeonResultInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo getCustomDungeonResultInfo() {
-      if (detailCase_ == 1625) {
+      if (detailCase_ == 1142) {
          return (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_;
       }
       return emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
     }
     /**
-     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+     * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfoOrBuilder getCustomDungeonResultInfoOrBuilder() {
-      if (detailCase_ == 1625) {
+      if (detailCase_ == 1142) {
          return (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_;
       }
       return emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
@@ -575,69 +579,49 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (challengeIndex_ != 0) {
-        output.writeUInt32(4, challengeIndex_);
-      }
-      if (challengeRecordType_ != 0) {
-        output.writeUInt32(5, challengeRecordType_);
-      }
-      if (finishType_ != emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.ChallengeFinishType_NONE.getNumber()) {
-        output.writeEnum(7, finishType_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(8, isNewRecord_);
-      }
-      if (isSuccess_ != false) {
-        output.writeBool(10, isSuccess_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetStrengthenPointDataMap(),
           StrengthenPointDataMapDefaultEntryHolder.defaultEntry,
-          12);
+          4);
+      if (finishType_ != emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.ChallengeFinishType_NONE.getNumber()) {
+        output.writeEnum(6, finishType_);
+      }
+      if (isSuccess_ != false) {
+        output.writeBool(7, isSuccess_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(9, isNewRecord_);
+      }
       if (timeCost_ != 0) {
-        output.writeUInt32(13, timeCost_);
+        output.writeUInt32(10, timeCost_);
+      }
+      if (challengeRecordType_ != 0) {
+        output.writeUInt32(12, challengeRecordType_);
       }
       if (currentValue_ != 0) {
         output.writeUInt32(14, currentValue_);
       }
-      if (detailCase_ == 883) {
-        output.writeMessage(883, (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_);
+      if (challengeIndex_ != 0) {
+        output.writeUInt32(15, challengeIndex_);
       }
-      if (detailCase_ == 990) {
-        output.writeMessage(990, (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_);
+      if (detailCase_ == 251) {
+        output.writeMessage(251, (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_);
       }
-      if (detailCase_ == 1006) {
-        output.writeMessage(1006, (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_);
+      if (detailCase_ == 280) {
+        output.writeMessage(280, (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_);
       }
-      if (detailCase_ == 1625) {
-        output.writeMessage(1625, (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_);
+      if (detailCase_ == 840) {
+        output.writeMessage(840, (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_);
+      }
+      if (detailCase_ == 1142) {
+        output.writeMessage(1142, (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (challengeIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, challengeIndex_);
-      }
-      if (challengeRecordType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, challengeRecordType_);
-      }
-      if (finishType_ != emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.ChallengeFinishType_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, finishType_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNewRecord_);
-      }
-      if (isSuccess_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isSuccess_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> entry
            : internalGetStrengthenPointDataMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
@@ -646,31 +630,51 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(12, strengthenPointDataMap__);
+            .computeMessageSize(4, strengthenPointDataMap__);
+      }
+      if (finishType_ != emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.ChallengeFinishType_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(6, finishType_);
+      }
+      if (isSuccess_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isSuccess_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isNewRecord_);
       }
       if (timeCost_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, timeCost_);
+          .computeUInt32Size(10, timeCost_);
+      }
+      if (challengeRecordType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, challengeRecordType_);
       }
       if (currentValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, currentValue_);
       }
-      if (detailCase_ == 883) {
+      if (challengeIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(883, (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_);
+          .computeUInt32Size(15, challengeIndex_);
       }
-      if (detailCase_ == 990) {
+      if (detailCase_ == 251) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(990, (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_);
+          .computeMessageSize(251, (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_);
       }
-      if (detailCase_ == 1006) {
+      if (detailCase_ == 280) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1006, (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_);
+          .computeMessageSize(280, (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_);
       }
-      if (detailCase_ == 1625) {
+      if (detailCase_ == 840) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1625, (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_);
+          .computeMessageSize(840, (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_);
+      }
+      if (detailCase_ == 1142) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1142, (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_);
       }
       return size;
     }
@@ -698,34 +702,34 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
 
       if (!internalGetStrengthenPointDataMap().equals(
           other.internalGetStrengthenPointDataMap())) return false;
-      if (getChallengeRecordType()
-          != other.getChallengeRecordType()) return false;
-      if (getChallengeIndex()
-          != other.getChallengeIndex()) return false;
+      if (finishType_ != other.finishType_) return false;
       if (getIsSuccess()
           != other.getIsSuccess()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (getTimeCost()
           != other.getTimeCost()) return false;
-      if (finishType_ != other.finishType_) return false;
+      if (getChallengeRecordType()
+          != other.getChallengeRecordType()) return false;
       if (getCurrentValue()
           != other.getCurrentValue()) return false;
+      if (getChallengeIndex()
+          != other.getChallengeIndex()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 1006:
-          if (!getEffigyChallengeDungeonResultInfo()
-              .equals(other.getEffigyChallengeDungeonResultInfo())) return false;
-          break;
-        case 883:
-          if (!getPotionDungeonResultInfo()
-              .equals(other.getPotionDungeonResultInfo())) return false;
-          break;
-        case 990:
+        case 251:
           if (!getChannellerSlabLoopDungeonResultInfo()
               .equals(other.getChannellerSlabLoopDungeonResultInfo())) return false;
           break;
-        case 1625:
+        case 280:
+          if (!getPotionDungeonResultInfo()
+              .equals(other.getPotionDungeonResultInfo())) return false;
+          break;
+        case 840:
+          if (!getEffigyChallengeDungeonResultInfo()
+              .equals(other.getEffigyChallengeDungeonResultInfo())) return false;
+          break;
+        case 1142:
           if (!getCustomDungeonResultInfo()
               .equals(other.getCustomDungeonResultInfo())) return false;
           break;
@@ -747,10 +751,8 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         hash = (37 * hash) + STRENGTHEN_POINT_DATA_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetStrengthenPointDataMap().hashCode();
       }
-      hash = (37 * hash) + CHALLENGE_RECORD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeRecordType();
-      hash = (37 * hash) + CHALLENGE_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeIndex();
+      hash = (37 * hash) + FINISH_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + finishType_;
       hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSuccess());
@@ -759,24 +761,26 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           getIsNewRecord());
       hash = (37 * hash) + TIME_COST_FIELD_NUMBER;
       hash = (53 * hash) + getTimeCost();
-      hash = (37 * hash) + FINISH_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + finishType_;
+      hash = (37 * hash) + CHALLENGE_RECORD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeRecordType();
       hash = (37 * hash) + CURRENT_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getCurrentValue();
+      hash = (37 * hash) + CHALLENGE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeIndex();
       switch (detailCase_) {
-        case 1006:
-          hash = (37 * hash) + EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO_FIELD_NUMBER;
-          hash = (53 * hash) + getEffigyChallengeDungeonResultInfo().hashCode();
-          break;
-        case 883:
-          hash = (37 * hash) + POTION_DUNGEON_RESULT_INFO_FIELD_NUMBER;
-          hash = (53 * hash) + getPotionDungeonResultInfo().hashCode();
-          break;
-        case 990:
+        case 251:
           hash = (37 * hash) + CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getChannellerSlabLoopDungeonResultInfo().hashCode();
           break;
-        case 1625:
+        case 280:
+          hash = (37 * hash) + POTION_DUNGEON_RESULT_INFO_FIELD_NUMBER;
+          hash = (53 * hash) + getPotionDungeonResultInfo().hashCode();
+          break;
+        case 840:
+          hash = (37 * hash) + EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO_FIELD_NUMBER;
+          hash = (53 * hash) + getEffigyChallengeDungeonResultInfo().hashCode();
+          break;
+        case 1142:
           hash = (37 * hash) + CUSTOM_DUNGEON_RESULT_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getCustomDungeonResultInfo().hashCode();
           break;
@@ -881,6 +885,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8557
+     * </pre>
+     *
      * Protobuf type {@code DungeonChallengeFinishNotify}
      */
     public static final class Builder extends
@@ -896,7 +904,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 12:
+          case 4:
             return internalGetStrengthenPointDataMap();
           default:
             throw new RuntimeException(
@@ -907,7 +915,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 12:
+          case 4:
             return internalGetMutableStrengthenPointDataMap();
           default:
             throw new RuntimeException(
@@ -937,21 +945,21 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         super.clear();
         bitField0_ = 0;
         internalGetMutableStrengthenPointDataMap().clear();
-        challengeRecordType_ = 0;
-        challengeIndex_ = 0;
+        finishType_ = 0;
         isSuccess_ = false;
         isNewRecord_ = false;
         timeCost_ = 0;
-        finishType_ = 0;
+        challengeRecordType_ = 0;
         currentValue_ = 0;
-        if (effigyChallengeDungeonResultInfoBuilder_ != null) {
-          effigyChallengeDungeonResultInfoBuilder_.clear();
+        challengeIndex_ = 0;
+        if (channellerSlabLoopDungeonResultInfoBuilder_ != null) {
+          channellerSlabLoopDungeonResultInfoBuilder_.clear();
         }
         if (potionDungeonResultInfoBuilder_ != null) {
           potionDungeonResultInfoBuilder_.clear();
         }
-        if (channellerSlabLoopDungeonResultInfoBuilder_ != null) {
-          channellerSlabLoopDungeonResultInfoBuilder_.clear();
+        if (effigyChallengeDungeonResultInfoBuilder_ != null) {
+          effigyChallengeDungeonResultInfoBuilder_.clear();
         }
         if (customDungeonResultInfoBuilder_ != null) {
           customDungeonResultInfoBuilder_.clear();
@@ -996,44 +1004,44 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           result.strengthenPointDataMap_ = internalGetStrengthenPointDataMap().build(StrengthenPointDataMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.challengeRecordType_ = challengeRecordType_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.challengeIndex_ = challengeIndex_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isSuccess_ = isSuccess_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.timeCost_ = timeCost_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.finishType_ = finishType_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isSuccess_ = isSuccess_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isNewRecord_ = isNewRecord_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.timeCost_ = timeCost_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.challengeRecordType_ = challengeRecordType_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.currentValue_ = currentValue_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.challengeIndex_ = challengeIndex_;
         }
       }
 
       private void buildPartialOneofs(emu.grasscutter.net.proto.DungeonChallengeFinishNotifyOuterClass.DungeonChallengeFinishNotify result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 1006 &&
-            effigyChallengeDungeonResultInfoBuilder_ != null) {
-          result.detail_ = effigyChallengeDungeonResultInfoBuilder_.build();
-        }
-        if (detailCase_ == 883 &&
-            potionDungeonResultInfoBuilder_ != null) {
-          result.detail_ = potionDungeonResultInfoBuilder_.build();
-        }
-        if (detailCase_ == 990 &&
+        if (detailCase_ == 251 &&
             channellerSlabLoopDungeonResultInfoBuilder_ != null) {
           result.detail_ = channellerSlabLoopDungeonResultInfoBuilder_.build();
         }
-        if (detailCase_ == 1625 &&
+        if (detailCase_ == 280 &&
+            potionDungeonResultInfoBuilder_ != null) {
+          result.detail_ = potionDungeonResultInfoBuilder_.build();
+        }
+        if (detailCase_ == 840 &&
+            effigyChallengeDungeonResultInfoBuilder_ != null) {
+          result.detail_ = effigyChallengeDungeonResultInfoBuilder_.build();
+        }
+        if (detailCase_ == 1142 &&
             customDungeonResultInfoBuilder_ != null) {
           result.detail_ = customDungeonResultInfoBuilder_.build();
         }
@@ -1054,11 +1062,8 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         internalGetMutableStrengthenPointDataMap().mergeFrom(
             other.internalGetStrengthenPointDataMap());
         bitField0_ |= 0x00000001;
-        if (other.getChallengeRecordType() != 0) {
-          setChallengeRecordType(other.getChallengeRecordType());
-        }
-        if (other.getChallengeIndex() != 0) {
-          setChallengeIndex(other.getChallengeIndex());
+        if (other.finishType_ != 0) {
+          setFinishTypeValue(other.getFinishTypeValue());
         }
         if (other.getIsSuccess() != false) {
           setIsSuccess(other.getIsSuccess());
@@ -1069,23 +1074,26 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         if (other.getTimeCost() != 0) {
           setTimeCost(other.getTimeCost());
         }
-        if (other.finishType_ != 0) {
-          setFinishTypeValue(other.getFinishTypeValue());
+        if (other.getChallengeRecordType() != 0) {
+          setChallengeRecordType(other.getChallengeRecordType());
         }
         if (other.getCurrentValue() != 0) {
           setCurrentValue(other.getCurrentValue());
         }
+        if (other.getChallengeIndex() != 0) {
+          setChallengeIndex(other.getChallengeIndex());
+        }
         switch (other.getDetailCase()) {
-          case EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO: {
-            mergeEffigyChallengeDungeonResultInfo(other.getEffigyChallengeDungeonResultInfo());
+          case CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO: {
+            mergeChannellerSlabLoopDungeonResultInfo(other.getChannellerSlabLoopDungeonResultInfo());
             break;
           }
           case POTION_DUNGEON_RESULT_INFO: {
             mergePotionDungeonResultInfo(other.getPotionDungeonResultInfo());
             break;
           }
-          case CHANNELLER_SLAB_LOOP_DUNGEON_RESULT_INFO: {
-            mergeChannellerSlabLoopDungeonResultInfo(other.getChannellerSlabLoopDungeonResultInfo());
+          case EFFIGY_CHALLENGE_DUNGEON_RESULT_INFO: {
+            mergeEffigyChallengeDungeonResultInfo(other.getEffigyChallengeDungeonResultInfo());
             break;
           }
           case CUSTOM_DUNGEON_RESULT_INFO: {
@@ -1120,32 +1128,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
               case 0:
                 done = true;
                 break;
-              case 32: {
-                challengeIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
-                challengeRecordType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 56: {
-                finishType_ = input.readEnum();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 56
-              case 64: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 64
-              case 80: {
-                isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 98: {
+              case 34: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
                 strengthenPointDataMap__ = input.readMessage(
                     StrengthenPointDataMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -1153,45 +1136,70 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                     strengthenPointDataMap__.getKey(), strengthenPointDataMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
-              case 104: {
+              } // case 34
+              case 48: {
+                finishType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 56: {
+                isSuccess_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 72: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 80: {
                 timeCost_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
+              case 96: {
+                challengeRecordType_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 104
+              } // case 96
               case 112: {
                 currentValue_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 112
-              case 7066: {
-                input.readMessage(
-                    internalGetPotionDungeonResultInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 883;
+              case 120: {
+                challengeIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 7066
-              case 7922: {
+              } // case 120
+              case 2010: {
                 input.readMessage(
                     internalGetChannellerSlabLoopDungeonResultInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 990;
+                detailCase_ = 251;
                 break;
-              } // case 7922
-              case 8050: {
+              } // case 2010
+              case 2242: {
+                input.readMessage(
+                    internalGetPotionDungeonResultInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 280;
+                break;
+              } // case 2242
+              case 6722: {
                 input.readMessage(
                     internalGetEffigyChallengeDungeonResultInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1006;
+                detailCase_ = 840;
                 break;
-              } // case 8050
-              case 13002: {
+              } // case 6722
+              case 9138: {
                 input.readMessage(
                     internalGetCustomDungeonResultInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1625;
+                detailCase_ = 1142;
                 break;
-              } // case 13002
+              } // case 9138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1260,7 +1268,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return internalGetStrengthenPointDataMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       @java.lang.Override
       public boolean containsStrengthenPointDataMap(
@@ -1277,14 +1285,14 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return getStrengthenPointDataMapMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> getStrengthenPointDataMapMap() {
         return internalGetStrengthenPointDataMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -1297,7 +1305,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return map.containsKey(key) ? strengthenPointDataMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrThrow(
@@ -1315,7 +1323,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       public Builder removeStrengthenPointDataMap(
           int key) {
@@ -1334,7 +1342,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return internalGetMutableStrengthenPointDataMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       public Builder putStrengthenPointDataMap(
           int key,
@@ -1347,7 +1355,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       public Builder putAllStrengthenPointDataMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> values) {
@@ -1361,7 +1369,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 12;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 4;</code>
        */
       public emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData.Builder putStrengthenPointDataMapBuilderIfAbsent(
           int key) {
@@ -1378,187 +1386,27 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return (emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData.Builder) entry;
       }
 
-      private int challengeRecordType_ ;
-      /**
-       * <code>uint32 challenge_record_type = 5;</code>
-       * @return The challengeRecordType.
-       */
-      @java.lang.Override
-      public int getChallengeRecordType() {
-        return challengeRecordType_;
-      }
-      /**
-       * <code>uint32 challenge_record_type = 5;</code>
-       * @param value The challengeRecordType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChallengeRecordType(int value) {
-
-        challengeRecordType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 challenge_record_type = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChallengeRecordType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        challengeRecordType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int challengeIndex_ ;
-      /**
-       * <code>uint32 challenge_index = 4;</code>
-       * @return The challengeIndex.
-       */
-      @java.lang.Override
-      public int getChallengeIndex() {
-        return challengeIndex_;
-      }
-      /**
-       * <code>uint32 challenge_index = 4;</code>
-       * @param value The challengeIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChallengeIndex(int value) {
-
-        challengeIndex_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 challenge_index = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChallengeIndex() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        challengeIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isSuccess_ ;
-      /**
-       * <code>bool is_success = 10;</code>
-       * @return The isSuccess.
-       */
-      @java.lang.Override
-      public boolean getIsSuccess() {
-        return isSuccess_;
-      }
-      /**
-       * <code>bool is_success = 10;</code>
-       * @param value The isSuccess to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSuccess(boolean value) {
-
-        isSuccess_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_success = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSuccess() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isSuccess_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int timeCost_ ;
-      /**
-       * <code>uint32 time_cost = 13;</code>
-       * @return The timeCost.
-       */
-      @java.lang.Override
-      public int getTimeCost() {
-        return timeCost_;
-      }
-      /**
-       * <code>uint32 time_cost = 13;</code>
-       * @param value The timeCost to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTimeCost(int value) {
-
-        timeCost_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 time_cost = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTimeCost() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        timeCost_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int finishType_ = 0;
       /**
-       * <code>.ChallengeFinishType finish_type = 7;</code>
+       * <code>.ChallengeFinishType finish_type = 6;</code>
        * @return The enum numeric value on the wire for finishType.
        */
       @java.lang.Override public int getFinishTypeValue() {
         return finishType_;
       }
       /**
-       * <code>.ChallengeFinishType finish_type = 7;</code>
+       * <code>.ChallengeFinishType finish_type = 6;</code>
        * @param value The enum numeric value on the wire for finishType to set.
        * @return This builder for chaining.
        */
       public Builder setFinishTypeValue(int value) {
         finishType_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.ChallengeFinishType finish_type = 7;</code>
+       * <code>.ChallengeFinishType finish_type = 6;</code>
        * @return The finishType.
        */
       @java.lang.Override
@@ -1567,25 +1415,153 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return result == null ? emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ChallengeFinishType finish_type = 7;</code>
+       * <code>.ChallengeFinishType finish_type = 6;</code>
        * @param value The finishType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setFinishType(emu.grasscutter.net.proto.ChallengeFinishTypeOuterClass.ChallengeFinishType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000002;
         finishType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.ChallengeFinishType finish_type = 7;</code>
+       * <code>.ChallengeFinishType finish_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishType() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000002);
         finishType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isSuccess_ ;
+      /**
+       * <code>bool is_success = 7;</code>
+       * @return The isSuccess.
+       */
+      @java.lang.Override
+      public boolean getIsSuccess() {
+        return isSuccess_;
+      }
+      /**
+       * <code>bool is_success = 7;</code>
+       * @param value The isSuccess to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSuccess(boolean value) {
+
+        isSuccess_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_success = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSuccess() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isSuccess_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int timeCost_ ;
+      /**
+       * <code>uint32 time_cost = 10;</code>
+       * @return The timeCost.
+       */
+      @java.lang.Override
+      public int getTimeCost() {
+        return timeCost_;
+      }
+      /**
+       * <code>uint32 time_cost = 10;</code>
+       * @param value The timeCost to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTimeCost(int value) {
+
+        timeCost_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 time_cost = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTimeCost() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        timeCost_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int challengeRecordType_ ;
+      /**
+       * <code>uint32 challenge_record_type = 12;</code>
+       * @return The challengeRecordType.
+       */
+      @java.lang.Override
+      public int getChallengeRecordType() {
+        return challengeRecordType_;
+      }
+      /**
+       * <code>uint32 challenge_record_type = 12;</code>
+       * @param value The challengeRecordType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChallengeRecordType(int value) {
+
+        challengeRecordType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_record_type = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeRecordType() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        challengeRecordType_ = 0;
         onChanged();
         return this;
       }
@@ -1607,7 +1583,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       public Builder setCurrentValue(int value) {
 
         currentValue_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1616,322 +1592,74 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
        * @return This builder for chaining.
        */
       public Builder clearCurrentValue() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         currentValue_ = 0;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder> effigyChallengeDungeonResultInfoBuilder_;
+      private int challengeIndex_ ;
       /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       * @return Whether the effigyChallengeDungeonResultInfo field is set.
+       * <code>uint32 challenge_index = 15;</code>
+       * @return The challengeIndex.
        */
       @java.lang.Override
-      public boolean hasEffigyChallengeDungeonResultInfo() {
-        return detailCase_ == 1006;
+      public int getChallengeIndex() {
+        return challengeIndex_;
       }
       /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       * @return The effigyChallengeDungeonResultInfo.
+       * <code>uint32 challenge_index = 15;</code>
+       * @param value The challengeIndex to set.
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo() {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1006) {
-            return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
-          }
-          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
-        } else {
-          if (detailCase_ == 1006) {
-            return effigyChallengeDungeonResultInfoBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      public Builder setEffigyChallengeDungeonResultInfo(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo value) {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
-        }
-        detailCase_ = 1006;
-        return this;
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      public Builder setEffigyChallengeDungeonResultInfo(
-          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder builderForValue) {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          effigyChallengeDungeonResultInfoBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 1006;
-        return this;
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      public Builder mergeEffigyChallengeDungeonResultInfo(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo value) {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1006 &&
-              detail_ != emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 1006) {
-            effigyChallengeDungeonResultInfoBuilder_.mergeFrom(value);
-          } else {
-            effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 1006;
-        return this;
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      public Builder clearEffigyChallengeDungeonResultInfo() {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1006) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 1006) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          effigyChallengeDungeonResultInfoBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder getEffigyChallengeDungeonResultInfoBuilder() {
-        return internalGetEffigyChallengeDungeonResultInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder() {
-        if ((detailCase_ == 1006) && (effigyChallengeDungeonResultInfoBuilder_ != null)) {
-          return effigyChallengeDungeonResultInfoBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 1006) {
-            return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
-          }
-          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 1006;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder> 
-          internalGetEffigyChallengeDungeonResultInfoFieldBuilder() {
-        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
-          if (!(detailCase_ == 1006)) {
-            detail_ = emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
-          }
-          effigyChallengeDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder>(
-                  (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 1006;
-        onChanged();
-        return effigyChallengeDungeonResultInfoBuilder_;
-      }
+      public Builder setChallengeIndex(int value) {
 
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder> potionDungeonResultInfoBuilder_;
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       * @return Whether the potionDungeonResultInfo field is set.
-       */
-      @java.lang.Override
-      public boolean hasPotionDungeonResultInfo() {
-        return detailCase_ == 883;
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       * @return The potionDungeonResultInfo.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo() {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 883) {
-            return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
-          }
-          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-        } else {
-          if (detailCase_ == 883) {
-            return potionDungeonResultInfoBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      public Builder setPotionDungeonResultInfo(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo value) {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          potionDungeonResultInfoBuilder_.setMessage(value);
-        }
-        detailCase_ = 883;
-        return this;
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      public Builder setPotionDungeonResultInfo(
-          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder builderForValue) {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          potionDungeonResultInfoBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 883;
-        return this;
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      public Builder mergePotionDungeonResultInfo(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo value) {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 883 &&
-              detail_ != emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 883) {
-            potionDungeonResultInfoBuilder_.mergeFrom(value);
-          } else {
-            potionDungeonResultInfoBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 883;
-        return this;
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      public Builder clearPotionDungeonResultInfo() {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 883) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 883) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          potionDungeonResultInfoBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder getPotionDungeonResultInfoBuilder() {
-        return internalGetPotionDungeonResultInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder() {
-        if ((detailCase_ == 883) && (potionDungeonResultInfoBuilder_ != null)) {
-          return potionDungeonResultInfoBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 883) {
-            return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
-          }
-          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 883;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder> 
-          internalGetPotionDungeonResultInfoFieldBuilder() {
-        if (potionDungeonResultInfoBuilder_ == null) {
-          if (!(detailCase_ == 883)) {
-            detail_ = emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
-          }
-          potionDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder>(
-                  (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 883;
+        challengeIndex_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
-        return potionDungeonResultInfoBuilder_;
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_index = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeIndex() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        challengeIndex_ = 0;
+        onChanged();
+        return this;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfoOrBuilder> channellerSlabLoopDungeonResultInfoBuilder_;
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        * @return Whether the channellerSlabLoopDungeonResultInfo field is set.
        */
       @java.lang.Override
       public boolean hasChannellerSlabLoopDungeonResultInfo() {
-        return detailCase_ == 990;
+        return detailCase_ == 251;
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        * @return The channellerSlabLoopDungeonResultInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo getChannellerSlabLoopDungeonResultInfo() {
         if (channellerSlabLoopDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             return (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_;
           }
           return emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             return channellerSlabLoopDungeonResultInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       public Builder setChannellerSlabLoopDungeonResultInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo value) {
         if (channellerSlabLoopDungeonResultInfoBuilder_ == null) {
@@ -1941,11 +1669,11 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 990;
+        detailCase_ = 251;
         return this;
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       public Builder setChannellerSlabLoopDungeonResultInfo(
           emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.Builder builderForValue) {
@@ -1955,15 +1683,15 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           channellerSlabLoopDungeonResultInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 990;
+        detailCase_ = 251;
         return this;
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       public Builder mergeChannellerSlabLoopDungeonResultInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo value) {
         if (channellerSlabLoopDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 990 &&
+          if (detailCase_ == 251 &&
               detail_ != emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1972,27 +1700,27 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           }
           onChanged();
         } else {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             channellerSlabLoopDungeonResultInfoBuilder_.mergeFrom(value);
           } else {
             channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 990;
+        detailCase_ = 251;
         return this;
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       public Builder clearChannellerSlabLoopDungeonResultInfo() {
         if (channellerSlabLoopDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2001,33 +1729,33 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.Builder getChannellerSlabLoopDungeonResultInfoBuilder() {
         return internalGetChannellerSlabLoopDungeonResultInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfoOrBuilder getChannellerSlabLoopDungeonResultInfoOrBuilder() {
-        if ((detailCase_ == 990) && (channellerSlabLoopDungeonResultInfoBuilder_ != null)) {
+        if ((detailCase_ == 251) && (channellerSlabLoopDungeonResultInfoBuilder_ != null)) {
           return channellerSlabLoopDungeonResultInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 990) {
+          if (detailCase_ == 251) {
             return (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo) detail_;
           }
           return emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 990;</code>
+       * <code>.ChannellerSlabLoopDungeonResultInfo channeller_slab_loop_dungeon_result_info = 251;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfoOrBuilder> 
           internalGetChannellerSlabLoopDungeonResultInfoFieldBuilder() {
         if (channellerSlabLoopDungeonResultInfoBuilder_ == null) {
-          if (!(detailCase_ == 990)) {
+          if (!(detailCase_ == 251)) {
             detail_ = emu.grasscutter.net.proto.ChannellerSlabLoopDungeonResultInfoOuterClass.ChannellerSlabLoopDungeonResultInfo.getDefaultInstance();
           }
           channellerSlabLoopDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2037,41 +1765,321 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 990;
+        detailCase_ = 251;
         onChanged();
         return channellerSlabLoopDungeonResultInfoBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder> potionDungeonResultInfoBuilder_;
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       * @return Whether the potionDungeonResultInfo field is set.
+       */
+      @java.lang.Override
+      public boolean hasPotionDungeonResultInfo() {
+        return detailCase_ == 280;
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       * @return The potionDungeonResultInfo.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo getPotionDungeonResultInfo() {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 280) {
+            return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
+          }
+          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+        } else {
+          if (detailCase_ == 280) {
+            return potionDungeonResultInfoBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      public Builder setPotionDungeonResultInfo(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo value) {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          potionDungeonResultInfoBuilder_.setMessage(value);
+        }
+        detailCase_ = 280;
+        return this;
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      public Builder setPotionDungeonResultInfo(
+          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder builderForValue) {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          potionDungeonResultInfoBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 280;
+        return this;
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      public Builder mergePotionDungeonResultInfo(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo value) {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 280 &&
+              detail_ != emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 280) {
+            potionDungeonResultInfoBuilder_.mergeFrom(value);
+          } else {
+            potionDungeonResultInfoBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 280;
+        return this;
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      public Builder clearPotionDungeonResultInfo() {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 280) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 280) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          potionDungeonResultInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder getPotionDungeonResultInfoBuilder() {
+        return internalGetPotionDungeonResultInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder getPotionDungeonResultInfoOrBuilder() {
+        if ((detailCase_ == 280) && (potionDungeonResultInfoBuilder_ != null)) {
+          return potionDungeonResultInfoBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 280) {
+            return (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_;
+          }
+          return emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.PotionDungeonResultInfo potion_dungeon_result_info = 280;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder> 
+          internalGetPotionDungeonResultInfoFieldBuilder() {
+        if (potionDungeonResultInfoBuilder_ == null) {
+          if (!(detailCase_ == 280)) {
+            detail_ = emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance();
+          }
+          potionDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfoOrBuilder>(
+                  (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 280;
+        onChanged();
+        return potionDungeonResultInfoBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder> effigyChallengeDungeonResultInfoBuilder_;
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       * @return Whether the effigyChallengeDungeonResultInfo field is set.
+       */
+      @java.lang.Override
+      public boolean hasEffigyChallengeDungeonResultInfo() {
+        return detailCase_ == 840;
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       * @return The effigyChallengeDungeonResultInfo.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo getEffigyChallengeDungeonResultInfo() {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 840) {
+            return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
+          }
+          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+        } else {
+          if (detailCase_ == 840) {
+            return effigyChallengeDungeonResultInfoBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      public Builder setEffigyChallengeDungeonResultInfo(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo value) {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
+        }
+        detailCase_ = 840;
+        return this;
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      public Builder setEffigyChallengeDungeonResultInfo(
+          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder builderForValue) {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          effigyChallengeDungeonResultInfoBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 840;
+        return this;
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      public Builder mergeEffigyChallengeDungeonResultInfo(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo value) {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 840 &&
+              detail_ != emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 840) {
+            effigyChallengeDungeonResultInfoBuilder_.mergeFrom(value);
+          } else {
+            effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 840;
+        return this;
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      public Builder clearEffigyChallengeDungeonResultInfo() {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          if (detailCase_ == 840) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 840) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          effigyChallengeDungeonResultInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder getEffigyChallengeDungeonResultInfoBuilder() {
+        return internalGetEffigyChallengeDungeonResultInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder getEffigyChallengeDungeonResultInfoOrBuilder() {
+        if ((detailCase_ == 840) && (effigyChallengeDungeonResultInfoBuilder_ != null)) {
+          return effigyChallengeDungeonResultInfoBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 840) {
+            return (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_;
+          }
+          return emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.EffigyChallengeDungeonResultInfo effigy_challenge_dungeon_result_info = 840;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder> 
+          internalGetEffigyChallengeDungeonResultInfoFieldBuilder() {
+        if (effigyChallengeDungeonResultInfoBuilder_ == null) {
+          if (!(detailCase_ == 840)) {
+            detail_ = emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance();
+          }
+          effigyChallengeDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfoOrBuilder>(
+                  (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 840;
+        onChanged();
+        return effigyChallengeDungeonResultInfoBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo, emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.Builder, emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfoOrBuilder> customDungeonResultInfoBuilder_;
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        * @return Whether the customDungeonResultInfo field is set.
        */
       @java.lang.Override
       public boolean hasCustomDungeonResultInfo() {
-        return detailCase_ == 1625;
+        return detailCase_ == 1142;
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        * @return The customDungeonResultInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo getCustomDungeonResultInfo() {
         if (customDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             return (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_;
           }
           return emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             return customDungeonResultInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       public Builder setCustomDungeonResultInfo(emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo value) {
         if (customDungeonResultInfoBuilder_ == null) {
@@ -2081,11 +2089,11 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           customDungeonResultInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 1625;
+        detailCase_ = 1142;
         return this;
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       public Builder setCustomDungeonResultInfo(
           emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.Builder builderForValue) {
@@ -2095,15 +2103,15 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           customDungeonResultInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1625;
+        detailCase_ = 1142;
         return this;
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       public Builder mergeCustomDungeonResultInfo(emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo value) {
         if (customDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1625 &&
+          if (detailCase_ == 1142 &&
               detail_ != emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.newBuilder((emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2112,27 +2120,27 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           }
           onChanged();
         } else {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             customDungeonResultInfoBuilder_.mergeFrom(value);
           } else {
             customDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1625;
+        detailCase_ = 1142;
         return this;
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       public Builder clearCustomDungeonResultInfo() {
         if (customDungeonResultInfoBuilder_ == null) {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2141,33 +2149,33 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       public emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.Builder getCustomDungeonResultInfoBuilder() {
         return internalGetCustomDungeonResultInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfoOrBuilder getCustomDungeonResultInfoOrBuilder() {
-        if ((detailCase_ == 1625) && (customDungeonResultInfoBuilder_ != null)) {
+        if ((detailCase_ == 1142) && (customDungeonResultInfoBuilder_ != null)) {
           return customDungeonResultInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1625) {
+          if (detailCase_ == 1142) {
             return (emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo) detail_;
           }
           return emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1625;</code>
+       * <code>.CustomDungeonResultInfo custom_dungeon_result_info = 1142;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo, emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.Builder, emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfoOrBuilder> 
           internalGetCustomDungeonResultInfoFieldBuilder() {
         if (customDungeonResultInfoBuilder_ == null) {
-          if (!(detailCase_ == 1625)) {
+          if (!(detailCase_ == 1142)) {
             detail_ = emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.getDefaultInstance();
           }
           customDungeonResultInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2177,7 +2185,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1625;
+        detailCase_ = 1142;
         onChanged();
         return customDungeonResultInfoBuilder_;
       }
@@ -2259,20 +2267,20 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       "nResultInfo.proto\032\035PotionDungeonResultIn" +
       "fo.proto\032\031StrengthenPointData.proto\"\304\005\n\034" +
       "DungeonChallengeFinishNotify\022\\\n\031strength" +
-      "en_point_data_map\030\014 \003(\01329.DungeonChallen" +
+      "en_point_data_map\030\004 \003(\01329.DungeonChallen" +
       "geFinishNotify.StrengthenPointDataMapEnt" +
-      "ry\022\035\n\025challenge_record_type\030\005 \001(\r\022\027\n\017cha" +
-      "llenge_index\030\004 \001(\r\022\022\n\nis_success\030\n \001(\010\022\025" +
-      "\n\ris_new_record\030\010 \001(\010\022\021\n\ttime_cost\030\r \001(\r" +
-      "\022)\n\013finish_type\030\007 \001(\0162\024.ChallengeFinishT" +
-      "ype\022\025\n\rcurrent_value\030\016 \001(\r\022R\n$effigy_cha" +
-      "llenge_dungeon_result_info\030\356\007 \001(\0132!.Effi" +
-      "gyChallengeDungeonResultInfoH\000\022?\n\032potion" +
-      "_dungeon_result_info\030\363\006 \001(\0132\030.PotionDung" +
-      "eonResultInfoH\000\022Y\n(channeller_slab_loop_" +
-      "dungeon_result_info\030\336\007 \001(\0132$.ChannellerS" +
-      "labLoopDungeonResultInfoH\000\022?\n\032custom_dun" +
-      "geon_result_info\030\331\014 \001(\0132\030.CustomDungeonR" +
+      "ry\022)\n\013finish_type\030\006 \001(\0162\024.ChallengeFinis" +
+      "hType\022\022\n\nis_success\030\007 \001(\010\022\025\n\ris_new_reco" +
+      "rd\030\t \001(\010\022\021\n\ttime_cost\030\n \001(\r\022\035\n\025challenge" +
+      "_record_type\030\014 \001(\r\022\025\n\rcurrent_value\030\016 \001(" +
+      "\r\022\027\n\017challenge_index\030\017 \001(\r\022Y\n(channeller" +
+      "_slab_loop_dungeon_result_info\030\373\001 \001(\0132$." +
+      "ChannellerSlabLoopDungeonResultInfoH\000\022?\n" +
+      "\032potion_dungeon_result_info\030\230\002 \001(\0132\030.Pot" +
+      "ionDungeonResultInfoH\000\022R\n$effigy_challen" +
+      "ge_dungeon_result_info\030\310\006 \001(\0132!.EffigyCh" +
+      "allengeDungeonResultInfoH\000\022?\n\032custom_dun" +
+      "geon_result_info\030\366\010 \001(\0132\030.CustomDungeonR" +
       "esultInfoH\000\032S\n\033StrengthenPointDataMapEnt" +
       "ry\022\013\n\003key\030\001 \001(\r\022#\n\005value\030\002 \001(\0132\024.Strengt" +
       "henPointData:\0028\001B\010\n\006detailB\033\n\031emu.grassc" +
@@ -2293,7 +2301,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     internal_static_DungeonChallengeFinishNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DungeonChallengeFinishNotify_descriptor,
-        new java.lang.String[] { "StrengthenPointDataMap", "ChallengeRecordType", "ChallengeIndex", "IsSuccess", "IsNewRecord", "TimeCost", "FinishType", "CurrentValue", "EffigyChallengeDungeonResultInfo", "PotionDungeonResultInfo", "ChannellerSlabLoopDungeonResultInfo", "CustomDungeonResultInfo", "Detail", });
+        new java.lang.String[] { "StrengthenPointDataMap", "FinishType", "IsSuccess", "IsNewRecord", "TimeCost", "ChallengeRecordType", "CurrentValue", "ChallengeIndex", "ChannellerSlabLoopDungeonResultInfo", "PotionDungeonResultInfo", "EffigyChallengeDungeonResultInfo", "CustomDungeonResultInfo", "Detail", });
     internal_static_DungeonChallengeFinishNotify_StrengthenPointDataMapEntry_descriptor =
       internal_static_DungeonChallengeFinishNotify_descriptor.getNestedType(0);
     internal_static_DungeonChallengeFinishNotify_StrengthenPointDataMapEntry_fieldAccessorTable = new

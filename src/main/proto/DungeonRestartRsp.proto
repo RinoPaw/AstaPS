@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 23919
 message DungeonRestartRsp {
-  int32 retcode = 3;
-  uint32 dungeon_id = 9;
-  uint32 point_id = 11;
+  uint32 point_id = 5;
+  uint32 dungeon_id = 11;
+  int32 retcode = 14;
 }

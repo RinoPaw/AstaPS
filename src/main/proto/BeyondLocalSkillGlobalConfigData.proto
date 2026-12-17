@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalSkillGlobalConfigData {
+  bool LFFBJJEPDBA = 1;
+  bool MCONDEIJIAJ = 2;
+  bool HFMLEAPKBGM = 3;
+  string skill_desc = 4;
+  bool PJJMLNBKBNC = 5;
+  bool PNBIDFBDMIJ = 6;
+  bool IPGOIPJNEDJ = 7;
+  bool KHPBOOJCKAI = 8;
+  bool BCPEEKNJBIH = 9;
+  bool JDEAMMBKFIN = 10;
+}

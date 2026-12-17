@@ -31,6 +31,30 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    int getDayIndex();
+
+    /**
+     * <code>uint32 JPBBKLBLLEA = 2;</code>
+     * @return The jPBBKLBLLEA.
+     */
+    int getJPBBKLBLLEA();
+
+    /**
+     * <code>uint32 AKNJDMGLBGL = 3;</code>
+     * @return The aKNJDMGLBGL.
+     */
+    int getAKNJDMGLBGL();
+
+    /**
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
      * <code>repeated .SeaLampSectionInfo section_info_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> 
@@ -55,22 +79,16 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
         int index);
 
     /**
-     * <code>bool LMIKLCAMJPN = 20000;</code>
-     * @return The lMIKLCAMJPN.
+     * <code>uint32 GHHLOKLNJGB = 6;</code>
+     * @return The gHHLOKLNJGB.
      */
-    boolean getLMIKLCAMJPN();
+    int getGHHLOKLNJGB();
 
     /**
-     * <code>bool HIFKCCMCHLO = 20001;</code>
-     * @return The hIFKCCMCHLO.
+     * <code>bool ECDMBBDCAHB = 7;</code>
+     * @return The eCDMBBDCAHB.
      */
-    boolean getHIFKCCMCHLO();
-
-    /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
+    boolean getECDMBBDCAHB();
 
     /**
      * <code>uint32 first_day_start_time = 8;</code>
@@ -79,28 +97,10 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
     int getFirstDayStartTime();
 
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>bool HHJGNGLMCFL = 9;</code>
+     * @return The hHJGNGLMCFL.
      */
-    int getDayIndex();
-
-    /**
-     * <code>uint32 BCGEMOHPELE = 20002;</code>
-     * @return The bCGEMOHPELE.
-     */
-    int getBCGEMOHPELE();
-
-    /**
-     * <code>uint32 MLCKEOGNHMF = 20003;</code>
-     * @return The mLCKEOGNHMF.
-     */
-    int getMLCKEOGNHMF();
-
-    /**
-     * <code>uint32 NOMMHKJEGDK = 20004;</code>
-     * @return The nOMMHKJEGDK.
-     */
-    int getNOMMHKJEGDK();
+    boolean getHHJGNGLMCFL();
   }
   /**
    * Protobuf type {@code SeaLampActivityInfo}
@@ -145,6 +145,50 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo.class, emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo.Builder.class);
     }
 
+    public static final int DAY_INDEX_FIELD_NUMBER = 1;
+    private int dayIndex_ = 0;
+    /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    @java.lang.Override
+    public int getDayIndex() {
+      return dayIndex_;
+    }
+
+    public static final int JPBBKLBLLEA_FIELD_NUMBER = 2;
+    private int jPBBKLBLLEA_ = 0;
+    /**
+     * <code>uint32 JPBBKLBLLEA = 2;</code>
+     * @return The jPBBKLBLLEA.
+     */
+    @java.lang.Override
+    public int getJPBBKLBLLEA() {
+      return jPBBKLBLLEA_;
+    }
+
+    public static final int AKNJDMGLBGL_FIELD_NUMBER = 3;
+    private int aKNJDMGLBGL_ = 0;
+    /**
+     * <code>uint32 AKNJDMGLBGL = 3;</code>
+     * @return The aKNJDMGLBGL.
+     */
+    @java.lang.Override
+    public int getAKNJDMGLBGL() {
+      return aKNJDMGLBGL_;
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
     public static final int SECTION_INFO_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_;
@@ -186,37 +230,26 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       return sectionInfoList_.get(index);
     }
 
-    public static final int LMIKLCAMJPN_FIELD_NUMBER = 20000;
-    private boolean lMIKLCAMJPN_ = false;
+    public static final int GHHLOKLNJGB_FIELD_NUMBER = 6;
+    private int gHHLOKLNJGB_ = 0;
     /**
-     * <code>bool LMIKLCAMJPN = 20000;</code>
-     * @return The lMIKLCAMJPN.
+     * <code>uint32 GHHLOKLNJGB = 6;</code>
+     * @return The gHHLOKLNJGB.
      */
     @java.lang.Override
-    public boolean getLMIKLCAMJPN() {
-      return lMIKLCAMJPN_;
+    public int getGHHLOKLNJGB() {
+      return gHHLOKLNJGB_;
     }
 
-    public static final int HIFKCCMCHLO_FIELD_NUMBER = 20001;
-    private boolean hIFKCCMCHLO_ = false;
+    public static final int ECDMBBDCAHB_FIELD_NUMBER = 7;
+    private boolean eCDMBBDCAHB_ = false;
     /**
-     * <code>bool HIFKCCMCHLO = 20001;</code>
-     * @return The hIFKCCMCHLO.
+     * <code>bool ECDMBBDCAHB = 7;</code>
+     * @return The eCDMBBDCAHB.
      */
     @java.lang.Override
-    public boolean getHIFKCCMCHLO() {
-      return hIFKCCMCHLO_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
+    public boolean getECDMBBDCAHB() {
+      return eCDMBBDCAHB_;
     }
 
     public static final int FIRST_DAY_START_TIME_FIELD_NUMBER = 8;
@@ -230,48 +263,15 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       return firstDayStartTime_;
     }
 
-    public static final int DAY_INDEX_FIELD_NUMBER = 1;
-    private int dayIndex_ = 0;
+    public static final int HHJGNGLMCFL_FIELD_NUMBER = 9;
+    private boolean hHJGNGLMCFL_ = false;
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>bool HHJGNGLMCFL = 9;</code>
+     * @return The hHJGNGLMCFL.
      */
     @java.lang.Override
-    public int getDayIndex() {
-      return dayIndex_;
-    }
-
-    public static final int BCGEMOHPELE_FIELD_NUMBER = 20002;
-    private int bCGEMOHPELE_ = 0;
-    /**
-     * <code>uint32 BCGEMOHPELE = 20002;</code>
-     * @return The bCGEMOHPELE.
-     */
-    @java.lang.Override
-    public int getBCGEMOHPELE() {
-      return bCGEMOHPELE_;
-    }
-
-    public static final int MLCKEOGNHMF_FIELD_NUMBER = 20003;
-    private int mLCKEOGNHMF_ = 0;
-    /**
-     * <code>uint32 MLCKEOGNHMF = 20003;</code>
-     * @return The mLCKEOGNHMF.
-     */
-    @java.lang.Override
-    public int getMLCKEOGNHMF() {
-      return mLCKEOGNHMF_;
-    }
-
-    public static final int NOMMHKJEGDK_FIELD_NUMBER = 20004;
-    private int nOMMHKJEGDK_ = 0;
-    /**
-     * <code>uint32 NOMMHKJEGDK = 20004;</code>
-     * @return The nOMMHKJEGDK.
-     */
-    @java.lang.Override
-    public int getNOMMHKJEGDK() {
-      return nOMMHKJEGDK_;
+    public boolean getHHJGNGLMCFL() {
+      return hHJGNGLMCFL_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -291,29 +291,29 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       if (dayIndex_ != 0) {
         output.writeUInt32(1, dayIndex_);
       }
+      if (jPBBKLBLLEA_ != 0) {
+        output.writeUInt32(2, jPBBKLBLLEA_);
+      }
+      if (aKNJDMGLBGL_ != 0) {
+        output.writeUInt32(3, aKNJDMGLBGL_);
+      }
       if (isContentClosed_ != false) {
         output.writeBool(4, isContentClosed_);
       }
       for (int i = 0; i < sectionInfoList_.size(); i++) {
         output.writeMessage(5, sectionInfoList_.get(i));
       }
+      if (gHHLOKLNJGB_ != 0) {
+        output.writeUInt32(6, gHHLOKLNJGB_);
+      }
+      if (eCDMBBDCAHB_ != false) {
+        output.writeBool(7, eCDMBBDCAHB_);
+      }
       if (firstDayStartTime_ != 0) {
         output.writeUInt32(8, firstDayStartTime_);
       }
-      if (lMIKLCAMJPN_ != false) {
-        output.writeBool(20000, lMIKLCAMJPN_);
-      }
-      if (hIFKCCMCHLO_ != false) {
-        output.writeBool(20001, hIFKCCMCHLO_);
-      }
-      if (bCGEMOHPELE_ != 0) {
-        output.writeUInt32(20002, bCGEMOHPELE_);
-      }
-      if (mLCKEOGNHMF_ != 0) {
-        output.writeUInt32(20003, mLCKEOGNHMF_);
-      }
-      if (nOMMHKJEGDK_ != 0) {
-        output.writeUInt32(20004, nOMMHKJEGDK_);
+      if (hHJGNGLMCFL_ != false) {
+        output.writeBool(9, hHJGNGLMCFL_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -322,6 +322,14 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       if (dayIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, dayIndex_);
+      }
+      if (jPBBKLBLLEA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, jPBBKLBLLEA_);
+      }
+      if (aKNJDMGLBGL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, aKNJDMGLBGL_);
       }
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -336,29 +344,21 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
             }
             size += 1 * count;
           }
+      if (gHHLOKLNJGB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, gHHLOKLNJGB_);
+      }
+      if (eCDMBBDCAHB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, eCDMBBDCAHB_);
+      }
       if (firstDayStartTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, firstDayStartTime_);
       }
-      if (lMIKLCAMJPN_ != false) {
+      if (hHJGNGLMCFL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, lMIKLCAMJPN_);
-      }
-      if (hIFKCCMCHLO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, hIFKCCMCHLO_);
-      }
-      if (bCGEMOHPELE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, bCGEMOHPELE_);
-      }
-      if (mLCKEOGNHMF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, mLCKEOGNHMF_);
-      }
-      if (nOMMHKJEGDK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, nOMMHKJEGDK_);
+          .computeBoolSize(9, hHJGNGLMCFL_);
       }
       return size;
     }
@@ -384,24 +384,24 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo other = (emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo) obj;
 
-      if (!getSectionInfoListList()
-          .equals(other.getSectionInfoListList())) return false;
-      if (getLMIKLCAMJPN()
-          != other.getLMIKLCAMJPN()) return false;
-      if (getHIFKCCMCHLO()
-          != other.getHIFKCCMCHLO()) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
-      if (getFirstDayStartTime()
-          != other.getFirstDayStartTime()) return false;
       if (getDayIndex()
           != other.getDayIndex()) return false;
-      if (getBCGEMOHPELE()
-          != other.getBCGEMOHPELE()) return false;
-      if (getMLCKEOGNHMF()
-          != other.getMLCKEOGNHMF()) return false;
-      if (getNOMMHKJEGDK()
-          != other.getNOMMHKJEGDK()) return false;
+      if (getJPBBKLBLLEA()
+          != other.getJPBBKLBLLEA()) return false;
+      if (getAKNJDMGLBGL()
+          != other.getAKNJDMGLBGL()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
+      if (!getSectionInfoListList()
+          .equals(other.getSectionInfoListList())) return false;
+      if (getGHHLOKLNJGB()
+          != other.getGHHLOKLNJGB()) return false;
+      if (getECDMBBDCAHB()
+          != other.getECDMBBDCAHB()) return false;
+      if (getFirstDayStartTime()
+          != other.getFirstDayStartTime()) return false;
+      if (getHHJGNGLMCFL()
+          != other.getHHJGNGLMCFL()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -413,29 +413,29 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDayIndex();
+      hash = (37 * hash) + JPBBKLBLLEA_FIELD_NUMBER;
+      hash = (53 * hash) + getJPBBKLBLLEA();
+      hash = (37 * hash) + AKNJDMGLBGL_FIELD_NUMBER;
+      hash = (53 * hash) + getAKNJDMGLBGL();
+      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsContentClosed());
       if (getSectionInfoListCount() > 0) {
         hash = (37 * hash) + SECTION_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSectionInfoListList().hashCode();
       }
-      hash = (37 * hash) + LMIKLCAMJPN_FIELD_NUMBER;
+      hash = (37 * hash) + GHHLOKLNJGB_FIELD_NUMBER;
+      hash = (53 * hash) + getGHHLOKLNJGB();
+      hash = (37 * hash) + ECDMBBDCAHB_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLMIKLCAMJPN());
-      hash = (37 * hash) + HIFKCCMCHLO_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHIFKCCMCHLO());
-      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsContentClosed());
+          getECDMBBDCAHB());
       hash = (37 * hash) + FIRST_DAY_START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getFirstDayStartTime();
-      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDayIndex();
-      hash = (37 * hash) + BCGEMOHPELE_FIELD_NUMBER;
-      hash = (53 * hash) + getBCGEMOHPELE();
-      hash = (37 * hash) + MLCKEOGNHMF_FIELD_NUMBER;
-      hash = (53 * hash) + getMLCKEOGNHMF();
-      hash = (37 * hash) + NOMMHKJEGDK_FIELD_NUMBER;
-      hash = (53 * hash) + getNOMMHKJEGDK();
+      hash = (37 * hash) + HHJGNGLMCFL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHHJGNGLMCFL());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -567,21 +567,21 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        dayIndex_ = 0;
+        jPBBKLBLLEA_ = 0;
+        aKNJDMGLBGL_ = 0;
+        isContentClosed_ = false;
         if (sectionInfoListBuilder_ == null) {
           sectionInfoList_ = java.util.Collections.emptyList();
         } else {
           sectionInfoList_ = null;
           sectionInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        lMIKLCAMJPN_ = false;
-        hIFKCCMCHLO_ = false;
-        isContentClosed_ = false;
+        bitField0_ = (bitField0_ & ~0x00000010);
+        gHHLOKLNJGB_ = 0;
+        eCDMBBDCAHB_ = false;
         firstDayStartTime_ = 0;
-        dayIndex_ = 0;
-        bCGEMOHPELE_ = 0;
-        mLCKEOGNHMF_ = 0;
-        nOMMHKJEGDK_ = 0;
+        hHJGNGLMCFL_ = false;
         return this;
       }
 
@@ -616,9 +616,9 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo result) {
         if (sectionInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             sectionInfoList_ = java.util.Collections.unmodifiableList(sectionInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.sectionInfoList_ = sectionInfoList_;
         } else {
@@ -628,29 +628,29 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.dayIndex_ = dayIndex_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lMIKLCAMJPN_ = lMIKLCAMJPN_;
+          result.jPBBKLBLLEA_ = jPBBKLBLLEA_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hIFKCCMCHLO_ = hIFKCCMCHLO_;
+          result.aKNJDMGLBGL_ = aKNJDMGLBGL_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isContentClosed_ = isContentClosed_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.firstDayStartTime_ = firstDayStartTime_;
-        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.dayIndex_ = dayIndex_;
+          result.gHHLOKLNJGB_ = gHHLOKLNJGB_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.bCGEMOHPELE_ = bCGEMOHPELE_;
+          result.eCDMBBDCAHB_ = eCDMBBDCAHB_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.mLCKEOGNHMF_ = mLCKEOGNHMF_;
+          result.firstDayStartTime_ = firstDayStartTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.nOMMHKJEGDK_ = nOMMHKJEGDK_;
+          result.hHJGNGLMCFL_ = hHJGNGLMCFL_;
         }
       }
 
@@ -666,11 +666,23 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo other) {
         if (other == emu.grasscutter.net.proto.SeaLampActivityInfoOuterClass.SeaLampActivityInfo.getDefaultInstance()) return this;
+        if (other.getDayIndex() != 0) {
+          setDayIndex(other.getDayIndex());
+        }
+        if (other.getJPBBKLBLLEA() != 0) {
+          setJPBBKLBLLEA(other.getJPBBKLBLLEA());
+        }
+        if (other.getAKNJDMGLBGL() != 0) {
+          setAKNJDMGLBGL(other.getAKNJDMGLBGL());
+        }
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
+        }
         if (sectionInfoListBuilder_ == null) {
           if (!other.sectionInfoList_.isEmpty()) {
             if (sectionInfoList_.isEmpty()) {
               sectionInfoList_ = other.sectionInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureSectionInfoListIsMutable();
               sectionInfoList_.addAll(other.sectionInfoList_);
@@ -683,7 +695,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
               sectionInfoListBuilder_.dispose();
               sectionInfoListBuilder_ = null;
               sectionInfoList_ = other.sectionInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
               sectionInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSectionInfoListFieldBuilder() : null;
@@ -692,29 +704,17 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (other.getLMIKLCAMJPN() != false) {
-          setLMIKLCAMJPN(other.getLMIKLCAMJPN());
+        if (other.getGHHLOKLNJGB() != 0) {
+          setGHHLOKLNJGB(other.getGHHLOKLNJGB());
         }
-        if (other.getHIFKCCMCHLO() != false) {
-          setHIFKCCMCHLO(other.getHIFKCCMCHLO());
-        }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
+        if (other.getECDMBBDCAHB() != false) {
+          setECDMBBDCAHB(other.getECDMBBDCAHB());
         }
         if (other.getFirstDayStartTime() != 0) {
           setFirstDayStartTime(other.getFirstDayStartTime());
         }
-        if (other.getDayIndex() != 0) {
-          setDayIndex(other.getDayIndex());
-        }
-        if (other.getBCGEMOHPELE() != 0) {
-          setBCGEMOHPELE(other.getBCGEMOHPELE());
-        }
-        if (other.getMLCKEOGNHMF() != 0) {
-          setMLCKEOGNHMF(other.getMLCKEOGNHMF());
-        }
-        if (other.getNOMMHKJEGDK() != 0) {
-          setNOMMHKJEGDK(other.getNOMMHKJEGDK());
+        if (other.getHHJGNGLMCFL() != false) {
+          setHHJGNGLMCFL(other.getHHJGNGLMCFL());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -742,9 +742,19 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 16: {
+                jPBBKLBLLEA_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                aKNJDMGLBGL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               case 32: {
                 isContentClosed_ = input.readBool();
                 bitField0_ |= 0x00000008;
@@ -763,36 +773,26 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
                 }
                 break;
               } // case 42
-              case 64: {
-                firstDayStartTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              case 48: {
+                gHHLOKLNJGB_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 64
-              case 160000: {
-                lMIKLCAMJPN_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                hIFKCCMCHLO_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
-              case 160016: {
-                bCGEMOHPELE_ = input.readUInt32();
+              } // case 48
+              case 56: {
+                eCDMBBDCAHB_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160016
-              case 160024: {
-                mLCKEOGNHMF_ = input.readUInt32();
+              } // case 56
+              case 64: {
+                firstDayStartTime_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160024
-              case 160032: {
-                nOMMHKJEGDK_ = input.readUInt32();
+              } // case 64
+              case 72: {
+                hHJGNGLMCFL_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160032
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -810,12 +810,140 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private int dayIndex_ ;
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return The dayIndex.
+       */
+      @java.lang.Override
+      public int getDayIndex() {
+        return dayIndex_;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @param value The dayIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDayIndex(int value) {
+
+        dayIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDayIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dayIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jPBBKLBLLEA_ ;
+      /**
+       * <code>uint32 JPBBKLBLLEA = 2;</code>
+       * @return The jPBBKLBLLEA.
+       */
+      @java.lang.Override
+      public int getJPBBKLBLLEA() {
+        return jPBBKLBLLEA_;
+      }
+      /**
+       * <code>uint32 JPBBKLBLLEA = 2;</code>
+       * @param value The jPBBKLBLLEA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJPBBKLBLLEA(int value) {
+
+        jPBBKLBLLEA_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JPBBKLBLLEA = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJPBBKLBLLEA() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        jPBBKLBLLEA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aKNJDMGLBGL_ ;
+      /**
+       * <code>uint32 AKNJDMGLBGL = 3;</code>
+       * @return The aKNJDMGLBGL.
+       */
+      @java.lang.Override
+      public int getAKNJDMGLBGL() {
+        return aKNJDMGLBGL_;
+      }
+      /**
+       * <code>uint32 AKNJDMGLBGL = 3;</code>
+       * @param value The aKNJDMGLBGL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAKNJDMGLBGL(int value) {
+
+        aKNJDMGLBGL_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 AKNJDMGLBGL = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAKNJDMGLBGL() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        aKNJDMGLBGL_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 4;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 4;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_ =
         java.util.Collections.emptyList();
       private void ensureSectionInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           sectionInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo>(sectionInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -959,7 +1087,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       public Builder clearSectionInfoList() {
         if (sectionInfoListBuilder_ == null) {
           sectionInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           sectionInfoListBuilder_.clear();
@@ -1036,7 +1164,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
           sectionInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo, emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.Builder, emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfoOrBuilder>(
                   sectionInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           sectionInfoList_ = null;
@@ -1044,98 +1172,66 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
         return sectionInfoListBuilder_;
       }
 
-      private boolean lMIKLCAMJPN_ ;
+      private int gHHLOKLNJGB_ ;
       /**
-       * <code>bool LMIKLCAMJPN = 20000;</code>
-       * @return The lMIKLCAMJPN.
+       * <code>uint32 GHHLOKLNJGB = 6;</code>
+       * @return The gHHLOKLNJGB.
        */
       @java.lang.Override
-      public boolean getLMIKLCAMJPN() {
-        return lMIKLCAMJPN_;
+      public int getGHHLOKLNJGB() {
+        return gHHLOKLNJGB_;
       }
       /**
-       * <code>bool LMIKLCAMJPN = 20000;</code>
-       * @param value The lMIKLCAMJPN to set.
+       * <code>uint32 GHHLOKLNJGB = 6;</code>
+       * @param value The gHHLOKLNJGB to set.
        * @return This builder for chaining.
        */
-      public Builder setLMIKLCAMJPN(boolean value) {
+      public Builder setGHHLOKLNJGB(int value) {
 
-        lMIKLCAMJPN_ = value;
-        bitField0_ |= 0x00000002;
+        gHHLOKLNJGB_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LMIKLCAMJPN = 20000;</code>
+       * <code>uint32 GHHLOKLNJGB = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLMIKLCAMJPN() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        lMIKLCAMJPN_ = false;
+      public Builder clearGHHLOKLNJGB() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        gHHLOKLNJGB_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean hIFKCCMCHLO_ ;
+      private boolean eCDMBBDCAHB_ ;
       /**
-       * <code>bool HIFKCCMCHLO = 20001;</code>
-       * @return The hIFKCCMCHLO.
+       * <code>bool ECDMBBDCAHB = 7;</code>
+       * @return The eCDMBBDCAHB.
        */
       @java.lang.Override
-      public boolean getHIFKCCMCHLO() {
-        return hIFKCCMCHLO_;
+      public boolean getECDMBBDCAHB() {
+        return eCDMBBDCAHB_;
       }
       /**
-       * <code>bool HIFKCCMCHLO = 20001;</code>
-       * @param value The hIFKCCMCHLO to set.
+       * <code>bool ECDMBBDCAHB = 7;</code>
+       * @param value The eCDMBBDCAHB to set.
        * @return This builder for chaining.
        */
-      public Builder setHIFKCCMCHLO(boolean value) {
+      public Builder setECDMBBDCAHB(boolean value) {
 
-        hIFKCCMCHLO_ = value;
-        bitField0_ |= 0x00000004;
+        eCDMBBDCAHB_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool HIFKCCMCHLO = 20001;</code>
+       * <code>bool ECDMBBDCAHB = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHIFKCCMCHLO() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hIFKCCMCHLO_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isContentClosed_ = false;
+      public Builder clearECDMBBDCAHB() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        eCDMBBDCAHB_ = false;
         onChanged();
         return this;
       }
@@ -1157,7 +1253,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       public Builder setFirstDayStartTime(int value) {
 
         firstDayStartTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1166,136 +1262,40 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearFirstDayStartTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000080);
         firstDayStartTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int dayIndex_ ;
+      private boolean hHJGNGLMCFL_ ;
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @return The dayIndex.
+       * <code>bool HHJGNGLMCFL = 9;</code>
+       * @return The hHJGNGLMCFL.
        */
       @java.lang.Override
-      public int getDayIndex() {
-        return dayIndex_;
+      public boolean getHHJGNGLMCFL() {
+        return hHJGNGLMCFL_;
       }
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @param value The dayIndex to set.
+       * <code>bool HHJGNGLMCFL = 9;</code>
+       * @param value The hHJGNGLMCFL to set.
        * @return This builder for chaining.
        */
-      public Builder setDayIndex(int value) {
+      public Builder setHHJGNGLMCFL(boolean value) {
 
-        dayIndex_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        dayIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int bCGEMOHPELE_ ;
-      /**
-       * <code>uint32 BCGEMOHPELE = 20002;</code>
-       * @return The bCGEMOHPELE.
-       */
-      @java.lang.Override
-      public int getBCGEMOHPELE() {
-        return bCGEMOHPELE_;
-      }
-      /**
-       * <code>uint32 BCGEMOHPELE = 20002;</code>
-       * @param value The bCGEMOHPELE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBCGEMOHPELE(int value) {
-
-        bCGEMOHPELE_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 BCGEMOHPELE = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBCGEMOHPELE() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        bCGEMOHPELE_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int mLCKEOGNHMF_ ;
-      /**
-       * <code>uint32 MLCKEOGNHMF = 20003;</code>
-       * @return The mLCKEOGNHMF.
-       */
-      @java.lang.Override
-      public int getMLCKEOGNHMF() {
-        return mLCKEOGNHMF_;
-      }
-      /**
-       * <code>uint32 MLCKEOGNHMF = 20003;</code>
-       * @param value The mLCKEOGNHMF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMLCKEOGNHMF(int value) {
-
-        mLCKEOGNHMF_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MLCKEOGNHMF = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMLCKEOGNHMF() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        mLCKEOGNHMF_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nOMMHKJEGDK_ ;
-      /**
-       * <code>uint32 NOMMHKJEGDK = 20004;</code>
-       * @return The nOMMHKJEGDK.
-       */
-      @java.lang.Override
-      public int getNOMMHKJEGDK() {
-        return nOMMHKJEGDK_;
-      }
-      /**
-       * <code>uint32 NOMMHKJEGDK = 20004;</code>
-       * @param value The nOMMHKJEGDK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNOMMHKJEGDK(int value) {
-
-        nOMMHKJEGDK_ = value;
+        hHJGNGLMCFL_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NOMMHKJEGDK = 20004;</code>
+       * <code>bool HHJGNGLMCFL = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNOMMHKJEGDK() {
+      public Builder clearHHJGNGLMCFL() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        nOMMHKJEGDK_ = 0;
+        hHJGNGLMCFL_ = false;
         onChanged();
         return this;
       }
@@ -1366,14 +1366,14 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031SeaLampActivityInfo.proto\032\030SeaLampSect" +
-      "ionInfo.proto\"\204\002\n\023SeaLampActivityInfo\022.\n" +
-      "\021section_info_list\030\005 \003(\0132\023.SeaLampSectio" +
-      "nInfo\022\025\n\013LMIKLCAMJPN\030\240\234\001 \001(\010\022\025\n\013HIFKCCMC" +
-      "HLO\030\241\234\001 \001(\010\022\031\n\021is_content_closed\030\004 \001(\010\022\034" +
-      "\n\024first_day_start_time\030\010 \001(\r\022\021\n\tday_inde" +
-      "x\030\001 \001(\r\022\025\n\013BCGEMOHPELE\030\242\234\001 \001(\r\022\025\n\013MLCKEO" +
-      "GNHMF\030\243\234\001 \001(\r\022\025\n\013NOMMHKJEGDK\030\244\234\001 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "ionInfo.proto\"\372\001\n\023SeaLampActivityInfo\022\021\n" +
+      "\tday_index\030\001 \001(\r\022\023\n\013JPBBKLBLLEA\030\002 \001(\r\022\023\n" +
+      "\013AKNJDMGLBGL\030\003 \001(\r\022\031\n\021is_content_closed\030" +
+      "\004 \001(\010\022.\n\021section_info_list\030\005 \003(\0132\023.SeaLa" +
+      "mpSectionInfo\022\023\n\013GHHLOKLNJGB\030\006 \001(\r\022\023\n\013EC" +
+      "DMBBDCAHB\030\007 \001(\010\022\034\n\024first_day_start_time\030" +
+      "\010 \001(\r\022\023\n\013HHJGNGLMCFL\030\t \001(\010B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1385,7 +1385,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
     internal_static_SeaLampActivityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SeaLampActivityInfo_descriptor,
-        new java.lang.String[] { "SectionInfoList", "LMIKLCAMJPN", "HIFKCCMCHLO", "IsContentClosed", "FirstDayStartTime", "DayIndex", "BCGEMOHPELE", "MLCKEOGNHMF", "NOMMHKJEGDK", });
+        new java.lang.String[] { "DayIndex", "JPBBKLBLLEA", "AKNJDMGLBGL", "IsContentClosed", "SectionInfoList", "GHHLOKLNJGB", "ECDMBBDCAHB", "FirstDayStartTime", "HHJGNGLMCFL", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.getDescriptor();
   }

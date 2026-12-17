@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum MatchReason {
+  MatchReason_MATCH_NONE = 0;
+  MatchReason_MATCH_FINISH = 1;
+  MatchReason_MATCH_PLAYER_CANCEL = 2;
+  MatchReason_MATCH_TIMEOUT = 3;
+  MatchReason_MATCH_PLAYER_CONFIRM = 4;
+  MatchReason_MATCH_FAILED = 5;
+  MatchReason_MATCH_SYSTEM_ERROR = 6;
+  MatchReason_MATCH_INTERRUPTED = 7;
+  MatchReason_MATCH_MP_UNAVAILABLE = 8;
+  MatchReason_MATCH_CONFIRM_TIMEOUT = 9;
+}

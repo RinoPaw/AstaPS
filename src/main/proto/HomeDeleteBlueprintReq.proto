@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29842
+message HomeDeleteBlueprintReq {
+  uint32 slot_id = 14;
+}

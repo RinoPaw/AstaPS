@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AbilityModifierType {
+  AbilityModifierType_NORMAL = 0;
+  AbilityModifierType_SERVER_BUFF = 1;
+  AbilityModifierType_SERVER = 2;
+}

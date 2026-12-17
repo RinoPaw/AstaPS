@@ -19,10 +19,10 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 @ExtendWith(ServerResourceFixture.class)
 final class InvestigationTargetRewardRoutingTest {
-    private static final int TARGET_REQUEST_OPCODE = 29063;
+    private static final int TARGET_REQUEST_OPCODE = 3038;
 
     @ParameterizedTest
-    @CsvSource({"78e1d403, 60001", "78e2d403, 60002"})
+    @CsvSource({"10e1d403, 60001", "10e2d403, 60002"})
     void objectiveClaimIsRegisteredAndAnswered(String hex, int objectiveId) throws Exception {
         var router = new GameServerPacketHandler(PacketHandler.class);
         var session = new CaptureSession();
@@ -44,11 +44,11 @@ final class InvestigationTargetRewardRoutingTest {
         var router = new GameServerPacketHandler(PacketHandler.class);
         var session = new CaptureSession();
 
-        router.handle(session, 9056, new byte[0], HexFormat.of().parseHex("1806"));
+        router.handle(session, 20195, new byte[0], HexFormat.of().parseHex("6806"));
 
         assertEquals(1, session.sent.size());
         var packet = session.sent.getFirst();
-        assertEquals(21327, packet.getOpcode());
+        assertEquals(7075, packet.getOpcode());
         var reply = TakeInvestigationRewardRsp.parseFrom(packet.getData());
         assertEquals(6, reply.getId());
         assertTrue(reply.getRetcode() != 0);

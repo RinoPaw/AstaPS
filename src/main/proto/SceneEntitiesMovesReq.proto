@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EntityMoveInfo.proto";
+
+// CmdId: 29471
+message SceneEntitiesMovesReq {
+  repeated EntityMoveInfo entity_move_info_list = 15;
+}

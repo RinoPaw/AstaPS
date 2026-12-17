@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28631
+message SceneWeatherForcastRsp {
+  repeated uint32 forcast_climate_list = 5;
+  int32 retcode = 10;
+  uint64 next_climate_time = 12;
+}

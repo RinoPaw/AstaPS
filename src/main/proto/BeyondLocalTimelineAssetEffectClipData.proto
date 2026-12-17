@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalTimelineAssetEffectClipData {
+  bool INPPBEILFCL = 1;
+  bool is_infinity = 2;
+  float play_speed = 3;
+  BeyondVector3Config pos_offset = 4;
+  BeyondVector3Config rot_offset = 5;
+  float scale = 6;
+  uint32 res_id = 7;
+  float duration_ms = 8;
+  int32 stop_action = 9;
+  float remaining_lifetime_after_stop_emit = 10;
+  int32 disable_action = 11;
+  BeyondEnumType element_type = 12;
+  bool enable_semi_transparent_when_occluded = 13;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondRankingListValueFormat.proto";
+
+message BeyondLocalSubRankingListRuleConfigData {
+  uint32 ranking_list_id = 1;
+  bool GNIEBJJILDA = 2;
+  bool JBFCOFAIKNI = 3;
+  string name = 4;
+  BeyondRankingListValueFormat DAGEOFOHOHF = 5;
+  uint32 priority = 6;
+  uint32 GBLMILPDNBO = 7;
+  bool FAINGLKFOFH = 8;
+}

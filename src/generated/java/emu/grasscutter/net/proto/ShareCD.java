@@ -31,16 +31,16 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 HABMJKBLIMA = 20000;</code>
-     * @return The hABMJKBLIMA.
-     */
-    int getHABMJKBLIMA();
-
-    /**
      * <code>uint64 _cd_end_time = 8;</code>
      * @return The cdEndTime.
      */
     long getCdEndTime();
+
+    /**
+     * <code>uint32 index = 15;</code>
+     * @return The index.
+     */
+    int getIndex();
   }
   /**
    * Protobuf type {@code _ShareCD}
@@ -84,17 +84,6 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.ShareCD._ShareCD.class, emu.grasscutter.net.proto.ShareCD._ShareCD.Builder.class);
     }
 
-    public static final int HABMJKBLIMA_FIELD_NUMBER = 20000;
-    private int hABMJKBLIMA_ = 0;
-    /**
-     * <code>uint32 HABMJKBLIMA = 20000;</code>
-     * @return The hABMJKBLIMA.
-     */
-    @java.lang.Override
-    public int getHABMJKBLIMA() {
-      return hABMJKBLIMA_;
-    }
-
     public static final int _CD_END_TIME_FIELD_NUMBER = 8;
     private long CdEndTime_ = 0L;
     /**
@@ -104,6 +93,17 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public long getCdEndTime() {
       return CdEndTime_;
+    }
+
+    public static final int INDEX_FIELD_NUMBER = 15;
+    private int index_ = 0;
+    /**
+     * <code>uint32 index = 15;</code>
+     * @return The index.
+     */
+    @java.lang.Override
+    public int getIndex() {
+      return index_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -123,8 +123,8 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       if (CdEndTime_ != 0L) {
         output.writeUInt64(8, CdEndTime_);
       }
-      if (hABMJKBLIMA_ != 0) {
-        output.writeUInt32(20000, hABMJKBLIMA_);
+      if (index_ != 0) {
+        output.writeUInt32(15, index_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -134,9 +134,9 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(8, CdEndTime_);
       }
-      if (hABMJKBLIMA_ != 0) {
+      if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, hABMJKBLIMA_);
+          .computeUInt32Size(15, index_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ShareCD._ShareCD other = (emu.grasscutter.net.proto.ShareCD._ShareCD) obj;
 
-      if (getHABMJKBLIMA()
-          != other.getHABMJKBLIMA()) return false;
       if (getCdEndTime()
           != other.getCdEndTime()) return false;
+      if (getIndex()
+          != other.getIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + HABMJKBLIMA_FIELD_NUMBER;
-      hash = (53 * hash) + getHABMJKBLIMA();
       hash = (37 * hash) + _CD_END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCdEndTime());
+      hash = (37 * hash) + INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hABMJKBLIMA_ = 0;
         CdEndTime_ = 0L;
+        index_ = 0;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.ShareCD._ShareCD result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hABMJKBLIMA_ = hABMJKBLIMA_;
+          result.CdEndTime_ = CdEndTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.CdEndTime_ = CdEndTime_;
+          result.index_ = index_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShareCD._ShareCD other) {
         if (other == emu.grasscutter.net.proto.ShareCD._ShareCD.getDefaultInstance()) return this;
-        if (other.getHABMJKBLIMA() != 0) {
-          setHABMJKBLIMA(other.getHABMJKBLIMA());
-        }
         if (other.getCdEndTime() != 0L) {
           setCdEndTime(other.getCdEndTime());
+        }
+        if (other.getIndex() != 0) {
+          setIndex(other.getIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -400,14 +400,14 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
                 break;
               case 64: {
                 CdEndTime_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 160000: {
-                hABMJKBLIMA_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 64
+              case 120: {
+                index_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,38 +424,6 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
         return this;
       }
       private int bitField0_;
-
-      private int hABMJKBLIMA_ ;
-      /**
-       * <code>uint32 HABMJKBLIMA = 20000;</code>
-       * @return The hABMJKBLIMA.
-       */
-      @java.lang.Override
-      public int getHABMJKBLIMA() {
-        return hABMJKBLIMA_;
-      }
-      /**
-       * <code>uint32 HABMJKBLIMA = 20000;</code>
-       * @param value The hABMJKBLIMA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHABMJKBLIMA(int value) {
-
-        hABMJKBLIMA_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 HABMJKBLIMA = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHABMJKBLIMA() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        hABMJKBLIMA_ = 0;
-        onChanged();
-        return this;
-      }
 
       private long CdEndTime_ ;
       /**
@@ -474,7 +442,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       public Builder setCdEndTime(long value) {
 
         CdEndTime_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -483,8 +451,40 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearCdEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         CdEndTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int index_ ;
+      /**
+       * <code>uint32 index = 15;</code>
+       * @return The index.
+       */
+      @java.lang.Override
+      public int getIndex() {
+        return index_;
+      }
+      /**
+       * <code>uint32 index = 15;</code>
+       * @param value The index to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIndex(int value) {
+
+        index_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 index = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        index_ = 0;
         onChanged();
         return this;
       }
@@ -554,9 +554,9 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016_ShareCD.proto\"7\n\010_ShareCD\022\025\n\013HABMJKBL" +
-      "IMA\030\240\234\001 \001(\r\022\024\n\014_cd_end_time\030\010 \001(\004B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\016_ShareCD.proto\"/\n\010_ShareCD\022\024\n\014_cd_end_" +
+      "time\030\010 \001(\004\022\r\n\005index\030\017 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
     internal_static__ShareCD_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ShareCD_descriptor,
-        new java.lang.String[] { "HABMJKBLIMA", "CdEndTime", });
+        new java.lang.String[] { "CdEndTime", "Index", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

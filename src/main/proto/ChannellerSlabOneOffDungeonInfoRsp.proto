@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ChannellerSlabOneOffDungeonInfoRsp {
+  int32 retcode = 1;
+  repeated uint32 scheme_buff_id_list = 2;
+}

@@ -31,27 +31,27 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @return A list containing the lIPNPNHELML.
-     */
-    java.util.List<java.lang.Integer> getLIPNPNHELMLList();
-    /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @return The count of lIPNPNHELML.
-     */
-    int getLIPNPNHELMLCount();
-    /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The lIPNPNHELML at the given index.
-     */
-    int getLIPNPNHELML(int index);
-
-    /**
-     * <code>bool is_gcg_pve_mode_open = 9;</code>
+     * <code>bool is_gcg_pve_mode_open = 5;</code>
      * @return The isGcgPveModeOpen.
      */
     boolean getIsGcgPveModeOpen();
+
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @return A list containing the nDKELOALFIF.
+     */
+    java.util.List<java.lang.Integer> getNDKELOALFIFList();
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @return The count of nDKELOALFIF.
+     */
+    int getNDKELOALFIFCount();
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @param index The index of the element to return.
+     * @return The nDKELOALFIF at the given index.
+     */
+    int getNDKELOALFIF(int index);
   }
   /**
    * Protobuf type {@code _GCGPvePuzzleDetailInfo}
@@ -75,7 +75,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _GCGPvePuzzleDetailInfo() {
-      lIPNPNHELML_ = emptyIntList();
+      nDKELOALFIF_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,46 +96,46 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo.class, emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo.Builder.class);
     }
 
-    public static final int LIPNPNHELML_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lIPNPNHELML_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @return A list containing the lIPNPNHELML.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getLIPNPNHELMLList() {
-      return lIPNPNHELML_;
-    }
-    /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @return The count of lIPNPNHELML.
-     */
-    public int getLIPNPNHELMLCount() {
-      return lIPNPNHELML_.size();
-    }
-    /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The lIPNPNHELML at the given index.
-     */
-    public int getLIPNPNHELML(int index) {
-      return lIPNPNHELML_.getInt(index);
-    }
-    private int lIPNPNHELMLMemoizedSerializedSize = -1;
-
-    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 9;
+    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 5;
     private boolean isGcgPveModeOpen_ = false;
     /**
-     * <code>bool is_gcg_pve_mode_open = 9;</code>
+     * <code>bool is_gcg_pve_mode_open = 5;</code>
      * @return The isGcgPveModeOpen.
      */
     @java.lang.Override
     public boolean getIsGcgPveModeOpen() {
       return isGcgPveModeOpen_;
     }
+
+    public static final int NDKELOALFIF_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList nDKELOALFIF_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @return A list containing the nDKELOALFIF.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNDKELOALFIFList() {
+      return nDKELOALFIF_;
+    }
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @return The count of nDKELOALFIF.
+     */
+    public int getNDKELOALFIFCount() {
+      return nDKELOALFIF_.size();
+    }
+    /**
+     * <code>repeated uint32 NDKELOALFIF = 9;</code>
+     * @param index The index of the element to return.
+     * @return The nDKELOALFIF at the given index.
+     */
+    public int getNDKELOALFIF(int index) {
+      return nDKELOALFIF_.getInt(index);
+    }
+    private int nDKELOALFIFMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -153,14 +153,14 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
                         throws java.io.IOException {
       getSerializedSize();
       if (isGcgPveModeOpen_ != false) {
-        output.writeBool(9, isGcgPveModeOpen_);
+        output.writeBool(5, isGcgPveModeOpen_);
       }
-      if (getLIPNPNHELMLList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(lIPNPNHELMLMemoizedSerializedSize);
+      if (getNDKELOALFIFList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(nDKELOALFIFMemoizedSerializedSize);
       }
-      for (int i = 0; i < lIPNPNHELML_.size(); i++) {
-        output.writeUInt32NoTag(lIPNPNHELML_.getInt(i));
+      for (int i = 0; i < nDKELOALFIF_.size(); i++) {
+        output.writeUInt32NoTag(nDKELOALFIF_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -168,21 +168,21 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       int size = 0;
       if (isGcgPveModeOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isGcgPveModeOpen_);
+          .computeBoolSize(5, isGcgPveModeOpen_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < lIPNPNHELML_.size(); i++) {
+        for (int i = 0; i < nDKELOALFIF_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lIPNPNHELML_.getInt(i));
+            .computeUInt32SizeNoTag(nDKELOALFIF_.getInt(i));
         }
         size += dataSize;
-        if (!getLIPNPNHELMLList().isEmpty()) {
-          size += 3;
+        if (!getNDKELOALFIFList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        lIPNPNHELMLMemoizedSerializedSize = dataSize;
+        nDKELOALFIFMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -208,10 +208,10 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo other = (emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo) obj;
 
-      if (!getLIPNPNHELMLList()
-          .equals(other.getLIPNPNHELMLList())) return false;
       if (getIsGcgPveModeOpen()
           != other.getIsGcgPveModeOpen()) return false;
+      if (!getNDKELOALFIFList()
+          .equals(other.getNDKELOALFIFList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,13 +223,13 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLIPNPNHELMLCount() > 0) {
-        hash = (37 * hash) + LIPNPNHELML_FIELD_NUMBER;
-        hash = (53 * hash) + getLIPNPNHELMLList().hashCode();
-      }
       hash = (37 * hash) + IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsGcgPveModeOpen());
+      if (getNDKELOALFIFCount() > 0) {
+        hash = (37 * hash) + NDKELOALFIF_FIELD_NUMBER;
+        hash = (53 * hash) + getNDKELOALFIFList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -361,8 +361,8 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lIPNPNHELML_ = emptyIntList();
         isGcgPveModeOpen_ = false;
+        nDKELOALFIF_ = emptyIntList();
         return this;
       }
 
@@ -397,11 +397,11 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          lIPNPNHELML_.makeImmutable();
-          result.lIPNPNHELML_ = lIPNPNHELML_;
+          result.isGcgPveModeOpen_ = isGcgPveModeOpen_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isGcgPveModeOpen_ = isGcgPveModeOpen_;
+          nDKELOALFIF_.makeImmutable();
+          result.nDKELOALFIF_ = nDKELOALFIF_;
         }
       }
 
@@ -417,19 +417,19 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo other) {
         if (other == emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo.getDefaultInstance()) return this;
-        if (!other.lIPNPNHELML_.isEmpty()) {
-          if (lIPNPNHELML_.isEmpty()) {
-            lIPNPNHELML_ = other.lIPNPNHELML_;
-            lIPNPNHELML_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureLIPNPNHELMLIsMutable();
-            lIPNPNHELML_.addAll(other.lIPNPNHELML_);
-          }
-          onChanged();
-        }
         if (other.getIsGcgPveModeOpen() != false) {
           setIsGcgPveModeOpen(other.getIsGcgPveModeOpen());
+        }
+        if (!other.nDKELOALFIF_.isEmpty()) {
+          if (nDKELOALFIF_.isEmpty()) {
+            nDKELOALFIF_ = other.nDKELOALFIF_;
+            nDKELOALFIF_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureNDKELOALFIFIsMutable();
+            nDKELOALFIF_.addAll(other.nDKELOALFIF_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -455,27 +455,27 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 40: {
                 isGcgPveModeOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 72: {
+                int v = input.readUInt32();
+                ensureNDKELOALFIFIsMutable();
+                nDKELOALFIF_.addInt(v);
                 break;
               } // case 72
-              case 160000: {
-                int v = input.readUInt32();
-                ensureLIPNPNHELMLIsMutable();
-                lIPNPNHELML_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLIPNPNHELMLIsMutable();
+                ensureNDKELOALFIFIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lIPNPNHELML_.addInt(input.readUInt32());
+                  nDKELOALFIF_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -493,93 +493,9 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lIPNPNHELML_ = emptyIntList();
-      private void ensureLIPNPNHELMLIsMutable() {
-        if (!lIPNPNHELML_.isModifiable()) {
-          lIPNPNHELML_ = makeMutableCopy(lIPNPNHELML_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @return A list containing the lIPNPNHELML.
-       */
-      public java.util.List<java.lang.Integer>
-          getLIPNPNHELMLList() {
-        lIPNPNHELML_.makeImmutable();
-        return lIPNPNHELML_;
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @return The count of lIPNPNHELML.
-       */
-      public int getLIPNPNHELMLCount() {
-        return lIPNPNHELML_.size();
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The lIPNPNHELML at the given index.
-       */
-      public int getLIPNPNHELML(int index) {
-        return lIPNPNHELML_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The lIPNPNHELML to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLIPNPNHELML(
-          int index, int value) {
-
-        ensureLIPNPNHELMLIsMutable();
-        lIPNPNHELML_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @param value The lIPNPNHELML to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLIPNPNHELML(int value) {
-
-        ensureLIPNPNHELMLIsMutable();
-        lIPNPNHELML_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @param values The lIPNPNHELML to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLIPNPNHELML(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLIPNPNHELMLIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lIPNPNHELML_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLIPNPNHELML() {
-        lIPNPNHELML_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private boolean isGcgPveModeOpen_ ;
       /**
-       * <code>bool is_gcg_pve_mode_open = 9;</code>
+       * <code>bool is_gcg_pve_mode_open = 5;</code>
        * @return The isGcgPveModeOpen.
        */
       @java.lang.Override
@@ -587,24 +503,108 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return isGcgPveModeOpen_;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 9;</code>
+       * <code>bool is_gcg_pve_mode_open = 5;</code>
        * @param value The isGcgPveModeOpen to set.
        * @return This builder for chaining.
        */
       public Builder setIsGcgPveModeOpen(boolean value) {
 
         isGcgPveModeOpen_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_gcg_pve_mode_open = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsGcgPveModeOpen() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isGcgPveModeOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList nDKELOALFIF_ = emptyIntList();
+      private void ensureNDKELOALFIFIsMutable() {
+        if (!nDKELOALFIF_.isModifiable()) {
+          nDKELOALFIF_ = makeMutableCopy(nDKELOALFIF_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @return A list containing the nDKELOALFIF.
+       */
+      public java.util.List<java.lang.Integer>
+          getNDKELOALFIFList() {
+        nDKELOALFIF_.makeImmutable();
+        return nDKELOALFIF_;
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @return The count of nDKELOALFIF.
+       */
+      public int getNDKELOALFIFCount() {
+        return nDKELOALFIF_.size();
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @param index The index of the element to return.
+       * @return The nDKELOALFIF at the given index.
+       */
+      public int getNDKELOALFIF(int index) {
+        return nDKELOALFIF_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @param index The index to set the value at.
+       * @param value The nDKELOALFIF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNDKELOALFIF(
+          int index, int value) {
+
+        ensureNDKELOALFIFIsMutable();
+        nDKELOALFIF_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 9;</code>
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @param value The nDKELOALFIF to add.
        * @return This builder for chaining.
        */
-      public Builder clearIsGcgPveModeOpen() {
+      public Builder addNDKELOALFIF(int value) {
+
+        ensureNDKELOALFIFIsMutable();
+        nDKELOALFIF_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @param values The nDKELOALFIF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllNDKELOALFIF(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureNDKELOALFIFIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, nDKELOALFIF_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NDKELOALFIF = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNDKELOALFIF() {
+        nDKELOALFIF_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        isGcgPveModeOpen_ = false;
         onChanged();
         return this;
       }
@@ -674,10 +674,10 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_GCGPvePuzzleDetailInfo.proto\"N\n\027_GCGP" +
-      "vePuzzleDetailInfo\022\025\n\013LIPNPNHELML\030\240\234\001 \003(" +
-      "\r\022\034\n\024is_gcg_pve_mode_open\030\t \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\035_GCGPvePuzzleDetailInfo.proto\"L\n\027_GCGP" +
+      "vePuzzleDetailInfo\022\034\n\024is_gcg_pve_mode_op" +
+      "en\030\005 \001(\010\022\023\n\013NDKELOALFIF\030\t \003(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -688,7 +688,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
     internal_static__GCGPvePuzzleDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GCGPvePuzzleDetailInfo_descriptor,
-        new java.lang.String[] { "LIPNPNHELML", "IsGcgPveModeOpen", });
+        new java.lang.String[] { "IsGcgPveModeOpen", "NDKELOALFIF", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

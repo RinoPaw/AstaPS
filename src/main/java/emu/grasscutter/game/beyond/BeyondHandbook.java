@@ -2,9 +2,9 @@ package emu.grasscutter.game.beyond;
 
 import com.google.gson.JsonParser;
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.net.proto.BCNIPKAJKICOuterClass.BCNIPKAJKIC;
-import emu.grasscutter.net.proto.JBGKGJKJJLMOuterClass.JBGKGJKJJLM;
-import emu.grasscutter.net.proto.KPALKCLKHKNOuterClass.KPALKCLKHKN;
+import emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask;
+import emu.grasscutter.net.proto.BeyondHandbookDataNotifyOuterClass.BeyondHandbookDataNotify;
+import emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo;
 import emu.grasscutter.utils.FileUtils;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -16,9 +16,9 @@ public final class BeyondHandbook {
     private BeyondHandbook() {}
 
     private static final class InitialState {
-        static final JBGKGJKJJLM DATA = load();
+        static final BeyondHandbookDataNotify DATA = load();
 
-        private static JBGKGJKJJLM load() {
+        private static BeyondHandbookDataNotify load() {
             try {
                 var watchers = new HashSet<Integer>();
                 try (var reader =
@@ -29,7 +29,7 @@ public final class BeyondHandbook {
                         watchers.add(element.getAsJsonObject().get("id").getAsInt());
                     }
                 }
-                var tasks = new TreeMap<Integer, BCNIPKAJKIC>();
+                var tasks = new TreeMap<Integer, BeyondHandbookTask>();
                 try (var reader =
                         Files.newBufferedReader(
                                 FileUtils.getExcelPath("BeyondHandbookExcelConfigData.json"))) {
@@ -37,27 +37,27 @@ public final class BeyondHandbook {
                         var row = element.getAsJsonObject();
                         if (row.has("isDisuse") && row.get("isDisuse").getAsBoolean()) continue;
                         int id = row.get("KGEHGPFLIBH").getAsInt();
-                        var task = BCNIPKAJKIC.newBuilder().setFNJNNGLACCH(id);
+                        var task = BeyondHandbookTask.newBuilder().setTaskId(id);
                         for (var watcher : row.getAsJsonArray("watcherIdList")) {
                             int watcherId = watcher.getAsInt();
                             if (!watchers.contains(watcherId))
                                 throw new IllegalStateException(
                                         "Missing Beyond handbook watcher " + watcherId);
                             task.addWatcherInfoList(
-                                    KPALKCLKHKN.newBuilder().setWatcherId(watcherId));
+                                    _BeyondHandbookWatcherInfo.newBuilder().setWatcherId(watcherId));
                         }
                         tasks.put(id, task.build());
                     }
                 }
-                return JBGKGJKJJLM.newBuilder().addAllMOACOEINDFA(tasks.values()).build();
+                return BeyondHandbookDataNotify.newBuilder().addAllTaskList(tasks.values()).build();
             } catch (IOException | RuntimeException error) {
                 Grasscutter.getLogger().warn("Cannot load Beyond handbook tasks", error);
-                return JBGKGJKJJLM.getDefaultInstance();
+                return BeyondHandbookDataNotify.getDefaultInstance();
             }
         }
     }
 
-    public static JBGKGJKJJLM initialState() {
+    public static BeyondHandbookDataNotify initialState() {
         return InitialState.DATA;
     }
 }

@@ -37,16 +37,16 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
     int getCampId();
 
     /**
-     * <code>uint32 target_entity_id = 3;</code>
-     * @return The targetEntityId.
-     */
-    int getTargetEntityId();
-
-    /**
      * <code>uint32 camp_target_type = 2;</code>
      * @return The campTargetType.
      */
     int getCampTargetType();
+
+    /**
+     * <code>uint32 target_entity_id = 3;</code>
+     * @return The targetEntityId.
+     */
+    int getTargetEntityId();
   }
   /**
    * Protobuf type {@code AbilityGadgetInfo}
@@ -101,17 +101,6 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
       return campId_;
     }
 
-    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 3;
-    private int targetEntityId_ = 0;
-    /**
-     * <code>uint32 target_entity_id = 3;</code>
-     * @return The targetEntityId.
-     */
-    @java.lang.Override
-    public int getTargetEntityId() {
-      return targetEntityId_;
-    }
-
     public static final int CAMP_TARGET_TYPE_FIELD_NUMBER = 2;
     private int campTargetType_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getCampTargetType() {
       return campTargetType_;
+    }
+
+    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 3;
+    private int targetEntityId_ = 0;
+    /**
+     * <code>uint32 target_entity_id = 3;</code>
+     * @return The targetEntityId.
+     */
+    @java.lang.Override
+    public int getTargetEntityId() {
+      return targetEntityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
 
       if (getCampId()
           != other.getCampId()) return false;
-      if (getTargetEntityId()
-          != other.getTargetEntityId()) return false;
       if (getCampTargetType()
           != other.getCampTargetType()) return false;
+      if (getTargetEntityId()
+          != other.getTargetEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,10 +205,10 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCampId();
-      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetEntityId();
       hash = (37 * hash) + CAMP_TARGET_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getCampTargetType();
+      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetEntityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,8 +341,8 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         campId_ = 0;
-        targetEntityId_ = 0;
         campTargetType_ = 0;
+        targetEntityId_ = 0;
         return this;
       }
 
@@ -380,10 +380,10 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
           result.campId_ = campId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.targetEntityId_ = targetEntityId_;
+          result.campTargetType_ = campTargetType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.campTargetType_ = campTargetType_;
+          result.targetEntityId_ = targetEntityId_;
         }
       }
 
@@ -402,11 +402,11 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
         if (other.getCampId() != 0) {
           setCampId(other.getCampId());
         }
-        if (other.getTargetEntityId() != 0) {
-          setTargetEntityId(other.getTargetEntityId());
-        }
         if (other.getCampTargetType() != 0) {
           setCampTargetType(other.getCampTargetType());
+        }
+        if (other.getTargetEntityId() != 0) {
+          setTargetEntityId(other.getTargetEntityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -439,12 +439,12 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
               } // case 8
               case 16: {
                 campTargetType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 targetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -496,38 +496,6 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private int targetEntityId_ ;
-      /**
-       * <code>uint32 target_entity_id = 3;</code>
-       * @return The targetEntityId.
-       */
-      @java.lang.Override
-      public int getTargetEntityId() {
-        return targetEntityId_;
-      }
-      /**
-       * <code>uint32 target_entity_id = 3;</code>
-       * @param value The targetEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetEntityId(int value) {
-
-        targetEntityId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 target_entity_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        targetEntityId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int campTargetType_ ;
       /**
        * <code>uint32 camp_target_type = 2;</code>
@@ -545,7 +513,7 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
       public Builder setCampTargetType(int value) {
 
         campTargetType_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -554,8 +522,40 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearCampTargetType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         campTargetType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetEntityId_ ;
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @return The targetEntityId.
+       */
+      @java.lang.Override
+      public int getTargetEntityId() {
+        return targetEntityId_;
+      }
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @param value The targetEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetEntityId(int value) {
+
+        targetEntityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        targetEntityId_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027AbilityGadgetInfo.proto\"X\n\021AbilityGadg" +
-      "etInfo\022\017\n\007camp_id\030\001 \001(\r\022\030\n\020target_entity" +
-      "_id\030\003 \001(\r\022\030\n\020camp_target_type\030\002 \001(\rB\033\n\031e" +
+      "etInfo\022\017\n\007camp_id\030\001 \001(\r\022\030\n\020camp_target_t" +
+      "ype\030\002 \001(\r\022\030\n\020target_entity_id\030\003 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class AbilityGadgetInfoOuterClass extends com.google.protobuf.Gener
     internal_static_AbilityGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityGadgetInfo_descriptor,
-        new java.lang.String[] { "CampId", "TargetEntityId", "CampTargetType", });
+        new java.lang.String[] { "CampId", "CampTargetType", "TargetEntityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -5,12 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "GalleryStopReason.proto";
 
 message _NodkraiTourParkourSettleInfo {
-  uint32 CFLAKMKGAMO = 20000;
-  uint32 use_time = 14;
-  uint32 collect_num = 13;
+  uint32 use_time = 1;
+  uint32 collect_num = 2;
+  uint32 GJLKGGNJOBP = 3;
+  uint32 BHGKAJLFMFI = 5;
   GalleryStopReason reason = 8;
-  uint32 IMONKEJDJCA = 20001;
-  uint32 score = 6;
-  bool is_new_record = 3;
-  uint32 _max_collect_num = 2;
+  uint32 _max_collect_num = 12;
+  bool is_new_record = 13;
+  uint32 score = 15;
 }

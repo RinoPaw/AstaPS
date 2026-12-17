@@ -1,9 +1,10 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_EffigyChallengeV4DetailInfoOuterClass";
 
-import "EffigyChallengeV4LevelDataInfo.proto";
+import "KADHIOICMNO.proto";
 
 message _EffigyChallengeV4DetailInfo {
-  repeated EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;
+  repeated KADHIOICMNO ACAKNAPJAMO = 1;
 }

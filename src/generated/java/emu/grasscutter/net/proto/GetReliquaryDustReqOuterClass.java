@@ -31,29 +31,33 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @return A list containing the appendPropTypeList.
      */
     java.util.List<java.lang.Integer> getAppendPropTypeListList();
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @return The count of appendPropTypeList.
      */
     int getAppendPropTypeListCount();
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @param index The index of the element to return.
      * @return The appendPropTypeList at the given index.
      */
     int getAppendPropTypeList(int index);
 
     /**
-     * <code>uint64 guid = 14;</code>
+     * <code>uint64 guid = 15;</code>
      * @return The guid.
      */
     long getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 27753
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryDustReq}
    */
   public static final class GetReliquaryDustReq extends
@@ -96,12 +100,12 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.GetReliquaryDustReqOuterClass.GetReliquaryDustReq.class, emu.grasscutter.net.proto.GetReliquaryDustReqOuterClass.GetReliquaryDustReq.Builder.class);
     }
 
-    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 10;
+    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList appendPropTypeList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @return A list containing the appendPropTypeList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       return appendPropTypeList_;
     }
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @return The count of appendPropTypeList.
      */
     public int getAppendPropTypeListCount() {
       return appendPropTypeList_.size();
     }
     /**
-     * <code>repeated uint32 append_prop_type_list = 10;</code>
+     * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @param index The index of the element to return.
      * @return The appendPropTypeList at the given index.
      */
@@ -126,10 +130,10 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
     }
     private int appendPropTypeListMemoizedSerializedSize = -1;
 
-    public static final int GUID_FIELD_NUMBER = 14;
+    public static final int GUID_FIELD_NUMBER = 15;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 14;</code>
+     * <code>uint64 guid = 15;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -153,14 +157,14 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
                         throws java.io.IOException {
       getSerializedSize();
       if (getAppendPropTypeListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(appendPropTypeListMemoizedSerializedSize);
       }
       for (int i = 0; i < appendPropTypeList_.size(); i++) {
         output.writeUInt32NoTag(appendPropTypeList_.getInt(i));
       }
       if (guid_ != 0L) {
-        output.writeUInt64(14, guid_);
+        output.writeUInt64(15, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -182,7 +186,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, guid_);
+          .computeUInt64Size(15, guid_);
       }
       return size;
     }
@@ -328,6 +332,10 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27753
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryDustReq}
      */
     public static final class Builder extends
@@ -455,13 +463,13 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 40: {
                 int v = input.readUInt32();
                 ensureAppendPropTypeListIsMutable();
                 appendPropTypeList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAppendPropTypeListIsMutable();
@@ -470,12 +478,12 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 112: {
+              } // case 42
+              case 120: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +509,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @return A list containing the appendPropTypeList.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +518,14 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return appendPropTypeList_;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @return The count of appendPropTypeList.
        */
       public int getAppendPropTypeListCount() {
         return appendPropTypeList_.size();
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @param index The index of the element to return.
        * @return The appendPropTypeList at the given index.
        */
@@ -525,7 +533,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return appendPropTypeList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The appendPropTypeList to set.
        * @return This builder for chaining.
@@ -540,7 +548,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @param value The appendPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -553,7 +561,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @param values The appendPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +575,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppendPropTypeList() {
@@ -579,7 +587,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 14;</code>
+       * <code>uint64 guid = 15;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -587,7 +595,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return guid_;
       }
       /**
-       * <code>uint64 guid = 14;</code>
+       * <code>uint64 guid = 15;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -599,7 +607,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint64 guid = 14;</code>
+       * <code>uint64 guid = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -675,8 +683,8 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031GetReliquaryDustReq.proto\"B\n\023GetReliqu" +
-      "aryDustReq\022\035\n\025append_prop_type_list\030\n \003(" +
-      "\r\022\014\n\004guid\030\016 \001(\004B\033\n\031emu.grasscutter.net.p" +
+      "aryDustReq\022\035\n\025append_prop_type_list\030\005 \003(" +
+      "\r\022\014\n\004guid\030\017 \001(\004B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

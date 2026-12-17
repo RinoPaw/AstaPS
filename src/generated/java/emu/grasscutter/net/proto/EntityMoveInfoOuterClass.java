@@ -31,6 +31,12 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
      * <code>.MotionInfo motion_info = 2;</code>
      * @return Whether the motionInfo field is set.
      */
@@ -52,10 +58,10 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
     int getSceneTime();
 
     /**
-     * <code>bool BOJGGCAHNCD = 100;</code>
-     * @return The bOJGGCAHNCD.
+     * <code>uint32 reliable_seq = 4;</code>
+     * @return The reliableSeq.
      */
-    boolean getBOJGGCAHNCD();
+    int getReliableSeq();
 
     /**
      * <code>bool is_reliable = 5;</code>
@@ -64,16 +70,10 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
     boolean getIsReliable();
 
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
+     * <code>bool LHAINHLFBEM = 100;</code>
+     * @return The lHAINHLFBEM.
      */
-    int getEntityId();
-
-    /**
-     * <code>uint32 reliable_seq = 4;</code>
-     * @return The reliableSeq.
-     */
-    int getReliableSeq();
+    boolean getLHAINHLFBEM();
   }
   /**
    * Protobuf type {@code EntityMoveInfo}
@@ -118,6 +118,17 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
     public static final int MOTION_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
     /**
@@ -155,15 +166,15 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       return sceneTime_;
     }
 
-    public static final int BOJGGCAHNCD_FIELD_NUMBER = 100;
-    private boolean bOJGGCAHNCD_ = false;
+    public static final int RELIABLE_SEQ_FIELD_NUMBER = 4;
+    private int reliableSeq_ = 0;
     /**
-     * <code>bool BOJGGCAHNCD = 100;</code>
-     * @return The bOJGGCAHNCD.
+     * <code>uint32 reliable_seq = 4;</code>
+     * @return The reliableSeq.
      */
     @java.lang.Override
-    public boolean getBOJGGCAHNCD() {
-      return bOJGGCAHNCD_;
+    public int getReliableSeq() {
+      return reliableSeq_;
     }
 
     public static final int IS_RELIABLE_FIELD_NUMBER = 5;
@@ -177,26 +188,15 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       return isReliable_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
-    private int entityId_ = 0;
+    public static final int LHAINHLFBEM_FIELD_NUMBER = 100;
+    private boolean lHAINHLFBEM_ = false;
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
+     * <code>bool LHAINHLFBEM = 100;</code>
+     * @return The lHAINHLFBEM.
      */
     @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int RELIABLE_SEQ_FIELD_NUMBER = 4;
-    private int reliableSeq_ = 0;
-    /**
-     * <code>uint32 reliable_seq = 4;</code>
-     * @return The reliableSeq.
-     */
-    @java.lang.Override
-    public int getReliableSeq() {
-      return reliableSeq_;
+    public boolean getLHAINHLFBEM() {
+      return lHAINHLFBEM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -228,8 +228,8 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       if (isReliable_ != false) {
         output.writeBool(5, isReliable_);
       }
-      if (bOJGGCAHNCD_ != false) {
-        output.writeBool(100, bOJGGCAHNCD_);
+      if (lHAINHLFBEM_ != false) {
+        output.writeBool(100, lHAINHLFBEM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -255,9 +255,9 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, isReliable_);
       }
-      if (bOJGGCAHNCD_ != false) {
+      if (lHAINHLFBEM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(100, bOJGGCAHNCD_);
+          .computeBoolSize(100, lHAINHLFBEM_);
       }
       return size;
     }
@@ -283,6 +283,8 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo other = (emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo) obj;
 
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasMotionInfo() != other.hasMotionInfo()) return false;
       if (hasMotionInfo()) {
         if (!getMotionInfo()
@@ -290,14 +292,12 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       }
       if (getSceneTime()
           != other.getSceneTime()) return false;
-      if (getBOJGGCAHNCD()
-          != other.getBOJGGCAHNCD()) return false;
-      if (getIsReliable()
-          != other.getIsReliable()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (getReliableSeq()
           != other.getReliableSeq()) return false;
+      if (getIsReliable()
+          != other.getIsReliable()) return false;
+      if (getLHAINHLFBEM()
+          != other.getLHAINHLFBEM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,22 +309,22 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (hasMotionInfo()) {
         hash = (37 * hash) + MOTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMotionInfo().hashCode();
       }
       hash = (37 * hash) + SCENE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getSceneTime();
-      hash = (37 * hash) + BOJGGCAHNCD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBOJGGCAHNCD());
+      hash = (37 * hash) + RELIABLE_SEQ_FIELD_NUMBER;
+      hash = (53 * hash) + getReliableSeq();
       hash = (37 * hash) + IS_RELIABLE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsReliable());
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + RELIABLE_SEQ_FIELD_NUMBER;
-      hash = (53 * hash) + getReliableSeq();
+      hash = (37 * hash) + LHAINHLFBEM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLHAINHLFBEM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -462,16 +462,16 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        entityId_ = 0;
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
           motionInfoBuilder_ = null;
         }
         sceneTime_ = 0;
-        bOJGGCAHNCD_ = false;
-        isReliable_ = false;
-        entityId_ = 0;
         reliableSeq_ = 0;
+        isReliable_ = false;
+        lHAINHLFBEM_ = false;
         return this;
       }
 
@@ -505,27 +505,27 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.motionInfo_ = motionInfoBuilder_ == null
               ? motionInfo_
               : motionInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.sceneTime_ = sceneTime_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bOJGGCAHNCD_ = bOJGGCAHNCD_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isReliable_ = isReliable_;
+          result.reliableSeq_ = reliableSeq_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.entityId_ = entityId_;
+          result.isReliable_ = isReliable_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.reliableSeq_ = reliableSeq_;
+          result.lHAINHLFBEM_ = lHAINHLFBEM_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -542,23 +542,23 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo other) {
         if (other == emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.getDefaultInstance()) return this;
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
         if (other.hasMotionInfo()) {
           mergeMotionInfo(other.getMotionInfo());
         }
         if (other.getSceneTime() != 0) {
           setSceneTime(other.getSceneTime());
         }
-        if (other.getBOJGGCAHNCD() != false) {
-          setBOJGGCAHNCD(other.getBOJGGCAHNCD());
+        if (other.getReliableSeq() != 0) {
+          setReliableSeq(other.getReliableSeq());
         }
         if (other.getIsReliable() != false) {
           setIsReliable(other.getIsReliable());
         }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
-        }
-        if (other.getReliableSeq() != 0) {
-          setReliableSeq(other.getReliableSeq());
+        if (other.getLHAINHLFBEM() != false) {
+          setLHAINHLFBEM(other.getLHAINHLFBEM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -586,34 +586,34 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetMotionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 sceneTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 reliableSeq_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isReliable_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 800: {
-                bOJGGCAHNCD_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                lHAINHLFBEM_ = input.readBool();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 800
               default: {
@@ -633,6 +633,38 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder> motionInfoBuilder_;
@@ -641,7 +673,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        * @return Whether the motionInfo field is set.
        */
       public boolean hasMotionInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.MotionInfo motion_info = 2;</code>
@@ -664,7 +696,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
         } else {
           motionInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -678,7 +710,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
         } else {
           motionInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -687,7 +719,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder mergeMotionInfo(emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo value) {
         if (motionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             motionInfo_ != null &&
             motionInfo_ != emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance()) {
             getMotionInfoBuilder().mergeFrom(value);
@@ -698,7 +730,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
           motionInfoBuilder_.mergeFrom(value);
         }
         if (motionInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -707,7 +739,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        * <code>.MotionInfo motion_info = 2;</code>
        */
       public Builder clearMotionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
@@ -720,7 +752,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        * <code>.MotionInfo motion_info = 2;</code>
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder getMotionInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetMotionInfoFieldBuilder().getBuilder();
       }
@@ -769,7 +801,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       public Builder setSceneTime(int value) {
 
         sceneTime_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -778,104 +810,8 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearSceneTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        sceneTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean bOJGGCAHNCD_ ;
-      /**
-       * <code>bool BOJGGCAHNCD = 100;</code>
-       * @return The bOJGGCAHNCD.
-       */
-      @java.lang.Override
-      public boolean getBOJGGCAHNCD() {
-        return bOJGGCAHNCD_;
-      }
-      /**
-       * <code>bool BOJGGCAHNCD = 100;</code>
-       * @param value The bOJGGCAHNCD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBOJGGCAHNCD(boolean value) {
-
-        bOJGGCAHNCD_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool BOJGGCAHNCD = 100;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBOJGGCAHNCD() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        bOJGGCAHNCD_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isReliable_ ;
-      /**
-       * <code>bool is_reliable = 5;</code>
-       * @return The isReliable.
-       */
-      @java.lang.Override
-      public boolean getIsReliable() {
-        return isReliable_;
-      }
-      /**
-       * <code>bool is_reliable = 5;</code>
-       * @param value The isReliable to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsReliable(boolean value) {
-
-        isReliable_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_reliable = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsReliable() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isReliable_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        entityId_ = 0;
+        sceneTime_ = 0;
         onChanged();
         return this;
       }
@@ -897,7 +833,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
       public Builder setReliableSeq(int value) {
 
         reliableSeq_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -906,8 +842,72 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearReliableSeq() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000008);
         reliableSeq_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isReliable_ ;
+      /**
+       * <code>bool is_reliable = 5;</code>
+       * @return The isReliable.
+       */
+      @java.lang.Override
+      public boolean getIsReliable() {
+        return isReliable_;
+      }
+      /**
+       * <code>bool is_reliable = 5;</code>
+       * @param value The isReliable to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsReliable(boolean value) {
+
+        isReliable_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_reliable = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsReliable() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isReliable_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean lHAINHLFBEM_ ;
+      /**
+       * <code>bool LHAINHLFBEM = 100;</code>
+       * @return The lHAINHLFBEM.
+       */
+      @java.lang.Override
+      public boolean getLHAINHLFBEM() {
+        return lHAINHLFBEM_;
+      }
+      /**
+       * <code>bool LHAINHLFBEM = 100;</code>
+       * @param value The lHAINHLFBEM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLHAINHLFBEM(boolean value) {
+
+        lHAINHLFBEM_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool LHAINHLFBEM = 100;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLHAINHLFBEM() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        lHAINHLFBEM_ = false;
         onChanged();
         return this;
       }
@@ -978,10 +978,10 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024EntityMoveInfo.proto\032\020MotionInfo.proto" +
-      "\"\231\001\n\016EntityMoveInfo\022 \n\013motion_info\030\002 \001(\013" +
-      "2\013.MotionInfo\022\022\n\nscene_time\030\003 \001(\r\022\023\n\013BOJ" +
-      "GGCAHNCD\030d \001(\010\022\023\n\013is_reliable\030\005 \001(\010\022\021\n\te" +
-      "ntity_id\030\001 \001(\r\022\024\n\014reliable_seq\030\004 \001(\rB\033\n\031" +
+      "\"\231\001\n\016EntityMoveInfo\022\021\n\tentity_id\030\001 \001(\r\022 " +
+      "\n\013motion_info\030\002 \001(\0132\013.MotionInfo\022\022\n\nscen" +
+      "e_time\030\003 \001(\r\022\024\n\014reliable_seq\030\004 \001(\r\022\023\n\013is" +
+      "_reliable\030\005 \001(\010\022\023\n\013LHAINHLFBEM\030d \001(\010B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -994,7 +994,7 @@ public final class EntityMoveInfoOuterClass extends com.google.protobuf.Generate
     internal_static_EntityMoveInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EntityMoveInfo_descriptor,
-        new java.lang.String[] { "MotionInfo", "SceneTime", "BOJGGCAHNCD", "IsReliable", "EntityId", "ReliableSeq", });
+        new java.lang.String[] { "EntityId", "MotionInfo", "SceneTime", "ReliableSeq", "IsReliable", "LHAINHLFBEM", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MotionInfoOuterClass.getDescriptor();
   }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FHEOKMNHCEL {
+  uint32 level_id = 1;
+  uint32 max_score = 2;
+  uint32 LDFIFMPGLCO = 3;
+  repeated uint64 DGCKCENGGKM = 4;
+}

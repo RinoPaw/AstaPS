@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinGlobalShield {
+  uint32 avatar_id = 1;
+  float height_offset = 3;
+  float sub_shield = 4;
+  float max_shield = 5;
+  string shield_effect_name = 6;
+  bool is_create_effect = 9;
+}

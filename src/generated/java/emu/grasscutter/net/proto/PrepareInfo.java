@@ -31,40 +31,40 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     * @return Whether the nKPMILJNBBB field is set.
-     */
-    boolean hasNKPMILJNBBB();
-    /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     * @return The nKPMILJNBBB.
-     */
-    emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK getNKPMILJNBBB();
-    /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     */
-    emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder getNKPMILJNBBBOrBuilder();
-
-    /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return Whether the shop field is set.
      */
     boolean hasShop();
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return The shop.
      */
     emu.grasscutter.net.proto.AutoChessShop._AutoChessShop getShop();
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      */
     emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder();
 
     /**
-     * <code>uint32 MPKGOMIOBOL = 14;</code>
-     * @return The mPKGOMIOBOL.
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     * @return Whether the fMMLGPDEHKP field is set.
      */
-    int getMPKGOMIOBOL();
+    boolean hasFMMLGPDEHKP();
+    /**
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     * @return The fMMLGPDEHKP.
+     */
+    emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE getFMMLGPDEHKP();
+    /**
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     */
+    emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder getFMMLGPDEHKPOrBuilder();
+
+    /**
+     * <code>uint32 ammunition_type = 9;</code>
+     * @return The ammunitionType.
+     */
+    int getAmmunitionType();
   }
   /**
    * Protobuf type {@code _PrepareInfo}
@@ -109,44 +109,18 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int NKPMILJNBBB_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK nKPMILJNBBB_;
-    /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     * @return Whether the nKPMILJNBBB field is set.
-     */
-    @java.lang.Override
-    public boolean hasNKPMILJNBBB() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     * @return The nKPMILJNBBB.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK getNKPMILJNBBB() {
-      return nKPMILJNBBB_ == null ? emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance() : nKPMILJNBBB_;
-    }
-    /**
-     * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder getNKPMILJNBBBOrBuilder() {
-      return nKPMILJNBBB_ == null ? emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance() : nKPMILJNBBB_;
-    }
-
-    public static final int SHOP_FIELD_NUMBER = 1;
+    public static final int SHOP_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.AutoChessShop._AutoChessShop shop_;
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return Whether the shop field is set.
      */
     @java.lang.Override
     public boolean hasShop() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return The shop.
      */
     @java.lang.Override
@@ -154,22 +128,48 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       return shop_ == null ? emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.getDefaultInstance() : shop_;
     }
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder() {
       return shop_ == null ? emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.getDefaultInstance() : shop_;
     }
 
-    public static final int MPKGOMIOBOL_FIELD_NUMBER = 14;
-    private int mPKGOMIOBOL_ = 0;
+    public static final int FMMLGPDEHKP_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE fMMLGPDEHKP_;
     /**
-     * <code>uint32 MPKGOMIOBOL = 14;</code>
-     * @return The mPKGOMIOBOL.
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     * @return Whether the fMMLGPDEHKP field is set.
      */
     @java.lang.Override
-    public int getMPKGOMIOBOL() {
-      return mPKGOMIOBOL_;
+    public boolean hasFMMLGPDEHKP() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     * @return The fMMLGPDEHKP.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE getFMMLGPDEHKP() {
+      return fMMLGPDEHKP_ == null ? emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.getDefaultInstance() : fMMLGPDEHKP_;
+    }
+    /**
+     * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder getFMMLGPDEHKPOrBuilder() {
+      return fMMLGPDEHKP_ == null ? emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.getDefaultInstance() : fMMLGPDEHKP_;
+    }
+
+    public static final int AMMUNITION_TYPE_FIELD_NUMBER = 9;
+    private int ammunitionType_ = 0;
+    /**
+     * <code>uint32 ammunition_type = 9;</code>
+     * @return The ammunitionType.
+     */
+    @java.lang.Override
+    public int getAmmunitionType() {
+      return ammunitionType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,30 +186,30 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getShop());
-      }
-      if (mPKGOMIOBOL_ != 0) {
-        output.writeUInt32(14, mPKGOMIOBOL_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getNKPMILJNBBB());
+        output.writeMessage(6, getShop());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(8, getFMMLGPDEHKP());
+      }
+      if (ammunitionType_ != 0) {
+        output.writeUInt32(9, ammunitionType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getShop());
-      }
-      if (mPKGOMIOBOL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, mPKGOMIOBOL_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getNKPMILJNBBB());
+          .computeMessageSize(6, getShop());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getFMMLGPDEHKP());
+      }
+      if (ammunitionType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, ammunitionType_);
       }
       return size;
     }
@@ -235,18 +235,18 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PrepareInfo._PrepareInfo other = (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) obj;
 
-      if (hasNKPMILJNBBB() != other.hasNKPMILJNBBB()) return false;
-      if (hasNKPMILJNBBB()) {
-        if (!getNKPMILJNBBB()
-            .equals(other.getNKPMILJNBBB())) return false;
-      }
       if (hasShop() != other.hasShop()) return false;
       if (hasShop()) {
         if (!getShop()
             .equals(other.getShop())) return false;
       }
-      if (getMPKGOMIOBOL()
-          != other.getMPKGOMIOBOL()) return false;
+      if (hasFMMLGPDEHKP() != other.hasFMMLGPDEHKP()) return false;
+      if (hasFMMLGPDEHKP()) {
+        if (!getFMMLGPDEHKP()
+            .equals(other.getFMMLGPDEHKP())) return false;
+      }
+      if (getAmmunitionType()
+          != other.getAmmunitionType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,16 +258,16 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasNKPMILJNBBB()) {
-        hash = (37 * hash) + NKPMILJNBBB_FIELD_NUMBER;
-        hash = (53 * hash) + getNKPMILJNBBB().hashCode();
-      }
       if (hasShop()) {
         hash = (37 * hash) + SHOP_FIELD_NUMBER;
         hash = (53 * hash) + getShop().hashCode();
       }
-      hash = (37 * hash) + MPKGOMIOBOL_FIELD_NUMBER;
-      hash = (53 * hash) + getMPKGOMIOBOL();
+      if (hasFMMLGPDEHKP()) {
+        hash = (37 * hash) + FMMLGPDEHKP_FIELD_NUMBER;
+        hash = (53 * hash) + getFMMLGPDEHKP().hashCode();
+      }
+      hash = (37 * hash) + AMMUNITION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getAmmunitionType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,25 +398,25 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetNKPMILJNBBBFieldBuilder();
           internalGetShopFieldBuilder();
+          internalGetFMMLGPDEHKPFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nKPMILJNBBB_ = null;
-        if (nKPMILJNBBBBuilder_ != null) {
-          nKPMILJNBBBBuilder_.dispose();
-          nKPMILJNBBBBuilder_ = null;
-        }
         shop_ = null;
         if (shopBuilder_ != null) {
           shopBuilder_.dispose();
           shopBuilder_ = null;
         }
-        mPKGOMIOBOL_ = 0;
+        fMMLGPDEHKP_ = null;
+        if (fMMLGPDEHKPBuilder_ != null) {
+          fMMLGPDEHKPBuilder_.dispose();
+          fMMLGPDEHKPBuilder_ = null;
+        }
+        ammunitionType_ = 0;
         return this;
       }
 
@@ -452,19 +452,19 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nKPMILJNBBB_ = nKPMILJNBBBBuilder_ == null
-              ? nKPMILJNBBB_
-              : nKPMILJNBBBBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.shop_ = shopBuilder_ == null
               ? shop_
               : shopBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.fMMLGPDEHKP_ = fMMLGPDEHKPBuilder_ == null
+              ? fMMLGPDEHKP_
+              : fMMLGPDEHKPBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mPKGOMIOBOL_ = mPKGOMIOBOL_;
+          result.ammunitionType_ = ammunitionType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -481,14 +481,14 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PrepareInfo._PrepareInfo other) {
         if (other == emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance()) return this;
-        if (other.hasNKPMILJNBBB()) {
-          mergeNKPMILJNBBB(other.getNKPMILJNBBB());
-        }
         if (other.hasShop()) {
           mergeShop(other.getShop());
         }
-        if (other.getMPKGOMIOBOL() != 0) {
-          setMPKGOMIOBOL(other.getMPKGOMIOBOL());
+        if (other.hasFMMLGPDEHKP()) {
+          mergeFMMLGPDEHKP(other.getFMMLGPDEHKP());
+        }
+        if (other.getAmmunitionType() != 0) {
+          setAmmunitionType(other.getAmmunitionType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -514,25 +514,25 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 50: {
                 input.readMessage(
                     internalGetShopFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 112: {
-                mPKGOMIOBOL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 160002: {
-                input.readMessage(
-                    internalGetNKPMILJNBBBFieldBuilder().getBuilder(),
-                    extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 50
+              case 66: {
+                input.readMessage(
+                    internalGetFMMLGPDEHKPFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 66
+              case 72: {
+                ammunitionType_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -550,137 +550,18 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK nKPMILJNBBB_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.Builder, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder> nKPMILJNBBBBuilder_;
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       * @return Whether the nKPMILJNBBB field is set.
-       */
-      public boolean hasNKPMILJNBBB() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       * @return The nKPMILJNBBB.
-       */
-      public emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK getNKPMILJNBBB() {
-        if (nKPMILJNBBBBuilder_ == null) {
-          return nKPMILJNBBB_ == null ? emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance() : nKPMILJNBBB_;
-        } else {
-          return nKPMILJNBBBBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public Builder setNKPMILJNBBB(emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK value) {
-        if (nKPMILJNBBBBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          nKPMILJNBBB_ = value;
-        } else {
-          nKPMILJNBBBBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public Builder setNKPMILJNBBB(
-          emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.Builder builderForValue) {
-        if (nKPMILJNBBBBuilder_ == null) {
-          nKPMILJNBBB_ = builderForValue.build();
-        } else {
-          nKPMILJNBBBBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public Builder mergeNKPMILJNBBB(emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK value) {
-        if (nKPMILJNBBBBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            nKPMILJNBBB_ != null &&
-            nKPMILJNBBB_ != emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance()) {
-            getNKPMILJNBBBBuilder().mergeFrom(value);
-          } else {
-            nKPMILJNBBB_ = value;
-          }
-        } else {
-          nKPMILJNBBBBuilder_.mergeFrom(value);
-        }
-        if (nKPMILJNBBB_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public Builder clearNKPMILJNBBB() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        nKPMILJNBBB_ = null;
-        if (nKPMILJNBBBBuilder_ != null) {
-          nKPMILJNBBBBuilder_.dispose();
-          nKPMILJNBBBBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.Builder getNKPMILJNBBBBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetNKPMILJNBBBFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder getNKPMILJNBBBOrBuilder() {
-        if (nKPMILJNBBBBuilder_ != null) {
-          return nKPMILJNBBBBuilder_.getMessageOrBuilder();
-        } else {
-          return nKPMILJNBBB_ == null ?
-              emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance() : nKPMILJNBBB_;
-        }
-      }
-      /**
-       * <code>.EFOBFCPONPK NKPMILJNBBB = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.Builder, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder> 
-          internalGetNKPMILJNBBBFieldBuilder() {
-        if (nKPMILJNBBBBuilder_ == null) {
-          nKPMILJNBBBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.Builder, emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder>(
-                  getNKPMILJNBBB(),
-                  getParentForChildren(),
-                  isClean());
-          nKPMILJNBBB_ = null;
-        }
-        return nKPMILJNBBBBuilder_;
-      }
-
       private emu.grasscutter.net.proto.AutoChessShop._AutoChessShop shop_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop, emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder, emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder> shopBuilder_;
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        * @return Whether the shop field is set.
        */
       public boolean hasShop() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        * @return The shop.
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShop getShop() {
@@ -691,7 +572,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder setShop(emu.grasscutter.net.proto.AutoChessShop._AutoChessShop value) {
         if (shopBuilder_ == null) {
@@ -700,12 +581,12 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         } else {
           shopBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder setShop(
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder builderForValue) {
@@ -714,16 +595,16 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         } else {
           shopBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder mergeShop(emu.grasscutter.net.proto.AutoChessShop._AutoChessShop value) {
         if (shopBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             shop_ != null &&
             shop_ != emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.getDefaultInstance()) {
             getShopBuilder().mergeFrom(value);
@@ -734,16 +615,16 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
           shopBuilder_.mergeFrom(value);
         }
         if (shop_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder clearShop() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         shop_ = null;
         if (shopBuilder_ != null) {
           shopBuilder_.dispose();
@@ -753,15 +634,15 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder getShopBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetShopFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder() {
         if (shopBuilder_ != null) {
@@ -772,7 +653,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop, emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder, emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder> 
@@ -788,34 +669,153 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return shopBuilder_;
       }
 
-      private int mPKGOMIOBOL_ ;
+      private emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE fMMLGPDEHKP_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.Builder, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder> fMMLGPDEHKPBuilder_;
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
-       * @return The mPKGOMIOBOL.
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       * @return Whether the fMMLGPDEHKP field is set.
        */
-      @java.lang.Override
-      public int getMPKGOMIOBOL() {
-        return mPKGOMIOBOL_;
+      public boolean hasFMMLGPDEHKP() {
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
-       * @param value The mPKGOMIOBOL to set.
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       * @return The fMMLGPDEHKP.
+       */
+      public emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE getFMMLGPDEHKP() {
+        if (fMMLGPDEHKPBuilder_ == null) {
+          return fMMLGPDEHKP_ == null ? emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.getDefaultInstance() : fMMLGPDEHKP_;
+        } else {
+          return fMMLGPDEHKPBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public Builder setFMMLGPDEHKP(emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE value) {
+        if (fMMLGPDEHKPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          fMMLGPDEHKP_ = value;
+        } else {
+          fMMLGPDEHKPBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public Builder setFMMLGPDEHKP(
+          emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.Builder builderForValue) {
+        if (fMMLGPDEHKPBuilder_ == null) {
+          fMMLGPDEHKP_ = builderForValue.build();
+        } else {
+          fMMLGPDEHKPBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public Builder mergeFMMLGPDEHKP(emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE value) {
+        if (fMMLGPDEHKPBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            fMMLGPDEHKP_ != null &&
+            fMMLGPDEHKP_ != emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.getDefaultInstance()) {
+            getFMMLGPDEHKPBuilder().mergeFrom(value);
+          } else {
+            fMMLGPDEHKP_ = value;
+          }
+        } else {
+          fMMLGPDEHKPBuilder_.mergeFrom(value);
+        }
+        if (fMMLGPDEHKP_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public Builder clearFMMLGPDEHKP() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        fMMLGPDEHKP_ = null;
+        if (fMMLGPDEHKPBuilder_ != null) {
+          fMMLGPDEHKPBuilder_.dispose();
+          fMMLGPDEHKPBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.Builder getFMMLGPDEHKPBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetFMMLGPDEHKPFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      public emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder getFMMLGPDEHKPOrBuilder() {
+        if (fMMLGPDEHKPBuilder_ != null) {
+          return fMMLGPDEHKPBuilder_.getMessageOrBuilder();
+        } else {
+          return fMMLGPDEHKP_ == null ?
+              emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.getDefaultInstance() : fMMLGPDEHKP_;
+        }
+      }
+      /**
+       * <code>.DDPBGKMMNJE FMMLGPDEHKP = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.Builder, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder> 
+          internalGetFMMLGPDEHKPFieldBuilder() {
+        if (fMMLGPDEHKPBuilder_ == null) {
+          fMMLGPDEHKPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJE.Builder, emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.DDPBGKMMNJEOrBuilder>(
+                  getFMMLGPDEHKP(),
+                  getParentForChildren(),
+                  isClean());
+          fMMLGPDEHKP_ = null;
+        }
+        return fMMLGPDEHKPBuilder_;
+      }
+
+      private int ammunitionType_ ;
+      /**
+       * <code>uint32 ammunition_type = 9;</code>
+       * @return The ammunitionType.
+       */
+      @java.lang.Override
+      public int getAmmunitionType() {
+        return ammunitionType_;
+      }
+      /**
+       * <code>uint32 ammunition_type = 9;</code>
+       * @param value The ammunitionType to set.
        * @return This builder for chaining.
        */
-      public Builder setMPKGOMIOBOL(int value) {
+      public Builder setAmmunitionType(int value) {
 
-        mPKGOMIOBOL_ = value;
+        ammunitionType_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
+       * <code>uint32 ammunition_type = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMPKGOMIOBOL() {
+      public Builder clearAmmunitionType() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mPKGOMIOBOL_ = 0;
+        ammunitionType_ = 0;
         onChanged();
         return this;
       }
@@ -885,17 +885,17 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022_PrepareInfo.proto\032\021EFOBFCPONPK.proto\032" +
-      "\024_AutoChessShop.proto\"g\n\014_PrepareInfo\022#\n" +
-      "\013NKPMILJNBBB\030\240\234\001 \001(\0132\014.EFOBFCPONPK\022\035\n\004sh" +
-      "op\030\001 \001(\0132\017._AutoChessShop\022\023\n\013MPKGOMIOBOL" +
-      "\030\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "\n\022_PrepareInfo.proto\032\021DDPBGKMMNJE.proto\032" +
+      "\024_AutoChessShop.proto\"i\n\014_PrepareInfo\022\035\n" +
+      "\004shop\030\006 \001(\0132\017._AutoChessShop\022!\n\013FMMLGPDE" +
+      "HKP\030\010 \001(\0132\014.DDPBGKMMNJE\022\027\n\017ammunition_ty" +
+      "pe\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.AutoChessShop.getDescriptor(),
         });
     internal_static__PrepareInfo_descriptor =
@@ -903,9 +903,9 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
     internal_static__PrepareInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PrepareInfo_descriptor,
-        new java.lang.String[] { "NKPMILJNBBB", "Shop", "MPKGOMIOBOL", });
+        new java.lang.String[] { "Shop", "FMMLGPDEHKP", "AmmunitionType", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.DDPBGKMMNJEOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AutoChessShop.getDescriptor();
   }
 

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28198
+message _InvestigationMonsterReq {
+  uint32 investigation_monster_id = 9;
+  string client_params = 12;
+}

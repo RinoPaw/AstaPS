@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25524
+message _GetMultiAreaExplorePercentReq {
+  repeated uint32 area_id_list = 8;
+}

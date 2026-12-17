@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InBattleMechanicusSettleReason {
+  InBattleMechanicusSettleReason_NONE = 0;
+  InBattleMechanicusSettleReason_SWITCH_CONTROL = 1;
+  InBattleMechanicusSettleReason_SHOOT_TIMEOUT = 2;
+  InBattleMechanicusSettleReason_RUNNING_TIMEOUT = 3;
+  InBattleMechanicusSettleReason_RUNNING_RECONNECT = 4;
+}

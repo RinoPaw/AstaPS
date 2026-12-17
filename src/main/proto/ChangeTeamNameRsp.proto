@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 5430
 message ChangeTeamNameRsp {
-  string team_name = 13;
-  int32 team_id = 8;
-  int32 retcode = 11;
+  int32 retcode = 7;
+  int32 team_id = 13;
+  string team_name = 15;
 }

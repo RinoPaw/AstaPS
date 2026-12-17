@@ -31,6 +31,18 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 play_type = 1;</code>
+     * @return The playType.
+     */
+    int getPlayType();
+
+    /**
+     * <code>uint32 duration = 2;</code>
+     * @return The duration.
+     */
+    int getDuration();
+
+    /**
      * <code>repeated uint32 progress_stage_list = 3;</code>
      * @return A list containing the progressStageList.
      */
@@ -52,18 +64,6 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
      * @return The startCd.
      */
     int getStartCd();
-
-    /**
-     * <code>uint32 play_type = 1;</code>
-     * @return The playType.
-     */
-    int getPlayType();
-
-    /**
-     * <code>uint32 duration = 2;</code>
-     * @return The duration.
-     */
-    int getDuration();
 
     /**
      * <code>uint32 start_time = 5;</code>
@@ -177,6 +177,28 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
           playInfoCase_);
     }
 
+    public static final int PLAY_TYPE_FIELD_NUMBER = 1;
+    private int playType_ = 0;
+    /**
+     * <code>uint32 play_type = 1;</code>
+     * @return The playType.
+     */
+    @java.lang.Override
+    public int getPlayType() {
+      return playType_;
+    }
+
+    public static final int DURATION_FIELD_NUMBER = 2;
+    private int duration_ = 0;
+    /**
+     * <code>uint32 duration = 2;</code>
+     * @return The duration.
+     */
+    @java.lang.Override
+    public int getDuration() {
+      return duration_;
+    }
+
     public static final int PROGRESS_STAGE_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList progressStageList_ =
@@ -216,28 +238,6 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public int getStartCd() {
       return startCd_;
-    }
-
-    public static final int PLAY_TYPE_FIELD_NUMBER = 1;
-    private int playType_ = 0;
-    /**
-     * <code>uint32 play_type = 1;</code>
-     * @return The playType.
-     */
-    @java.lang.Override
-    public int getPlayType() {
-      return playType_;
-    }
-
-    public static final int DURATION_FIELD_NUMBER = 2;
-    private int duration_ = 0;
-    /**
-     * <code>uint32 duration = 2;</code>
-     * @return The duration.
-     */
-    @java.lang.Override
-    public int getDuration() {
-      return duration_;
     }
 
     public static final int START_TIME_FIELD_NUMBER = 5;
@@ -399,14 +399,14 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.GadgetPlayInfoOuterClass.GadgetPlayInfo other = (emu.grasscutter.net.proto.GadgetPlayInfoOuterClass.GadgetPlayInfo) obj;
 
-      if (!getProgressStageListList()
-          .equals(other.getProgressStageListList())) return false;
-      if (getStartCd()
-          != other.getStartCd()) return false;
       if (getPlayType()
           != other.getPlayType()) return false;
       if (getDuration()
           != other.getDuration()) return false;
+      if (!getProgressStageListList()
+          .equals(other.getProgressStageListList())) return false;
+      if (getStartCd()
+          != other.getStartCd()) return false;
       if (getStartTime()
           != other.getStartTime()) return false;
       if (getProgress()
@@ -431,16 +431,16 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PLAY_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlayType();
+      hash = (37 * hash) + DURATION_FIELD_NUMBER;
+      hash = (53 * hash) + getDuration();
       if (getProgressStageListCount() > 0) {
         hash = (37 * hash) + PROGRESS_STAGE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getProgressStageListList().hashCode();
       }
       hash = (37 * hash) + START_CD_FIELD_NUMBER;
       hash = (53 * hash) + getStartCd();
-      hash = (37 * hash) + PLAY_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayType();
-      hash = (37 * hash) + DURATION_FIELD_NUMBER;
-      hash = (53 * hash) + getDuration();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime();
       hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
@@ -584,10 +584,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        progressStageList_ = emptyIntList();
-        startCd_ = 0;
         playType_ = 0;
         duration_ = 0;
+        progressStageList_ = emptyIntList();
+        startCd_ = 0;
         startTime_ = 0;
         progress_ = 0;
         if (crucibleInfoBuilder_ != null) {
@@ -630,17 +630,17 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.GadgetPlayInfoOuterClass.GadgetPlayInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.playType_ = playType_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.duration_ = duration_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           progressStageList_.makeImmutable();
           result.progressStageList_ = progressStageList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.startCd_ = startCd_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.playType_ = playType_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.duration_ = duration_;
+          result.startCd_ = startCd_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.startTime_ = startTime_;
@@ -671,11 +671,17 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GadgetPlayInfoOuterClass.GadgetPlayInfo other) {
         if (other == emu.grasscutter.net.proto.GadgetPlayInfoOuterClass.GadgetPlayInfo.getDefaultInstance()) return this;
+        if (other.getPlayType() != 0) {
+          setPlayType(other.getPlayType());
+        }
+        if (other.getDuration() != 0) {
+          setDuration(other.getDuration());
+        }
         if (!other.progressStageList_.isEmpty()) {
           if (progressStageList_.isEmpty()) {
             progressStageList_ = other.progressStageList_;
             progressStageList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureProgressStageListIsMutable();
             progressStageList_.addAll(other.progressStageList_);
@@ -684,12 +690,6 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         }
         if (other.getStartCd() != 0) {
           setStartCd(other.getStartCd());
-        }
-        if (other.getPlayType() != 0) {
-          setPlayType(other.getPlayType());
-        }
-        if (other.getDuration() != 0) {
-          setDuration(other.getDuration());
         }
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
@@ -732,12 +732,12 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 playType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 duration_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -758,7 +758,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
               } // case 26
               case 32: {
                 startCd_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -810,12 +810,76 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
 
       private int bitField0_;
 
+      private int playType_ ;
+      /**
+       * <code>uint32 play_type = 1;</code>
+       * @return The playType.
+       */
+      @java.lang.Override
+      public int getPlayType() {
+        return playType_;
+      }
+      /**
+       * <code>uint32 play_type = 1;</code>
+       * @param value The playType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayType(int value) {
+
+        playType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 play_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        playType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int duration_ ;
+      /**
+       * <code>uint32 duration = 2;</code>
+       * @return The duration.
+       */
+      @java.lang.Override
+      public int getDuration() {
+        return duration_;
+      }
+      /**
+       * <code>uint32 duration = 2;</code>
+       * @param value The duration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDuration(int value) {
+
+        duration_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 duration = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDuration() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        duration_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList progressStageList_ = emptyIntList();
       private void ensureProgressStageListIsMutable() {
         if (!progressStageList_.isModifiable()) {
           progressStageList_ = makeMutableCopy(progressStageList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 progress_stage_list = 3;</code>
@@ -852,7 +916,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
 
         ensureProgressStageListIsMutable();
         progressStageList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -865,7 +929,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
 
         ensureProgressStageListIsMutable();
         progressStageList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -879,7 +943,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         ensureProgressStageListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, progressStageList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -889,7 +953,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearProgressStageList() {
         progressStageList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -911,7 +975,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       public Builder setStartCd(int value) {
 
         startCd_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -920,72 +984,8 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearStartCd() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        startCd_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int playType_ ;
-      /**
-       * <code>uint32 play_type = 1;</code>
-       * @return The playType.
-       */
-      @java.lang.Override
-      public int getPlayType() {
-        return playType_;
-      }
-      /**
-       * <code>uint32 play_type = 1;</code>
-       * @param value The playType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayType(int value) {
-
-        playType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 play_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlayType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        playType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int duration_ ;
-      /**
-       * <code>uint32 duration = 2;</code>
-       * @return The duration.
-       */
-      @java.lang.Override
-      public int getDuration() {
-        return duration_;
-      }
-      /**
-       * <code>uint32 duration = 2;</code>
-       * @param value The duration to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDuration(int value) {
-
-        duration_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 duration = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDuration() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        duration_ = 0;
+        startCd_ = 0;
         onChanged();
         return this;
       }
@@ -1260,9 +1260,9 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024GadgetPlayInfo.proto\032\030GadgetCrucibleIn" +
-      "fo.proto\"\305\001\n\016GadgetPlayInfo\022\033\n\023progress_" +
-      "stage_list\030\003 \003(\r\022\020\n\010start_cd\030\004 \001(\r\022\021\n\tpl" +
-      "ay_type\030\001 \001(\r\022\020\n\010duration\030\002 \001(\r\022\022\n\nstart" +
+      "fo.proto\"\305\001\n\016GadgetPlayInfo\022\021\n\tplay_type" +
+      "\030\001 \001(\r\022\020\n\010duration\030\002 \001(\r\022\033\n\023progress_sta" +
+      "ge_list\030\003 \003(\r\022\020\n\010start_cd\030\004 \001(\r\022\022\n\nstart" +
       "_time\030\005 \001(\r\022\020\n\010progress\030\006 \001(\r\022,\n\rcrucibl" +
       "e_info\030\025 \001(\0132\023.GadgetCrucibleInfoH\000B\013\n\tp" +
       "lay_infoB\033\n\031emu.grasscutter.net.protob\006p" +
@@ -1278,7 +1278,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
     internal_static_GadgetPlayInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GadgetPlayInfo_descriptor,
-        new java.lang.String[] { "ProgressStageList", "StartCd", "PlayType", "Duration", "StartTime", "Progress", "CrucibleInfo", "PlayInfo", });
+        new java.lang.String[] { "PlayType", "Duration", "ProgressStageList", "StartCd", "StartTime", "Progress", "CrucibleInfo", "PlayInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.getDescriptor();
   }

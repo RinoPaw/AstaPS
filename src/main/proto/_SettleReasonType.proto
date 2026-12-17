@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _SettleReasonType {
+  _SettleReasonType_SETTLE_REASON_NONE = 0;
+  _SettleReasonType_SETTLE_REASON_SUCC = 1;
+  _SettleReasonType_SETTLE_REASON_TIME_OUT = 2;
+  _SettleReasonType_SETTLE_REASON_ALL_DIE = 3;
+  _SettleReasonType_SETTLE_REASON_FAIL = 4;
+}

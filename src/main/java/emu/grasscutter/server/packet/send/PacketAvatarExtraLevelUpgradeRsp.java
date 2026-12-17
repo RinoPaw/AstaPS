@@ -1,8 +1,8 @@
 package emu.grasscutter.server.packet.send;
 
-import emu.grasscutter.game.avatar.AvatarExtraLevelOpcodes;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.net.proto.AvatarExtraLevelUpgradeRsp._AvatarExtraLevelUpgradeRsp;
+import emu.grasscutter.net.proto.AvatarPromotionLevelRspOuterClass.AvatarPromotionLevelRsp;
 
 public class PacketAvatarExtraLevelUpgradeRsp extends BasePacket {
     public PacketAvatarExtraLevelUpgradeRsp(long avatarGuid, int oldLevel, int curLevel) {
@@ -11,9 +11,9 @@ public class PacketAvatarExtraLevelUpgradeRsp extends BasePacket {
 
     public PacketAvatarExtraLevelUpgradeRsp(
             long avatarGuid, int oldLevel, int curLevel, int retcode) {
-        super(AvatarExtraLevelOpcodes.resolveResponseOpcode(0));
+        super(PacketOpcodes.AvatarPromotionLevelRsp);
         this.setData(
-                _AvatarExtraLevelUpgradeRsp.newBuilder()
+                AvatarPromotionLevelRsp.newBuilder()
                         .setAvatarGuid(avatarGuid)
                         .setOldLevel(oldLevel)
                         .setCurLevel(curLevel)

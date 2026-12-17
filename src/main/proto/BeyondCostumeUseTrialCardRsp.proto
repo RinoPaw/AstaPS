@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27086
+message BeyondCostumeUseTrialCardRsp {
+  int32 retcode = 7;
+  uint32 HLFIAMIKMPF = 8;
+  uint32 JOIGONEHIBK = 15;
+}

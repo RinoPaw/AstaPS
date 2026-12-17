@@ -31,16 +31,16 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_unlock = 2;</code>
-     * @return The isUnlock.
-     */
-    boolean getIsUnlock();
-
-    /**
      * <code>uint32 challenge_type = 1;</code>
      * @return The challengeType.
      */
     int getChallengeType();
+
+    /**
+     * <code>bool is_unlock = 2;</code>
+     * @return The isUnlock.
+     */
+    boolean getIsUnlock();
 
     /**
      * <code>.SalvageBundleChallengeInfo bundle_info = 10;</code>
@@ -171,17 +171,6 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
           challengeDetailCase_);
     }
 
-    public static final int IS_UNLOCK_FIELD_NUMBER = 2;
-    private boolean isUnlock_ = false;
-    /**
-     * <code>bool is_unlock = 2;</code>
-     * @return The isUnlock.
-     */
-    @java.lang.Override
-    public boolean getIsUnlock() {
-      return isUnlock_;
-    }
-
     public static final int CHALLENGE_TYPE_FIELD_NUMBER = 1;
     private int challengeType_ = 0;
     /**
@@ -191,6 +180,17 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getChallengeType() {
       return challengeType_;
+    }
+
+    public static final int IS_UNLOCK_FIELD_NUMBER = 2;
+    private boolean isUnlock_ = false;
+    /**
+     * <code>bool is_unlock = 2;</code>
+     * @return The isUnlock.
+     */
+    @java.lang.Override
+    public boolean getIsUnlock() {
+      return isUnlock_;
     }
 
     public static final int BUNDLE_INFO_FIELD_NUMBER = 10;
@@ -355,10 +355,10 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.SalvageChallengeInfoOuterClass.SalvageChallengeInfo other = (emu.grasscutter.net.proto.SalvageChallengeInfoOuterClass.SalvageChallengeInfo) obj;
 
-      if (getIsUnlock()
-          != other.getIsUnlock()) return false;
       if (getChallengeType()
           != other.getChallengeType()) return false;
+      if (getIsUnlock()
+          != other.getIsUnlock()) return false;
       if (!getChallengeDetailCase().equals(other.getChallengeDetailCase())) return false;
       switch (challengeDetailCase_) {
         case 10:
@@ -387,11 +387,11 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHALLENGE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeType();
       hash = (37 * hash) + IS_UNLOCK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsUnlock());
-      hash = (37 * hash) + CHALLENGE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeType();
       switch (challengeDetailCase_) {
         case 10:
           hash = (37 * hash) + BUNDLE_INFO_FIELD_NUMBER;
@@ -539,8 +539,8 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isUnlock_ = false;
         challengeType_ = 0;
+        isUnlock_ = false;
         if (bundleInfoBuilder_ != null) {
           bundleInfoBuilder_.clear();
         }
@@ -584,10 +584,10 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.SalvageChallengeInfoOuterClass.SalvageChallengeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isUnlock_ = isUnlock_;
+          result.challengeType_ = challengeType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.challengeType_ = challengeType_;
+          result.isUnlock_ = isUnlock_;
         }
       }
 
@@ -616,11 +616,11 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SalvageChallengeInfoOuterClass.SalvageChallengeInfo other) {
         if (other == emu.grasscutter.net.proto.SalvageChallengeInfoOuterClass.SalvageChallengeInfo.getDefaultInstance()) return this;
-        if (other.getIsUnlock() != false) {
-          setIsUnlock(other.getIsUnlock());
-        }
         if (other.getChallengeType() != 0) {
           setChallengeType(other.getChallengeType());
+        }
+        if (other.getIsUnlock() != false) {
+          setIsUnlock(other.getIsUnlock());
         }
         switch (other.getChallengeDetailCase()) {
           case BUNDLE_INFO: {
@@ -665,12 +665,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 challengeType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isUnlock_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 82: {
@@ -724,38 +724,6 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
 
       private int bitField0_;
 
-      private boolean isUnlock_ ;
-      /**
-       * <code>bool is_unlock = 2;</code>
-       * @return The isUnlock.
-       */
-      @java.lang.Override
-      public boolean getIsUnlock() {
-        return isUnlock_;
-      }
-      /**
-       * <code>bool is_unlock = 2;</code>
-       * @param value The isUnlock to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsUnlock(boolean value) {
-
-        isUnlock_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_unlock = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsUnlock() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isUnlock_ = false;
-        onChanged();
-        return this;
-      }
-
       private int challengeType_ ;
       /**
        * <code>uint32 challenge_type = 1;</code>
@@ -773,7 +741,7 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       public Builder setChallengeType(int value) {
 
         challengeType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -782,8 +750,40 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearChallengeType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         challengeType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isUnlock_ ;
+      /**
+       * <code>bool is_unlock = 2;</code>
+       * @return The isUnlock.
+       */
+      @java.lang.Override
+      public boolean getIsUnlock() {
+        return isUnlock_;
+      }
+      /**
+       * <code>bool is_unlock = 2;</code>
+       * @param value The isUnlock to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsUnlock(boolean value) {
+
+        isUnlock_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_unlock = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsUnlock() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isUnlock_ = false;
         onChanged();
         return this;
       }
@@ -1178,8 +1178,8 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
       "\n\032SalvageChallengeInfo.proto\032 SalvageBun" +
       "dleChallengeInfo.proto\032\037SalvageScoreChal" +
       "lengeInfo.proto\"\342\001\n\024SalvageChallengeInfo" +
-      "\022\021\n\tis_unlock\030\002 \001(\010\022\026\n\016challenge_type\030\001 " +
-      "\001(\r\0222\n\013bundle_info\030\n \001(\0132\033.SalvageBundle" +
+      "\022\026\n\016challenge_type\030\001 \001(\r\022\021\n\tis_unlock\030\002 " +
+      "\001(\010\0222\n\013bundle_info\030\n \001(\0132\033.SalvageBundle" +
       "ChallengeInfoH\000\022:\n\024score_challenge_info\030" +
       "\013 \001(\0132\032.SalvageScoreChallengeInfoH\000\022\033\n\021b" +
       "oss_challenge_id\030\014 \001(\rH\000B\022\n\020challenge_de" +
@@ -1197,7 +1197,7 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
     internal_static_SalvageChallengeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SalvageChallengeInfo_descriptor,
-        new java.lang.String[] { "IsUnlock", "ChallengeType", "BundleInfo", "ScoreChallengeInfo", "BossChallengeId", "ChallengeDetail", });
+        new java.lang.String[] { "ChallengeType", "IsUnlock", "BundleInfo", "ScoreChallengeInfo", "BossChallengeId", "ChallengeDetail", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SalvageBundleChallengeInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.getDescriptor();

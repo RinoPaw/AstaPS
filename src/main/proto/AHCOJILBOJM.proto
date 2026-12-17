@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AHCOJILBOJM {
+  uint32 BJAKJDDMJLM = 2;
+  uint32 MNPJGHKNJNM = 3;
+  uint32 AEDIJJIKAFI = 4;
+  uint32 OPCCGIGHAHJ = 5;
+}

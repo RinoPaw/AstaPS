@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message KCCEGMJHIFD {
+  int32 JLJNBBEDDNP = 1;
+  float begin_time = 2;
+  float end_time = 3;
+  bool LJPIABHLKCI = 4;
+  float IEEFHMJGGEM = 5;
+  int32 ugc_guid = 6;
+  float BEPACLFEEBB = 7;
+  bool JOGMBFKPKHF = 8;
+}

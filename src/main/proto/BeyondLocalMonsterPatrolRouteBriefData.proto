@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message BeyondLocalMonsterPatrolRouteBriefData {
+  uint32 route_id = 1;
+  string template_name = 2;
+  BeyondEnumType patrol_move_type = 3;
+}

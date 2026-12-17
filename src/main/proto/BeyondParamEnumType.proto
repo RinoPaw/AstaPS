@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondParamEnumType {
+  BeyondParamEnumType_NONE = 0;
+  BeyondParamEnumType_ENTITY = 1;
+  BeyondParamEnumType_GUID = 2;
+  BeyondParamEnumType_INT32 = 3;
+  BeyondParamEnumType_BOOL = 4;
+  BeyondParamEnumType_FLOAT = 5;
+  BeyondParamEnumType_STRING = 6;
+  BeyondParamEnumType_GUID_LIST = 7;
+  BeyondParamEnumType_INT32_LIST = 8;
+  BeyondParamEnumType_BOOL_LIST = 9;
+  BeyondParamEnumType_FLOAT_LIST = 10;
+  BeyondParamEnumType_STRING_LIST = 11;
+  BeyondParamEnumType_VECTOR3 = 12;
+  BeyondParamEnumType_ENTITY_LIST = 13;
+  BeyondParamEnumType_ENUM = 14;
+  BeyondParamEnumType_VECTOR3_LIST = 15;
+  BeyondParamEnumType_VARIABLE = 16;
+  BeyondParamEnumType_ARMY = 17;
+  BeyondParamEnumType_COMP_TYPE = 18;
+  BeyondParamEnumType_CATEGORY_TYPE = 19;
+  BeyondParamEnumType_CONFIG_REFERENCE = 20;
+  BeyondParamEnumType_ENTITY_REFERENCE = 21;
+  BeyondParamEnumType_CONFIG_REFERENCE_LIST = 22;
+  BeyondParamEnumType_ENTITY_REFERENCE_LIST = 23;
+  BeyondParamEnumType_ARMY_LIST = 24;
+  BeyondParamEnumType_STRUCT = 25;
+  BeyondParamEnumType_STRUCT_LIST = 26;
+  BeyondParamEnumType_DICT = 27;
+  BeyondParamEnumType_CUSTOM_VALUE_SNAPSHOT = 28;
+  BeyondParamEnumType_ENUM_LIST = 29;
+  BeyondParamEnumType_UID = 30;
+  BeyondParamEnumType_UID_LIST = 31;
+  BeyondParamEnumType_MAX = 50;
+}

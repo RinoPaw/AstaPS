@@ -1,11 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
-message EquipBatchType {
-  enum Value {
-    None = 0;
-    Auto = 1;
-    Custom = 2;
-  }
+enum EquipBatchType {
+  EquipBatchType_NONE = 0;
+  EquipBatchType_AUTO = 1;
+  EquipBatchType_CUSTOM = 2;
 }

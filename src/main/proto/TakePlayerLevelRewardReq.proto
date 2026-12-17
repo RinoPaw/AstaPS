@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1739
 message TakePlayerLevelRewardReq {
-  uint32 level = 9;
+  uint32 level = 1;
 }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_SnezhnayaBookUpdate.proto";
+
+// CmdId: 28637
+message _SnezhnayaBookDataUpdateNotify {
+  repeated _SnezhnayaBookUpdate _snezhnaya_book_update_list = 2;
+}

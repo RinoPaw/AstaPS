@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityMpActionSourceType.proto";
+
+message EPNMOILKBAH {
+  AbilityMpActionSourceType KGGELDPHNKH = 3;
+  int32 local_id = 4;
+  uint32 MHCNDBEIALK = 6;
+  uint32 GHHJOJNJIEO = 7;
+  uint32 MFFDNOMHBFB = 11;
+  uint32 instanced_ability_id = 14;
+  uint32 PAECPDBOOHG = 15;
+}

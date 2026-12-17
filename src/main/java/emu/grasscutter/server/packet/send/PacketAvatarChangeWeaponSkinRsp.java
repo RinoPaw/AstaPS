@@ -5,7 +5,6 @@ import emu.grasscutter.net.proto.AvatarChangeWeaponSkinRsp._AvatarChangeWeaponSk
 import emu.grasscutter.net.proto.RetcodeOuterClass;
 import java.util.List;
 
-/** _AvatarChangeWeaponSkinRsp (7.1 cmd 575). */
 public class PacketAvatarChangeWeaponSkinRsp extends BasePacket {
 
     public PacketAvatarChangeWeaponSkinRsp(List<Long> avatarGuids, int weaponSkinId) {

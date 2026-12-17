@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MonsterRoute.proto";
+
+// CmdId: 24506
+message MonsterPointArrayRouteUpdateNotify {
+  uint32 entity_id = 2;
+  MonsterRoute monster_route = 3;
+}

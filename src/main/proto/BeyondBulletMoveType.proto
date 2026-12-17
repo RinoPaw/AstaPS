@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondBulletMoveType {
+  BeyondBulletMoveType_NONE = 0;
+  BeyondBulletMoveType_VECTOR = 1;
+  BeyondBulletMoveType_PARABOLA = 2;
+  BeyondBulletMoveType_FOLLOW = 3;
+  BeyondBulletMoveType_SURROUND = 4;
+}

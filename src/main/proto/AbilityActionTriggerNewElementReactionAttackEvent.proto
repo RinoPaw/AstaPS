@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityActionTriggerNewElementReactionAttackEvent {
+  repeated uint32 MBEPNJJNNGK = 4;
+  uint32 BPDKEDAKAPJ = 13;
+}

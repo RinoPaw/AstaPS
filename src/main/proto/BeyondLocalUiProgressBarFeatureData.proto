@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FDMNBEOHOIM.proto";
+
+message BeyondLocalUiProgressBarFeatureData {
+  int32 shape = 501;
+  int32 direction = 502;
+  int32 start_position = 503;
+  float angle_range = 504;
+  float MDDPBKCPHGB = 505;
+  uint32 bg_color = 506;
+  uint32 progress_color = 507;
+  FDMNBEOHOIM curr_progress = 508;
+  FDMNBEOHOIM max_value = 509;
+  FDMNBEOHOIM min_value = 510;
+  int32 progress_style = 511;
+  int32 font_size = 512;
+  bool BLGPKGGAEOB = 513;
+  int32 HGFCGMPDIPN = 514;
+  uint32 text_color = 515;
+}

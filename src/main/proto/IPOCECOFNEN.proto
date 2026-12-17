@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum IPOCECOFNEN {
+  IPOCECOFNEN_NONE = 0;
+  IPOCECOFNEN_BUNDLE_GOODS = 1;
+  IPOCECOFNEN_COSTUME_SUIT = 2;
+  IPOCECOFNEN_ALREADY_BOUGHT = 3;
+}

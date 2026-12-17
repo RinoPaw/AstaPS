@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "WidgetSlotOp.proto";
 import "WidgetSlotTag.proto";
 
+// CmdId: 26578
 message SetWidgetSlotReq {
-  repeated WidgetSlotTag tag_list = 11;
-  uint32 material_id = 5;
-  WidgetSlotOp op = 4;
+  repeated WidgetSlotTag tag_list = 3;
+  WidgetSlotOp op = 8;
+  uint32 material_id = 14;
 }

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message _TeyvatDispatchLevelInfo {
+  message RecordEntry {
+    message TaskProgressEntry {
+      bool is_finished = 4;
+      uint32 _aquarium_diving_task_id = 11;
+      repeated uint32 member_list = 13;
+    }
+    repeated _TeyvatDispatchLevelInfo.RecordEntry.TaskProgressEntry _task_progress_list = 6;
+    uint32 GFBPKGPBNGO = 11;
+  }
+  repeated _ActivityAvatarInfo avatar_list = 6;
+  repeated _TeyvatDispatchLevelInfo.RecordEntry record_list = 10;
+  repeated uint32 OOAMMJPGAAM = 12;
+}

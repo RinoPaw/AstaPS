@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DOOJBAKMEKD.proto";
+import "ReunionPrivilegeInfo.proto";
+import "ReunionRecommendAvatarUpdateNotify.proto";
+import "_ReunionReportType.proto";
+import "_ReunionVideoInfo.proto";
+
+message ReunionBriefInfo {
+  bool BDMLKPDFNMM = 1;
+  repeated uint32 IAKAMAPPKGG = 2;
+  ReunionRecommendAvatarUpdateNotify GHNKLHAABAE = 3;
+  bool PKNMEDPHMHP = 4;
+  string version = 5;
+  uint32 ABGLKEADAKE = 6;
+  bool NFPGDBFFLFH = 7;
+  uint32 mission_id = 8;
+  uint32 BKHBKGEAHLD = 9;
+  uint32 start_time = 10;
+  uint32 finish_time = 11;
+  uint32 first_day_start_time = 12;
+  uint32 privilege_id = 13;
+  ReunionPrivilegeInfo privilege_info = 14;
+  repeated _ReunionReportType MCEJLFDDPNN = 15;
+  repeated uint32 CKLGEGCHLBG = 1494;
+  _ReunionVideoInfo _video_info = 1506;
+  DOOJBAKMEKD LAPCLIABGJG = 1930;
+}

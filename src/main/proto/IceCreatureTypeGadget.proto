@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IceCreatureAutoReplace.proto";
+
+message IceCreatureTypeGadget {
+  uint32 gadget_id = 3;
+  IceCreatureAutoReplace auto_replace = 14;
+  uint32 type = 15;
+}

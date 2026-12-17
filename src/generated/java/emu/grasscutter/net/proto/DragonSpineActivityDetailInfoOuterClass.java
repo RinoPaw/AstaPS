@@ -55,28 +55,28 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
         int index);
 
     /**
-     * <code>uint32 IKKMKCFOINJ = 20000;</code>
-     * @return The iKKMKCFOINJ.
+     * <code>uint32 GKPCNBPOBFK = 2;</code>
+     * @return The gKPCNBPOBFK.
      */
-    int getIKKMKCFOINJ();
+    int getGKPCNBPOBFK();
 
     /**
-     * <code>uint32 content_finish_time = 20001;</code>
-     * @return The contentFinishTime.
+     * <code>uint32 FPLKBNAFPNP = 3;</code>
+     * @return The fPLKBNAFPNP.
      */
-    int getContentFinishTime();
+    int getFPLKBNAFPNP();
 
     /**
-     * <code>uint32 ABBFOLNPGNE = 20002;</code>
-     * @return The aBBFOLNPGNE.
+     * <code>uint32 JJOKMOLBIBJ = 4;</code>
+     * @return The jJOKMOLBIBJ.
      */
-    int getABBFOLNPGNE();
+    int getJJOKMOLBIBJ();
 
     /**
-     * <code>uint32 weapon_enhance_level = 20003;</code>
-     * @return The weaponEnhanceLevel.
+     * <code>uint32 PHBAILPKCFK = 5;</code>
+     * @return The pHBAILPKCFK.
      */
-    int getWeaponEnhanceLevel();
+    int getPHBAILPKCFK();
 
     /**
      * <code>bool is_content_closed = 6;</code>
@@ -85,10 +85,10 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
     boolean getIsContentClosed();
 
     /**
-     * <code>uint32 GNADEDJKAJM = 20004;</code>
-     * @return The gNADEDJKAJM.
+     * <code>uint32 OBLLGHLJLHH = 7;</code>
+     * @return The oBLLGHLJLHH.
      */
-    int getGNADEDJKAJM();
+    int getOBLLGHLJLHH();
   }
   /**
    * Protobuf type {@code DragonSpineActivityDetailInfo}
@@ -174,48 +174,48 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       return chapterInfoList_.get(index);
     }
 
-    public static final int IKKMKCFOINJ_FIELD_NUMBER = 20000;
-    private int iKKMKCFOINJ_ = 0;
+    public static final int GKPCNBPOBFK_FIELD_NUMBER = 2;
+    private int gKPCNBPOBFK_ = 0;
     /**
-     * <code>uint32 IKKMKCFOINJ = 20000;</code>
-     * @return The iKKMKCFOINJ.
+     * <code>uint32 GKPCNBPOBFK = 2;</code>
+     * @return The gKPCNBPOBFK.
      */
     @java.lang.Override
-    public int getIKKMKCFOINJ() {
-      return iKKMKCFOINJ_;
+    public int getGKPCNBPOBFK() {
+      return gKPCNBPOBFK_;
     }
 
-    public static final int CONTENT_FINISH_TIME_FIELD_NUMBER = 20001;
-    private int contentFinishTime_ = 0;
+    public static final int FPLKBNAFPNP_FIELD_NUMBER = 3;
+    private int fPLKBNAFPNP_ = 0;
     /**
-     * <code>uint32 content_finish_time = 20001;</code>
-     * @return The contentFinishTime.
+     * <code>uint32 FPLKBNAFPNP = 3;</code>
+     * @return The fPLKBNAFPNP.
      */
     @java.lang.Override
-    public int getContentFinishTime() {
-      return contentFinishTime_;
+    public int getFPLKBNAFPNP() {
+      return fPLKBNAFPNP_;
     }
 
-    public static final int ABBFOLNPGNE_FIELD_NUMBER = 20002;
-    private int aBBFOLNPGNE_ = 0;
+    public static final int JJOKMOLBIBJ_FIELD_NUMBER = 4;
+    private int jJOKMOLBIBJ_ = 0;
     /**
-     * <code>uint32 ABBFOLNPGNE = 20002;</code>
-     * @return The aBBFOLNPGNE.
+     * <code>uint32 JJOKMOLBIBJ = 4;</code>
+     * @return The jJOKMOLBIBJ.
      */
     @java.lang.Override
-    public int getABBFOLNPGNE() {
-      return aBBFOLNPGNE_;
+    public int getJJOKMOLBIBJ() {
+      return jJOKMOLBIBJ_;
     }
 
-    public static final int WEAPON_ENHANCE_LEVEL_FIELD_NUMBER = 20003;
-    private int weaponEnhanceLevel_ = 0;
+    public static final int PHBAILPKCFK_FIELD_NUMBER = 5;
+    private int pHBAILPKCFK_ = 0;
     /**
-     * <code>uint32 weapon_enhance_level = 20003;</code>
-     * @return The weaponEnhanceLevel.
+     * <code>uint32 PHBAILPKCFK = 5;</code>
+     * @return The pHBAILPKCFK.
      */
     @java.lang.Override
-    public int getWeaponEnhanceLevel() {
-      return weaponEnhanceLevel_;
+    public int getPHBAILPKCFK() {
+      return pHBAILPKCFK_;
     }
 
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 6;
@@ -229,15 +229,15 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       return isContentClosed_;
     }
 
-    public static final int GNADEDJKAJM_FIELD_NUMBER = 20004;
-    private int gNADEDJKAJM_ = 0;
+    public static final int OBLLGHLJLHH_FIELD_NUMBER = 7;
+    private int oBLLGHLJLHH_ = 0;
     /**
-     * <code>uint32 GNADEDJKAJM = 20004;</code>
-     * @return The gNADEDJKAJM.
+     * <code>uint32 OBLLGHLJLHH = 7;</code>
+     * @return The oBLLGHLJLHH.
      */
     @java.lang.Override
-    public int getGNADEDJKAJM() {
-      return gNADEDJKAJM_;
+    public int getOBLLGHLJLHH() {
+      return oBLLGHLJLHH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -257,23 +257,23 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       for (int i = 0; i < chapterInfoList_.size(); i++) {
         output.writeMessage(1, chapterInfoList_.get(i));
       }
+      if (gKPCNBPOBFK_ != 0) {
+        output.writeUInt32(2, gKPCNBPOBFK_);
+      }
+      if (fPLKBNAFPNP_ != 0) {
+        output.writeUInt32(3, fPLKBNAFPNP_);
+      }
+      if (jJOKMOLBIBJ_ != 0) {
+        output.writeUInt32(4, jJOKMOLBIBJ_);
+      }
+      if (pHBAILPKCFK_ != 0) {
+        output.writeUInt32(5, pHBAILPKCFK_);
+      }
       if (isContentClosed_ != false) {
         output.writeBool(6, isContentClosed_);
       }
-      if (iKKMKCFOINJ_ != 0) {
-        output.writeUInt32(20000, iKKMKCFOINJ_);
-      }
-      if (contentFinishTime_ != 0) {
-        output.writeUInt32(20001, contentFinishTime_);
-      }
-      if (aBBFOLNPGNE_ != 0) {
-        output.writeUInt32(20002, aBBFOLNPGNE_);
-      }
-      if (weaponEnhanceLevel_ != 0) {
-        output.writeUInt32(20003, weaponEnhanceLevel_);
-      }
-      if (gNADEDJKAJM_ != 0) {
-        output.writeUInt32(20004, gNADEDJKAJM_);
+      if (oBLLGHLJLHH_ != 0) {
+        output.writeUInt32(7, oBLLGHLJLHH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -288,29 +288,29 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
             }
             size += 1 * count;
           }
+      if (gKPCNBPOBFK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, gKPCNBPOBFK_);
+      }
+      if (fPLKBNAFPNP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, fPLKBNAFPNP_);
+      }
+      if (jJOKMOLBIBJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, jJOKMOLBIBJ_);
+      }
+      if (pHBAILPKCFK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, pHBAILPKCFK_);
+      }
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isContentClosed_);
       }
-      if (iKKMKCFOINJ_ != 0) {
+      if (oBLLGHLJLHH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, iKKMKCFOINJ_);
-      }
-      if (contentFinishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, contentFinishTime_);
-      }
-      if (aBBFOLNPGNE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aBBFOLNPGNE_);
-      }
-      if (weaponEnhanceLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, weaponEnhanceLevel_);
-      }
-      if (gNADEDJKAJM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, gNADEDJKAJM_);
+          .computeUInt32Size(7, oBLLGHLJLHH_);
       }
       return size;
     }
@@ -338,18 +338,18 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
 
       if (!getChapterInfoListList()
           .equals(other.getChapterInfoListList())) return false;
-      if (getIKKMKCFOINJ()
-          != other.getIKKMKCFOINJ()) return false;
-      if (getContentFinishTime()
-          != other.getContentFinishTime()) return false;
-      if (getABBFOLNPGNE()
-          != other.getABBFOLNPGNE()) return false;
-      if (getWeaponEnhanceLevel()
-          != other.getWeaponEnhanceLevel()) return false;
+      if (getGKPCNBPOBFK()
+          != other.getGKPCNBPOBFK()) return false;
+      if (getFPLKBNAFPNP()
+          != other.getFPLKBNAFPNP()) return false;
+      if (getJJOKMOLBIBJ()
+          != other.getJJOKMOLBIBJ()) return false;
+      if (getPHBAILPKCFK()
+          != other.getPHBAILPKCFK()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
-      if (getGNADEDJKAJM()
-          != other.getGNADEDJKAJM()) return false;
+      if (getOBLLGHLJLHH()
+          != other.getOBLLGHLJLHH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -365,19 +365,19 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
         hash = (37 * hash) + CHAPTER_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChapterInfoListList().hashCode();
       }
-      hash = (37 * hash) + IKKMKCFOINJ_FIELD_NUMBER;
-      hash = (53 * hash) + getIKKMKCFOINJ();
-      hash = (37 * hash) + CONTENT_FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentFinishTime();
-      hash = (37 * hash) + ABBFOLNPGNE_FIELD_NUMBER;
-      hash = (53 * hash) + getABBFOLNPGNE();
-      hash = (37 * hash) + WEAPON_ENHANCE_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getWeaponEnhanceLevel();
+      hash = (37 * hash) + GKPCNBPOBFK_FIELD_NUMBER;
+      hash = (53 * hash) + getGKPCNBPOBFK();
+      hash = (37 * hash) + FPLKBNAFPNP_FIELD_NUMBER;
+      hash = (53 * hash) + getFPLKBNAFPNP();
+      hash = (37 * hash) + JJOKMOLBIBJ_FIELD_NUMBER;
+      hash = (53 * hash) + getJJOKMOLBIBJ();
+      hash = (37 * hash) + PHBAILPKCFK_FIELD_NUMBER;
+      hash = (53 * hash) + getPHBAILPKCFK();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + GNADEDJKAJM_FIELD_NUMBER;
-      hash = (53 * hash) + getGNADEDJKAJM();
+      hash = (37 * hash) + OBLLGHLJLHH_FIELD_NUMBER;
+      hash = (53 * hash) + getOBLLGHLJLHH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -516,12 +516,12 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
           chapterInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        iKKMKCFOINJ_ = 0;
-        contentFinishTime_ = 0;
-        aBBFOLNPGNE_ = 0;
-        weaponEnhanceLevel_ = 0;
+        gKPCNBPOBFK_ = 0;
+        fPLKBNAFPNP_ = 0;
+        jJOKMOLBIBJ_ = 0;
+        pHBAILPKCFK_ = 0;
         isContentClosed_ = false;
-        gNADEDJKAJM_ = 0;
+        oBLLGHLJLHH_ = 0;
         return this;
       }
 
@@ -569,22 +569,22 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.DragonSpineActivityDetailInfoOuterClass.DragonSpineActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.iKKMKCFOINJ_ = iKKMKCFOINJ_;
+          result.gKPCNBPOBFK_ = gKPCNBPOBFK_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.contentFinishTime_ = contentFinishTime_;
+          result.fPLKBNAFPNP_ = fPLKBNAFPNP_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aBBFOLNPGNE_ = aBBFOLNPGNE_;
+          result.jJOKMOLBIBJ_ = jJOKMOLBIBJ_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.weaponEnhanceLevel_ = weaponEnhanceLevel_;
+          result.pHBAILPKCFK_ = pHBAILPKCFK_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.gNADEDJKAJM_ = gNADEDJKAJM_;
+          result.oBLLGHLJLHH_ = oBLLGHLJLHH_;
         }
       }
 
@@ -626,23 +626,23 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
             }
           }
         }
-        if (other.getIKKMKCFOINJ() != 0) {
-          setIKKMKCFOINJ(other.getIKKMKCFOINJ());
+        if (other.getGKPCNBPOBFK() != 0) {
+          setGKPCNBPOBFK(other.getGKPCNBPOBFK());
         }
-        if (other.getContentFinishTime() != 0) {
-          setContentFinishTime(other.getContentFinishTime());
+        if (other.getFPLKBNAFPNP() != 0) {
+          setFPLKBNAFPNP(other.getFPLKBNAFPNP());
         }
-        if (other.getABBFOLNPGNE() != 0) {
-          setABBFOLNPGNE(other.getABBFOLNPGNE());
+        if (other.getJJOKMOLBIBJ() != 0) {
+          setJJOKMOLBIBJ(other.getJJOKMOLBIBJ());
         }
-        if (other.getWeaponEnhanceLevel() != 0) {
-          setWeaponEnhanceLevel(other.getWeaponEnhanceLevel());
+        if (other.getPHBAILPKCFK() != 0) {
+          setPHBAILPKCFK(other.getPHBAILPKCFK());
         }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
-        if (other.getGNADEDJKAJM() != 0) {
-          setGNADEDJKAJM(other.getGNADEDJKAJM());
+        if (other.getOBLLGHLJLHH() != 0) {
+          setOBLLGHLJLHH(other.getOBLLGHLJLHH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -681,36 +681,36 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
                 }
                 break;
               } // case 10
+              case 16: {
+                gKPCNBPOBFK_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                fPLKBNAFPNP_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                jJOKMOLBIBJ_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                pHBAILPKCFK_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 48: {
                 isContentClosed_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 160000: {
-                iKKMKCFOINJ_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                contentFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
-              case 160016: {
-                aBBFOLNPGNE_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160016
-              case 160024: {
-                weaponEnhanceLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160024
-              case 160032: {
-                gNADEDJKAJM_ = input.readUInt32();
+              case 56: {
+                oBLLGHLJLHH_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160032
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -962,130 +962,130 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
         return chapterInfoListBuilder_;
       }
 
-      private int iKKMKCFOINJ_ ;
+      private int gKPCNBPOBFK_ ;
       /**
-       * <code>uint32 IKKMKCFOINJ = 20000;</code>
-       * @return The iKKMKCFOINJ.
+       * <code>uint32 GKPCNBPOBFK = 2;</code>
+       * @return The gKPCNBPOBFK.
        */
       @java.lang.Override
-      public int getIKKMKCFOINJ() {
-        return iKKMKCFOINJ_;
+      public int getGKPCNBPOBFK() {
+        return gKPCNBPOBFK_;
       }
       /**
-       * <code>uint32 IKKMKCFOINJ = 20000;</code>
-       * @param value The iKKMKCFOINJ to set.
+       * <code>uint32 GKPCNBPOBFK = 2;</code>
+       * @param value The gKPCNBPOBFK to set.
        * @return This builder for chaining.
        */
-      public Builder setIKKMKCFOINJ(int value) {
+      public Builder setGKPCNBPOBFK(int value) {
 
-        iKKMKCFOINJ_ = value;
+        gKPCNBPOBFK_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IKKMKCFOINJ = 20000;</code>
+       * <code>uint32 GKPCNBPOBFK = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIKKMKCFOINJ() {
+      public Builder clearGKPCNBPOBFK() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        iKKMKCFOINJ_ = 0;
+        gKPCNBPOBFK_ = 0;
         onChanged();
         return this;
       }
 
-      private int contentFinishTime_ ;
+      private int fPLKBNAFPNP_ ;
       /**
-       * <code>uint32 content_finish_time = 20001;</code>
-       * @return The contentFinishTime.
+       * <code>uint32 FPLKBNAFPNP = 3;</code>
+       * @return The fPLKBNAFPNP.
        */
       @java.lang.Override
-      public int getContentFinishTime() {
-        return contentFinishTime_;
+      public int getFPLKBNAFPNP() {
+        return fPLKBNAFPNP_;
       }
       /**
-       * <code>uint32 content_finish_time = 20001;</code>
-       * @param value The contentFinishTime to set.
+       * <code>uint32 FPLKBNAFPNP = 3;</code>
+       * @param value The fPLKBNAFPNP to set.
        * @return This builder for chaining.
        */
-      public Builder setContentFinishTime(int value) {
+      public Builder setFPLKBNAFPNP(int value) {
 
-        contentFinishTime_ = value;
+        fPLKBNAFPNP_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 content_finish_time = 20001;</code>
+       * <code>uint32 FPLKBNAFPNP = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContentFinishTime() {
+      public Builder clearFPLKBNAFPNP() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        contentFinishTime_ = 0;
+        fPLKBNAFPNP_ = 0;
         onChanged();
         return this;
       }
 
-      private int aBBFOLNPGNE_ ;
+      private int jJOKMOLBIBJ_ ;
       /**
-       * <code>uint32 ABBFOLNPGNE = 20002;</code>
-       * @return The aBBFOLNPGNE.
+       * <code>uint32 JJOKMOLBIBJ = 4;</code>
+       * @return The jJOKMOLBIBJ.
        */
       @java.lang.Override
-      public int getABBFOLNPGNE() {
-        return aBBFOLNPGNE_;
+      public int getJJOKMOLBIBJ() {
+        return jJOKMOLBIBJ_;
       }
       /**
-       * <code>uint32 ABBFOLNPGNE = 20002;</code>
-       * @param value The aBBFOLNPGNE to set.
+       * <code>uint32 JJOKMOLBIBJ = 4;</code>
+       * @param value The jJOKMOLBIBJ to set.
        * @return This builder for chaining.
        */
-      public Builder setABBFOLNPGNE(int value) {
+      public Builder setJJOKMOLBIBJ(int value) {
 
-        aBBFOLNPGNE_ = value;
+        jJOKMOLBIBJ_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ABBFOLNPGNE = 20002;</code>
+       * <code>uint32 JJOKMOLBIBJ = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearABBFOLNPGNE() {
+      public Builder clearJJOKMOLBIBJ() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        aBBFOLNPGNE_ = 0;
+        jJOKMOLBIBJ_ = 0;
         onChanged();
         return this;
       }
 
-      private int weaponEnhanceLevel_ ;
+      private int pHBAILPKCFK_ ;
       /**
-       * <code>uint32 weapon_enhance_level = 20003;</code>
-       * @return The weaponEnhanceLevel.
+       * <code>uint32 PHBAILPKCFK = 5;</code>
+       * @return The pHBAILPKCFK.
        */
       @java.lang.Override
-      public int getWeaponEnhanceLevel() {
-        return weaponEnhanceLevel_;
+      public int getPHBAILPKCFK() {
+        return pHBAILPKCFK_;
       }
       /**
-       * <code>uint32 weapon_enhance_level = 20003;</code>
-       * @param value The weaponEnhanceLevel to set.
+       * <code>uint32 PHBAILPKCFK = 5;</code>
+       * @param value The pHBAILPKCFK to set.
        * @return This builder for chaining.
        */
-      public Builder setWeaponEnhanceLevel(int value) {
+      public Builder setPHBAILPKCFK(int value) {
 
-        weaponEnhanceLevel_ = value;
+        pHBAILPKCFK_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 weapon_enhance_level = 20003;</code>
+       * <code>uint32 PHBAILPKCFK = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWeaponEnhanceLevel() {
+      public Builder clearPHBAILPKCFK() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        weaponEnhanceLevel_ = 0;
+        pHBAILPKCFK_ = 0;
         onChanged();
         return this;
       }
@@ -1122,34 +1122,34 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private int gNADEDJKAJM_ ;
+      private int oBLLGHLJLHH_ ;
       /**
-       * <code>uint32 GNADEDJKAJM = 20004;</code>
-       * @return The gNADEDJKAJM.
+       * <code>uint32 OBLLGHLJLHH = 7;</code>
+       * @return The oBLLGHLJLHH.
        */
       @java.lang.Override
-      public int getGNADEDJKAJM() {
-        return gNADEDJKAJM_;
+      public int getOBLLGHLJLHH() {
+        return oBLLGHLJLHH_;
       }
       /**
-       * <code>uint32 GNADEDJKAJM = 20004;</code>
-       * @param value The gNADEDJKAJM to set.
+       * <code>uint32 OBLLGHLJLHH = 7;</code>
+       * @param value The oBLLGHLJLHH to set.
        * @return This builder for chaining.
        */
-      public Builder setGNADEDJKAJM(int value) {
+      public Builder setOBLLGHLJLHH(int value) {
 
-        gNADEDJKAJM_ = value;
+        oBLLGHLJLHH_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GNADEDJKAJM = 20004;</code>
+       * <code>uint32 OBLLGHLJLHH = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGNADEDJKAJM() {
+      public Builder clearOBLLGHLJLHH() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        gNADEDJKAJM_ = 0;
+        oBLLGHLJLHH_ = 0;
         onChanged();
         return this;
       }
@@ -1220,14 +1220,14 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#DragonSpineActivityDetailInfo.proto\032\034D" +
-      "ragonSpineChapterInfo.proto\"\362\001\n\035DragonSp" +
+      "ragonSpineChapterInfo.proto\"\327\001\n\035DragonSp" +
       "ineActivityDetailInfo\0222\n\021chapter_info_li" +
-      "st\030\001 \003(\0132\027.DragonSpineChapterInfo\022\025\n\013IKK" +
-      "MKCFOINJ\030\240\234\001 \001(\r\022\035\n\023content_finish_time\030" +
-      "\241\234\001 \001(\r\022\025\n\013ABBFOLNPGNE\030\242\234\001 \001(\r\022\036\n\024weapon" +
-      "_enhance_level\030\243\234\001 \001(\r\022\031\n\021is_content_clo" +
-      "sed\030\006 \001(\010\022\025\n\013GNADEDJKAJM\030\244\234\001 \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "st\030\001 \003(\0132\027.DragonSpineChapterInfo\022\023\n\013GKP" +
+      "CNBPOBFK\030\002 \001(\r\022\023\n\013FPLKBNAFPNP\030\003 \001(\r\022\023\n\013J" +
+      "JOKMOLBIBJ\030\004 \001(\r\022\023\n\013PHBAILPKCFK\030\005 \001(\r\022\031\n" +
+      "\021is_content_closed\030\006 \001(\010\022\023\n\013OBLLGHLJLHH\030" +
+      "\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1239,7 +1239,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
     internal_static_DragonSpineActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DragonSpineActivityDetailInfo_descriptor,
-        new java.lang.String[] { "ChapterInfoList", "IKKMKCFOINJ", "ContentFinishTime", "ABBFOLNPGNE", "WeaponEnhanceLevel", "IsContentClosed", "GNADEDJKAJM", });
+        new java.lang.String[] { "ChapterInfoList", "GKPCNBPOBFK", "FPLKBNAFPNP", "JJOKMOLBIBJ", "PHBAILPKCFK", "IsContentClosed", "OBLLGHLJLHH", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.getDescriptor();
   }

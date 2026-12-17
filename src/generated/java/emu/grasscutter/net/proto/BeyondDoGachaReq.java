@@ -37,77 +37,77 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
     int getGachaTimes();
 
     /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     * @return Whether the oAOMOMBCAFE field is set.
+     * <code>uint32 KLBNKBHCGFG = 3;</code>
+     * @return The kLBNKBHCGFG.
      */
-    boolean hasOAOMOMBCAFE();
-    /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     * @return The oAOMOMBCAFE.
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getOAOMOMBCAFE();
-    /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getOAOMOMBCAFEOrBuilder();
+    int getKLBNKBHCGFG();
 
     /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     * @return Whether the gIOPAIBKFCB field is set.
-     */
-    boolean hasGIOPAIBKFCB();
-    /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     * @return The gIOPAIBKFCB.
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getGIOPAIBKFCB();
-    /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGIOPAIBKFCBOrBuilder();
-
-    /**
-     * <code>uint32 _beyond_gacha_type = 11;</code>
+     * <code>uint32 _beyond_gacha_type = 4;</code>
      * @return The beyondGachaType.
      */
     int getBeyondGachaType();
 
     /**
-     * <code>uint32 verify_code = 12;</code>
-     * @return The verifyCode.
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     * @return Whether the dPPJDFNBCKC field is set.
      */
-    int getVerifyCode();
+    boolean hasDPPJDFNBCKC();
+    /**
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     * @return The dPPJDFNBCKC.
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getDPPJDFNBCKC();
+    /**
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getDPPJDFNBCKCOrBuilder();
 
     /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     * @return Whether the iGPFJLHLBJG field is set.
-     */
-    boolean hasIGPFJLHLBJG();
-    /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     * @return The iGPFJLHLBJG.
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIGPFJLHLBJG();
-    /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIGPFJLHLBJGOrBuilder();
-
-    /**
-     * <code>uint32 schedule_id = 14;</code>
+     * <code>uint32 schedule_id = 9;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 MJCAEJEEANO = 15;</code>
-     * @return The mJCAEJEEANO.
+     * <code>uint32 verify_code = 11;</code>
+     * @return The verifyCode.
      */
-    int getMJCAEJEEANO();
+    int getVerifyCode();
+
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     * @return Whether the jDIFLOOOGHI field is set.
+     */
+    boolean hasJDIFLOOOGHI();
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     * @return The jDIFLOOOGHI.
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJDIFLOOOGHI();
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJDIFLOOOGHIOrBuilder();
+
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     * @return Whether the jHEFEIPNBBO field is set.
+     */
+    boolean hasJHEFEIPNBBO();
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     * @return The jHEFEIPNBBO.
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJHEFEIPNBBO();
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJHEFEIPNBBOOrBuilder();
   }
   /**
    * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
+   * CmdId: 23518
    * </pre>
    *
    * Protobuf type {@code _BeyondDoGachaReq}
@@ -163,62 +163,21 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       return gachaTimes_;
     }
 
-    public static final int OAOMOMBCAFE_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam oAOMOMBCAFE_;
+    public static final int KLBNKBHCGFG_FIELD_NUMBER = 3;
+    private int kLBNKBHCGFG_ = 0;
     /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     * @return Whether the oAOMOMBCAFE field is set.
+     * <code>uint32 KLBNKBHCGFG = 3;</code>
+     * @return The kLBNKBHCGFG.
      */
     @java.lang.Override
-    public boolean hasOAOMOMBCAFE() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     * @return The oAOMOMBCAFE.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getOAOMOMBCAFE() {
-      return oAOMOMBCAFE_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : oAOMOMBCAFE_;
-    }
-    /**
-     * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getOAOMOMBCAFEOrBuilder() {
-      return oAOMOMBCAFE_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : oAOMOMBCAFE_;
+    public int getKLBNKBHCGFG() {
+      return kLBNKBHCGFG_;
     }
 
-    public static final int GIOPAIBKFCB_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam gIOPAIBKFCB_;
-    /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     * @return Whether the gIOPAIBKFCB field is set.
-     */
-    @java.lang.Override
-    public boolean hasGIOPAIBKFCB() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     * @return The gIOPAIBKFCB.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getGIOPAIBKFCB() {
-      return gIOPAIBKFCB_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : gIOPAIBKFCB_;
-    }
-    /**
-     * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGIOPAIBKFCBOrBuilder() {
-      return gIOPAIBKFCB_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : gIOPAIBKFCB_;
-    }
-
-    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 11;
+    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 4;
     private int BeyondGachaType_ = 0;
     /**
-     * <code>uint32 _beyond_gacha_type = 11;</code>
+     * <code>uint32 _beyond_gacha_type = 4;</code>
      * @return The beyondGachaType.
      */
     @java.lang.Override
@@ -226,47 +185,36 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       return BeyondGachaType_;
     }
 
-    public static final int VERIFY_CODE_FIELD_NUMBER = 12;
-    private int verifyCode_ = 0;
+    public static final int DPPJDFNBCKC_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam dPPJDFNBCKC_;
     /**
-     * <code>uint32 verify_code = 12;</code>
-     * @return The verifyCode.
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     * @return Whether the dPPJDFNBCKC field is set.
      */
     @java.lang.Override
-    public int getVerifyCode() {
-      return verifyCode_;
+    public boolean hasDPPJDFNBCKC() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     * @return The dPPJDFNBCKC.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getDPPJDFNBCKC() {
+      return dPPJDFNBCKC_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : dPPJDFNBCKC_;
+    }
+    /**
+     * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getDPPJDFNBCKCOrBuilder() {
+      return dPPJDFNBCKC_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : dPPJDFNBCKC_;
     }
 
-    public static final int IGPFJLHLBJG_FIELD_NUMBER = 13;
-    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam iGPFJLHLBJG_;
-    /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     * @return Whether the iGPFJLHLBJG field is set.
-     */
-    @java.lang.Override
-    public boolean hasIGPFJLHLBJG() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     * @return The iGPFJLHLBJG.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIGPFJLHLBJG() {
-      return iGPFJLHLBJG_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : iGPFJLHLBJG_;
-    }
-    /**
-     * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIGPFJLHLBJGOrBuilder() {
-      return iGPFJLHLBJG_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : iGPFJLHLBJG_;
-    }
-
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 9;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 14;</code>
+     * <code>uint32 schedule_id = 9;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -274,15 +222,67 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       return scheduleId_;
     }
 
-    public static final int MJCAEJEEANO_FIELD_NUMBER = 15;
-    private int mJCAEJEEANO_ = 0;
+    public static final int VERIFY_CODE_FIELD_NUMBER = 11;
+    private int verifyCode_ = 0;
     /**
-     * <code>uint32 MJCAEJEEANO = 15;</code>
-     * @return The mJCAEJEEANO.
+     * <code>uint32 verify_code = 11;</code>
+     * @return The verifyCode.
      */
     @java.lang.Override
-    public int getMJCAEJEEANO() {
-      return mJCAEJEEANO_;
+    public int getVerifyCode() {
+      return verifyCode_;
+    }
+
+    public static final int JDIFLOOOGHI_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam jDIFLOOOGHI_;
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     * @return Whether the jDIFLOOOGHI field is set.
+     */
+    @java.lang.Override
+    public boolean hasJDIFLOOOGHI() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     * @return The jDIFLOOOGHI.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJDIFLOOOGHI() {
+      return jDIFLOOOGHI_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jDIFLOOOGHI_;
+    }
+    /**
+     * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJDIFLOOOGHIOrBuilder() {
+      return jDIFLOOOGHI_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jDIFLOOOGHI_;
+    }
+
+    public static final int JHEFEIPNBBO_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam jHEFEIPNBBO_;
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     * @return Whether the jHEFEIPNBBO field is set.
+     */
+    @java.lang.Override
+    public boolean hasJHEFEIPNBBO() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     * @return The jHEFEIPNBBO.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJHEFEIPNBBO() {
+      return jHEFEIPNBBO_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jHEFEIPNBBO_;
+    }
+    /**
+     * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJHEFEIPNBBOOrBuilder() {
+      return jHEFEIPNBBO_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jHEFEIPNBBO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -302,26 +302,26 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       if (gachaTimes_ != 0) {
         output.writeUInt32(1, gachaTimes_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getOAOMOMBCAFE());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getGIOPAIBKFCB());
+      if (kLBNKBHCGFG_ != 0) {
+        output.writeUInt32(3, kLBNKBHCGFG_);
       }
       if (BeyondGachaType_ != 0) {
-        output.writeUInt32(11, BeyondGachaType_);
+        output.writeUInt32(4, BeyondGachaType_);
       }
-      if (verifyCode_ != 0) {
-        output.writeUInt32(12, verifyCode_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(13, getIGPFJLHLBJG());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(6, getDPPJDFNBCKC());
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(14, scheduleId_);
+        output.writeUInt32(9, scheduleId_);
       }
-      if (mJCAEJEEANO_ != 0) {
-        output.writeUInt32(15, mJCAEJEEANO_);
+      if (verifyCode_ != 0) {
+        output.writeUInt32(11, verifyCode_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(14, getJDIFLOOOGHI());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(15, getJHEFEIPNBBO());
       }
       getUnknownFields().writeTo(output);
     }
@@ -331,33 +331,33 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, gachaTimes_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (kLBNKBHCGFG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getOAOMOMBCAFE());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getGIOPAIBKFCB());
+          .computeUInt32Size(3, kLBNKBHCGFG_);
       }
       if (BeyondGachaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BeyondGachaType_);
+          .computeUInt32Size(4, BeyondGachaType_);
       }
-      if (verifyCode_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, verifyCode_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getIGPFJLHLBJG());
+          .computeMessageSize(6, getDPPJDFNBCKC());
       }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, scheduleId_);
+          .computeUInt32Size(9, scheduleId_);
       }
-      if (mJCAEJEEANO_ != 0) {
+      if (verifyCode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, mJCAEJEEANO_);
+          .computeUInt32Size(11, verifyCode_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getJDIFLOOOGHI());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getJHEFEIPNBBO());
       }
       return size;
     }
@@ -385,29 +385,29 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
 
       if (getGachaTimes()
           != other.getGachaTimes()) return false;
-      if (hasOAOMOMBCAFE() != other.hasOAOMOMBCAFE()) return false;
-      if (hasOAOMOMBCAFE()) {
-        if (!getOAOMOMBCAFE()
-            .equals(other.getOAOMOMBCAFE())) return false;
-      }
-      if (hasGIOPAIBKFCB() != other.hasGIOPAIBKFCB()) return false;
-      if (hasGIOPAIBKFCB()) {
-        if (!getGIOPAIBKFCB()
-            .equals(other.getGIOPAIBKFCB())) return false;
-      }
+      if (getKLBNKBHCGFG()
+          != other.getKLBNKBHCGFG()) return false;
       if (getBeyondGachaType()
           != other.getBeyondGachaType()) return false;
-      if (getVerifyCode()
-          != other.getVerifyCode()) return false;
-      if (hasIGPFJLHLBJG() != other.hasIGPFJLHLBJG()) return false;
-      if (hasIGPFJLHLBJG()) {
-        if (!getIGPFJLHLBJG()
-            .equals(other.getIGPFJLHLBJG())) return false;
+      if (hasDPPJDFNBCKC() != other.hasDPPJDFNBCKC()) return false;
+      if (hasDPPJDFNBCKC()) {
+        if (!getDPPJDFNBCKC()
+            .equals(other.getDPPJDFNBCKC())) return false;
       }
       if (getScheduleId()
           != other.getScheduleId()) return false;
-      if (getMJCAEJEEANO()
-          != other.getMJCAEJEEANO()) return false;
+      if (getVerifyCode()
+          != other.getVerifyCode()) return false;
+      if (hasJDIFLOOOGHI() != other.hasJDIFLOOOGHI()) return false;
+      if (hasJDIFLOOOGHI()) {
+        if (!getJDIFLOOOGHI()
+            .equals(other.getJDIFLOOOGHI())) return false;
+      }
+      if (hasJHEFEIPNBBO() != other.hasJHEFEIPNBBO()) return false;
+      if (hasJHEFEIPNBBO()) {
+        if (!getJHEFEIPNBBO()
+            .equals(other.getJHEFEIPNBBO())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -421,26 +421,26 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + GACHA_TIMES_FIELD_NUMBER;
       hash = (53 * hash) + getGachaTimes();
-      if (hasOAOMOMBCAFE()) {
-        hash = (37 * hash) + OAOMOMBCAFE_FIELD_NUMBER;
-        hash = (53 * hash) + getOAOMOMBCAFE().hashCode();
-      }
-      if (hasGIOPAIBKFCB()) {
-        hash = (37 * hash) + GIOPAIBKFCB_FIELD_NUMBER;
-        hash = (53 * hash) + getGIOPAIBKFCB().hashCode();
-      }
+      hash = (37 * hash) + KLBNKBHCGFG_FIELD_NUMBER;
+      hash = (53 * hash) + getKLBNKBHCGFG();
       hash = (37 * hash) + _BEYOND_GACHA_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getBeyondGachaType();
-      hash = (37 * hash) + VERIFY_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getVerifyCode();
-      if (hasIGPFJLHLBJG()) {
-        hash = (37 * hash) + IGPFJLHLBJG_FIELD_NUMBER;
-        hash = (53 * hash) + getIGPFJLHLBJG().hashCode();
+      if (hasDPPJDFNBCKC()) {
+        hash = (37 * hash) + DPPJDFNBCKC_FIELD_NUMBER;
+        hash = (53 * hash) + getDPPJDFNBCKC().hashCode();
       }
       hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getScheduleId();
-      hash = (37 * hash) + MJCAEJEEANO_FIELD_NUMBER;
-      hash = (53 * hash) + getMJCAEJEEANO();
+      hash = (37 * hash) + VERIFY_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getVerifyCode();
+      if (hasJDIFLOOOGHI()) {
+        hash = (37 * hash) + JDIFLOOOGHI_FIELD_NUMBER;
+        hash = (53 * hash) + getJDIFLOOOGHI().hashCode();
+      }
+      if (hasJHEFEIPNBBO()) {
+        hash = (37 * hash) + JHEFEIPNBBO_FIELD_NUMBER;
+        hash = (53 * hash) + getJHEFEIPNBBO().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -540,7 +540,7 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
+     * CmdId: 23518
      * </pre>
      *
      * Protobuf type {@code _BeyondDoGachaReq}
@@ -575,9 +575,9 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetOAOMOMBCAFEFieldBuilder();
-          internalGetGIOPAIBKFCBFieldBuilder();
-          internalGetIGPFJLHLBJGFieldBuilder();
+          internalGetDPPJDFNBCKCFieldBuilder();
+          internalGetJDIFLOOOGHIFieldBuilder();
+          internalGetJHEFEIPNBBOFieldBuilder();
         }
       }
       @java.lang.Override
@@ -585,25 +585,25 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         super.clear();
         bitField0_ = 0;
         gachaTimes_ = 0;
-        oAOMOMBCAFE_ = null;
-        if (oAOMOMBCAFEBuilder_ != null) {
-          oAOMOMBCAFEBuilder_.dispose();
-          oAOMOMBCAFEBuilder_ = null;
-        }
-        gIOPAIBKFCB_ = null;
-        if (gIOPAIBKFCBBuilder_ != null) {
-          gIOPAIBKFCBBuilder_.dispose();
-          gIOPAIBKFCBBuilder_ = null;
-        }
+        kLBNKBHCGFG_ = 0;
         BeyondGachaType_ = 0;
-        verifyCode_ = 0;
-        iGPFJLHLBJG_ = null;
-        if (iGPFJLHLBJGBuilder_ != null) {
-          iGPFJLHLBJGBuilder_.dispose();
-          iGPFJLHLBJGBuilder_ = null;
+        dPPJDFNBCKC_ = null;
+        if (dPPJDFNBCKCBuilder_ != null) {
+          dPPJDFNBCKCBuilder_.dispose();
+          dPPJDFNBCKCBuilder_ = null;
         }
         scheduleId_ = 0;
-        mJCAEJEEANO_ = 0;
+        verifyCode_ = 0;
+        jDIFLOOOGHI_ = null;
+        if (jDIFLOOOGHIBuilder_ != null) {
+          jDIFLOOOGHIBuilder_.dispose();
+          jDIFLOOOGHIBuilder_ = null;
+        }
+        jHEFEIPNBBO_ = null;
+        if (jHEFEIPNBBOBuilder_ != null) {
+          jHEFEIPNBBOBuilder_.dispose();
+          jHEFEIPNBBOBuilder_ = null;
+        }
         return this;
       }
 
@@ -640,36 +640,36 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.gachaTimes_ = gachaTimes_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oAOMOMBCAFE_ = oAOMOMBCAFEBuilder_ == null
-              ? oAOMOMBCAFE_
-              : oAOMOMBCAFEBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.kLBNKBHCGFG_ = kLBNKBHCGFG_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gIOPAIBKFCB_ = gIOPAIBKFCBBuilder_ == null
-              ? gIOPAIBKFCB_
-              : gIOPAIBKFCBBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.BeyondGachaType_ = BeyondGachaType_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.dPPJDFNBCKC_ = dPPJDFNBCKCBuilder_ == null
+              ? dPPJDFNBCKC_
+              : dPPJDFNBCKCBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.verifyCode_ = verifyCode_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.iGPFJLHLBJG_ = iGPFJLHLBJGBuilder_ == null
-              ? iGPFJLHLBJG_
-              : iGPFJLHLBJGBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.scheduleId_ = scheduleId_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.verifyCode_ = verifyCode_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.jDIFLOOOGHI_ = jDIFLOOOGHIBuilder_ == null
+              ? jDIFLOOOGHI_
+              : jDIFLOOOGHIBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.mJCAEJEEANO_ = mJCAEJEEANO_;
+          result.jHEFEIPNBBO_ = jHEFEIPNBBOBuilder_ == null
+              ? jHEFEIPNBBO_
+              : jHEFEIPNBBOBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -689,26 +689,26 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         if (other.getGachaTimes() != 0) {
           setGachaTimes(other.getGachaTimes());
         }
-        if (other.hasOAOMOMBCAFE()) {
-          mergeOAOMOMBCAFE(other.getOAOMOMBCAFE());
-        }
-        if (other.hasGIOPAIBKFCB()) {
-          mergeGIOPAIBKFCB(other.getGIOPAIBKFCB());
+        if (other.getKLBNKBHCGFG() != 0) {
+          setKLBNKBHCGFG(other.getKLBNKBHCGFG());
         }
         if (other.getBeyondGachaType() != 0) {
           setBeyondGachaType(other.getBeyondGachaType());
         }
-        if (other.getVerifyCode() != 0) {
-          setVerifyCode(other.getVerifyCode());
-        }
-        if (other.hasIGPFJLHLBJG()) {
-          mergeIGPFJLHLBJG(other.getIGPFJLHLBJG());
+        if (other.hasDPPJDFNBCKC()) {
+          mergeDPPJDFNBCKC(other.getDPPJDFNBCKC());
         }
         if (other.getScheduleId() != 0) {
           setScheduleId(other.getScheduleId());
         }
-        if (other.getMJCAEJEEANO() != 0) {
-          setMJCAEJEEANO(other.getMJCAEJEEANO());
+        if (other.getVerifyCode() != 0) {
+          setVerifyCode(other.getVerifyCode());
+        }
+        if (other.hasJDIFLOOOGHI()) {
+          mergeJDIFLOOOGHI(other.getJDIFLOOOGHI());
+        }
+        if (other.hasJHEFEIPNBBO()) {
+          mergeJHEFEIPNBBO(other.getJHEFEIPNBBO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -739,47 +739,47 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 18: {
-                input.readMessage(
-                    internalGetOAOMOMBCAFEFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 24: {
+                kLBNKBHCGFG_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 26: {
-                input.readMessage(
-                    internalGetGIOPAIBKFCBFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 24
+              case 32: {
+                BeyondGachaType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 88: {
-                BeyondGachaType_ = input.readUInt32();
+              } // case 32
+              case 50: {
+                input.readMessage(
+                    internalGetDPPJDFNBCKCFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 88
-              case 96: {
-                verifyCode_ = input.readUInt32();
+              } // case 50
+              case 72: {
+                scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 106: {
-                input.readMessage(
-                    internalGetIGPFJLHLBJGFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 72
+              case 88: {
+                verifyCode_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 106
-              case 112: {
-                scheduleId_ = input.readUInt32();
+              } // case 88
+              case 114: {
+                input.readMessage(
+                    internalGetJDIFLOOOGHIFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 112
-              case 120: {
-                mJCAEJEEANO_ = input.readUInt32();
+              } // case 114
+              case 122: {
+                input.readMessage(
+                    internalGetJHEFEIPNBBOFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 120
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -829,247 +829,41 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam oAOMOMBCAFE_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> oAOMOMBCAFEBuilder_;
+      private int kLBNKBHCGFG_ ;
       /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       * @return Whether the oAOMOMBCAFE field is set.
+       * <code>uint32 KLBNKBHCGFG = 3;</code>
+       * @return The kLBNKBHCGFG.
        */
-      public boolean hasOAOMOMBCAFE() {
-        return ((bitField0_ & 0x00000002) != 0);
+      @java.lang.Override
+      public int getKLBNKBHCGFG() {
+        return kLBNKBHCGFG_;
       }
       /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       * @return The oAOMOMBCAFE.
+       * <code>uint32 KLBNKBHCGFG = 3;</code>
+       * @param value The kLBNKBHCGFG to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getOAOMOMBCAFE() {
-        if (oAOMOMBCAFEBuilder_ == null) {
-          return oAOMOMBCAFE_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : oAOMOMBCAFE_;
-        } else {
-          return oAOMOMBCAFEBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public Builder setOAOMOMBCAFE(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (oAOMOMBCAFEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          oAOMOMBCAFE_ = value;
-        } else {
-          oAOMOMBCAFEBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public Builder setOAOMOMBCAFE(
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (oAOMOMBCAFEBuilder_ == null) {
-          oAOMOMBCAFE_ = builderForValue.build();
-        } else {
-          oAOMOMBCAFEBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public Builder mergeOAOMOMBCAFE(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (oAOMOMBCAFEBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            oAOMOMBCAFE_ != null &&
-            oAOMOMBCAFE_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
-            getOAOMOMBCAFEBuilder().mergeFrom(value);
-          } else {
-            oAOMOMBCAFE_ = value;
-          }
-        } else {
-          oAOMOMBCAFEBuilder_.mergeFrom(value);
-        }
-        if (oAOMOMBCAFE_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public Builder clearOAOMOMBCAFE() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        oAOMOMBCAFE_ = null;
-        if (oAOMOMBCAFEBuilder_ != null) {
-          oAOMOMBCAFEBuilder_.dispose();
-          oAOMOMBCAFEBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getOAOMOMBCAFEBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetOAOMOMBCAFEFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getOAOMOMBCAFEOrBuilder() {
-        if (oAOMOMBCAFEBuilder_ != null) {
-          return oAOMOMBCAFEBuilder_.getMessageOrBuilder();
-        } else {
-          return oAOMOMBCAFE_ == null ?
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : oAOMOMBCAFE_;
-        }
-      }
-      /**
-       * <code>.ItemParam OAOMOMBCAFE = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-          internalGetOAOMOMBCAFEFieldBuilder() {
-        if (oAOMOMBCAFEBuilder_ == null) {
-          oAOMOMBCAFEBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
-                  getOAOMOMBCAFE(),
-                  getParentForChildren(),
-                  isClean());
-          oAOMOMBCAFE_ = null;
-        }
-        return oAOMOMBCAFEBuilder_;
-      }
+      public Builder setKLBNKBHCGFG(int value) {
 
-      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam gIOPAIBKFCB_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> gIOPAIBKFCBBuilder_;
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       * @return Whether the gIOPAIBKFCB field is set.
-       */
-      public boolean hasGIOPAIBKFCB() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       * @return The gIOPAIBKFCB.
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getGIOPAIBKFCB() {
-        if (gIOPAIBKFCBBuilder_ == null) {
-          return gIOPAIBKFCB_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : gIOPAIBKFCB_;
-        } else {
-          return gIOPAIBKFCBBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      public Builder setGIOPAIBKFCB(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (gIOPAIBKFCBBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          gIOPAIBKFCB_ = value;
-        } else {
-          gIOPAIBKFCBBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
+        kLBNKBHCGFG_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
+       * <code>uint32 KLBNKBHCGFG = 3;</code>
+       * @return This builder for chaining.
        */
-      public Builder setGIOPAIBKFCB(
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (gIOPAIBKFCBBuilder_ == null) {
-          gIOPAIBKFCB_ = builderForValue.build();
-        } else {
-          gIOPAIBKFCBBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
+      public Builder clearKLBNKBHCGFG() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        kLBNKBHCGFG_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      public Builder mergeGIOPAIBKFCB(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (gIOPAIBKFCBBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            gIOPAIBKFCB_ != null &&
-            gIOPAIBKFCB_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
-            getGIOPAIBKFCBBuilder().mergeFrom(value);
-          } else {
-            gIOPAIBKFCB_ = value;
-          }
-        } else {
-          gIOPAIBKFCBBuilder_.mergeFrom(value);
-        }
-        if (gIOPAIBKFCB_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      public Builder clearGIOPAIBKFCB() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        gIOPAIBKFCB_ = null;
-        if (gIOPAIBKFCBBuilder_ != null) {
-          gIOPAIBKFCBBuilder_.dispose();
-          gIOPAIBKFCBBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getGIOPAIBKFCBBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetGIOPAIBKFCBFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGIOPAIBKFCBOrBuilder() {
-        if (gIOPAIBKFCBBuilder_ != null) {
-          return gIOPAIBKFCBBuilder_.getMessageOrBuilder();
-        } else {
-          return gIOPAIBKFCB_ == null ?
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : gIOPAIBKFCB_;
-        }
-      }
-      /**
-       * <code>.ItemParam GIOPAIBKFCB = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-          internalGetGIOPAIBKFCBFieldBuilder() {
-        if (gIOPAIBKFCBBuilder_ == null) {
-          gIOPAIBKFCBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
-                  getGIOPAIBKFCB(),
-                  getParentForChildren(),
-                  isClean());
-          gIOPAIBKFCB_ = null;
-        }
-        return gIOPAIBKFCBBuilder_;
       }
 
       private int BeyondGachaType_ ;
       /**
-       * <code>uint32 _beyond_gacha_type = 11;</code>
+       * <code>uint32 _beyond_gacha_type = 4;</code>
        * @return The beyondGachaType.
        */
       @java.lang.Override
@@ -1077,182 +871,150 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         return BeyondGachaType_;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 11;</code>
+       * <code>uint32 _beyond_gacha_type = 4;</code>
        * @param value The beyondGachaType to set.
        * @return This builder for chaining.
        */
       public Builder setBeyondGachaType(int value) {
 
         BeyondGachaType_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 11;</code>
+       * <code>uint32 _beyond_gacha_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeyondGachaType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         BeyondGachaType_ = 0;
         onChanged();
         return this;
       }
 
-      private int verifyCode_ ;
-      /**
-       * <code>uint32 verify_code = 12;</code>
-       * @return The verifyCode.
-       */
-      @java.lang.Override
-      public int getVerifyCode() {
-        return verifyCode_;
-      }
-      /**
-       * <code>uint32 verify_code = 12;</code>
-       * @param value The verifyCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVerifyCode(int value) {
-
-        verifyCode_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 verify_code = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVerifyCode() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        verifyCode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam iGPFJLHLBJG_;
+      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam dPPJDFNBCKC_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> iGPFJLHLBJGBuilder_;
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> dPPJDFNBCKCBuilder_;
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-       * @return Whether the iGPFJLHLBJG field is set.
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+       * @return Whether the dPPJDFNBCKC field is set.
        */
-      public boolean hasIGPFJLHLBJG() {
-        return ((bitField0_ & 0x00000020) != 0);
+      public boolean hasDPPJDFNBCKC() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
-       * @return The iGPFJLHLBJG.
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
+       * @return The dPPJDFNBCKC.
        */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIGPFJLHLBJG() {
-        if (iGPFJLHLBJGBuilder_ == null) {
-          return iGPFJLHLBJG_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : iGPFJLHLBJG_;
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getDPPJDFNBCKC() {
+        if (dPPJDFNBCKCBuilder_ == null) {
+          return dPPJDFNBCKC_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : dPPJDFNBCKC_;
         } else {
-          return iGPFJLHLBJGBuilder_.getMessage();
+          return dPPJDFNBCKCBuilder_.getMessage();
         }
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public Builder setIGPFJLHLBJG(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (iGPFJLHLBJGBuilder_ == null) {
+      public Builder setDPPJDFNBCKC(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (dPPJDFNBCKCBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          iGPFJLHLBJG_ = value;
+          dPPJDFNBCKC_ = value;
         } else {
-          iGPFJLHLBJGBuilder_.setMessage(value);
+          dPPJDFNBCKCBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public Builder setIGPFJLHLBJG(
+      public Builder setDPPJDFNBCKC(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (iGPFJLHLBJGBuilder_ == null) {
-          iGPFJLHLBJG_ = builderForValue.build();
+        if (dPPJDFNBCKCBuilder_ == null) {
+          dPPJDFNBCKC_ = builderForValue.build();
         } else {
-          iGPFJLHLBJGBuilder_.setMessage(builderForValue.build());
+          dPPJDFNBCKCBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public Builder mergeIGPFJLHLBJG(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (iGPFJLHLBJGBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            iGPFJLHLBJG_ != null &&
-            iGPFJLHLBJG_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
-            getIGPFJLHLBJGBuilder().mergeFrom(value);
+      public Builder mergeDPPJDFNBCKC(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (dPPJDFNBCKCBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            dPPJDFNBCKC_ != null &&
+            dPPJDFNBCKC_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
+            getDPPJDFNBCKCBuilder().mergeFrom(value);
           } else {
-            iGPFJLHLBJG_ = value;
+            dPPJDFNBCKC_ = value;
           }
         } else {
-          iGPFJLHLBJGBuilder_.mergeFrom(value);
+          dPPJDFNBCKCBuilder_.mergeFrom(value);
         }
-        if (iGPFJLHLBJG_ != null) {
-          bitField0_ |= 0x00000020;
+        if (dPPJDFNBCKC_ != null) {
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public Builder clearIGPFJLHLBJG() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        iGPFJLHLBJG_ = null;
-        if (iGPFJLHLBJGBuilder_ != null) {
-          iGPFJLHLBJGBuilder_.dispose();
-          iGPFJLHLBJGBuilder_ = null;
+      public Builder clearDPPJDFNBCKC() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        dPPJDFNBCKC_ = null;
+        if (dPPJDFNBCKCBuilder_ != null) {
+          dPPJDFNBCKCBuilder_.dispose();
+          dPPJDFNBCKCBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getIGPFJLHLBJGBuilder() {
-        bitField0_ |= 0x00000020;
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getDPPJDFNBCKCBuilder() {
+        bitField0_ |= 0x00000008;
         onChanged();
-        return internalGetIGPFJLHLBJGFieldBuilder().getBuilder();
+        return internalGetDPPJDFNBCKCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIGPFJLHLBJGOrBuilder() {
-        if (iGPFJLHLBJGBuilder_ != null) {
-          return iGPFJLHLBJGBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getDPPJDFNBCKCOrBuilder() {
+        if (dPPJDFNBCKCBuilder_ != null) {
+          return dPPJDFNBCKCBuilder_.getMessageOrBuilder();
         } else {
-          return iGPFJLHLBJG_ == null ?
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : iGPFJLHLBJG_;
+          return dPPJDFNBCKC_ == null ?
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : dPPJDFNBCKC_;
         }
       }
       /**
-       * <code>.ItemParam IGPFJLHLBJG = 13;</code>
+       * <code>.ItemParam DPPJDFNBCKC = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-          internalGetIGPFJLHLBJGFieldBuilder() {
-        if (iGPFJLHLBJGBuilder_ == null) {
-          iGPFJLHLBJGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetDPPJDFNBCKCFieldBuilder() {
+        if (dPPJDFNBCKCBuilder_ == null) {
+          dPPJDFNBCKCBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
-                  getIGPFJLHLBJG(),
+                  getDPPJDFNBCKC(),
                   getParentForChildren(),
                   isClean());
-          iGPFJLHLBJG_ = null;
+          dPPJDFNBCKC_ = null;
         }
-        return iGPFJLHLBJGBuilder_;
+        return dPPJDFNBCKCBuilder_;
       }
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 14;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -1260,58 +1022,296 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 14;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
       public Builder setScheduleId(int value) {
 
         scheduleId_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 14;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000010);
         scheduleId_ = 0;
         onChanged();
         return this;
       }
 
-      private int mJCAEJEEANO_ ;
+      private int verifyCode_ ;
       /**
-       * <code>uint32 MJCAEJEEANO = 15;</code>
-       * @return The mJCAEJEEANO.
+       * <code>uint32 verify_code = 11;</code>
+       * @return The verifyCode.
        */
       @java.lang.Override
-      public int getMJCAEJEEANO() {
-        return mJCAEJEEANO_;
+      public int getVerifyCode() {
+        return verifyCode_;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 15;</code>
-       * @param value The mJCAEJEEANO to set.
+       * <code>uint32 verify_code = 11;</code>
+       * @param value The verifyCode to set.
        * @return This builder for chaining.
        */
-      public Builder setMJCAEJEEANO(int value) {
+      public Builder setVerifyCode(int value) {
 
-        mJCAEJEEANO_ = value;
+        verifyCode_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 verify_code = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVerifyCode() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        verifyCode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam jDIFLOOOGHI_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> jDIFLOOOGHIBuilder_;
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       * @return Whether the jDIFLOOOGHI field is set.
+       */
+      public boolean hasJDIFLOOOGHI() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       * @return The jDIFLOOOGHI.
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJDIFLOOOGHI() {
+        if (jDIFLOOOGHIBuilder_ == null) {
+          return jDIFLOOOGHI_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jDIFLOOOGHI_;
+        } else {
+          return jDIFLOOOGHIBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public Builder setJDIFLOOOGHI(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (jDIFLOOOGHIBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          jDIFLOOOGHI_ = value;
+        } else {
+          jDIFLOOOGHIBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public Builder setJDIFLOOOGHI(
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (jDIFLOOOGHIBuilder_ == null) {
+          jDIFLOOOGHI_ = builderForValue.build();
+        } else {
+          jDIFLOOOGHIBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public Builder mergeJDIFLOOOGHI(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (jDIFLOOOGHIBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            jDIFLOOOGHI_ != null &&
+            jDIFLOOOGHI_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
+            getJDIFLOOOGHIBuilder().mergeFrom(value);
+          } else {
+            jDIFLOOOGHI_ = value;
+          }
+        } else {
+          jDIFLOOOGHIBuilder_.mergeFrom(value);
+        }
+        if (jDIFLOOOGHI_ != null) {
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public Builder clearJDIFLOOOGHI() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        jDIFLOOOGHI_ = null;
+        if (jDIFLOOOGHIBuilder_ != null) {
+          jDIFLOOOGHIBuilder_.dispose();
+          jDIFLOOOGHIBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getJDIFLOOOGHIBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return internalGetJDIFLOOOGHIFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJDIFLOOOGHIOrBuilder() {
+        if (jDIFLOOOGHIBuilder_ != null) {
+          return jDIFLOOOGHIBuilder_.getMessageOrBuilder();
+        } else {
+          return jDIFLOOOGHI_ == null ?
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jDIFLOOOGHI_;
+        }
+      }
+      /**
+       * <code>.ItemParam JDIFLOOOGHI = 14;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+          internalGetJDIFLOOOGHIFieldBuilder() {
+        if (jDIFLOOOGHIBuilder_ == null) {
+          jDIFLOOOGHIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
+                  getJDIFLOOOGHI(),
+                  getParentForChildren(),
+                  isClean());
+          jDIFLOOOGHI_ = null;
+        }
+        return jDIFLOOOGHIBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam jHEFEIPNBBO_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> jHEFEIPNBBOBuilder_;
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       * @return Whether the jHEFEIPNBBO field is set.
+       */
+      public boolean hasJHEFEIPNBBO() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       * @return The jHEFEIPNBBO.
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getJHEFEIPNBBO() {
+        if (jHEFEIPNBBOBuilder_ == null) {
+          return jHEFEIPNBBO_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jHEFEIPNBBO_;
+        } else {
+          return jHEFEIPNBBOBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      public Builder setJHEFEIPNBBO(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (jHEFEIPNBBOBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          jHEFEIPNBBO_ = value;
+        } else {
+          jHEFEIPNBBOBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 15;</code>
-       * @return This builder for chaining.
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
        */
-      public Builder clearMJCAEJEEANO() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        mJCAEJEEANO_ = 0;
+      public Builder setJHEFEIPNBBO(
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (jHEFEIPNBBOBuilder_ == null) {
+          jHEFEIPNBBO_ = builderForValue.build();
+        } else {
+          jHEFEIPNBBOBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      public Builder mergeJHEFEIPNBBO(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (jHEFEIPNBBOBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            jHEFEIPNBBO_ != null &&
+            jHEFEIPNBBO_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
+            getJHEFEIPNBBOBuilder().mergeFrom(value);
+          } else {
+            jHEFEIPNBBO_ = value;
+          }
+        } else {
+          jHEFEIPNBBOBuilder_.mergeFrom(value);
+        }
+        if (jHEFEIPNBBO_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      public Builder clearJHEFEIPNBBO() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        jHEFEIPNBBO_ = null;
+        if (jHEFEIPNBBOBuilder_ != null) {
+          jHEFEIPNBBOBuilder_.dispose();
+          jHEFEIPNBBOBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getJHEFEIPNBBOBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetJHEFEIPNBBOFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getJHEFEIPNBBOOrBuilder() {
+        if (jHEFEIPNBBOBuilder_ != null) {
+          return jHEFEIPNBBOBuilder_.getMessageOrBuilder();
+        } else {
+          return jHEFEIPNBBO_ == null ?
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : jHEFEIPNBBO_;
+        }
+      }
+      /**
+       * <code>.ItemParam JHEFEIPNBBO = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+          internalGetJHEFEIPNBBOFieldBuilder() {
+        if (jHEFEIPNBBOBuilder_ == null) {
+          jHEFEIPNBBOBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
+                  getJHEFEIPNBBO(),
+                  getParentForChildren(),
+                  isClean());
+          jHEFEIPNBBO_ = null;
+        }
+        return jHEFEIPNBBOBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondDoGachaReq)
@@ -1381,11 +1381,11 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\027_BeyondDoGachaReq.proto\032\017ItemParam.pro" +
       "to\"\346\001\n\021_BeyondDoGachaReq\022\023\n\013gacha_times\030" +
-      "\001 \001(\r\022\037\n\013OAOMOMBCAFE\030\002 \001(\0132\n.ItemParam\022\037" +
-      "\n\013GIOPAIBKFCB\030\003 \001(\0132\n.ItemParam\022\032\n\022_beyo" +
-      "nd_gacha_type\030\013 \001(\r\022\023\n\013verify_code\030\014 \001(\r" +
-      "\022\037\n\013IGPFJLHLBJG\030\r \001(\0132\n.ItemParam\022\023\n\013sch" +
-      "edule_id\030\016 \001(\r\022\023\n\013MJCAEJEEANO\030\017 \001(\rB\033\n\031e" +
+      "\001 \001(\r\022\023\n\013KLBNKBHCGFG\030\003 \001(\r\022\032\n\022_beyond_ga" +
+      "cha_type\030\004 \001(\r\022\037\n\013DPPJDFNBCKC\030\006 \001(\0132\n.It" +
+      "emParam\022\023\n\013schedule_id\030\t \001(\r\022\023\n\013verify_c" +
+      "ode\030\013 \001(\r\022\037\n\013JDIFLOOOGHI\030\016 \001(\0132\n.ItemPar" +
+      "am\022\037\n\013JHEFEIPNBBO\030\017 \001(\0132\n.ItemParamB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1398,7 +1398,7 @@ public final class BeyondDoGachaReq extends com.google.protobuf.GeneratedFile {
     internal_static__BeyondDoGachaReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondDoGachaReq_descriptor,
-        new java.lang.String[] { "GachaTimes", "OAOMOMBCAFE", "GIOPAIBKFCB", "BeyondGachaType", "VerifyCode", "IGPFJLHLBJG", "ScheduleId", "MJCAEJEEANO", });
+        new java.lang.String[] { "GachaTimes", "KLBNKBHCGFG", "BeyondGachaType", "DPPJDFNBCKC", "ScheduleId", "VerifyCode", "JDIFLOOOGHI", "JHEFEIPNBBO", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

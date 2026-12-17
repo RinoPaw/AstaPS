@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcDungeonSettleType.proto";
+
+message _UgcDungeonPlayRecord {
+  uint32 score = 1;
+  uint64 dungeon_guid = 7;
+  _UgcDungeonSettleType _settle_type = 11;
+  uint32 version = 13;
+  uint32 used_time = 15;
+}

@@ -31,6 +31,18 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    int getDayIndex();
+
+    /**
+     * <code>uint32 player_day_index = 2;</code>
+     * @return The playerDayIndex.
+     */
+    int getPlayerDayIndex();
+
+    /**
      * <code>repeated .FindHilichurlDayContentInfo day_content_info_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> 
@@ -55,10 +67,10 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
         int index);
 
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
      */
-    int getDayIndex();
+    boolean getIsContentClosed();
 
     /**
      * <code>uint32 content_close_time = 5;</code>
@@ -67,22 +79,10 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
     int getContentCloseTime();
 
     /**
-     * <code>uint32 player_day_index = 2;</code>
-     * @return The playerDayIndex.
-     */
-    int getPlayerDayIndex();
-
-    /**
      * <code>uint32 min_open_player_level = 6;</code>
      * @return The minOpenPlayerLevel.
      */
     int getMinOpenPlayerLevel();
-
-    /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
 
     /**
      * <code>bool is_end_quest_accept = 7;</code>
@@ -133,6 +133,28 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo.class, emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo.Builder.class);
     }
 
+    public static final int DAY_INDEX_FIELD_NUMBER = 1;
+    private int dayIndex_ = 0;
+    /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    @java.lang.Override
+    public int getDayIndex() {
+      return dayIndex_;
+    }
+
+    public static final int PLAYER_DAY_INDEX_FIELD_NUMBER = 2;
+    private int playerDayIndex_ = 0;
+    /**
+     * <code>uint32 player_day_index = 2;</code>
+     * @return The playerDayIndex.
+     */
+    @java.lang.Override
+    public int getPlayerDayIndex() {
+      return playerDayIndex_;
+    }
+
     public static final int DAY_CONTENT_INFO_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_;
@@ -174,15 +196,15 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       return dayContentInfoList_.get(index);
     }
 
-    public static final int DAY_INDEX_FIELD_NUMBER = 1;
-    private int dayIndex_ = 0;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
+    private boolean isContentClosed_ = false;
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
      */
     @java.lang.Override
-    public int getDayIndex() {
-      return dayIndex_;
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 5;
@@ -196,17 +218,6 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       return contentCloseTime_;
     }
 
-    public static final int PLAYER_DAY_INDEX_FIELD_NUMBER = 2;
-    private int playerDayIndex_ = 0;
-    /**
-     * <code>uint32 player_day_index = 2;</code>
-     * @return The playerDayIndex.
-     */
-    @java.lang.Override
-    public int getPlayerDayIndex() {
-      return playerDayIndex_;
-    }
-
     public static final int MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER = 6;
     private int minOpenPlayerLevel_ = 0;
     /**
@@ -216,17 +227,6 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public int getMinOpenPlayerLevel() {
       return minOpenPlayerLevel_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
     }
 
     public static final int IS_END_QUEST_ACCEPT_FIELD_NUMBER = 7;
@@ -336,18 +336,18 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo other = (emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo) obj;
 
-      if (!getDayContentInfoListList()
-          .equals(other.getDayContentInfoListList())) return false;
       if (getDayIndex()
           != other.getDayIndex()) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
       if (getPlayerDayIndex()
           != other.getPlayerDayIndex()) return false;
-      if (getMinOpenPlayerLevel()
-          != other.getMinOpenPlayerLevel()) return false;
+      if (!getDayContentInfoListList()
+          .equals(other.getDayContentInfoListList())) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
+      if (getMinOpenPlayerLevel()
+          != other.getMinOpenPlayerLevel()) return false;
       if (getIsEndQuestAccept()
           != other.getIsEndQuestAccept()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -361,21 +361,21 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDayIndex();
+      hash = (37 * hash) + PLAYER_DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getPlayerDayIndex();
       if (getDayContentInfoListCount() > 0) {
         hash = (37 * hash) + DAY_CONTENT_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDayContentInfoListList().hashCode();
       }
-      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDayIndex();
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
-      hash = (37 * hash) + PLAYER_DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayerDayIndex();
-      hash = (37 * hash) + MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getMinOpenPlayerLevel();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
+      hash = (37 * hash) + MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getMinOpenPlayerLevel();
       hash = (37 * hash) + IS_END_QUEST_ACCEPT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsEndQuestAccept());
@@ -510,18 +510,18 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        dayIndex_ = 0;
+        playerDayIndex_ = 0;
         if (dayContentInfoListBuilder_ == null) {
           dayContentInfoList_ = java.util.Collections.emptyList();
         } else {
           dayContentInfoList_ = null;
           dayContentInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        dayIndex_ = 0;
-        contentCloseTime_ = 0;
-        playerDayIndex_ = 0;
-        minOpenPlayerLevel_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         isContentClosed_ = false;
+        contentCloseTime_ = 0;
+        minOpenPlayerLevel_ = 0;
         isEndQuestAccept_ = false;
         return this;
       }
@@ -557,9 +557,9 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo result) {
         if (dayContentInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             dayContentInfoList_ = java.util.Collections.unmodifiableList(dayContentInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.dayContentInfoList_ = dayContentInfoList_;
         } else {
@@ -569,20 +569,20 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
 
       private void buildPartial0(emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.dayIndex_ = dayIndex_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.playerDayIndex_ = playerDayIndex_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.minOpenPlayerLevel_ = minOpenPlayerLevel_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.minOpenPlayerLevel_ = minOpenPlayerLevel_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.isEndQuestAccept_ = isEndQuestAccept_;
@@ -601,11 +601,17 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo other) {
         if (other == emu.grasscutter.net.proto.FindHilichurlDetailInfoOuterClass.FindHilichurlDetailInfo.getDefaultInstance()) return this;
+        if (other.getDayIndex() != 0) {
+          setDayIndex(other.getDayIndex());
+        }
+        if (other.getPlayerDayIndex() != 0) {
+          setPlayerDayIndex(other.getPlayerDayIndex());
+        }
         if (dayContentInfoListBuilder_ == null) {
           if (!other.dayContentInfoList_.isEmpty()) {
             if (dayContentInfoList_.isEmpty()) {
               dayContentInfoList_ = other.dayContentInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureDayContentInfoListIsMutable();
               dayContentInfoList_.addAll(other.dayContentInfoList_);
@@ -618,7 +624,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
               dayContentInfoListBuilder_.dispose();
               dayContentInfoListBuilder_ = null;
               dayContentInfoList_ = other.dayContentInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               dayContentInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDayContentInfoListFieldBuilder() : null;
@@ -627,20 +633,14 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
             }
           }
         }
-        if (other.getDayIndex() != 0) {
-          setDayIndex(other.getDayIndex());
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
         }
-        if (other.getPlayerDayIndex() != 0) {
-          setPlayerDayIndex(other.getPlayerDayIndex());
-        }
         if (other.getMinOpenPlayerLevel() != 0) {
           setMinOpenPlayerLevel(other.getMinOpenPlayerLevel());
-        }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getIsEndQuestAccept() != false) {
           setIsEndQuestAccept(other.getIsEndQuestAccept());
@@ -671,12 +671,12 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 playerDayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -694,17 +694,17 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
               } // case 26
               case 32: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 minOpenPlayerLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
@@ -729,12 +729,76 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int dayIndex_ ;
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return The dayIndex.
+       */
+      @java.lang.Override
+      public int getDayIndex() {
+        return dayIndex_;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @param value The dayIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDayIndex(int value) {
+
+        dayIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDayIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dayIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int playerDayIndex_ ;
+      /**
+       * <code>uint32 player_day_index = 2;</code>
+       * @return The playerDayIndex.
+       */
+      @java.lang.Override
+      public int getPlayerDayIndex() {
+        return playerDayIndex_;
+      }
+      /**
+       * <code>uint32 player_day_index = 2;</code>
+       * @param value The playerDayIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayerDayIndex(int value) {
+
+        playerDayIndex_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 player_day_index = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayerDayIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        playerDayIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDayContentInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           dayContentInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo>(dayContentInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -878,7 +942,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       public Builder clearDayContentInfoList() {
         if (dayContentInfoListBuilder_ == null) {
           dayContentInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           dayContentInfoListBuilder_.clear();
@@ -955,7 +1019,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
           dayContentInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo, emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.Builder, emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfoOrBuilder>(
                   dayContentInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           dayContentInfoList_ = null;
@@ -963,34 +1027,34 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
         return dayContentInfoListBuilder_;
       }
 
-      private int dayIndex_ ;
+      private boolean isContentClosed_ ;
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @return The dayIndex.
+       * <code>bool is_content_closed = 4;</code>
+       * @return The isContentClosed.
        */
       @java.lang.Override
-      public int getDayIndex() {
-        return dayIndex_;
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
       }
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @param value The dayIndex to set.
+       * <code>bool is_content_closed = 4;</code>
+       * @param value The isContentClosed to set.
        * @return This builder for chaining.
        */
-      public Builder setDayIndex(int value) {
+      public Builder setIsContentClosed(boolean value) {
 
-        dayIndex_ = value;
-        bitField0_ |= 0x00000002;
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 day_index = 1;</code>
+       * <code>bool is_content_closed = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        dayIndex_ = 0;
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -1012,7 +1076,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       public Builder setContentCloseTime(int value) {
 
         contentCloseTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1021,40 +1085,8 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         contentCloseTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int playerDayIndex_ ;
-      /**
-       * <code>uint32 player_day_index = 2;</code>
-       * @return The playerDayIndex.
-       */
-      @java.lang.Override
-      public int getPlayerDayIndex() {
-        return playerDayIndex_;
-      }
-      /**
-       * <code>uint32 player_day_index = 2;</code>
-       * @param value The playerDayIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayerDayIndex(int value) {
-
-        playerDayIndex_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 player_day_index = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlayerDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        playerDayIndex_ = 0;
         onChanged();
         return this;
       }
@@ -1076,7 +1108,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       public Builder setMinOpenPlayerLevel(int value) {
 
         minOpenPlayerLevel_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1085,40 +1117,8 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearMinOpenPlayerLevel() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        minOpenPlayerLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        isContentClosed_ = false;
+        minOpenPlayerLevel_ = 0;
         onChanged();
         return this;
       }
@@ -1222,12 +1222,12 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035FindHilichurlDetailInfo.proto\032!FindHil" +
       "ichurlDayContentInfo.proto\"\366\001\n\027FindHilic" +
-      "hurlDetailInfo\022;\n\025day_content_info_list\030" +
-      "\003 \003(\0132\034.FindHilichurlDayContentInfo\022\021\n\td" +
-      "ay_index\030\001 \001(\r\022\032\n\022content_close_time\030\005 \001" +
-      "(\r\022\030\n\020player_day_index\030\002 \001(\r\022\035\n\025min_open" +
-      "_player_level\030\006 \001(\r\022\031\n\021is_content_closed" +
-      "\030\004 \001(\010\022\033\n\023is_end_quest_accept\030\007 \001(\010B\033\n\031e" +
+      "hurlDetailInfo\022\021\n\tday_index\030\001 \001(\r\022\030\n\020pla" +
+      "yer_day_index\030\002 \001(\r\022;\n\025day_content_info_" +
+      "list\030\003 \003(\0132\034.FindHilichurlDayContentInfo" +
+      "\022\031\n\021is_content_closed\030\004 \001(\010\022\032\n\022content_c" +
+      "lose_time\030\005 \001(\r\022\035\n\025min_open_player_level" +
+      "\030\006 \001(\r\022\033\n\023is_end_quest_accept\030\007 \001(\010B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1240,7 +1240,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
     internal_static_FindHilichurlDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FindHilichurlDetailInfo_descriptor,
-        new java.lang.String[] { "DayContentInfoList", "DayIndex", "ContentCloseTime", "PlayerDayIndex", "MinOpenPlayerLevel", "IsContentClosed", "IsEndQuestAccept", });
+        new java.lang.String[] { "DayIndex", "PlayerDayIndex", "DayContentInfoList", "IsContentClosed", "ContentCloseTime", "MinOpenPlayerLevel", "IsEndQuestAccept", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.getDescriptor();
   }

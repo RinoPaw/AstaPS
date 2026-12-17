@@ -31,42 +31,42 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector spawn_pos = 7;</code>
-     * @return Whether the spawnPos field is set.
-     */
-    boolean hasSpawnPos();
-    /**
-     * <code>.Vector spawn_pos = 7;</code>
-     * @return The spawnPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos();
-    /**
-     * <code>.Vector spawn_pos = 7;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder();
-
-    /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @return A list containing the includedFurnitureIndexList.
      */
     java.util.List<java.lang.Integer> getIncludedFurnitureIndexListList();
     /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @return The count of includedFurnitureIndexList.
      */
     int getIncludedFurnitureIndexListCount();
     /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @param index The index of the element to return.
      * @return The includedFurnitureIndexList at the given index.
      */
     int getIncludedFurnitureIndexList(int index);
 
     /**
-     * <code>uint32 guid = 3;</code>
+     * <code>uint32 guid = 14;</code>
      * @return The guid.
      */
     int getGuid();
+
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     * @return Whether the spawnPos field is set.
+     */
+    boolean hasSpawnPos();
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     * @return The spawnPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos();
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder();
   }
   /**
    * Protobuf type {@code HomeFurnitureCustomSuiteData}
@@ -112,38 +112,12 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
     }
 
     private int bitField0_;
-    public static final int SPAWN_POS_FIELD_NUMBER = 7;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
-    /**
-     * <code>.Vector spawn_pos = 7;</code>
-     * @return Whether the spawnPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasSpawnPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector spawn_pos = 7;</code>
-     * @return The spawnPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
-      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
-    }
-    /**
-     * <code>.Vector spawn_pos = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
-      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
-    }
-
-    public static final int INCLUDED_FURNITURE_INDEX_LIST_FIELD_NUMBER = 5;
+    public static final int INCLUDED_FURNITURE_INDEX_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList includedFurnitureIndexList_ =
         emptyIntList();
     /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @return A list containing the includedFurnitureIndexList.
      */
     @java.lang.Override
@@ -152,14 +126,14 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       return includedFurnitureIndexList_;
     }
     /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @return The count of includedFurnitureIndexList.
      */
     public int getIncludedFurnitureIndexListCount() {
       return includedFurnitureIndexList_.size();
     }
     /**
-     * <code>repeated int32 included_furniture_index_list = 5;</code>
+     * <code>repeated int32 included_furniture_index_list = 2;</code>
      * @param index The index of the element to return.
      * @return The includedFurnitureIndexList at the given index.
      */
@@ -168,15 +142,41 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
     }
     private int includedFurnitureIndexListMemoizedSerializedSize = -1;
 
-    public static final int GUID_FIELD_NUMBER = 3;
+    public static final int GUID_FIELD_NUMBER = 14;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 3;</code>
+     * <code>uint32 guid = 14;</code>
      * @return The guid.
      */
     @java.lang.Override
     public int getGuid() {
       return guid_;
+    }
+
+    public static final int SPAWN_POS_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     * @return Whether the spawnPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasSpawnPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     * @return The spawnPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
+      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
+    }
+    /**
+     * <code>.Vector spawn_pos = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
+      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -194,27 +194,23 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (guid_ != 0) {
-        output.writeUInt32(3, guid_);
-      }
       if (getIncludedFurnitureIndexListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(includedFurnitureIndexListMemoizedSerializedSize);
       }
       for (int i = 0; i < includedFurnitureIndexList_.size(); i++) {
         output.writeInt32NoTag(includedFurnitureIndexList_.getInt(i));
       }
+      if (guid_ != 0) {
+        output.writeUInt32(14, guid_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getSpawnPos());
+        output.writeMessage(15, getSpawnPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (guid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, guid_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < includedFurnitureIndexList_.size(); i++) {
@@ -229,9 +225,13 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         }
         includedFurnitureIndexListMemoizedSerializedSize = dataSize;
       }
+      if (guid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, guid_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getSpawnPos());
+          .computeMessageSize(15, getSpawnPos());
       }
       return size;
     }
@@ -257,15 +257,15 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.HomeFurnitureCustomSuiteDataOuterClass.HomeFurnitureCustomSuiteData other = (emu.grasscutter.net.proto.HomeFurnitureCustomSuiteDataOuterClass.HomeFurnitureCustomSuiteData) obj;
 
+      if (!getIncludedFurnitureIndexListList()
+          .equals(other.getIncludedFurnitureIndexListList())) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (hasSpawnPos() != other.hasSpawnPos()) return false;
       if (hasSpawnPos()) {
         if (!getSpawnPos()
             .equals(other.getSpawnPos())) return false;
       }
-      if (!getIncludedFurnitureIndexListList()
-          .equals(other.getIncludedFurnitureIndexListList())) return false;
-      if (getGuid()
-          != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -277,16 +277,16 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasSpawnPos()) {
-        hash = (37 * hash) + SPAWN_POS_FIELD_NUMBER;
-        hash = (53 * hash) + getSpawnPos().hashCode();
-      }
       if (getIncludedFurnitureIndexListCount() > 0) {
         hash = (37 * hash) + INCLUDED_FURNITURE_INDEX_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getIncludedFurnitureIndexListList().hashCode();
       }
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + getGuid();
+      if (hasSpawnPos()) {
+        hash = (37 * hash) + SPAWN_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getSpawnPos().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -424,13 +424,13 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        includedFurnitureIndexList_ = emptyIntList();
+        guid_ = 0;
         spawnPos_ = null;
         if (spawnPosBuilder_ != null) {
           spawnPosBuilder_.dispose();
           spawnPosBuilder_ = null;
         }
-        includedFurnitureIndexList_ = emptyIntList();
-        guid_ = 0;
         return this;
       }
 
@@ -464,19 +464,19 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeFurnitureCustomSuiteDataOuterClass.HomeFurnitureCustomSuiteData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          includedFurnitureIndexList_.makeImmutable();
+          result.includedFurnitureIndexList_ = includedFurnitureIndexList_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.guid_ = guid_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.spawnPos_ = spawnPosBuilder_ == null
               ? spawnPos_
               : spawnPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          includedFurnitureIndexList_.makeImmutable();
-          result.includedFurnitureIndexList_ = includedFurnitureIndexList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.guid_ = guid_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -493,14 +493,11 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeFurnitureCustomSuiteDataOuterClass.HomeFurnitureCustomSuiteData other) {
         if (other == emu.grasscutter.net.proto.HomeFurnitureCustomSuiteDataOuterClass.HomeFurnitureCustomSuiteData.getDefaultInstance()) return this;
-        if (other.hasSpawnPos()) {
-          mergeSpawnPos(other.getSpawnPos());
-        }
         if (!other.includedFurnitureIndexList_.isEmpty()) {
           if (includedFurnitureIndexList_.isEmpty()) {
             includedFurnitureIndexList_ = other.includedFurnitureIndexList_;
             includedFurnitureIndexList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000001;
           } else {
             ensureIncludedFurnitureIndexListIsMutable();
             includedFurnitureIndexList_.addAll(other.includedFurnitureIndexList_);
@@ -509,6 +506,9 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         }
         if (other.getGuid() != 0) {
           setGuid(other.getGuid());
+        }
+        if (other.hasSpawnPos()) {
+          mergeSpawnPos(other.getSpawnPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -534,18 +534,13 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 24: {
-                guid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 40: {
+              case 16: {
                 int v = input.readInt32();
                 ensureIncludedFurnitureIndexListIsMutable();
                 includedFurnitureIndexList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureIncludedFurnitureIndexListIsMutable();
@@ -554,14 +549,19 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 58: {
+              } // case 18
+              case 112: {
+                guid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
+              case 122: {
                 input.readMessage(
                     internalGetSpawnPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 58
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -579,18 +579,134 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
       }
       private int bitField0_;
 
+      private com.google.protobuf.Internal.IntList includedFurnitureIndexList_ = emptyIntList();
+      private void ensureIncludedFurnitureIndexListIsMutable() {
+        if (!includedFurnitureIndexList_.isModifiable()) {
+          includedFurnitureIndexList_ = makeMutableCopy(includedFurnitureIndexList_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @return A list containing the includedFurnitureIndexList.
+       */
+      public java.util.List<java.lang.Integer>
+          getIncludedFurnitureIndexListList() {
+        includedFurnitureIndexList_.makeImmutable();
+        return includedFurnitureIndexList_;
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @return The count of includedFurnitureIndexList.
+       */
+      public int getIncludedFurnitureIndexListCount() {
+        return includedFurnitureIndexList_.size();
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @param index The index of the element to return.
+       * @return The includedFurnitureIndexList at the given index.
+       */
+      public int getIncludedFurnitureIndexList(int index) {
+        return includedFurnitureIndexList_.getInt(index);
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The includedFurnitureIndexList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIncludedFurnitureIndexList(
+          int index, int value) {
+
+        ensureIncludedFurnitureIndexListIsMutable();
+        includedFurnitureIndexList_.setInt(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @param value The includedFurnitureIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addIncludedFurnitureIndexList(int value) {
+
+        ensureIncludedFurnitureIndexListIsMutable();
+        includedFurnitureIndexList_.addInt(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @param values The includedFurnitureIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllIncludedFurnitureIndexList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureIncludedFurnitureIndexListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, includedFurnitureIndexList_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 included_furniture_index_list = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIncludedFurnitureIndexList() {
+        includedFurnitureIndexList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private int guid_ ;
+      /**
+       * <code>uint32 guid = 14;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public int getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>uint32 guid = 14;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(int value) {
+
+        guid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 guid = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        guid_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnPosBuilder_;
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        * @return Whether the spawnPos field is set.
        */
       public boolean hasSpawnPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        * @return The spawnPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
@@ -601,7 +717,7 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public Builder setSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnPosBuilder_ == null) {
@@ -610,12 +726,12 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         } else {
           spawnPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public Builder setSpawnPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -624,16 +740,16 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         } else {
           spawnPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public Builder mergeSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             spawnPos_ != null &&
             spawnPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getSpawnPosBuilder().mergeFrom(value);
@@ -644,16 +760,16 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
           spawnPosBuilder_.mergeFrom(value);
         }
         if (spawnPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public Builder clearSpawnPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         spawnPos_ = null;
         if (spawnPosBuilder_ != null) {
           spawnPosBuilder_.dispose();
@@ -663,15 +779,15 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetSpawnPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
         if (spawnPosBuilder_ != null) {
@@ -682,7 +798,7 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>.Vector spawn_pos = 7;</code>
+       * <code>.Vector spawn_pos = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -696,122 +812,6 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
           spawnPos_ = null;
         }
         return spawnPosBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList includedFurnitureIndexList_ = emptyIntList();
-      private void ensureIncludedFurnitureIndexListIsMutable() {
-        if (!includedFurnitureIndexList_.isModifiable()) {
-          includedFurnitureIndexList_ = makeMutableCopy(includedFurnitureIndexList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @return A list containing the includedFurnitureIndexList.
-       */
-      public java.util.List<java.lang.Integer>
-          getIncludedFurnitureIndexListList() {
-        includedFurnitureIndexList_.makeImmutable();
-        return includedFurnitureIndexList_;
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @return The count of includedFurnitureIndexList.
-       */
-      public int getIncludedFurnitureIndexListCount() {
-        return includedFurnitureIndexList_.size();
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @param index The index of the element to return.
-       * @return The includedFurnitureIndexList at the given index.
-       */
-      public int getIncludedFurnitureIndexList(int index) {
-        return includedFurnitureIndexList_.getInt(index);
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The includedFurnitureIndexList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIncludedFurnitureIndexList(
-          int index, int value) {
-
-        ensureIncludedFurnitureIndexListIsMutable();
-        includedFurnitureIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @param value The includedFurnitureIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addIncludedFurnitureIndexList(int value) {
-
-        ensureIncludedFurnitureIndexListIsMutable();
-        includedFurnitureIndexList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @param values The includedFurnitureIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllIncludedFurnitureIndexList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureIncludedFurnitureIndexListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, includedFurnitureIndexList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 included_furniture_index_list = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIncludedFurnitureIndexList() {
-        includedFurnitureIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int guid_ ;
-      /**
-       * <code>uint32 guid = 3;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public int getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint32 guid = 3;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(int value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 guid = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        guid_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:HomeFurnitureCustomSuiteData)
@@ -881,9 +881,9 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"HomeFurnitureCustomSuiteData.proto\032\014Ve" +
       "ctor.proto\"o\n\034HomeFurnitureCustomSuiteDa" +
-      "ta\022\032\n\tspawn_pos\030\007 \001(\0132\007.Vector\022%\n\035includ" +
-      "ed_furniture_index_list\030\005 \003(\005\022\014\n\004guid\030\003 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ta\022%\n\035included_furniture_index_list\030\002 \003(" +
+      "\005\022\014\n\004guid\030\016 \001(\r\022\032\n\tspawn_pos\030\017 \001(\0132\007.Vec" +
+      "torB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -895,7 +895,7 @@ public final class HomeFurnitureCustomSuiteDataOuterClass extends com.google.pro
     internal_static_HomeFurnitureCustomSuiteData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeFurnitureCustomSuiteData_descriptor,
-        new java.lang.String[] { "SpawnPos", "IncludedFurnitureIndexList", "Guid", });
+        new java.lang.String[] { "IncludedFurnitureIndexList", "Guid", "SpawnPos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

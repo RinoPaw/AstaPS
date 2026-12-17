@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+import "LeyLineChallengeFriendRecord.proto";
+
+message LeyLineChallengeFriendRecordInfo {
+  FriendBrief _friend_brief = 5;
+  LeyLineChallengeFriendRecord record = 10;
+}

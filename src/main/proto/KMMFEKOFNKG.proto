@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message KMMFEKOFNKG {
+  float FPIHJFCIOKG = 1;
+  float PFKMPDLMIOD = 2;
+  uint32 LDBEBIJOKNC = 3;
+  int32 FEIBHNNPHGK = 4;
+  BeyondEnumType mode = 5;
+  float FCEELGCBEHM = 6;
+}

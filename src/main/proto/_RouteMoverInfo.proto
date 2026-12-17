@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "HPPHAPGKFNP.proto";
+import "GMDJEFKGECI.proto";
 import "MathQuaternion.proto";
 
 message _RouteMoverInfo {
-  HPPHAPGKFNP MFOMGKKGCKE = 20000;
-  MathQuaternion IINJFNJGEGP = 20001;
+  MathQuaternion IJOAMGLOOEM = 1;
+  GMDJEFKGECI ECMIJDGECEC = 2;
 }

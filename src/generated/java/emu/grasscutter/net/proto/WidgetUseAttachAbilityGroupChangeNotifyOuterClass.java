@@ -31,18 +31,22 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 material_id = 5;</code>
-     * @return The materialId.
-     */
-    int getMaterialId();
-
-    /**
-     * <code>bool is_attach = 14;</code>
+     * <code>bool is_attach = 10;</code>
      * @return The isAttach.
      */
     boolean getIsAttach();
+
+    /**
+     * <code>uint32 material_id = 12;</code>
+     * @return The materialId.
+     */
+    int getMaterialId();
   }
   /**
+   * <pre>
+   * CmdId: 9061
+   * </pre>
+   *
    * Protobuf type {@code WidgetUseAttachAbilityGroupChangeNotify}
    */
   public static final class WidgetUseAttachAbilityGroupChangeNotify extends
@@ -84,26 +88,26 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
               emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify.class, emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify.Builder.class);
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 5;
-    private int materialId_ = 0;
-    /**
-     * <code>uint32 material_id = 5;</code>
-     * @return The materialId.
-     */
-    @java.lang.Override
-    public int getMaterialId() {
-      return materialId_;
-    }
-
-    public static final int IS_ATTACH_FIELD_NUMBER = 14;
+    public static final int IS_ATTACH_FIELD_NUMBER = 10;
     private boolean isAttach_ = false;
     /**
-     * <code>bool is_attach = 14;</code>
+     * <code>bool is_attach = 10;</code>
      * @return The isAttach.
      */
     @java.lang.Override
     public boolean getIsAttach() {
       return isAttach_;
+    }
+
+    public static final int MATERIAL_ID_FIELD_NUMBER = 12;
+    private int materialId_ = 0;
+    /**
+     * <code>uint32 material_id = 12;</code>
+     * @return The materialId.
+     */
+    @java.lang.Override
+    public int getMaterialId() {
+      return materialId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (materialId_ != 0) {
-        output.writeUInt32(5, materialId_);
-      }
       if (isAttach_ != false) {
-        output.writeBool(14, isAttach_);
+        output.writeBool(10, isAttach_);
+      }
+      if (materialId_ != 0) {
+        output.writeUInt32(12, materialId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, materialId_);
-      }
       if (isAttach_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isAttach_);
+          .computeBoolSize(10, isAttach_);
+      }
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, materialId_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       }
       emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify other = (emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify) obj;
 
-      if (getMaterialId()
-          != other.getMaterialId()) return false;
       if (getIsAttach()
           != other.getIsAttach()) return false;
+      if (getMaterialId()
+          != other.getMaterialId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +181,11 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMaterialId();
       hash = (37 * hash) + IS_ATTACH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsAttach());
+      hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMaterialId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -280,6 +284,10 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9061
+     * </pre>
+     *
      * Protobuf type {@code WidgetUseAttachAbilityGroupChangeNotify}
      */
     public static final class Builder extends
@@ -313,8 +321,8 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        materialId_ = 0;
         isAttach_ = false;
+        materialId_ = 0;
         return this;
       }
 
@@ -349,10 +357,10 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       private void buildPartial0(emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.materialId_ = materialId_;
+          result.isAttach_ = isAttach_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isAttach_ = isAttach_;
+          result.materialId_ = materialId_;
         }
       }
 
@@ -368,11 +376,11 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify other) {
         if (other == emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify.getDefaultInstance()) return this;
-        if (other.getMaterialId() != 0) {
-          setMaterialId(other.getMaterialId());
-        }
         if (other.getIsAttach() != false) {
           setIsAttach(other.getIsAttach());
+        }
+        if (other.getMaterialId() != 0) {
+          setMaterialId(other.getMaterialId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +406,16 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
               case 0:
                 done = true;
                 break;
-              case 40: {
-                materialId_ = input.readUInt32();
+              case 80: {
+                isAttach_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 112: {
-                isAttach_ = input.readBool();
+              } // case 80
+              case 96: {
+                materialId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,41 +433,9 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       }
       private int bitField0_;
 
-      private int materialId_ ;
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @return The materialId.
-       */
-      @java.lang.Override
-      public int getMaterialId() {
-        return materialId_;
-      }
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @param value The materialId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaterialId(int value) {
-
-        materialId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaterialId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        materialId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isAttach_ ;
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>bool is_attach = 10;</code>
        * @return The isAttach.
        */
       @java.lang.Override
@@ -467,24 +443,56 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
         return isAttach_;
       }
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>bool is_attach = 10;</code>
        * @param value The isAttach to set.
        * @return This builder for chaining.
        */
       public Builder setIsAttach(boolean value) {
 
         isAttach_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_attach = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAttach() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isAttach_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int materialId_ ;
+      /**
+       * <code>uint32 material_id = 12;</code>
+       * @return The materialId.
+       */
+      @java.lang.Override
+      public int getMaterialId() {
+        return materialId_;
+      }
+      /**
+       * <code>uint32 material_id = 12;</code>
+       * @param value The materialId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaterialId(int value) {
+
+        materialId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>uint32 material_id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsAttach() {
+      public Builder clearMaterialId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isAttach_ = false;
+        materialId_ = 0;
         onChanged();
         return this;
       }
@@ -556,8 +564,8 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
     java.lang.String[] descriptorData = {
       "\n-WidgetUseAttachAbilityGroupChangeNotif" +
       "y.proto\"Q\n\'WidgetUseAttachAbilityGroupCh" +
-      "angeNotify\022\023\n\013material_id\030\005 \001(\r\022\021\n\tis_at" +
-      "tach\030\016 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "angeNotify\022\021\n\tis_attach\030\n \001(\010\022\023\n\013materia" +
+      "l_id\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +577,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
     internal_static_WidgetUseAttachAbilityGroupChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WidgetUseAttachAbilityGroupChangeNotify_descriptor,
-        new java.lang.String[] { "MaterialId", "IsAttach", });
+        new java.lang.String[] { "IsAttach", "MaterialId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

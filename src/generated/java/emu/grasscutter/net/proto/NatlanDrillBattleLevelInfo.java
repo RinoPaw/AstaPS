@@ -31,55 +31,55 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-     * @return Whether the iANMIFHGOMJ field is set.
+     * <code>uint32 BBKHIKDIGJI = 1;</code>
+     * @return The bBKHIKDIGJI.
      */
-    boolean hasIANMIFHGOMJ();
-    /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-     * @return The iANMIFHGOMJ.
-     */
-    emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH getIANMIFHGOMJ();
-    /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-     */
-    emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder();
+    int getBBKHIKDIGJI();
 
     /**
-     * <code>bool is_finished = 4;</code>
+     * <code>uint32 BJDPDLCHLDF = 5;</code>
+     * @return The bJDPDLCHLDF.
+     */
+    int getBJDPDLCHLDF();
+
+    /**
+     * <code>uint32 JHFOCKNFOCC = 7;</code>
+     * @return The jHFOCKNFOCC.
+     */
+    int getJHFOCKNFOCC();
+
+    /**
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+     * @return Whether the kBIDOJFIJAF field is set.
+     */
+    boolean hasKBIDOJFIJAF();
+    /**
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+     * @return The kBIDOJFIJAF.
+     */
+    emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA getKBIDOJFIJAF();
+    /**
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+     */
+    emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder getKBIDOJFIJAFOrBuilder();
+
+    /**
+     * <code>bool is_finished = 9;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>uint32 MOLLHFILBFO = 20001;</code>
-     * @return The mOLLHFILBFO.
+     * <code>uint32 DJLLKDDPDIE = 12;</code>
+     * @return The dJLLKDDPDIE.
      */
-    int getMOLLHFILBFO();
+    int getDJLLKDDPDIE();
 
     /**
-     * <code>uint32 DEADDOKKEHM = 7;</code>
-     * @return The dEADDOKKEHM.
+     * <code>uint32 OONNBOGPFMF = 15;</code>
+     * @return The oONNBOGPFMF.
      */
-    int getDEADDOKKEHM();
-
-    /**
-     * <code>uint32 DHIFGDJPNCH = 20003;</code>
-     * @return The dHIFGDJPNCH.
-     */
-    int getDHIFGDJPNCH();
-
-    /**
-     * <code>uint32 KECOPPMCKBN = 20004;</code>
-     * @return The kECOPPMCKBN.
-     */
-    int getKECOPPMCKBN();
-
-    /**
-     * <code>uint32 LGKKNHDOBHE = 20005;</code>
-     * @return The lGKKNHDOBHE.
-     */
-    int getLGKKNHDOBHE();
+    int getOONNBOGPFMF();
   }
   /**
    * Protobuf type {@code _NatlanDrillBattleLevelInfo}
@@ -124,36 +124,69 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int IANMIFHGOMJ_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH iANMIFHGOMJ_;
+    public static final int BBKHIKDIGJI_FIELD_NUMBER = 1;
+    private int bBKHIKDIGJI_ = 0;
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-     * @return Whether the iANMIFHGOMJ field is set.
+     * <code>uint32 BBKHIKDIGJI = 1;</code>
+     * @return The bBKHIKDIGJI.
      */
     @java.lang.Override
-    public boolean hasIANMIFHGOMJ() {
+    public int getBBKHIKDIGJI() {
+      return bBKHIKDIGJI_;
+    }
+
+    public static final int BJDPDLCHLDF_FIELD_NUMBER = 5;
+    private int bJDPDLCHLDF_ = 0;
+    /**
+     * <code>uint32 BJDPDLCHLDF = 5;</code>
+     * @return The bJDPDLCHLDF.
+     */
+    @java.lang.Override
+    public int getBJDPDLCHLDF() {
+      return bJDPDLCHLDF_;
+    }
+
+    public static final int JHFOCKNFOCC_FIELD_NUMBER = 7;
+    private int jHFOCKNFOCC_ = 0;
+    /**
+     * <code>uint32 JHFOCKNFOCC = 7;</code>
+     * @return The jHFOCKNFOCC.
+     */
+    @java.lang.Override
+    public int getJHFOCKNFOCC() {
+      return jHFOCKNFOCC_;
+    }
+
+    public static final int KBIDOJFIJAF_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA kBIDOJFIJAF_;
+    /**
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+     * @return Whether the kBIDOJFIJAF field is set.
+     */
+    @java.lang.Override
+    public boolean hasKBIDOJFIJAF() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-     * @return The iANMIFHGOMJ.
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+     * @return The kBIDOJFIJAF.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH getIANMIFHGOMJ() {
-      return iANMIFHGOMJ_ == null ? emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance() : iANMIFHGOMJ_;
+    public emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA getKBIDOJFIJAF() {
+      return kBIDOJFIJAF_ == null ? emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.getDefaultInstance() : kBIDOJFIJAF_;
     }
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder() {
-      return iANMIFHGOMJ_ == null ? emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance() : iANMIFHGOMJ_;
+    public emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder getKBIDOJFIJAFOrBuilder() {
+      return kBIDOJFIJAF_ == null ? emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.getDefaultInstance() : kBIDOJFIJAF_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 4;
+    public static final int IS_FINISHED_FIELD_NUMBER = 9;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 4;</code>
+     * <code>bool is_finished = 9;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -161,59 +194,26 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       return isFinished_;
     }
 
-    public static final int MOLLHFILBFO_FIELD_NUMBER = 20001;
-    private int mOLLHFILBFO_ = 0;
+    public static final int DJLLKDDPDIE_FIELD_NUMBER = 12;
+    private int dJLLKDDPDIE_ = 0;
     /**
-     * <code>uint32 MOLLHFILBFO = 20001;</code>
-     * @return The mOLLHFILBFO.
+     * <code>uint32 DJLLKDDPDIE = 12;</code>
+     * @return The dJLLKDDPDIE.
      */
     @java.lang.Override
-    public int getMOLLHFILBFO() {
-      return mOLLHFILBFO_;
+    public int getDJLLKDDPDIE() {
+      return dJLLKDDPDIE_;
     }
 
-    public static final int DEADDOKKEHM_FIELD_NUMBER = 7;
-    private int dEADDOKKEHM_ = 0;
+    public static final int OONNBOGPFMF_FIELD_NUMBER = 15;
+    private int oONNBOGPFMF_ = 0;
     /**
-     * <code>uint32 DEADDOKKEHM = 7;</code>
-     * @return The dEADDOKKEHM.
+     * <code>uint32 OONNBOGPFMF = 15;</code>
+     * @return The oONNBOGPFMF.
      */
     @java.lang.Override
-    public int getDEADDOKKEHM() {
-      return dEADDOKKEHM_;
-    }
-
-    public static final int DHIFGDJPNCH_FIELD_NUMBER = 20003;
-    private int dHIFGDJPNCH_ = 0;
-    /**
-     * <code>uint32 DHIFGDJPNCH = 20003;</code>
-     * @return The dHIFGDJPNCH.
-     */
-    @java.lang.Override
-    public int getDHIFGDJPNCH() {
-      return dHIFGDJPNCH_;
-    }
-
-    public static final int KECOPPMCKBN_FIELD_NUMBER = 20004;
-    private int kECOPPMCKBN_ = 0;
-    /**
-     * <code>uint32 KECOPPMCKBN = 20004;</code>
-     * @return The kECOPPMCKBN.
-     */
-    @java.lang.Override
-    public int getKECOPPMCKBN() {
-      return kECOPPMCKBN_;
-    }
-
-    public static final int LGKKNHDOBHE_FIELD_NUMBER = 20005;
-    private int lGKKNHDOBHE_ = 0;
-    /**
-     * <code>uint32 LGKKNHDOBHE = 20005;</code>
-     * @return The lGKKNHDOBHE.
-     */
-    @java.lang.Override
-    public int getLGKKNHDOBHE() {
-      return lGKKNHDOBHE_;
+    public int getOONNBOGPFMF() {
+      return oONNBOGPFMF_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -230,58 +230,58 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isFinished_ != false) {
-        output.writeBool(4, isFinished_);
+      if (bBKHIKDIGJI_ != 0) {
+        output.writeUInt32(1, bBKHIKDIGJI_);
       }
-      if (dEADDOKKEHM_ != 0) {
-        output.writeUInt32(7, dEADDOKKEHM_);
+      if (bJDPDLCHLDF_ != 0) {
+        output.writeUInt32(5, bJDPDLCHLDF_);
+      }
+      if (jHFOCKNFOCC_ != 0) {
+        output.writeUInt32(7, jHFOCKNFOCC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getIANMIFHGOMJ());
+        output.writeMessage(8, getKBIDOJFIJAF());
       }
-      if (mOLLHFILBFO_ != 0) {
-        output.writeUInt32(20001, mOLLHFILBFO_);
+      if (isFinished_ != false) {
+        output.writeBool(9, isFinished_);
       }
-      if (dHIFGDJPNCH_ != 0) {
-        output.writeUInt32(20003, dHIFGDJPNCH_);
+      if (dJLLKDDPDIE_ != 0) {
+        output.writeUInt32(12, dJLLKDDPDIE_);
       }
-      if (kECOPPMCKBN_ != 0) {
-        output.writeUInt32(20004, kECOPPMCKBN_);
-      }
-      if (lGKKNHDOBHE_ != 0) {
-        output.writeUInt32(20005, lGKKNHDOBHE_);
+      if (oONNBOGPFMF_ != 0) {
+        output.writeUInt32(15, oONNBOGPFMF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isFinished_ != false) {
+      if (bBKHIKDIGJI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isFinished_);
+          .computeUInt32Size(1, bBKHIKDIGJI_);
       }
-      if (dEADDOKKEHM_ != 0) {
+      if (bJDPDLCHLDF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, dEADDOKKEHM_);
+          .computeUInt32Size(5, bJDPDLCHLDF_);
+      }
+      if (jHFOCKNFOCC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, jHFOCKNFOCC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getIANMIFHGOMJ());
+          .computeMessageSize(8, getKBIDOJFIJAF());
       }
-      if (mOLLHFILBFO_ != 0) {
+      if (isFinished_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, mOLLHFILBFO_);
+          .computeBoolSize(9, isFinished_);
       }
-      if (dHIFGDJPNCH_ != 0) {
+      if (dJLLKDDPDIE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, dHIFGDJPNCH_);
+          .computeUInt32Size(12, dJLLKDDPDIE_);
       }
-      if (kECOPPMCKBN_ != 0) {
+      if (oONNBOGPFMF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, kECOPPMCKBN_);
-      }
-      if (lGKKNHDOBHE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, lGKKNHDOBHE_);
+          .computeUInt32Size(15, oONNBOGPFMF_);
       }
       return size;
     }
@@ -307,23 +307,23 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo other = (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) obj;
 
-      if (hasIANMIFHGOMJ() != other.hasIANMIFHGOMJ()) return false;
-      if (hasIANMIFHGOMJ()) {
-        if (!getIANMIFHGOMJ()
-            .equals(other.getIANMIFHGOMJ())) return false;
+      if (getBBKHIKDIGJI()
+          != other.getBBKHIKDIGJI()) return false;
+      if (getBJDPDLCHLDF()
+          != other.getBJDPDLCHLDF()) return false;
+      if (getJHFOCKNFOCC()
+          != other.getJHFOCKNFOCC()) return false;
+      if (hasKBIDOJFIJAF() != other.hasKBIDOJFIJAF()) return false;
+      if (hasKBIDOJFIJAF()) {
+        if (!getKBIDOJFIJAF()
+            .equals(other.getKBIDOJFIJAF())) return false;
       }
       if (getIsFinished()
           != other.getIsFinished()) return false;
-      if (getMOLLHFILBFO()
-          != other.getMOLLHFILBFO()) return false;
-      if (getDEADDOKKEHM()
-          != other.getDEADDOKKEHM()) return false;
-      if (getDHIFGDJPNCH()
-          != other.getDHIFGDJPNCH()) return false;
-      if (getKECOPPMCKBN()
-          != other.getKECOPPMCKBN()) return false;
-      if (getLGKKNHDOBHE()
-          != other.getLGKKNHDOBHE()) return false;
+      if (getDJLLKDDPDIE()
+          != other.getDJLLKDDPDIE()) return false;
+      if (getOONNBOGPFMF()
+          != other.getOONNBOGPFMF()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -335,23 +335,23 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasIANMIFHGOMJ()) {
-        hash = (37 * hash) + IANMIFHGOMJ_FIELD_NUMBER;
-        hash = (53 * hash) + getIANMIFHGOMJ().hashCode();
+      hash = (37 * hash) + BBKHIKDIGJI_FIELD_NUMBER;
+      hash = (53 * hash) + getBBKHIKDIGJI();
+      hash = (37 * hash) + BJDPDLCHLDF_FIELD_NUMBER;
+      hash = (53 * hash) + getBJDPDLCHLDF();
+      hash = (37 * hash) + JHFOCKNFOCC_FIELD_NUMBER;
+      hash = (53 * hash) + getJHFOCKNFOCC();
+      if (hasKBIDOJFIJAF()) {
+        hash = (37 * hash) + KBIDOJFIJAF_FIELD_NUMBER;
+        hash = (53 * hash) + getKBIDOJFIJAF().hashCode();
       }
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + MOLLHFILBFO_FIELD_NUMBER;
-      hash = (53 * hash) + getMOLLHFILBFO();
-      hash = (37 * hash) + DEADDOKKEHM_FIELD_NUMBER;
-      hash = (53 * hash) + getDEADDOKKEHM();
-      hash = (37 * hash) + DHIFGDJPNCH_FIELD_NUMBER;
-      hash = (53 * hash) + getDHIFGDJPNCH();
-      hash = (37 * hash) + KECOPPMCKBN_FIELD_NUMBER;
-      hash = (53 * hash) + getKECOPPMCKBN();
-      hash = (37 * hash) + LGKKNHDOBHE_FIELD_NUMBER;
-      hash = (53 * hash) + getLGKKNHDOBHE();
+      hash = (37 * hash) + DJLLKDDPDIE_FIELD_NUMBER;
+      hash = (53 * hash) + getDJLLKDDPDIE();
+      hash = (37 * hash) + OONNBOGPFMF_FIELD_NUMBER;
+      hash = (53 * hash) + getOONNBOGPFMF();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -482,24 +482,24 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetIANMIFHGOMJFieldBuilder();
+          internalGetKBIDOJFIJAFFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iANMIFHGOMJ_ = null;
-        if (iANMIFHGOMJBuilder_ != null) {
-          iANMIFHGOMJBuilder_.dispose();
-          iANMIFHGOMJBuilder_ = null;
+        bBKHIKDIGJI_ = 0;
+        bJDPDLCHLDF_ = 0;
+        jHFOCKNFOCC_ = 0;
+        kBIDOJFIJAF_ = null;
+        if (kBIDOJFIJAFBuilder_ != null) {
+          kBIDOJFIJAFBuilder_.dispose();
+          kBIDOJFIJAFBuilder_ = null;
         }
         isFinished_ = false;
-        mOLLHFILBFO_ = 0;
-        dEADDOKKEHM_ = 0;
-        dHIFGDJPNCH_ = 0;
-        kECOPPMCKBN_ = 0;
-        lGKKNHDOBHE_ = 0;
+        dJLLKDDPDIE_ = 0;
+        oONNBOGPFMF_ = 0;
         return this;
       }
 
@@ -533,30 +533,30 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.iANMIFHGOMJ_ = iANMIFHGOMJBuilder_ == null
-              ? iANMIFHGOMJ_
-              : iANMIFHGOMJBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.bBKHIKDIGJI_ = bBKHIKDIGJI_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinished_ = isFinished_;
+          result.bJDPDLCHLDF_ = bJDPDLCHLDF_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mOLLHFILBFO_ = mOLLHFILBFO_;
+          result.jHFOCKNFOCC_ = jHFOCKNFOCC_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dEADDOKKEHM_ = dEADDOKKEHM_;
+          result.kBIDOJFIJAF_ = kBIDOJFIJAFBuilder_ == null
+              ? kBIDOJFIJAF_
+              : kBIDOJFIJAFBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dHIFGDJPNCH_ = dHIFGDJPNCH_;
+          result.isFinished_ = isFinished_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.kECOPPMCKBN_ = kECOPPMCKBN_;
+          result.dJLLKDDPDIE_ = dJLLKDDPDIE_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.lGKKNHDOBHE_ = lGKKNHDOBHE_;
+          result.oONNBOGPFMF_ = oONNBOGPFMF_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -573,26 +573,26 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo other) {
         if (other == emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance()) return this;
-        if (other.hasIANMIFHGOMJ()) {
-          mergeIANMIFHGOMJ(other.getIANMIFHGOMJ());
+        if (other.getBBKHIKDIGJI() != 0) {
+          setBBKHIKDIGJI(other.getBBKHIKDIGJI());
+        }
+        if (other.getBJDPDLCHLDF() != 0) {
+          setBJDPDLCHLDF(other.getBJDPDLCHLDF());
+        }
+        if (other.getJHFOCKNFOCC() != 0) {
+          setJHFOCKNFOCC(other.getJHFOCKNFOCC());
+        }
+        if (other.hasKBIDOJFIJAF()) {
+          mergeKBIDOJFIJAF(other.getKBIDOJFIJAF());
         }
         if (other.getIsFinished() != false) {
           setIsFinished(other.getIsFinished());
         }
-        if (other.getMOLLHFILBFO() != 0) {
-          setMOLLHFILBFO(other.getMOLLHFILBFO());
+        if (other.getDJLLKDDPDIE() != 0) {
+          setDJLLKDDPDIE(other.getDJLLKDDPDIE());
         }
-        if (other.getDEADDOKKEHM() != 0) {
-          setDEADDOKKEHM(other.getDEADDOKKEHM());
-        }
-        if (other.getDHIFGDJPNCH() != 0) {
-          setDHIFGDJPNCH(other.getDHIFGDJPNCH());
-        }
-        if (other.getKECOPPMCKBN() != 0) {
-          setKECOPPMCKBN(other.getKECOPPMCKBN());
-        }
-        if (other.getLGKKNHDOBHE() != 0) {
-          setLGKKNHDOBHE(other.getLGKKNHDOBHE());
+        if (other.getOONNBOGPFMF() != 0) {
+          setOONNBOGPFMF(other.getOONNBOGPFMF());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -618,43 +618,43 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 32: {
-                isFinished_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 56: {
-                dEADDOKKEHM_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 160002: {
-                input.readMessage(
-                    internalGetIANMIFHGOMJFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 8: {
+                bBKHIKDIGJI_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160008: {
-                mOLLHFILBFO_ = input.readUInt32();
+              } // case 8
+              case 40: {
+                bJDPDLCHLDF_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 56: {
+                jHFOCKNFOCC_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
-              case 160024: {
-                dHIFGDJPNCH_ = input.readUInt32();
+              } // case 56
+              case 66: {
+                input.readMessage(
+                    internalGetKBIDOJFIJAFFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 66
+              case 72: {
+                isFinished_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160024
-              case 160032: {
-                kECOPPMCKBN_ = input.readUInt32();
+              } // case 72
+              case 96: {
+                dJLLKDDPDIE_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160032
-              case 160040: {
-                lGKKNHDOBHE_ = input.readUInt32();
+              } // case 96
+              case 120: {
+                oONNBOGPFMF_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160040
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -672,128 +672,224 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH iANMIFHGOMJ_;
+      private int bBKHIKDIGJI_ ;
+      /**
+       * <code>uint32 BBKHIKDIGJI = 1;</code>
+       * @return The bBKHIKDIGJI.
+       */
+      @java.lang.Override
+      public int getBBKHIKDIGJI() {
+        return bBKHIKDIGJI_;
+      }
+      /**
+       * <code>uint32 BBKHIKDIGJI = 1;</code>
+       * @param value The bBKHIKDIGJI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBBKHIKDIGJI(int value) {
+
+        bBKHIKDIGJI_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BBKHIKDIGJI = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBBKHIKDIGJI() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bBKHIKDIGJI_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int bJDPDLCHLDF_ ;
+      /**
+       * <code>uint32 BJDPDLCHLDF = 5;</code>
+       * @return The bJDPDLCHLDF.
+       */
+      @java.lang.Override
+      public int getBJDPDLCHLDF() {
+        return bJDPDLCHLDF_;
+      }
+      /**
+       * <code>uint32 BJDPDLCHLDF = 5;</code>
+       * @param value The bJDPDLCHLDF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBJDPDLCHLDF(int value) {
+
+        bJDPDLCHLDF_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BJDPDLCHLDF = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBJDPDLCHLDF() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        bJDPDLCHLDF_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jHFOCKNFOCC_ ;
+      /**
+       * <code>uint32 JHFOCKNFOCC = 7;</code>
+       * @return The jHFOCKNFOCC.
+       */
+      @java.lang.Override
+      public int getJHFOCKNFOCC() {
+        return jHFOCKNFOCC_;
+      }
+      /**
+       * <code>uint32 JHFOCKNFOCC = 7;</code>
+       * @param value The jHFOCKNFOCC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJHFOCKNFOCC(int value) {
+
+        jHFOCKNFOCC_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JHFOCKNFOCC = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJHFOCKNFOCC() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        jHFOCKNFOCC_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA kBIDOJFIJAF_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder> iANMIFHGOMJBuilder_;
+          emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.Builder, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder> kBIDOJFIJAFBuilder_;
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-       * @return Whether the iANMIFHGOMJ field is set.
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+       * @return Whether the kBIDOJFIJAF field is set.
        */
-      public boolean hasIANMIFHGOMJ() {
-        return ((bitField0_ & 0x00000001) != 0);
+      public boolean hasKBIDOJFIJAF() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
-       * @return The iANMIFHGOMJ.
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
+       * @return The kBIDOJFIJAF.
        */
-      public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH getIANMIFHGOMJ() {
-        if (iANMIFHGOMJBuilder_ == null) {
-          return iANMIFHGOMJ_ == null ? emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance() : iANMIFHGOMJ_;
+      public emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA getKBIDOJFIJAF() {
+        if (kBIDOJFIJAFBuilder_ == null) {
+          return kBIDOJFIJAF_ == null ? emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.getDefaultInstance() : kBIDOJFIJAF_;
         } else {
-          return iANMIFHGOMJBuilder_.getMessage();
+          return kBIDOJFIJAFBuilder_.getMessage();
         }
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public Builder setIANMIFHGOMJ(emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH value) {
-        if (iANMIFHGOMJBuilder_ == null) {
+      public Builder setKBIDOJFIJAF(emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA value) {
+        if (kBIDOJFIJAFBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          iANMIFHGOMJ_ = value;
+          kBIDOJFIJAF_ = value;
         } else {
-          iANMIFHGOMJBuilder_.setMessage(value);
+          kBIDOJFIJAFBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public Builder setIANMIFHGOMJ(
-          emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder builderForValue) {
-        if (iANMIFHGOMJBuilder_ == null) {
-          iANMIFHGOMJ_ = builderForValue.build();
+      public Builder setKBIDOJFIJAF(
+          emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.Builder builderForValue) {
+        if (kBIDOJFIJAFBuilder_ == null) {
+          kBIDOJFIJAF_ = builderForValue.build();
         } else {
-          iANMIFHGOMJBuilder_.setMessage(builderForValue.build());
+          kBIDOJFIJAFBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public Builder mergeIANMIFHGOMJ(emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH value) {
-        if (iANMIFHGOMJBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            iANMIFHGOMJ_ != null &&
-            iANMIFHGOMJ_ != emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance()) {
-            getIANMIFHGOMJBuilder().mergeFrom(value);
+      public Builder mergeKBIDOJFIJAF(emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA value) {
+        if (kBIDOJFIJAFBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            kBIDOJFIJAF_ != null &&
+            kBIDOJFIJAF_ != emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.getDefaultInstance()) {
+            getKBIDOJFIJAFBuilder().mergeFrom(value);
           } else {
-            iANMIFHGOMJ_ = value;
+            kBIDOJFIJAF_ = value;
           }
         } else {
-          iANMIFHGOMJBuilder_.mergeFrom(value);
+          kBIDOJFIJAFBuilder_.mergeFrom(value);
         }
-        if (iANMIFHGOMJ_ != null) {
-          bitField0_ |= 0x00000001;
+        if (kBIDOJFIJAF_ != null) {
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public Builder clearIANMIFHGOMJ() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        iANMIFHGOMJ_ = null;
-        if (iANMIFHGOMJBuilder_ != null) {
-          iANMIFHGOMJBuilder_.dispose();
-          iANMIFHGOMJBuilder_ = null;
+      public Builder clearKBIDOJFIJAF() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        kBIDOJFIJAF_ = null;
+        if (kBIDOJFIJAFBuilder_ != null) {
+          kBIDOJFIJAFBuilder_.dispose();
+          kBIDOJFIJAFBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder getIANMIFHGOMJBuilder() {
-        bitField0_ |= 0x00000001;
+      public emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.Builder getKBIDOJFIJAFBuilder() {
+        bitField0_ |= 0x00000008;
         onChanged();
-        return internalGetIANMIFHGOMJFieldBuilder().getBuilder();
+        return internalGetKBIDOJFIJAFFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
-      public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder() {
-        if (iANMIFHGOMJBuilder_ != null) {
-          return iANMIFHGOMJBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder getKBIDOJFIJAFOrBuilder() {
+        if (kBIDOJFIJAFBuilder_ != null) {
+          return kBIDOJFIJAFBuilder_.getMessageOrBuilder();
         } else {
-          return iANMIFHGOMJ_ == null ?
-              emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance() : iANMIFHGOMJ_;
+          return kBIDOJFIJAF_ == null ?
+              emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.getDefaultInstance() : kBIDOJFIJAF_;
         }
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.GOLDHFIHCMA KBIDOJFIJAF = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder> 
-          internalGetIANMIFHGOMJFieldBuilder() {
-        if (iANMIFHGOMJBuilder_ == null) {
-          iANMIFHGOMJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder>(
-                  getIANMIFHGOMJ(),
+          emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.Builder, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder> 
+          internalGetKBIDOJFIJAFFieldBuilder() {
+        if (kBIDOJFIJAFBuilder_ == null) {
+          kBIDOJFIJAFBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMA.Builder, emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.GOLDHFIHCMAOrBuilder>(
+                  getKBIDOJFIJAF(),
                   getParentForChildren(),
                   isClean());
-          iANMIFHGOMJ_ = null;
+          kBIDOJFIJAF_ = null;
         }
-        return iANMIFHGOMJBuilder_;
+        return kBIDOJFIJAFBuilder_;
       }
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 4;</code>
+       * <code>bool is_finished = 9;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -801,184 +897,88 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 4;</code>
+       * <code>bool is_finished = 9;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
       public Builder setIsFinished(boolean value) {
 
         isFinished_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finished = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFinished_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int mOLLHFILBFO_ ;
-      /**
-       * <code>uint32 MOLLHFILBFO = 20001;</code>
-       * @return The mOLLHFILBFO.
-       */
-      @java.lang.Override
-      public int getMOLLHFILBFO() {
-        return mOLLHFILBFO_;
-      }
-      /**
-       * <code>uint32 MOLLHFILBFO = 20001;</code>
-       * @param value The mOLLHFILBFO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMOLLHFILBFO(int value) {
-
-        mOLLHFILBFO_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MOLLHFILBFO = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMOLLHFILBFO() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mOLLHFILBFO_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dEADDOKKEHM_ ;
-      /**
-       * <code>uint32 DEADDOKKEHM = 7;</code>
-       * @return The dEADDOKKEHM.
-       */
-      @java.lang.Override
-      public int getDEADDOKKEHM() {
-        return dEADDOKKEHM_;
-      }
-      /**
-       * <code>uint32 DEADDOKKEHM = 7;</code>
-       * @param value The dEADDOKKEHM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDEADDOKKEHM(int value) {
-
-        dEADDOKKEHM_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 DEADDOKKEHM = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDEADDOKKEHM() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        dEADDOKKEHM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dHIFGDJPNCH_ ;
-      /**
-       * <code>uint32 DHIFGDJPNCH = 20003;</code>
-       * @return The dHIFGDJPNCH.
-       */
-      @java.lang.Override
-      public int getDHIFGDJPNCH() {
-        return dHIFGDJPNCH_;
-      }
-      /**
-       * <code>uint32 DHIFGDJPNCH = 20003;</code>
-       * @param value The dHIFGDJPNCH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDHIFGDJPNCH(int value) {
-
-        dHIFGDJPNCH_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DHIFGDJPNCH = 20003;</code>
+       * <code>bool is_finished = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDHIFGDJPNCH() {
+      public Builder clearIsFinished() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        dHIFGDJPNCH_ = 0;
+        isFinished_ = false;
         onChanged();
         return this;
       }
 
-      private int kECOPPMCKBN_ ;
+      private int dJLLKDDPDIE_ ;
       /**
-       * <code>uint32 KECOPPMCKBN = 20004;</code>
-       * @return The kECOPPMCKBN.
+       * <code>uint32 DJLLKDDPDIE = 12;</code>
+       * @return The dJLLKDDPDIE.
        */
       @java.lang.Override
-      public int getKECOPPMCKBN() {
-        return kECOPPMCKBN_;
+      public int getDJLLKDDPDIE() {
+        return dJLLKDDPDIE_;
       }
       /**
-       * <code>uint32 KECOPPMCKBN = 20004;</code>
-       * @param value The kECOPPMCKBN to set.
+       * <code>uint32 DJLLKDDPDIE = 12;</code>
+       * @param value The dJLLKDDPDIE to set.
        * @return This builder for chaining.
        */
-      public Builder setKECOPPMCKBN(int value) {
+      public Builder setDJLLKDDPDIE(int value) {
 
-        kECOPPMCKBN_ = value;
+        dJLLKDDPDIE_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KECOPPMCKBN = 20004;</code>
+       * <code>uint32 DJLLKDDPDIE = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKECOPPMCKBN() {
+      public Builder clearDJLLKDDPDIE() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        kECOPPMCKBN_ = 0;
+        dJLLKDDPDIE_ = 0;
         onChanged();
         return this;
       }
 
-      private int lGKKNHDOBHE_ ;
+      private int oONNBOGPFMF_ ;
       /**
-       * <code>uint32 LGKKNHDOBHE = 20005;</code>
-       * @return The lGKKNHDOBHE.
+       * <code>uint32 OONNBOGPFMF = 15;</code>
+       * @return The oONNBOGPFMF.
        */
       @java.lang.Override
-      public int getLGKKNHDOBHE() {
-        return lGKKNHDOBHE_;
+      public int getOONNBOGPFMF() {
+        return oONNBOGPFMF_;
       }
       /**
-       * <code>uint32 LGKKNHDOBHE = 20005;</code>
-       * @param value The lGKKNHDOBHE to set.
+       * <code>uint32 OONNBOGPFMF = 15;</code>
+       * @param value The oONNBOGPFMF to set.
        * @return This builder for chaining.
        */
-      public Builder setLGKKNHDOBHE(int value) {
+      public Builder setOONNBOGPFMF(int value) {
 
-        lGKKNHDOBHE_ = value;
+        oONNBOGPFMF_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LGKKNHDOBHE = 20005;</code>
+       * <code>uint32 OONNBOGPFMF = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLGKKNHDOBHE() {
+      public Builder clearOONNBOGPFMF() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        lGKKNHDOBHE_ = 0;
+        oONNBOGPFMF_ = 0;
         onChanged();
         return this;
       }
@@ -1048,28 +1048,28 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_NatlanDrillBattleLevelInfo.proto\032\021IPH" +
-      "FKFLNBGH.proto\"\310\001\n\033_NatlanDrillBattleLev" +
-      "elInfo\022#\n\013IANMIFHGOMJ\030\240\234\001 \001(\0132\014.IPHFKFLN" +
-      "BGH\022\023\n\013is_finished\030\004 \001(\010\022\025\n\013MOLLHFILBFO\030" +
-      "\241\234\001 \001(\r\022\023\n\013DEADDOKKEHM\030\007 \001(\r\022\025\n\013DHIFGDJP" +
-      "NCH\030\243\234\001 \001(\r\022\025\n\013KECOPPMCKBN\030\244\234\001 \001(\r\022\025\n\013LG" +
-      "KKNHDOBHE\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n!_NatlanDrillBattleLevelInfo.proto\032\021GOL" +
+      "DHFIHCMA.proto\"\276\001\n\033_NatlanDrillBattleLev" +
+      "elInfo\022\023\n\013BBKHIKDIGJI\030\001 \001(\r\022\023\n\013BJDPDLCHL" +
+      "DF\030\005 \001(\r\022\023\n\013JHFOCKNFOCC\030\007 \001(\r\022!\n\013KBIDOJF" +
+      "IJAF\030\010 \001(\0132\014.GOLDHFIHCMA\022\023\n\013is_finished\030" +
+      "\t \001(\010\022\023\n\013DJLLKDDPDIE\030\014 \001(\r\022\023\n\013OONNBOGPFM" +
+      "F\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.getDescriptor(),
         });
     internal_static__NatlanDrillBattleLevelInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__NatlanDrillBattleLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NatlanDrillBattleLevelInfo_descriptor,
-        new java.lang.String[] { "IANMIFHGOMJ", "IsFinished", "MOLLHFILBFO", "DEADDOKKEHM", "DHIFGDJPNCH", "KECOPPMCKBN", "LGKKNHDOBHE", });
+        new java.lang.String[] { "BBKHIKDIGJI", "BJDPDLCHLDF", "JHFOCKNFOCC", "KBIDOJFIJAF", "IsFinished", "DJLLKDDPDIE", "OONNBOGPFMF", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GOLDHFIHCMAOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

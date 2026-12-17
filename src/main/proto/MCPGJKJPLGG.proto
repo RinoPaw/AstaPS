@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionNodeTypeEditOperation.proto";
+import "InstructionParamValue.proto";
+
+message MCPGJKJPLGG {
+  InstructionParamValue value = 1;
+  repeated InstructionNodeTypeEditOperation action_list = 2;
+}

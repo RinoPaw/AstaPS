@@ -481,14 +481,13 @@ public final class SetPlayerPropRspOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026SetPlayerPropRsp.proto\032\rRetcode.proto\"" +
-      "#\n\020SetPlayerPropRsp\022\017\n\007retcode\030\006 \001(\005B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\026SetPlayerPropRsp.proto\"#\n\020SetPlayerPro" +
+      "pRsp\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_SetPlayerPropRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -497,7 +496,6 @@ public final class SetPlayerPropRspOuterClass extends com.google.protobuf.Genera
         internal_static_SetPlayerPropRsp_descriptor,
         new java.lang.String[] { "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

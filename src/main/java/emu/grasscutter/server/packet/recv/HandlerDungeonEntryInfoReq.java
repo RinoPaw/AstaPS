@@ -23,6 +23,6 @@ public class HandlerDungeonEntryInfoReq extends PacketHandler {
                                                 .setKey(req.getSceneId())
                                                 .setValue(req.getPointId())
                                                 .build()),
-                        req.getHGBKKNDDABP());
+                        req.getIsFromMap());
     }
 }

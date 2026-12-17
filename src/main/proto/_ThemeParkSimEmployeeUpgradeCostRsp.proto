@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KEICNMJCLDC.proto";
+
+// CmdId: 21139
+message _ThemeParkSimEmployeeUpgradeCostRsp {
+  uint32 JNGLBMKDMDI = 1;
+  int32 retcode = 6;
+  uint32 _employee_id = 10;
+  repeated KEICNMJCLDC _theme_park_sim_cost_info_list = 11;
+}

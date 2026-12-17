@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IIADFDGFAAP.proto";
+
+// CmdId: 20136
+message BeyondArchiveUploadRsp {
+  string upload_path = 1;
+  uint32 local_archive_guid = 2;
+  string custom_asset_pack_url = 5;
+  string edit_data_upload_url = 6;
+  IIADFDGFAAP HGMCNPLBCHM = 10;
+  uint32 version = 12;
+  uint64 guid = 13;
+  int32 retcode = 15;
+}

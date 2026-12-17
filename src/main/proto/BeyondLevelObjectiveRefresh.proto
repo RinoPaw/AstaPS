@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondLevelObjectiveRefresh {
+  BeyondLevelObjectiveRefresh_BEYOND_LEVEL_OBJECTIVE_REFRESH_NONE = 0;
+  BeyondLevelObjectiveRefresh_BEYOND_LEVEL_OBJECTIVE_REFRESH_DAY = 1;
+  BeyondLevelObjectiveRefresh_BEYOND_LEVEL_OBJECTIVE_REFRESH_WEEK = 2;
+  BeyondLevelObjectiveRefresh_BEYOND_LEVEL_OBJECTIVE_REFRESH_SEASON = 3;
+}

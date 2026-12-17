@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MFFAPHCIMCC.proto";
+
+// CmdId: 751
+message _MonsterChessCardLevelChangeNotify {
+  repeated MFFAPHCIMCC NOMDNBGLIOL = 13;
+}

@@ -8,6 +8,7 @@ import emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissio
 import emu.grasscutter.net.proto.BeyondBattlePassMissionUpdateNotify._BeyondBattlePassMissionUpdateNotify;
 import emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct;
 import emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule;
+import java.time.Instant;
 import java.util.Collection;
 
 /**
@@ -15,9 +16,7 @@ import java.util.Collection;
  * numbers from an older client; 7.1 names every field, so the generated classes are used.
  */
 public final class BeyondBattlePassWireEncoder {
-    public static final int FIXED_BEGIN = 1785528000;
-    public static final int FIXED_END = 1795982399;
-    private static final int SCHEDULE_ID = 6700;
+    private static final int SCHEDULE_ID = BattlePassCompatHelper.BEYOND_SCHEDULE_ID;
 
     private BeyondBattlePassWireEncoder() {}
 
@@ -26,7 +25,7 @@ public final class BeyondBattlePassWireEncoder {
                 .setProductInfo(product())
                 .setCurSchedule(schedule(battlePassManager))
                 .setHaveCurBeyondSchedule(true)
-                .setGOKJFDPPOHF(SCHEDULE_ID)
+                .setBattlePassId(SCHEDULE_ID)
                 .build()
                 .toByteArray();
     }
@@ -35,7 +34,7 @@ public final class BeyondBattlePassWireEncoder {
         return _BeyondBattlePassCurScheduleUpdateNotify.newBuilder()
                 .setHaveCurBeyondSchedule(true)
                 .setCurSchedule(schedule(battlePassManager))
-                .setGOKJFDPPOHF(SCHEDULE_ID)
+                .setBattlePassId(SCHEDULE_ID)
                 .build()
                 .toByteArray();
     }
@@ -63,15 +62,16 @@ public final class BeyondBattlePassWireEncoder {
         int level = battlePassManager != null ? battlePassManager.getLevel() : 0;
         int point = battlePassManager != null ? battlePassManager.getPoint() : 0;
         boolean paid = battlePassManager != null && battlePassManager.isPaid();
+        var window = SafeBattlePassSchedule.window(Instant.now().getEpochSecond());
         return _BeyondBattlePassSchedule.newBuilder()
                 .setPoint(point)
-                .setOEGGIOOLJKJ(true)
+                .setIsViewed(true)
                 .setIsExtraPaidRewardTaken(false)
                 .setUnlockStatusValue(paid ? 2 : 1)
-                .setGOKJFDPPOHF(SCHEDULE_ID)
+                .setBattlePassId(SCHEDULE_ID)
                 .setLevel(level)
-                .setBeginTime(BattlePassCompatHelper.beginTime())
-                .setEndTime(BattlePassCompatHelper.endTime())
+                .setBeginTime(window.begin())
+                .setEndTime(window.end())
                 .setScheduleId(SCHEDULE_ID)
                 .setProductInfo(product())
                 .build();
@@ -79,7 +79,7 @@ public final class BeyondBattlePassWireEncoder {
 
     private static _BeyondBattlePassProduct product() {
         return _BeyondBattlePassProduct.newBuilder()
-                .setNBPELODCADF("10201")
+                .setAdvancedProductId("10201")
                 .setNormalProductId("10201")
                 .setUpgradeProductId("10203")
                 .build();

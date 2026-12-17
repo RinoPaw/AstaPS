@@ -31,30 +31,34 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 talent_index = 20000;</code>
-     * @return The talentIndex.
+     * <code>uint32 extra_level = 3;</code>
+     * @return The extraLevel.
      */
-    int getTalentIndex();
+    int getExtraLevel();
 
     /**
-     * <code>uint32 talent_type = 20001;</code>
+     * <code>uint32 talent_type = 6;</code>
      * @return The talentType.
      */
     int getTalentType();
 
     /**
-     * <code>uint64 avatar_guid = 4;</code>
+     * <code>uint64 avatar_guid = 8;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 extra_level = 9;</code>
-     * @return The extraLevel.
+     * <code>uint32 talent_index = 9;</code>
+     * @return The talentIndex.
      */
-    int getExtraLevel();
+    int getTalentIndex();
   }
   /**
+   * <pre>
+   * CmdId: 4184
+   * </pre>
+   *
    * Protobuf type {@code ProudSkillExtraLevelNotify}
    */
   public static final class ProudSkillExtraLevelNotify extends
@@ -96,21 +100,21 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify.class, emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify.Builder.class);
     }
 
-    public static final int TALENT_INDEX_FIELD_NUMBER = 20000;
-    private int talentIndex_ = 0;
+    public static final int EXTRA_LEVEL_FIELD_NUMBER = 3;
+    private int extraLevel_ = 0;
     /**
-     * <code>uint32 talent_index = 20000;</code>
-     * @return The talentIndex.
+     * <code>uint32 extra_level = 3;</code>
+     * @return The extraLevel.
      */
     @java.lang.Override
-    public int getTalentIndex() {
-      return talentIndex_;
+    public int getExtraLevel() {
+      return extraLevel_;
     }
 
-    public static final int TALENT_TYPE_FIELD_NUMBER = 20001;
+    public static final int TALENT_TYPE_FIELD_NUMBER = 6;
     private int talentType_ = 0;
     /**
-     * <code>uint32 talent_type = 20001;</code>
+     * <code>uint32 talent_type = 6;</code>
      * @return The talentType.
      */
     @java.lang.Override
@@ -118,10 +122,10 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       return talentType_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 8;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 4;</code>
+     * <code>uint64 avatar_guid = 8;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -129,15 +133,15 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       return avatarGuid_;
     }
 
-    public static final int EXTRA_LEVEL_FIELD_NUMBER = 9;
-    private int extraLevel_ = 0;
+    public static final int TALENT_INDEX_FIELD_NUMBER = 9;
+    private int talentIndex_ = 0;
     /**
-     * <code>uint32 extra_level = 9;</code>
-     * @return The extraLevel.
+     * <code>uint32 talent_index = 9;</code>
+     * @return The talentIndex.
      */
     @java.lang.Override
-    public int getExtraLevel() {
-      return extraLevel_;
+    public int getTalentIndex() {
+      return talentIndex_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(4, avatarGuid_);
-      }
       if (extraLevel_ != 0) {
-        output.writeUInt32(9, extraLevel_);
-      }
-      if (talentIndex_ != 0) {
-        output.writeUInt32(20000, talentIndex_);
+        output.writeUInt32(3, extraLevel_);
       }
       if (talentType_ != 0) {
-        output.writeUInt32(20001, talentType_);
+        output.writeUInt32(6, talentType_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(8, avatarGuid_);
+      }
+      if (talentIndex_ != 0) {
+        output.writeUInt32(9, talentIndex_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, avatarGuid_);
-      }
       if (extraLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, extraLevel_);
-      }
-      if (talentIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, talentIndex_);
+          .computeUInt32Size(3, extraLevel_);
       }
       if (talentType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, talentType_);
+          .computeUInt32Size(6, talentType_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(8, avatarGuid_);
+      }
+      if (talentIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, talentIndex_);
       }
       return size;
     }
@@ -210,14 +214,14 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify other = (emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify) obj;
 
-      if (getTalentIndex()
-          != other.getTalentIndex()) return false;
+      if (getExtraLevel()
+          != other.getExtraLevel()) return false;
       if (getTalentType()
           != other.getTalentType()) return false;
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
-      if (getExtraLevel()
-          != other.getExtraLevel()) return false;
+      if (getTalentIndex()
+          != other.getTalentIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +233,15 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TALENT_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getTalentIndex();
+      hash = (37 * hash) + EXTRA_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getExtraLevel();
       hash = (37 * hash) + TALENT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getTalentType();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + EXTRA_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getExtraLevel();
+      hash = (37 * hash) + TALENT_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getTalentIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -336,6 +340,10 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4184
+     * </pre>
+     *
      * Protobuf type {@code ProudSkillExtraLevelNotify}
      */
     public static final class Builder extends
@@ -369,10 +377,10 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        talentIndex_ = 0;
+        extraLevel_ = 0;
         talentType_ = 0;
         avatarGuid_ = 0L;
-        extraLevel_ = 0;
+        talentIndex_ = 0;
         return this;
       }
 
@@ -407,7 +415,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.talentIndex_ = talentIndex_;
+          result.extraLevel_ = extraLevel_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.talentType_ = talentType_;
@@ -416,7 +424,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
           result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.extraLevel_ = extraLevel_;
+          result.talentIndex_ = talentIndex_;
         }
       }
 
@@ -432,8 +440,8 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify other) {
         if (other == emu.grasscutter.net.proto.ProudSkillExtraLevelNotifyOuterClass.ProudSkillExtraLevelNotify.getDefaultInstance()) return this;
-        if (other.getTalentIndex() != 0) {
-          setTalentIndex(other.getTalentIndex());
+        if (other.getExtraLevel() != 0) {
+          setExtraLevel(other.getExtraLevel());
         }
         if (other.getTalentType() != 0) {
           setTalentType(other.getTalentType());
@@ -441,8 +449,8 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         if (other.getAvatarGuid() != 0L) {
           setAvatarGuid(other.getAvatarGuid());
         }
-        if (other.getExtraLevel() != 0) {
-          setExtraLevel(other.getExtraLevel());
+        if (other.getTalentIndex() != 0) {
+          setTalentIndex(other.getTalentIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +476,26 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 32: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 72: {
+              case 24: {
                 extraLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 160000: {
-                talentIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
+              } // case 24
+              case 48: {
                 talentType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 48
+              case 64: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 72: {
+                talentIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,41 +513,41 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private int talentIndex_ ;
+      private int extraLevel_ ;
       /**
-       * <code>uint32 talent_index = 20000;</code>
-       * @return The talentIndex.
+       * <code>uint32 extra_level = 3;</code>
+       * @return The extraLevel.
        */
       @java.lang.Override
-      public int getTalentIndex() {
-        return talentIndex_;
+      public int getExtraLevel() {
+        return extraLevel_;
       }
       /**
-       * <code>uint32 talent_index = 20000;</code>
-       * @param value The talentIndex to set.
+       * <code>uint32 extra_level = 3;</code>
+       * @param value The extraLevel to set.
        * @return This builder for chaining.
        */
-      public Builder setTalentIndex(int value) {
+      public Builder setExtraLevel(int value) {
 
-        talentIndex_ = value;
+        extraLevel_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 talent_index = 20000;</code>
+       * <code>uint32 extra_level = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTalentIndex() {
+      public Builder clearExtraLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        talentIndex_ = 0;
+        extraLevel_ = 0;
         onChanged();
         return this;
       }
 
       private int talentType_ ;
       /**
-       * <code>uint32 talent_type = 20001;</code>
+       * <code>uint32 talent_type = 6;</code>
        * @return The talentType.
        */
       @java.lang.Override
@@ -547,7 +555,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         return talentType_;
       }
       /**
-       * <code>uint32 talent_type = 20001;</code>
+       * <code>uint32 talent_type = 6;</code>
        * @param value The talentType to set.
        * @return This builder for chaining.
        */
@@ -559,7 +567,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 talent_type = 20001;</code>
+       * <code>uint32 talent_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTalentType() {
@@ -571,7 +579,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -579,7 +587,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -591,7 +599,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -601,34 +609,34 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private int extraLevel_ ;
+      private int talentIndex_ ;
       /**
-       * <code>uint32 extra_level = 9;</code>
-       * @return The extraLevel.
+       * <code>uint32 talent_index = 9;</code>
+       * @return The talentIndex.
        */
       @java.lang.Override
-      public int getExtraLevel() {
-        return extraLevel_;
+      public int getTalentIndex() {
+        return talentIndex_;
       }
       /**
-       * <code>uint32 extra_level = 9;</code>
-       * @param value The extraLevel to set.
+       * <code>uint32 talent_index = 9;</code>
+       * @param value The talentIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setExtraLevel(int value) {
+      public Builder setTalentIndex(int value) {
 
-        extraLevel_ = value;
+        talentIndex_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 extra_level = 9;</code>
+       * <code>uint32 talent_index = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExtraLevel() {
+      public Builder clearTalentIndex() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        extraLevel_ = 0;
+        talentIndex_ = 0;
         onChanged();
         return this;
       }
@@ -698,11 +706,11 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n ProudSkillExtraLevelNotify.proto\"u\n\032Pr" +
-      "oudSkillExtraLevelNotify\022\026\n\014talent_index" +
-      "\030\240\234\001 \001(\r\022\025\n\013talent_type\030\241\234\001 \001(\r\022\023\n\013avata" +
-      "r_guid\030\004 \001(\004\022\023\n\013extra_level\030\t \001(\rB\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n ProudSkillExtraLevelNotify.proto\"q\n\032Pr" +
+      "oudSkillExtraLevelNotify\022\023\n\013extra_level\030" +
+      "\003 \001(\r\022\023\n\013talent_type\030\006 \001(\r\022\023\n\013avatar_gui" +
+      "d\030\010 \001(\004\022\024\n\014talent_index\030\t \001(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +721,7 @@ public final class ProudSkillExtraLevelNotifyOuterClass extends com.google.proto
     internal_static_ProudSkillExtraLevelNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ProudSkillExtraLevelNotify_descriptor,
-        new java.lang.String[] { "TalentIndex", "TalentType", "AvatarGuid", "ExtraLevel", });
+        new java.lang.String[] { "ExtraLevel", "TalentType", "AvatarGuid", "TalentIndex", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

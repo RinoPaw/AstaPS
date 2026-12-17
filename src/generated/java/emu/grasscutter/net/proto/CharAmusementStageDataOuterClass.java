@@ -31,12 +31,6 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 finish_time = 3;</code>
-     * @return The finishTime.
-     */
-    int getFinishTime();
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
@@ -47,6 +41,12 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 finish_time = 3;</code>
+     * @return The finishTime.
+     */
+    int getFinishTime();
   }
   /**
    * Protobuf type {@code CharAmusementStageData}
@@ -90,17 +90,6 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData.class, emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData.Builder.class);
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 3;
-    private int finishTime_ = 0;
-    /**
-     * <code>uint32 finish_time = 3;</code>
-     * @return The finishTime.
-     */
-    @java.lang.Override
-    public int getFinishTime() {
-      return finishTime_;
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int FINISH_TIME_FIELD_NUMBER = 3;
+    private int finishTime_ = 0;
+    /**
+     * <code>uint32 finish_time = 3;</code>
+     * @return The finishTime.
+     */
+    @java.lang.Override
+    public int getFinishTime() {
+      return finishTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData other = (emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData) obj;
 
-      if (getFinishTime()
-          != other.getFinishTime()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getFinishTime()
+          != other.getFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getFinishTime();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishTime_ = 0;
         stageId_ = 0;
         isOpen_ = false;
+        finishTime_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.finishTime_ = finishTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.finishTime_ = finishTime_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData other) {
         if (other == emu.grasscutter.net.proto.CharAmusementStageDataOuterClass.CharAmusementStageData.getDefaultInstance()) return this;
-        if (other.getFinishTime() != 0) {
-          setFinishTime(other.getFinishTime());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getFinishTime() != 0) {
+          setFinishTime(other.getFinishTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 finishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,38 +465,6 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int finishTime_ ;
-      /**
-       * <code>uint32 finish_time = 3;</code>
-       * @return The finishTime.
-       */
-      @java.lang.Override
-      public int getFinishTime() {
-        return finishTime_;
-      }
-      /**
-       * <code>uint32 finish_time = 3;</code>
-       * @param value The finishTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFinishTime(int value) {
-
-        finishTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 finish_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFinishTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        finishTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -514,7 +482,7 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int finishTime_ ;
+      /**
+       * <code>uint32 finish_time = 3;</code>
+       * @return The finishTime.
+       */
+      @java.lang.Override
+      public int getFinishTime() {
+        return finishTime_;
+      }
+      /**
+       * <code>uint32 finish_time = 3;</code>
+       * @param value The finishTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinishTime(int value) {
+
+        finishTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 finish_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        finishTime_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034CharAmusementStageData.proto\"P\n\026CharAm" +
-      "usementStageData\022\023\n\013finish_time\030\003 \001(\r\022\020\n" +
-      "\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu." +
+      "usementStageData\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is" +
+      "_open\030\002 \001(\010\022\023\n\013finish_time\030\003 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class CharAmusementStageDataOuterClass extends com.google.protobuf.
     internal_static_CharAmusementStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CharAmusementStageData_descriptor,
-        new java.lang.String[] { "FinishTime", "StageId", "IsOpen", });
+        new java.lang.String[] { "StageId", "IsOpen", "FinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -2,8 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 24237
 message BackMyWorldRsp {
-  int32 retcode = 14;
+  int32 retcode = 7;
 }

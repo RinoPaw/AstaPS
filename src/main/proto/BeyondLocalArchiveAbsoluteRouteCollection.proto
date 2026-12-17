@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalAbsoluteRouteData.proto";
+
+message BeyondLocalArchiveAbsoluteRouteCollection {
+  repeated BeyondLocalAbsoluteRouteData route_list = 1;
+}

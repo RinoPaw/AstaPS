@@ -31,18 +31,22 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 make_id = 5;</code>
-     * @return The makeId.
-     */
-    int getMakeId();
-
-    /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
+
+    /**
+     * <code>uint32 make_id = 11;</code>
+     * @return The makeId.
+     */
+    int getMakeId();
   }
   /**
+   * <pre>
+   * CmdId: 9652
+   * </pre>
+   *
    * Protobuf type {@code FurnitureMakeStartReq}
    */
   public static final class FurnitureMakeStartReq extends
@@ -84,26 +88,26 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq.class, emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq.Builder.class);
     }
 
-    public static final int MAKE_ID_FIELD_NUMBER = 5;
-    private int makeId_ = 0;
-    /**
-     * <code>uint32 make_id = 5;</code>
-     * @return The makeId.
-     */
-    @java.lang.Override
-    public int getMakeId() {
-      return makeId_;
-    }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 3;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     @java.lang.Override
     public int getAvatarId() {
       return avatarId_;
+    }
+
+    public static final int MAKE_ID_FIELD_NUMBER = 11;
+    private int makeId_ = 0;
+    /**
+     * <code>uint32 make_id = 11;</code>
+     * @return The makeId.
+     */
+    @java.lang.Override
+    public int getMakeId() {
+      return makeId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(3, avatarId_);
+        output.writeUInt32(1, avatarId_);
       }
       if (makeId_ != 0) {
-        output.writeUInt32(5, makeId_);
+        output.writeUInt32(11, makeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, avatarId_);
+          .computeUInt32Size(1, avatarId_);
       }
       if (makeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, makeId_);
+          .computeUInt32Size(11, makeId_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq other = (emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq) obj;
 
-      if (getMakeId()
-          != other.getMakeId()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getMakeId()
+          != other.getMakeId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAKE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMakeId();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + MAKE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMakeId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9652
+     * </pre>
+     *
      * Protobuf type {@code FurnitureMakeStartReq}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        makeId_ = 0;
         avatarId_ = 0;
+        makeId_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.makeId_ = makeId_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.makeId_ = makeId_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq other) {
         if (other == emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq.getDefaultInstance()) return this;
-        if (other.getMakeId() != 0) {
-          setMakeId(other.getMakeId());
-        }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
+        }
+        if (other.getMakeId() != 0) {
+          setMakeId(other.getMakeId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 40: {
-                makeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 8
+              case 88: {
+                makeId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int makeId_ ;
-      /**
-       * <code>uint32 make_id = 5;</code>
-       * @return The makeId.
-       */
-      @java.lang.Override
-      public int getMakeId() {
-        return makeId_;
-      }
-      /**
-       * <code>uint32 make_id = 5;</code>
-       * @param value The makeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMakeId(int value) {
-
-        makeId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 make_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMakeId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        makeId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int makeId_ ;
+      /**
+       * <code>uint32 make_id = 11;</code>
+       * @return The makeId.
+       */
+      @java.lang.Override
+      public int getMakeId() {
+        return makeId_;
+      }
+      /**
+       * <code>uint32 make_id = 11;</code>
+       * @param value The makeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMakeId(int value) {
+
+        makeId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 make_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAvatarId() {
+      public Builder clearMakeId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        avatarId_ = 0;
+        makeId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033FurnitureMakeStartReq.proto\";\n\025Furnitu" +
-      "reMakeStartReq\022\017\n\007make_id\030\005 \001(\r\022\021\n\tavata" +
-      "r_id\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "reMakeStartReq\022\021\n\tavatar_id\030\001 \001(\r\022\017\n\007mak" +
+      "e_id\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class FurnitureMakeStartReqOuterClass extends com.google.protobuf.G
     internal_static_FurnitureMakeStartReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FurnitureMakeStartReq_descriptor,
-        new java.lang.String[] { "MakeId", "AvatarId", });
+        new java.lang.String[] { "AvatarId", "MakeId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,21 +31,6 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     * @return Whether the loopDungeonStageInfo field is set.
-     */
-    boolean hasLoopDungeonStageInfo();
-    /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     * @return The loopDungeonStageInfo.
-     */
-    emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo();
-    /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     */
-    emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder();
-
-    /**
      * <code>repeated .ChannelerSlabChallengeStage stage_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage> 
@@ -70,6 +55,12 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
         int index);
 
     /**
+     * <code>uint32 play_end_time = 2;</code>
+     * @return The playEndTime.
+     */
+    int getPlayEndTime();
+
+    /**
      * <code>.ChannellerSlabBuffInfo buff_info = 3;</code>
      * @return Whether the buffInfo field is set.
      */
@@ -85,10 +76,19 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
     emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfoOrBuilder getBuffInfoOrBuilder();
 
     /**
-     * <code>uint32 play_end_time = 2;</code>
-     * @return The playEndTime.
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     * @return Whether the loopDungeonStageInfo field is set.
      */
-    int getPlayEndTime();
+    boolean hasLoopDungeonStageInfo();
+    /**
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     * @return The loopDungeonStageInfo.
+     */
+    emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo();
+    /**
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     */
+    emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder();
   }
   /**
    * Protobuf type {@code ChannelerSlabActivityDetailInfo}
@@ -134,32 +134,6 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
     }
 
     private int bitField0_;
-    public static final int LOOP_DUNGEON_STAGE_INFO_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo loopDungeonStageInfo_;
-    /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     * @return Whether the loopDungeonStageInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasLoopDungeonStageInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     * @return The loopDungeonStageInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo() {
-      return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
-    }
-    /**
-     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder() {
-      return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
-    }
-
     public static final int STAGE_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage> stageList_;
@@ -201,6 +175,17 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       return stageList_.get(index);
     }
 
+    public static final int PLAY_END_TIME_FIELD_NUMBER = 2;
+    private int playEndTime_ = 0;
+    /**
+     * <code>uint32 play_end_time = 2;</code>
+     * @return The playEndTime.
+     */
+    @java.lang.Override
+    public int getPlayEndTime() {
+      return playEndTime_;
+    }
+
     public static final int BUFF_INFO_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo buffInfo_;
     /**
@@ -209,7 +194,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
      */
     @java.lang.Override
     public boolean hasBuffInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.ChannellerSlabBuffInfo buff_info = 3;</code>
@@ -227,15 +212,30 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       return buffInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo.getDefaultInstance() : buffInfo_;
     }
 
-    public static final int PLAY_END_TIME_FIELD_NUMBER = 2;
-    private int playEndTime_ = 0;
+    public static final int LOOP_DUNGEON_STAGE_INFO_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo loopDungeonStageInfo_;
     /**
-     * <code>uint32 play_end_time = 2;</code>
-     * @return The playEndTime.
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     * @return Whether the loopDungeonStageInfo field is set.
      */
     @java.lang.Override
-    public int getPlayEndTime() {
-      return playEndTime_;
+    public boolean hasLoopDungeonStageInfo() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     * @return The loopDungeonStageInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo() {
+      return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
+    }
+    /**
+     * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder() {
+      return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -258,10 +258,10 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       if (playEndTime_ != 0) {
         output.writeUInt32(2, playEndTime_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getBuffInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(4, getLoopDungeonStageInfo());
       }
       getUnknownFields().writeTo(output);
@@ -281,11 +281,11 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, playEndTime_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getBuffInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getLoopDungeonStageInfo());
       }
@@ -313,20 +313,20 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       }
       emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo other = (emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo) obj;
 
-      if (hasLoopDungeonStageInfo() != other.hasLoopDungeonStageInfo()) return false;
-      if (hasLoopDungeonStageInfo()) {
-        if (!getLoopDungeonStageInfo()
-            .equals(other.getLoopDungeonStageInfo())) return false;
-      }
       if (!getStageListList()
           .equals(other.getStageListList())) return false;
+      if (getPlayEndTime()
+          != other.getPlayEndTime()) return false;
       if (hasBuffInfo() != other.hasBuffInfo()) return false;
       if (hasBuffInfo()) {
         if (!getBuffInfo()
             .equals(other.getBuffInfo())) return false;
       }
-      if (getPlayEndTime()
-          != other.getPlayEndTime()) return false;
+      if (hasLoopDungeonStageInfo() != other.hasLoopDungeonStageInfo()) return false;
+      if (hasLoopDungeonStageInfo()) {
+        if (!getLoopDungeonStageInfo()
+            .equals(other.getLoopDungeonStageInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -338,20 +338,20 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoopDungeonStageInfo()) {
-        hash = (37 * hash) + LOOP_DUNGEON_STAGE_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoopDungeonStageInfo().hashCode();
-      }
       if (getStageListCount() > 0) {
         hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStageListList().hashCode();
       }
+      hash = (37 * hash) + PLAY_END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getPlayEndTime();
       if (hasBuffInfo()) {
         hash = (37 * hash) + BUFF_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getBuffInfo().hashCode();
       }
-      hash = (37 * hash) + PLAY_END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayEndTime();
+      if (hasLoopDungeonStageInfo()) {
+        hash = (37 * hash) + LOOP_DUNGEON_STAGE_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getLoopDungeonStageInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -482,33 +482,33 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetLoopDungeonStageInfoFieldBuilder();
           internalGetStageListFieldBuilder();
           internalGetBuffInfoFieldBuilder();
+          internalGetLoopDungeonStageInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loopDungeonStageInfo_ = null;
-        if (loopDungeonStageInfoBuilder_ != null) {
-          loopDungeonStageInfoBuilder_.dispose();
-          loopDungeonStageInfoBuilder_ = null;
-        }
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        playEndTime_ = 0;
         buffInfo_ = null;
         if (buffInfoBuilder_ != null) {
           buffInfoBuilder_.dispose();
           buffInfoBuilder_ = null;
         }
-        playEndTime_ = 0;
+        loopDungeonStageInfo_ = null;
+        if (loopDungeonStageInfoBuilder_ != null) {
+          loopDungeonStageInfoBuilder_.dispose();
+          loopDungeonStageInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -543,9 +543,9 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo result) {
         if (stageListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             stageList_ = java.util.Collections.unmodifiableList(stageList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.stageList_ = stageList_;
         } else {
@@ -555,21 +555,21 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
 
       private void buildPartial0(emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loopDungeonStageInfo_ = loopDungeonStageInfoBuilder_ == null
-              ? loopDungeonStageInfo_
-              : loopDungeonStageInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.playEndTime_ = playEndTime_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.buffInfo_ = buffInfoBuilder_ == null
               ? buffInfo_
               : buffInfoBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.playEndTime_ = playEndTime_;
+          result.loopDungeonStageInfo_ = loopDungeonStageInfoBuilder_ == null
+              ? loopDungeonStageInfo_
+              : loopDungeonStageInfoBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -586,14 +586,11 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.ChannelerSlabActivityDetailInfoOuterClass.ChannelerSlabActivityDetailInfo.getDefaultInstance()) return this;
-        if (other.hasLoopDungeonStageInfo()) {
-          mergeLoopDungeonStageInfo(other.getLoopDungeonStageInfo());
-        }
         if (stageListBuilder_ == null) {
           if (!other.stageList_.isEmpty()) {
             if (stageList_.isEmpty()) {
               stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureStageListIsMutable();
               stageList_.addAll(other.stageList_);
@@ -606,7 +603,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
               stageListBuilder_.dispose();
               stageListBuilder_ = null;
               stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               stageListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetStageListFieldBuilder() : null;
@@ -615,11 +612,14 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
             }
           }
         }
+        if (other.getPlayEndTime() != 0) {
+          setPlayEndTime(other.getPlayEndTime());
+        }
         if (other.hasBuffInfo()) {
           mergeBuffInfo(other.getBuffInfo());
         }
-        if (other.getPlayEndTime() != 0) {
-          setPlayEndTime(other.getPlayEndTime());
+        if (other.hasLoopDungeonStageInfo()) {
+          mergeLoopDungeonStageInfo(other.getLoopDungeonStageInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -660,7 +660,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
               } // case 10
               case 16: {
                 playEndTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -674,7 +674,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
                 input.readMessage(
                     internalGetLoopDungeonStageInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -694,131 +694,12 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo loopDungeonStageInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder> loopDungeonStageInfoBuilder_;
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       * @return Whether the loopDungeonStageInfo field is set.
-       */
-      public boolean hasLoopDungeonStageInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       * @return The loopDungeonStageInfo.
-       */
-      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo() {
-        if (loopDungeonStageInfoBuilder_ == null) {
-          return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
-        } else {
-          return loopDungeonStageInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public Builder setLoopDungeonStageInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo value) {
-        if (loopDungeonStageInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          loopDungeonStageInfo_ = value;
-        } else {
-          loopDungeonStageInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public Builder setLoopDungeonStageInfo(
-          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder builderForValue) {
-        if (loopDungeonStageInfoBuilder_ == null) {
-          loopDungeonStageInfo_ = builderForValue.build();
-        } else {
-          loopDungeonStageInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public Builder mergeLoopDungeonStageInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo value) {
-        if (loopDungeonStageInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            loopDungeonStageInfo_ != null &&
-            loopDungeonStageInfo_ != emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance()) {
-            getLoopDungeonStageInfoBuilder().mergeFrom(value);
-          } else {
-            loopDungeonStageInfo_ = value;
-          }
-        } else {
-          loopDungeonStageInfoBuilder_.mergeFrom(value);
-        }
-        if (loopDungeonStageInfo_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public Builder clearLoopDungeonStageInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        loopDungeonStageInfo_ = null;
-        if (loopDungeonStageInfoBuilder_ != null) {
-          loopDungeonStageInfoBuilder_.dispose();
-          loopDungeonStageInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder getLoopDungeonStageInfoBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetLoopDungeonStageInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder() {
-        if (loopDungeonStageInfoBuilder_ != null) {
-          return loopDungeonStageInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return loopDungeonStageInfo_ == null ?
-              emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
-        }
-      }
-      /**
-       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder> 
-          internalGetLoopDungeonStageInfoFieldBuilder() {
-        if (loopDungeonStageInfoBuilder_ == null) {
-          loopDungeonStageInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder>(
-                  getLoopDungeonStageInfo(),
-                  getParentForChildren(),
-                  isClean());
-          loopDungeonStageInfo_ = null;
-        }
-        return loopDungeonStageInfoBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage> stageList_ =
         java.util.Collections.emptyList();
       private void ensureStageListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           stageList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage>(stageList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -962,7 +843,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           stageListBuilder_.clear();
@@ -1039,12 +920,44 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
           stageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage, emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStage.Builder, emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.ChannelerSlabChallengeStageOrBuilder>(
                   stageList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           stageList_ = null;
         }
         return stageListBuilder_;
+      }
+
+      private int playEndTime_ ;
+      /**
+       * <code>uint32 play_end_time = 2;</code>
+       * @return The playEndTime.
+       */
+      @java.lang.Override
+      public int getPlayEndTime() {
+        return playEndTime_;
+      }
+      /**
+       * <code>uint32 play_end_time = 2;</code>
+       * @param value The playEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayEndTime(int value) {
+
+        playEndTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 play_end_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        playEndTime_ = 0;
+        onChanged();
+        return this;
       }
 
       private emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo buffInfo_;
@@ -1166,36 +1079,123 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
         return buffInfoBuilder_;
       }
 
-      private int playEndTime_ ;
+      private emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo loopDungeonStageInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder> loopDungeonStageInfoBuilder_;
       /**
-       * <code>uint32 play_end_time = 2;</code>
-       * @return The playEndTime.
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       * @return Whether the loopDungeonStageInfo field is set.
        */
-      @java.lang.Override
-      public int getPlayEndTime() {
-        return playEndTime_;
+      public boolean hasLoopDungeonStageInfo() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>uint32 play_end_time = 2;</code>
-       * @param value The playEndTime to set.
-       * @return This builder for chaining.
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       * @return The loopDungeonStageInfo.
        */
-      public Builder setPlayEndTime(int value) {
-
-        playEndTime_ = value;
+      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo getLoopDungeonStageInfo() {
+        if (loopDungeonStageInfoBuilder_ == null) {
+          return loopDungeonStageInfo_ == null ? emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
+        } else {
+          return loopDungeonStageInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      public Builder setLoopDungeonStageInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo value) {
+        if (loopDungeonStageInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          loopDungeonStageInfo_ = value;
+        } else {
+          loopDungeonStageInfoBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 play_end_time = 2;</code>
-       * @return This builder for chaining.
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
        */
-      public Builder clearPlayEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        playEndTime_ = 0;
+      public Builder setLoopDungeonStageInfo(
+          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder builderForValue) {
+        if (loopDungeonStageInfoBuilder_ == null) {
+          loopDungeonStageInfo_ = builderForValue.build();
+        } else {
+          loopDungeonStageInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      public Builder mergeLoopDungeonStageInfo(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo value) {
+        if (loopDungeonStageInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            loopDungeonStageInfo_ != null &&
+            loopDungeonStageInfo_ != emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance()) {
+            getLoopDungeonStageInfoBuilder().mergeFrom(value);
+          } else {
+            loopDungeonStageInfo_ = value;
+          }
+        } else {
+          loopDungeonStageInfoBuilder_.mergeFrom(value);
+        }
+        if (loopDungeonStageInfo_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      public Builder clearLoopDungeonStageInfo() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        loopDungeonStageInfo_ = null;
+        if (loopDungeonStageInfoBuilder_ != null) {
+          loopDungeonStageInfoBuilder_.dispose();
+          loopDungeonStageInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder getLoopDungeonStageInfoBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetLoopDungeonStageInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder getLoopDungeonStageInfoOrBuilder() {
+        if (loopDungeonStageInfoBuilder_ != null) {
+          return loopDungeonStageInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return loopDungeonStageInfo_ == null ?
+              emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance() : loopDungeonStageInfo_;
+        }
+      }
+      /**
+       * <code>.ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder> 
+          internalGetLoopDungeonStageInfoFieldBuilder() {
+        if (loopDungeonStageInfoBuilder_ == null) {
+          loopDungeonStageInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfoOrBuilder>(
+                  getLoopDungeonStageInfo(),
+                  getParentForChildren(),
+                  isClean());
+          loopDungeonStageInfo_ = null;
+        }
+        return loopDungeonStageInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:ChannelerSlabActivityDetailInfo)
@@ -1267,12 +1267,12 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
       "!ChannelerSlabChallengeStage.proto\032\034Chan" +
       "nellerSlabBuffInfo.proto\032(ChannellerSlab" +
       "LoopDungeonStageInfo.proto\"\334\001\n\037Channeler" +
-      "SlabActivityDetailInfo\022D\n\027loop_dungeon_s" +
-      "tage_info\030\004 \001(\0132#.ChannellerSlabLoopDung" +
-      "eonStageInfo\0220\n\nstage_list\030\001 \003(\0132\034.Chann" +
-      "elerSlabChallengeStage\022*\n\tbuff_info\030\003 \001(" +
-      "\0132\027.ChannellerSlabBuffInfo\022\025\n\rplay_end_t" +
-      "ime\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "SlabActivityDetailInfo\0220\n\nstage_list\030\001 \003" +
+      "(\0132\034.ChannelerSlabChallengeStage\022\025\n\rplay" +
+      "_end_time\030\002 \001(\r\022*\n\tbuff_info\030\003 \001(\0132\027.Cha" +
+      "nnellerSlabBuffInfo\022D\n\027loop_dungeon_stag" +
+      "e_info\030\004 \001(\0132#.ChannellerSlabLoopDungeon" +
+      "StageInfoB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1287,7 +1287,7 @@ public final class ChannelerSlabActivityDetailInfoOuterClass extends com.google.
     internal_static_ChannelerSlabActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannelerSlabActivityDetailInfo_descriptor,
-        new java.lang.String[] { "LoopDungeonStageInfo", "StageList", "BuffInfo", "PlayEndTime", });
+        new java.lang.String[] { "StageList", "PlayEndTime", "BuffInfo", "LoopDungeonStageInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ChannelerSlabChallengeStageOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.getDescriptor();

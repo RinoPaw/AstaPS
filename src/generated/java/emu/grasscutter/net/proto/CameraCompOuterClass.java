@@ -29,6 +29,30 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
   public interface CameraCompOrBuilder extends
       // @@protoc_insertion_point(interface_extends:CameraComp)
       com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> 
+        getAOFAHGDCIMDList();
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData getAOFAHGDCIMD(int index);
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    int getAOFAHGDCIMDCount();
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder> 
+        getAOFAHGDCIMDOrBuilderList();
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder getAOFAHGDCIMDOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code CameraComp}
@@ -52,6 +76,7 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private CameraComp() {
+      aOFAHGDCIMD_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -72,6 +97,47 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.class, emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.Builder.class);
     }
 
+    public static final int AOFAHGDCIMD_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> aOFAHGDCIMD_;
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> getAOFAHGDCIMDList() {
+      return aOFAHGDCIMD_;
+    }
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder> 
+        getAOFAHGDCIMDOrBuilderList() {
+      return aOFAHGDCIMD_;
+    }
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    @java.lang.Override
+    public int getAOFAHGDCIMDCount() {
+      return aOFAHGDCIMD_.size();
+    }
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData getAOFAHGDCIMD(int index) {
+      return aOFAHGDCIMD_.get(index);
+    }
+    /**
+     * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder getAOFAHGDCIMDOrBuilder(
+        int index) {
+      return aOFAHGDCIMD_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -86,7 +152,23 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < aOFAHGDCIMD_.size(); i++) {
+        output.writeMessage(4, aOFAHGDCIMD_.get(i));
+      }
       getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = aOFAHGDCIMD_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(aOFAHGDCIMD_.get(i));
+            }
+            size += 1 * count;
+          }
+      return size;
     }
     @java.lang.Override
     public int getSerializedSize() {
@@ -94,6 +176,7 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       if (size != -1) return size;
 
       size = 0;
+      size += computeSerializedSize_0();
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -109,6 +192,8 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp other = (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) obj;
 
+      if (!getAOFAHGDCIMDList()
+          .equals(other.getAOFAHGDCIMDList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -120,6 +205,10 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getAOFAHGDCIMDCount() > 0) {
+        hash = (37 * hash) + AOFAHGDCIMD_FIELD_NUMBER;
+        hash = (53 * hash) + getAOFAHGDCIMDList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -250,6 +339,14 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       @java.lang.Override
       public Builder clear() {
         super.clear();
+        bitField0_ = 0;
+        if (aOFAHGDCIMDBuilder_ == null) {
+          aOFAHGDCIMD_ = java.util.Collections.emptyList();
+        } else {
+          aOFAHGDCIMD_ = null;
+          aOFAHGDCIMDBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
         return this;
       }
 
@@ -276,8 +373,26 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       @java.lang.Override
       public emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp buildPartial() {
         emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp result = new emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp result) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            aOFAHGDCIMD_ = java.util.Collections.unmodifiableList(aOFAHGDCIMD_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.aOFAHGDCIMD_ = aOFAHGDCIMD_;
+        } else {
+          result.aOFAHGDCIMD_ = aOFAHGDCIMDBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp result) {
+        int from_bitField0_ = bitField0_;
       }
 
       @java.lang.Override
@@ -292,6 +407,32 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp other) {
         if (other == emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance()) return this;
+        if (aOFAHGDCIMDBuilder_ == null) {
+          if (!other.aOFAHGDCIMD_.isEmpty()) {
+            if (aOFAHGDCIMD_.isEmpty()) {
+              aOFAHGDCIMD_ = other.aOFAHGDCIMD_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureAOFAHGDCIMDIsMutable();
+              aOFAHGDCIMD_.addAll(other.aOFAHGDCIMD_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.aOFAHGDCIMD_.isEmpty()) {
+            if (aOFAHGDCIMDBuilder_.isEmpty()) {
+              aOFAHGDCIMDBuilder_.dispose();
+              aOFAHGDCIMDBuilder_ = null;
+              aOFAHGDCIMD_ = other.aOFAHGDCIMD_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              aOFAHGDCIMDBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetAOFAHGDCIMDFieldBuilder() : null;
+            } else {
+              aOFAHGDCIMDBuilder_.addAllMessages(other.aOFAHGDCIMD_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -316,6 +457,19 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
+              case 34: {
+                emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.parser(),
+                        extensionRegistry);
+                if (aOFAHGDCIMDBuilder_ == null) {
+                  ensureAOFAHGDCIMDIsMutable();
+                  aOFAHGDCIMD_.add(m);
+                } else {
+                  aOFAHGDCIMDBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -330,6 +484,241 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
           onChanged();
         } // finally
         return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> aOFAHGDCIMD_ =
+        java.util.Collections.emptyList();
+      private void ensureAOFAHGDCIMDIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          aOFAHGDCIMD_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData>(aOFAHGDCIMD_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder> aOFAHGDCIMDBuilder_;
+
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> getAOFAHGDCIMDList() {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(aOFAHGDCIMD_);
+        } else {
+          return aOFAHGDCIMDBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public int getAOFAHGDCIMDCount() {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          return aOFAHGDCIMD_.size();
+        } else {
+          return aOFAHGDCIMDBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData getAOFAHGDCIMD(int index) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          return aOFAHGDCIMD_.get(index);
+        } else {
+          return aOFAHGDCIMDBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder setAOFAHGDCIMD(
+          int index, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData value) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.set(index, value);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder setAOFAHGDCIMD(
+          int index, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder builderForValue) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder addAOFAHGDCIMD(emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData value) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.add(value);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder addAOFAHGDCIMD(
+          int index, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData value) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.add(index, value);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder addAOFAHGDCIMD(
+          emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder builderForValue) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.add(builderForValue.build());
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder addAOFAHGDCIMD(
+          int index, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder builderForValue) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder addAllAOFAHGDCIMD(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData> values) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          ensureAOFAHGDCIMDIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, aOFAHGDCIMD_);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder clearAOFAHGDCIMD() {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          aOFAHGDCIMD_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public Builder removeAOFAHGDCIMD(int index) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          ensureAOFAHGDCIMDIsMutable();
+          aOFAHGDCIMD_.remove(index);
+          onChanged();
+        } else {
+          aOFAHGDCIMDBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder getAOFAHGDCIMDBuilder(
+          int index) {
+        return internalGetAOFAHGDCIMDFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder getAOFAHGDCIMDOrBuilder(
+          int index) {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          return aOFAHGDCIMD_.get(index);  } else {
+          return aOFAHGDCIMDBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder> 
+           getAOFAHGDCIMDOrBuilderList() {
+        if (aOFAHGDCIMDBuilder_ != null) {
+          return aOFAHGDCIMDBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(aOFAHGDCIMD_);
+        }
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder addAOFAHGDCIMDBuilder() {
+        return internalGetAOFAHGDCIMDFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder addAOFAHGDCIMDBuilder(
+          int index) {
+        return internalGetAOFAHGDCIMDFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondLocalExtraCameraConfigData AOFAHGDCIMD = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder> 
+           getAOFAHGDCIMDBuilderList() {
+        return internalGetAOFAHGDCIMDFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder> 
+          internalGetAOFAHGDCIMDFieldBuilder() {
+        if (aOFAHGDCIMDBuilder_ == null) {
+          aOFAHGDCIMDBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigData.Builder, emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.BeyondLocalExtraCameraConfigDataOrBuilder>(
+                  aOFAHGDCIMD_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          aOFAHGDCIMD_ = null;
+        }
+        return aOFAHGDCIMDBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:CameraComp)
@@ -397,20 +786,25 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020CameraComp.proto\"\014\n\nCameraCompB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\020CameraComp.proto\032&BeyondLocalExtraCame" +
+      "raConfigData.proto\"D\n\nCameraComp\0226\n\013AOFA" +
+      "HGDCIMD\030\004 \003(\0132!.BeyondLocalExtraCameraCo" +
+      "nfigDataB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.getDescriptor(),
         });
     internal_static_CameraComp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_CameraComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CameraComp_descriptor,
-        new java.lang.String[] { });
+        new java.lang.String[] { "AOFAHGDCIMD", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.BeyondLocalExtraCameraConfigDataOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -31,32 +31,32 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 2;</code>
-     * @return The retcode.
+     * <code>uint32 custom_profile_picture_index = 6;</code>
+     * @return The customProfilePictureIndex.
      */
-    int getRetcode();
+    int getCustomProfilePictureIndex();
 
     /**
-     * <code>uint32 GOLIGBNCFBH = 9;</code>
-     * @return The gOLIGBNCFBH.
-     */
-    int getGOLIGBNCFBH();
-
-    /**
-     * <code>bool JEKNGDGAGGK = 10;</code>
-     * @return The jEKNGDGAGGK.
-     */
-    boolean getJEKNGDGAGGK();
-
-    /**
-     * <code>uint32 profile_picture_id = 11;</code>
+     * <code>uint32 profile_picture_id = 12;</code>
      * @return The profilePictureId.
      */
     int getProfilePictureId();
+
+    /**
+     * <code>bool is_custom_profile_picture = 13;</code>
+     * @return The isCustomProfilePicture.
+     */
+    boolean getIsCustomProfilePicture();
+
+    /**
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
    * <pre>
-   * 7.2 AGKLAHDDFAC / 5467. Unresolved scalar names retained from native metadata.
+   * CmdId: 28979
    * </pre>
    *
    * Protobuf type {@code SetBeyondProfilePictureRsp}
@@ -100,48 +100,48 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
               emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp.class, emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
-    private int retcode_ = 0;
+    public static final int CUSTOM_PROFILE_PICTURE_INDEX_FIELD_NUMBER = 6;
+    private int customProfilePictureIndex_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
-     * @return The retcode.
+     * <code>uint32 custom_profile_picture_index = 6;</code>
+     * @return The customProfilePictureIndex.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getCustomProfilePictureIndex() {
+      return customProfilePictureIndex_;
     }
 
-    public static final int GOLIGBNCFBH_FIELD_NUMBER = 9;
-    private int gOLIGBNCFBH_ = 0;
-    /**
-     * <code>uint32 GOLIGBNCFBH = 9;</code>
-     * @return The gOLIGBNCFBH.
-     */
-    @java.lang.Override
-    public int getGOLIGBNCFBH() {
-      return gOLIGBNCFBH_;
-    }
-
-    public static final int JEKNGDGAGGK_FIELD_NUMBER = 10;
-    private boolean jEKNGDGAGGK_ = false;
-    /**
-     * <code>bool JEKNGDGAGGK = 10;</code>
-     * @return The jEKNGDGAGGK.
-     */
-    @java.lang.Override
-    public boolean getJEKNGDGAGGK() {
-      return jEKNGDGAGGK_;
-    }
-
-    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 11;
+    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 12;
     private int profilePictureId_ = 0;
     /**
-     * <code>uint32 profile_picture_id = 11;</code>
+     * <code>uint32 profile_picture_id = 12;</code>
      * @return The profilePictureId.
      */
     @java.lang.Override
     public int getProfilePictureId() {
       return profilePictureId_;
+    }
+
+    public static final int IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER = 13;
+    private boolean isCustomProfilePicture_ = false;
+    /**
+     * <code>bool is_custom_profile_picture = 13;</code>
+     * @return The isCustomProfilePicture.
+     */
+    @java.lang.Override
+    public boolean getIsCustomProfilePicture() {
+      return isCustomProfilePicture_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 15;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -158,37 +158,37 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
-      if (gOLIGBNCFBH_ != 0) {
-        output.writeUInt32(9, gOLIGBNCFBH_);
-      }
-      if (jEKNGDGAGGK_ != false) {
-        output.writeBool(10, jEKNGDGAGGK_);
+      if (customProfilePictureIndex_ != 0) {
+        output.writeUInt32(6, customProfilePictureIndex_);
       }
       if (profilePictureId_ != 0) {
-        output.writeUInt32(11, profilePictureId_);
+        output.writeUInt32(12, profilePictureId_);
+      }
+      if (isCustomProfilePicture_ != false) {
+        output.writeBool(13, isCustomProfilePicture_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (customProfilePictureIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
-      if (gOLIGBNCFBH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, gOLIGBNCFBH_);
-      }
-      if (jEKNGDGAGGK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, jEKNGDGAGGK_);
+          .computeUInt32Size(6, customProfilePictureIndex_);
       }
       if (profilePictureId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, profilePictureId_);
+          .computeUInt32Size(12, profilePictureId_);
+      }
+      if (isCustomProfilePicture_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isCustomProfilePicture_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -214,14 +214,14 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp other = (emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getGOLIGBNCFBH()
-          != other.getGOLIGBNCFBH()) return false;
-      if (getJEKNGDGAGGK()
-          != other.getJEKNGDGAGGK()) return false;
+      if (getCustomProfilePictureIndex()
+          != other.getCustomProfilePictureIndex()) return false;
       if (getProfilePictureId()
           != other.getProfilePictureId()) return false;
+      if (getIsCustomProfilePicture()
+          != other.getIsCustomProfilePicture()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -233,15 +233,15 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + GOLIGBNCFBH_FIELD_NUMBER;
-      hash = (53 * hash) + getGOLIGBNCFBH();
-      hash = (37 * hash) + JEKNGDGAGGK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJEKNGDGAGGK());
+      hash = (37 * hash) + CUSTOM_PROFILE_PICTURE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getCustomProfilePictureIndex();
       hash = (37 * hash) + PROFILE_PICTURE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProfilePictureId();
+      hash = (37 * hash) + IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsCustomProfilePicture());
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,7 +341,7 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
     }
     /**
      * <pre>
-     * 7.2 AGKLAHDDFAC / 5467. Unresolved scalar names retained from native metadata.
+     * CmdId: 28979
      * </pre>
      *
      * Protobuf type {@code SetBeyondProfilePictureRsp}
@@ -377,10 +377,10 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
-        gOLIGBNCFBH_ = 0;
-        jEKNGDGAGGK_ = false;
+        customProfilePictureIndex_ = 0;
         profilePictureId_ = 0;
+        isCustomProfilePicture_ = false;
+        retcode_ = 0;
         return this;
       }
 
@@ -415,16 +415,16 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.customProfilePictureIndex_ = customProfilePictureIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gOLIGBNCFBH_ = gOLIGBNCFBH_;
+          result.profilePictureId_ = profilePictureId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.jEKNGDGAGGK_ = jEKNGDGAGGK_;
+          result.isCustomProfilePicture_ = isCustomProfilePicture_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.profilePictureId_ = profilePictureId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -440,17 +440,17 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp other) {
         if (other == emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondProfilePictureRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
-        if (other.getGOLIGBNCFBH() != 0) {
-          setGOLIGBNCFBH(other.getGOLIGBNCFBH());
-        }
-        if (other.getJEKNGDGAGGK() != false) {
-          setJEKNGDGAGGK(other.getJEKNGDGAGGK());
+        if (other.getCustomProfilePictureIndex() != 0) {
+          setCustomProfilePictureIndex(other.getCustomProfilePictureIndex());
         }
         if (other.getProfilePictureId() != 0) {
           setProfilePictureId(other.getProfilePictureId());
+        }
+        if (other.getIsCustomProfilePicture() != false) {
+          setIsCustomProfilePicture(other.getIsCustomProfilePicture());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -476,26 +476,26 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 16: {
-                retcode_ = input.readInt32();
+              case 48: {
+                customProfilePictureIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 72: {
-                gOLIGBNCFBH_ = input.readUInt32();
+              } // case 48
+              case 96: {
+                profilePictureId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 80: {
-                jEKNGDGAGGK_ = input.readBool();
+              } // case 96
+              case 104: {
+                isCustomProfilePicture_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 88: {
-                profilePictureId_ = input.readUInt32();
+              } // case 104
+              case 120: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 88
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -513,105 +513,41 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private int retcode_ ;
+      private int customProfilePictureIndex_ ;
       /**
-       * <code>int32 retcode = 2;</code>
-       * @return The retcode.
+       * <code>uint32 custom_profile_picture_index = 6;</code>
+       * @return The customProfilePictureIndex.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getCustomProfilePictureIndex() {
+        return customProfilePictureIndex_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
-       * @param value The retcode to set.
+       * <code>uint32 custom_profile_picture_index = 6;</code>
+       * @param value The customProfilePictureIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setCustomProfilePictureIndex(int value) {
 
-        retcode_ = value;
+        customProfilePictureIndex_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>uint32 custom_profile_picture_index = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearCustomProfilePictureIndex() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gOLIGBNCFBH_ ;
-      /**
-       * <code>uint32 GOLIGBNCFBH = 9;</code>
-       * @return The gOLIGBNCFBH.
-       */
-      @java.lang.Override
-      public int getGOLIGBNCFBH() {
-        return gOLIGBNCFBH_;
-      }
-      /**
-       * <code>uint32 GOLIGBNCFBH = 9;</code>
-       * @param value The gOLIGBNCFBH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGOLIGBNCFBH(int value) {
-
-        gOLIGBNCFBH_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GOLIGBNCFBH = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGOLIGBNCFBH() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gOLIGBNCFBH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean jEKNGDGAGGK_ ;
-      /**
-       * <code>bool JEKNGDGAGGK = 10;</code>
-       * @return The jEKNGDGAGGK.
-       */
-      @java.lang.Override
-      public boolean getJEKNGDGAGGK() {
-        return jEKNGDGAGGK_;
-      }
-      /**
-       * <code>bool JEKNGDGAGGK = 10;</code>
-       * @param value The jEKNGDGAGGK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJEKNGDGAGGK(boolean value) {
-
-        jEKNGDGAGGK_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool JEKNGDGAGGK = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJEKNGDGAGGK() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        jEKNGDGAGGK_ = false;
+        customProfilePictureIndex_ = 0;
         onChanged();
         return this;
       }
 
       private int profilePictureId_ ;
       /**
-       * <code>uint32 profile_picture_id = 11;</code>
+       * <code>uint32 profile_picture_id = 12;</code>
        * @return The profilePictureId.
        */
       @java.lang.Override
@@ -619,24 +555,88 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
         return profilePictureId_;
       }
       /**
-       * <code>uint32 profile_picture_id = 11;</code>
+       * <code>uint32 profile_picture_id = 12;</code>
        * @param value The profilePictureId to set.
        * @return This builder for chaining.
        */
       public Builder setProfilePictureId(int value) {
 
         profilePictureId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 profile_picture_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProfilePictureId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        profilePictureId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isCustomProfilePicture_ ;
+      /**
+       * <code>bool is_custom_profile_picture = 13;</code>
+       * @return The isCustomProfilePicture.
+       */
+      @java.lang.Override
+      public boolean getIsCustomProfilePicture() {
+        return isCustomProfilePicture_;
+      }
+      /**
+       * <code>bool is_custom_profile_picture = 13;</code>
+       * @param value The isCustomProfilePicture to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsCustomProfilePicture(boolean value) {
+
+        isCustomProfilePicture_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_custom_profile_picture = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCustomProfilePicture() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isCustomProfilePicture_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 15;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 15;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 profile_picture_id = 11;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearProfilePictureId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        profilePictureId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -706,11 +706,12 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n SetBeyondProfilePictureRsp.proto\"s\n\032Se" +
-      "tBeyondProfilePictureRsp\022\017\n\007retcode\030\002 \001(" +
-      "\005\022\023\n\013GOLIGBNCFBH\030\t \001(\r\022\023\n\013JEKNGDGAGGK\030\n " +
-      "\001(\010\022\032\n\022profile_picture_id\030\013 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n SetBeyondProfilePictureRsp.proto\"\222\001\n\032S" +
+      "etBeyondProfilePictureRsp\022$\n\034custom_prof" +
+      "ile_picture_index\030\006 \001(\r\022\032\n\022profile_pictu" +
+      "re_id\030\014 \001(\r\022!\n\031is_custom_profile_picture" +
+      "\030\r \001(\010\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -721,7 +722,7 @@ public final class SetBeyondProfilePictureRspOuterClass extends com.google.proto
     internal_static_SetBeyondProfilePictureRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetBeyondProfilePictureRsp_descriptor,
-        new java.lang.String[] { "Retcode", "GOLIGBNCFBH", "JEKNGDGAGGK", "ProfilePictureId", });
+        new java.lang.String[] { "CustomProfilePictureIndex", "ProfilePictureId", "IsCustomProfilePicture", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

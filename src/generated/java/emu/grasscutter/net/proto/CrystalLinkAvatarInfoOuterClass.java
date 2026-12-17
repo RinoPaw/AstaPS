@@ -31,16 +31,16 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_id = 2;</code>
-     * @return The avatarId.
-     */
-    long getAvatarId();
-
-    /**
      * <code>bool is_trial = 1;</code>
      * @return The isTrial.
      */
     boolean getIsTrial();
+
+    /**
+     * <code>uint64 avatar_id = 2;</code>
+     * @return The avatarId.
+     */
+    long getAvatarId();
   }
   /**
    * Protobuf type {@code CrystalLinkAvatarInfo}
@@ -84,17 +84,6 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class, emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
-    private long avatarId_ = 0L;
-    /**
-     * <code>uint64 avatar_id = 2;</code>
-     * @return The avatarId.
-     */
-    @java.lang.Override
-    public long getAvatarId() {
-      return avatarId_;
-    }
-
     public static final int IS_TRIAL_FIELD_NUMBER = 1;
     private boolean isTrial_ = false;
     /**
@@ -104,6 +93,17 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public boolean getIsTrial() {
       return isTrial_;
+    }
+
+    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    private long avatarId_ = 0L;
+    /**
+     * <code>uint64 avatar_id = 2;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public long getAvatarId() {
+      return avatarId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo other = (emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo) obj;
 
-      if (getAvatarId()
-          != other.getAvatarId()) return false;
       if (getIsTrial()
           != other.getIsTrial()) return false;
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,12 +177,12 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarId());
       hash = (37 * hash) + IS_TRIAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTrial());
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,8 +314,8 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarId_ = 0L;
         isTrial_ = false;
+        avatarId_ = 0L;
         return this;
       }
 
@@ -350,10 +350,10 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.isTrial_ = isTrial_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isTrial_ = isTrial_;
+          result.avatarId_ = avatarId_;
         }
       }
 
@@ -369,11 +369,11 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo other) {
         if (other == emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.getDefaultInstance()) return this;
-        if (other.getAvatarId() != 0L) {
-          setAvatarId(other.getAvatarId());
-        }
         if (other.getIsTrial() != false) {
           setIsTrial(other.getIsTrial());
+        }
+        if (other.getAvatarId() != 0L) {
+          setAvatarId(other.getAvatarId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -401,12 +401,12 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 isTrial_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 avatarId_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -426,38 +426,6 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private long avatarId_ ;
-      /**
-       * <code>uint64 avatar_id = 2;</code>
-       * @return The avatarId.
-       */
-      @java.lang.Override
-      public long getAvatarId() {
-        return avatarId_;
-      }
-      /**
-       * <code>uint64 avatar_id = 2;</code>
-       * @param value The avatarId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarId(long value) {
-
-        avatarId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarId_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private boolean isTrial_ ;
       /**
        * <code>bool is_trial = 1;</code>
@@ -475,7 +443,7 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
       public Builder setIsTrial(boolean value) {
 
         isTrial_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -484,8 +452,40 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearIsTrial() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         isTrial_ = false;
+        onChanged();
+        return this;
+      }
+
+      private long avatarId_ ;
+      /**
+       * <code>uint64 avatar_id = 2;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public long getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint64 avatar_id = 2;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(long value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        avatarId_ = 0L;
         onChanged();
         return this;
       }
@@ -556,8 +556,8 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033CrystalLinkAvatarInfo.proto\"<\n\025Crystal" +
-      "LinkAvatarInfo\022\021\n\tavatar_id\030\002 \001(\004\022\020\n\010is_" +
-      "trial\030\001 \001(\010B\033\n\031emu.grasscutter.net.proto" +
+      "LinkAvatarInfo\022\020\n\010is_trial\030\001 \001(\010\022\021\n\tavat" +
+      "ar_id\030\002 \001(\004B\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +569,7 @@ public final class CrystalLinkAvatarInfoOuterClass extends com.google.protobuf.G
     internal_static_CrystalLinkAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CrystalLinkAvatarInfo_descriptor,
-        new java.lang.String[] { "AvatarId", "IsTrial", });
+        new java.lang.String[] { "IsTrial", "AvatarId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

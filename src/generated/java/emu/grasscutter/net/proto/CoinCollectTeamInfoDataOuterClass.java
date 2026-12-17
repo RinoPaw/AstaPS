@@ -31,38 +31,10 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @return A list containing the gKOLDEDJJDO.
+     * <code>uint32 choose_skill_no = 1;</code>
+     * @return The chooseSkillNo.
      */
-    java.util.List<java.lang.Integer> getGKOLDEDJJDOList();
-    /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @return The count of gKOLDEDJJDO.
-     */
-    int getGKOLDEDJJDOCount();
-    /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The gKOLDEDJJDO at the given index.
-     */
-    int getGKOLDEDJJDO(int index);
-
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @return A list containing the hJPAFNAACNO.
-     */
-    java.util.List<java.lang.Integer> getHJPAFNAACNOList();
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @return The count of hJPAFNAACNO.
-     */
-    int getHJPAFNAACNOCount();
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The hJPAFNAACNO at the given index.
-     */
-    int getHJPAFNAACNO(int index);
+    int getChooseSkillNo();
 
     /**
      * <code>repeated uint32 avatar_id_list = 2;</code>
@@ -82,22 +54,50 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
     int getAvatarIdList(int index);
 
     /**
-     * <code>uint32 player_uid = 5;</code>
-     * @return The playerUid.
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @return A list containing the kEJKLALDMDF.
      */
-    int getPlayerUid();
-
+    java.util.List<java.lang.Integer> getKEJKLALDMDFList();
     /**
-     * <code>uint32 choose_skill_no = 1;</code>
-     * @return The chooseSkillNo.
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @return The count of kEJKLALDMDF.
      */
-    int getChooseSkillNo();
+    int getKEJKLALDMDFCount();
+    /**
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @param index The index of the element to return.
+     * @return The kEJKLALDMDF at the given index.
+     */
+    int getKEJKLALDMDF(int index);
 
     /**
      * <code>bool is_host = 4;</code>
      * @return The isHost.
      */
     boolean getIsHost();
+
+    /**
+     * <code>uint32 player_uid = 5;</code>
+     * @return The playerUid.
+     */
+    int getPlayerUid();
+
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @return A list containing the oCBOIEKHNGF.
+     */
+    java.util.List<java.lang.Integer> getOCBOIEKHNGFList();
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @return The count of oCBOIEKHNGF.
+     */
+    int getOCBOIEKHNGFCount();
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @param index The index of the element to return.
+     * @return The oCBOIEKHNGF at the given index.
+     */
+    int getOCBOIEKHNGF(int index);
   }
   /**
    * Protobuf type {@code CoinCollectTeamInfoData}
@@ -121,9 +121,9 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       super(builder);
     }
     private CoinCollectTeamInfoData() {
-      gKOLDEDJJDO_ = emptyIntList();
-      hJPAFNAACNO_ = emptyIntList();
       avatarIdList_ = emptyIntList();
+      kEJKLALDMDF_ = emptyIntList();
+      oCBOIEKHNGF_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,65 +144,16 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder.class);
     }
 
-    public static final int GKOLDEDJJDO_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gKOLDEDJJDO_ =
-        emptyIntList();
+    public static final int CHOOSE_SKILL_NO_FIELD_NUMBER = 1;
+    private int chooseSkillNo_ = 0;
     /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @return A list containing the gKOLDEDJJDO.
+     * <code>uint32 choose_skill_no = 1;</code>
+     * @return The chooseSkillNo.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getGKOLDEDJJDOList() {
-      return gKOLDEDJJDO_;
+    public int getChooseSkillNo() {
+      return chooseSkillNo_;
     }
-    /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @return The count of gKOLDEDJJDO.
-     */
-    public int getGKOLDEDJJDOCount() {
-      return gKOLDEDJJDO_.size();
-    }
-    /**
-     * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The gKOLDEDJJDO at the given index.
-     */
-    public int getGKOLDEDJJDO(int index) {
-      return gKOLDEDJJDO_.getInt(index);
-    }
-    private int gKOLDEDJJDOMemoizedSerializedSize = -1;
-
-    public static final int HJPAFNAACNO_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hJPAFNAACNO_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @return A list containing the hJPAFNAACNO.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHJPAFNAACNOList() {
-      return hJPAFNAACNO_;
-    }
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @return The count of hJPAFNAACNO.
-     */
-    public int getHJPAFNAACNOCount() {
-      return hJPAFNAACNO_.size();
-    }
-    /**
-     * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The hJPAFNAACNO at the given index.
-     */
-    public int getHJPAFNAACNO(int index) {
-      return hJPAFNAACNO_.getInt(index);
-    }
-    private int hJPAFNAACNOMemoizedSerializedSize = -1;
 
     public static final int AVATAR_ID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -234,27 +185,35 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
     }
     private int avatarIdListMemoizedSerializedSize = -1;
 
-    public static final int PLAYER_UID_FIELD_NUMBER = 5;
-    private int playerUid_ = 0;
+    public static final int KEJKLALDMDF_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList kEJKLALDMDF_ =
+        emptyIntList();
     /**
-     * <code>uint32 player_uid = 5;</code>
-     * @return The playerUid.
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @return A list containing the kEJKLALDMDF.
      */
     @java.lang.Override
-    public int getPlayerUid() {
-      return playerUid_;
+    public java.util.List<java.lang.Integer>
+        getKEJKLALDMDFList() {
+      return kEJKLALDMDF_;
     }
-
-    public static final int CHOOSE_SKILL_NO_FIELD_NUMBER = 1;
-    private int chooseSkillNo_ = 0;
     /**
-     * <code>uint32 choose_skill_no = 1;</code>
-     * @return The chooseSkillNo.
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @return The count of kEJKLALDMDF.
      */
-    @java.lang.Override
-    public int getChooseSkillNo() {
-      return chooseSkillNo_;
+    public int getKEJKLALDMDFCount() {
+      return kEJKLALDMDF_.size();
     }
+    /**
+     * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+     * @param index The index of the element to return.
+     * @return The kEJKLALDMDF at the given index.
+     */
+    public int getKEJKLALDMDF(int index) {
+      return kEJKLALDMDF_.getInt(index);
+    }
+    private int kEJKLALDMDFMemoizedSerializedSize = -1;
 
     public static final int IS_HOST_FIELD_NUMBER = 4;
     private boolean isHost_ = false;
@@ -266,6 +225,47 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
     public boolean getIsHost() {
       return isHost_;
     }
+
+    public static final int PLAYER_UID_FIELD_NUMBER = 5;
+    private int playerUid_ = 0;
+    /**
+     * <code>uint32 player_uid = 5;</code>
+     * @return The playerUid.
+     */
+    @java.lang.Override
+    public int getPlayerUid() {
+      return playerUid_;
+    }
+
+    public static final int OCBOIEKHNGF_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList oCBOIEKHNGF_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @return A list containing the oCBOIEKHNGF.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getOCBOIEKHNGFList() {
+      return oCBOIEKHNGF_;
+    }
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @return The count of oCBOIEKHNGF.
+     */
+    public int getOCBOIEKHNGFCount() {
+      return oCBOIEKHNGF_.size();
+    }
+    /**
+     * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+     * @param index The index of the element to return.
+     * @return The oCBOIEKHNGF at the given index.
+     */
+    public int getOCBOIEKHNGF(int index) {
+      return oCBOIEKHNGF_.getInt(index);
+    }
+    private int oCBOIEKHNGFMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -292,25 +292,25 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       for (int i = 0; i < avatarIdList_.size(); i++) {
         output.writeUInt32NoTag(avatarIdList_.getInt(i));
       }
+      if (getKEJKLALDMDFList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(kEJKLALDMDFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < kEJKLALDMDF_.size(); i++) {
+        output.writeUInt32NoTag(kEJKLALDMDF_.getInt(i));
+      }
       if (isHost_ != false) {
         output.writeBool(4, isHost_);
       }
       if (playerUid_ != 0) {
         output.writeUInt32(5, playerUid_);
       }
-      if (getGKOLDEDJJDOList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(gKOLDEDJJDOMemoizedSerializedSize);
+      if (getOCBOIEKHNGFList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(oCBOIEKHNGFMemoizedSerializedSize);
       }
-      for (int i = 0; i < gKOLDEDJJDO_.size(); i++) {
-        output.writeUInt32NoTag(gKOLDEDJJDO_.getInt(i));
-      }
-      if (getHJPAFNAACNOList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(hJPAFNAACNOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hJPAFNAACNO_.size(); i++) {
-        output.writeUInt32NoTag(hJPAFNAACNO_.getInt(i));
+      for (int i = 0; i < oCBOIEKHNGF_.size(); i++) {
+        output.writeUInt32NoTag(oCBOIEKHNGF_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -334,6 +334,20 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
         }
         avatarIdListMemoizedSerializedSize = dataSize;
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < kEJKLALDMDF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(kEJKLALDMDF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getKEJKLALDMDFList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        kEJKLALDMDFMemoizedSerializedSize = dataSize;
+      }
       if (isHost_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(4, isHost_);
@@ -344,31 +358,17 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < gKOLDEDJJDO_.size(); i++) {
+        for (int i = 0; i < oCBOIEKHNGF_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(gKOLDEDJJDO_.getInt(i));
+            .computeUInt32SizeNoTag(oCBOIEKHNGF_.getInt(i));
         }
         size += dataSize;
-        if (!getGKOLDEDJJDOList().isEmpty()) {
-          size += 3;
+        if (!getOCBOIEKHNGFList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        gKOLDEDJJDOMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hJPAFNAACNO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hJPAFNAACNO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHJPAFNAACNOList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hJPAFNAACNOMemoizedSerializedSize = dataSize;
+        oCBOIEKHNGFMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -394,18 +394,18 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData other = (emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData) obj;
 
-      if (!getGKOLDEDJJDOList()
-          .equals(other.getGKOLDEDJJDOList())) return false;
-      if (!getHJPAFNAACNOList()
-          .equals(other.getHJPAFNAACNOList())) return false;
-      if (!getAvatarIdListList()
-          .equals(other.getAvatarIdListList())) return false;
-      if (getPlayerUid()
-          != other.getPlayerUid()) return false;
       if (getChooseSkillNo()
           != other.getChooseSkillNo()) return false;
+      if (!getAvatarIdListList()
+          .equals(other.getAvatarIdListList())) return false;
+      if (!getKEJKLALDMDFList()
+          .equals(other.getKEJKLALDMDFList())) return false;
       if (getIsHost()
           != other.getIsHost()) return false;
+      if (getPlayerUid()
+          != other.getPlayerUid()) return false;
+      if (!getOCBOIEKHNGFList()
+          .equals(other.getOCBOIEKHNGFList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -417,25 +417,25 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getGKOLDEDJJDOCount() > 0) {
-        hash = (37 * hash) + GKOLDEDJJDO_FIELD_NUMBER;
-        hash = (53 * hash) + getGKOLDEDJJDOList().hashCode();
-      }
-      if (getHJPAFNAACNOCount() > 0) {
-        hash = (37 * hash) + HJPAFNAACNO_FIELD_NUMBER;
-        hash = (53 * hash) + getHJPAFNAACNOList().hashCode();
-      }
+      hash = (37 * hash) + CHOOSE_SKILL_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getChooseSkillNo();
       if (getAvatarIdListCount() > 0) {
         hash = (37 * hash) + AVATAR_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarIdListList().hashCode();
       }
-      hash = (37 * hash) + PLAYER_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayerUid();
-      hash = (37 * hash) + CHOOSE_SKILL_NO_FIELD_NUMBER;
-      hash = (53 * hash) + getChooseSkillNo();
+      if (getKEJKLALDMDFCount() > 0) {
+        hash = (37 * hash) + KEJKLALDMDF_FIELD_NUMBER;
+        hash = (53 * hash) + getKEJKLALDMDFList().hashCode();
+      }
       hash = (37 * hash) + IS_HOST_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHost());
+      hash = (37 * hash) + PLAYER_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getPlayerUid();
+      if (getOCBOIEKHNGFCount() > 0) {
+        hash = (37 * hash) + OCBOIEKHNGF_FIELD_NUMBER;
+        hash = (53 * hash) + getOCBOIEKHNGFList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -567,12 +567,12 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gKOLDEDJJDO_ = emptyIntList();
-        hJPAFNAACNO_ = emptyIntList();
-        avatarIdList_ = emptyIntList();
-        playerUid_ = 0;
         chooseSkillNo_ = 0;
+        avatarIdList_ = emptyIntList();
+        kEJKLALDMDF_ = emptyIntList();
         isHost_ = false;
+        playerUid_ = 0;
+        oCBOIEKHNGF_ = emptyIntList();
         return this;
       }
 
@@ -607,25 +607,25 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          gKOLDEDJJDO_.makeImmutable();
-          result.gKOLDEDJJDO_ = gKOLDEDJJDO_;
+          result.chooseSkillNo_ = chooseSkillNo_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          hJPAFNAACNO_.makeImmutable();
-          result.hJPAFNAACNO_ = hJPAFNAACNO_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           avatarIdList_.makeImmutable();
           result.avatarIdList_ = avatarIdList_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          kEJKLALDMDF_.makeImmutable();
+          result.kEJKLALDMDF_ = kEJKLALDMDF_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.playerUid_ = playerUid_;
+          result.isHost_ = isHost_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.chooseSkillNo_ = chooseSkillNo_;
+          result.playerUid_ = playerUid_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isHost_ = isHost_;
+          oCBOIEKHNGF_.makeImmutable();
+          result.oCBOIEKHNGF_ = oCBOIEKHNGF_;
         }
       }
 
@@ -641,47 +641,47 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData other) {
         if (other == emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance()) return this;
-        if (!other.gKOLDEDJJDO_.isEmpty()) {
-          if (gKOLDEDJJDO_.isEmpty()) {
-            gKOLDEDJJDO_ = other.gKOLDEDJJDO_;
-            gKOLDEDJJDO_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureGKOLDEDJJDOIsMutable();
-            gKOLDEDJJDO_.addAll(other.gKOLDEDJJDO_);
-          }
-          onChanged();
-        }
-        if (!other.hJPAFNAACNO_.isEmpty()) {
-          if (hJPAFNAACNO_.isEmpty()) {
-            hJPAFNAACNO_ = other.hJPAFNAACNO_;
-            hJPAFNAACNO_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureHJPAFNAACNOIsMutable();
-            hJPAFNAACNO_.addAll(other.hJPAFNAACNO_);
-          }
-          onChanged();
+        if (other.getChooseSkillNo() != 0) {
+          setChooseSkillNo(other.getChooseSkillNo());
         }
         if (!other.avatarIdList_.isEmpty()) {
           if (avatarIdList_.isEmpty()) {
             avatarIdList_ = other.avatarIdList_;
             avatarIdList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000002;
           } else {
             ensureAvatarIdListIsMutable();
             avatarIdList_.addAll(other.avatarIdList_);
           }
           onChanged();
         }
-        if (other.getPlayerUid() != 0) {
-          setPlayerUid(other.getPlayerUid());
-        }
-        if (other.getChooseSkillNo() != 0) {
-          setChooseSkillNo(other.getChooseSkillNo());
+        if (!other.kEJKLALDMDF_.isEmpty()) {
+          if (kEJKLALDMDF_.isEmpty()) {
+            kEJKLALDMDF_ = other.kEJKLALDMDF_;
+            kEJKLALDMDF_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureKEJKLALDMDFIsMutable();
+            kEJKLALDMDF_.addAll(other.kEJKLALDMDF_);
+          }
+          onChanged();
         }
         if (other.getIsHost() != false) {
           setIsHost(other.getIsHost());
+        }
+        if (other.getPlayerUid() != 0) {
+          setPlayerUid(other.getPlayerUid());
+        }
+        if (!other.oCBOIEKHNGF_.isEmpty()) {
+          if (oCBOIEKHNGF_.isEmpty()) {
+            oCBOIEKHNGF_ = other.oCBOIEKHNGF_;
+            oCBOIEKHNGF_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureOCBOIEKHNGFIsMutable();
+            oCBOIEKHNGF_.addAll(other.oCBOIEKHNGF_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -709,7 +709,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 chooseSkillNo_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -728,48 +728,48 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
                 input.popLimit(limit);
                 break;
               } // case 18
+              case 24: {
+                int v = input.readUInt32();
+                ensureKEJKLALDMDFIsMutable();
+                kEJKLALDMDF_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKEJKLALDMDFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kEJKLALDMDF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
               case 32: {
                 isHost_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 playerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 160000: {
+              case 48: {
                 int v = input.readUInt32();
-                ensureGKOLDEDJJDOIsMutable();
-                gKOLDEDJJDO_.addInt(v);
+                ensureOCBOIEKHNGFIsMutable();
+                oCBOIEKHNGF_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureGKOLDEDJJDOIsMutable();
+                ensureOCBOIEKHNGFIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  gKOLDEDJJDO_.addInt(input.readUInt32());
+                  oCBOIEKHNGF_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureHJPAFNAACNOIsMutable();
-                hJPAFNAACNO_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHJPAFNAACNOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hJPAFNAACNO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -787,170 +787,34 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gKOLDEDJJDO_ = emptyIntList();
-      private void ensureGKOLDEDJJDOIsMutable() {
-        if (!gKOLDEDJJDO_.isModifiable()) {
-          gKOLDEDJJDO_ = makeMutableCopy(gKOLDEDJJDO_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int chooseSkillNo_ ;
       /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @return A list containing the gKOLDEDJJDO.
+       * <code>uint32 choose_skill_no = 1;</code>
+       * @return The chooseSkillNo.
        */
-      public java.util.List<java.lang.Integer>
-          getGKOLDEDJJDOList() {
-        gKOLDEDJJDO_.makeImmutable();
-        return gKOLDEDJJDO_;
+      @java.lang.Override
+      public int getChooseSkillNo() {
+        return chooseSkillNo_;
       }
       /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @return The count of gKOLDEDJJDO.
-       */
-      public int getGKOLDEDJJDOCount() {
-        return gKOLDEDJJDO_.size();
-      }
-      /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The gKOLDEDJJDO at the given index.
-       */
-      public int getGKOLDEDJJDO(int index) {
-        return gKOLDEDJJDO_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The gKOLDEDJJDO to set.
+       * <code>uint32 choose_skill_no = 1;</code>
+       * @param value The chooseSkillNo to set.
        * @return This builder for chaining.
        */
-      public Builder setGKOLDEDJJDO(
-          int index, int value) {
+      public Builder setChooseSkillNo(int value) {
 
-        ensureGKOLDEDJJDOIsMutable();
-        gKOLDEDJJDO_.setInt(index, value);
+        chooseSkillNo_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @param value The gKOLDEDJJDO to add.
+       * <code>uint32 choose_skill_no = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addGKOLDEDJJDO(int value) {
-
-        ensureGKOLDEDJJDOIsMutable();
-        gKOLDEDJJDO_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @param values The gKOLDEDJJDO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllGKOLDEDJJDO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureGKOLDEDJJDOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, gKOLDEDJJDO_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 GKOLDEDJJDO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGKOLDEDJJDO() {
-        gKOLDEDJJDO_ = emptyIntList();
+      public Builder clearChooseSkillNo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList hJPAFNAACNO_ = emptyIntList();
-      private void ensureHJPAFNAACNOIsMutable() {
-        if (!hJPAFNAACNO_.isModifiable()) {
-          hJPAFNAACNO_ = makeMutableCopy(hJPAFNAACNO_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @return A list containing the hJPAFNAACNO.
-       */
-      public java.util.List<java.lang.Integer>
-          getHJPAFNAACNOList() {
-        hJPAFNAACNO_.makeImmutable();
-        return hJPAFNAACNO_;
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @return The count of hJPAFNAACNO.
-       */
-      public int getHJPAFNAACNOCount() {
-        return hJPAFNAACNO_.size();
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The hJPAFNAACNO at the given index.
-       */
-      public int getHJPAFNAACNO(int index) {
-        return hJPAFNAACNO_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The hJPAFNAACNO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHJPAFNAACNO(
-          int index, int value) {
-
-        ensureHJPAFNAACNOIsMutable();
-        hJPAFNAACNO_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @param value The hJPAFNAACNO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHJPAFNAACNO(int value) {
-
-        ensureHJPAFNAACNOIsMutable();
-        hJPAFNAACNO_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @param values The hJPAFNAACNO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHJPAFNAACNO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHJPAFNAACNOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hJPAFNAACNO_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HJPAFNAACNO = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHJPAFNAACNO() {
-        hJPAFNAACNO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        chooseSkillNo_ = 0;
         onChanged();
         return this;
       }
@@ -960,7 +824,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
         if (!avatarIdList_.isModifiable()) {
           avatarIdList_ = makeMutableCopy(avatarIdList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 avatar_id_list = 2;</code>
@@ -997,7 +861,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1010,7 +874,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1024,7 +888,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
         ensureAvatarIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, avatarIdList_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1034,71 +898,91 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
        */
       public Builder clearAvatarIdList() {
         avatarIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList kEJKLALDMDF_ = emptyIntList();
+      private void ensureKEJKLALDMDFIsMutable() {
+        if (!kEJKLALDMDF_.isModifiable()) {
+          kEJKLALDMDF_ = makeMutableCopy(kEJKLALDMDF_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @return A list containing the kEJKLALDMDF.
+       */
+      public java.util.List<java.lang.Integer>
+          getKEJKLALDMDFList() {
+        kEJKLALDMDF_.makeImmutable();
+        return kEJKLALDMDF_;
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @return The count of kEJKLALDMDF.
+       */
+      public int getKEJKLALDMDFCount() {
+        return kEJKLALDMDF_.size();
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @param index The index of the element to return.
+       * @return The kEJKLALDMDF at the given index.
+       */
+      public int getKEJKLALDMDF(int index) {
+        return kEJKLALDMDF_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The kEJKLALDMDF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKEJKLALDMDF(
+          int index, int value) {
+
+        ensureKEJKLALDMDFIsMutable();
+        kEJKLALDMDF_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @param value The kEJKLALDMDF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addKEJKLALDMDF(int value) {
+
+        ensureKEJKLALDMDFIsMutable();
+        kEJKLALDMDF_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @param values The kEJKLALDMDF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllKEJKLALDMDF(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureKEJKLALDMDFIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, kEJKLALDMDF_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KEJKLALDMDF = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKEJKLALDMDF() {
+        kEJKLALDMDF_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int playerUid_ ;
-      /**
-       * <code>uint32 player_uid = 5;</code>
-       * @return The playerUid.
-       */
-      @java.lang.Override
-      public int getPlayerUid() {
-        return playerUid_;
-      }
-      /**
-       * <code>uint32 player_uid = 5;</code>
-       * @param value The playerUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayerUid(int value) {
-
-        playerUid_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 player_uid = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlayerUid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        playerUid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int chooseSkillNo_ ;
-      /**
-       * <code>uint32 choose_skill_no = 1;</code>
-       * @return The chooseSkillNo.
-       */
-      @java.lang.Override
-      public int getChooseSkillNo() {
-        return chooseSkillNo_;
-      }
-      /**
-       * <code>uint32 choose_skill_no = 1;</code>
-       * @param value The chooseSkillNo to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChooseSkillNo(int value) {
-
-        chooseSkillNo_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 choose_skill_no = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChooseSkillNo() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        chooseSkillNo_ = 0;
         onChanged();
         return this;
       }
@@ -1120,7 +1004,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       public Builder setIsHost(boolean value) {
 
         isHost_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1129,8 +1013,124 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearIsHost() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isHost_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int playerUid_ ;
+      /**
+       * <code>uint32 player_uid = 5;</code>
+       * @return The playerUid.
+       */
+      @java.lang.Override
+      public int getPlayerUid() {
+        return playerUid_;
+      }
+      /**
+       * <code>uint32 player_uid = 5;</code>
+       * @param value The playerUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayerUid(int value) {
+
+        playerUid_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 player_uid = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayerUid() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        playerUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList oCBOIEKHNGF_ = emptyIntList();
+      private void ensureOCBOIEKHNGFIsMutable() {
+        if (!oCBOIEKHNGF_.isModifiable()) {
+          oCBOIEKHNGF_ = makeMutableCopy(oCBOIEKHNGF_);
+        }
+        bitField0_ |= 0x00000020;
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @return A list containing the oCBOIEKHNGF.
+       */
+      public java.util.List<java.lang.Integer>
+          getOCBOIEKHNGFList() {
+        oCBOIEKHNGF_.makeImmutable();
+        return oCBOIEKHNGF_;
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @return The count of oCBOIEKHNGF.
+       */
+      public int getOCBOIEKHNGFCount() {
+        return oCBOIEKHNGF_.size();
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @param index The index of the element to return.
+       * @return The oCBOIEKHNGF at the given index.
+       */
+      public int getOCBOIEKHNGF(int index) {
+        return oCBOIEKHNGF_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The oCBOIEKHNGF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOCBOIEKHNGF(
+          int index, int value) {
+
+        ensureOCBOIEKHNGFIsMutable();
+        oCBOIEKHNGF_.setInt(index, value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @param value The oCBOIEKHNGF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addOCBOIEKHNGF(int value) {
+
+        ensureOCBOIEKHNGFIsMutable();
+        oCBOIEKHNGF_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @param values The oCBOIEKHNGF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllOCBOIEKHNGF(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureOCBOIEKHNGFIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, oCBOIEKHNGF_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 OCBOIEKHNGF = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOCBOIEKHNGF() {
+        oCBOIEKHNGF_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -1200,12 +1200,12 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035CoinCollectTeamInfoData.proto\"\235\001\n\027Coin" +
-      "CollectTeamInfoData\022\025\n\013GKOLDEDJJDO\030\240\234\001 \003" +
-      "(\r\022\025\n\013HJPAFNAACNO\030\241\234\001 \003(\r\022\026\n\016avatar_id_l" +
-      "ist\030\002 \003(\r\022\022\n\nplayer_uid\030\005 \001(\r\022\027\n\017choose_" +
-      "skill_no\030\001 \001(\r\022\017\n\007is_host\030\004 \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\035CoinCollectTeamInfoData.proto\"\231\001\n\027Coin" +
+      "CollectTeamInfoData\022\027\n\017choose_skill_no\030\001" +
+      " \001(\r\022\026\n\016avatar_id_list\030\002 \003(\r\022\023\n\013KEJKLALD" +
+      "MDF\030\003 \003(\r\022\017\n\007is_host\030\004 \001(\010\022\022\n\nplayer_uid" +
+      "\030\005 \001(\r\022\023\n\013OCBOIEKHNGF\030\006 \003(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1216,7 +1216,7 @@ public final class CoinCollectTeamInfoDataOuterClass extends com.google.protobuf
     internal_static_CoinCollectTeamInfoData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CoinCollectTeamInfoData_descriptor,
-        new java.lang.String[] { "GKOLDEDJJDO", "HJPAFNAACNO", "AvatarIdList", "PlayerUid", "ChooseSkillNo", "IsHost", });
+        new java.lang.String[] { "ChooseSkillNo", "AvatarIdList", "KEJKLALDMDF", "IsHost", "PlayerUid", "OCBOIEKHNGF", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

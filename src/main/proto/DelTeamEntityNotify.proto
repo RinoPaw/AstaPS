@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26022
 message DelTeamEntityNotify {
-  repeated uint32 del_entity_id_list = 8;
-  uint32 scene_id = 15;
+  uint32 scene_id = 9;
+  repeated uint32 del_entity_id_list = 11;
 }

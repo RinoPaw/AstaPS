@@ -434,7 +434,7 @@ public class EntityAvatar extends GameEntity {
             }
             avatarInfo.addEquipIdList(item.getItemId());
         }
-        avatarInfo.addAllTpsWeaponList(TpsWeaponSystem.getSceneWeaponInfos(avatar));
+        avatarInfo.addAllWeaponList(TpsWeaponSystem.getSceneWeaponInfos(avatar));
 
         return avatarInfo.build();
     }

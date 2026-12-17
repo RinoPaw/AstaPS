@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondExpressionType {
+  BeyondExpressionType_NONE = 0;
+  BeyondExpressionType_EMOJI = 1;
+  BeyondExpressionType_POSE = 2;
+  BeyondExpressionType_SUIT_POSE = 3;
+  BeyondExpressionType_GOLDEN_POSE = 4;
+}

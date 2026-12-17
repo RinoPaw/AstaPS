@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HFNPPEEAHMD {
+  uint32 GFBPKGPBNGO = 1;
+  uint32 _ball_id = 2;
+}

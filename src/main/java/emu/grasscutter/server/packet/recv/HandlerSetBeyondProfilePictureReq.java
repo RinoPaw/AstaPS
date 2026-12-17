@@ -18,7 +18,7 @@ public final class HandlerSetBeyondProfilePictureReq extends PacketHandler {
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         var player = session.getPlayer();
         int result = 0;
-        if (request.getJEKNGDGAGGK() || request.getGOLIGBNCFBH() != 0) {
+        if (request.getIsCustomProfilePicture() || request.getCustomProfilePictureIndex() != 0) {
             // No uploaded photo slots exist on this server. The observed built-in request is 0/0.
             result = Retcode.RET_BEYOND_PROFILE_PICTURE_NO_CUSTOM_VALUE;
         } else if (BeyondProfilePictureTable.find(request.getProfilePictureId()) == null) {

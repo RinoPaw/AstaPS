@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 9722
 message GetAllUnlockNameCardRsp {
-  repeated uint32 name_card_list = 6;
-  int32 retcode = 3;
+  repeated uint32 name_card_list = 1;
+  int32 retcode = 15;
 }

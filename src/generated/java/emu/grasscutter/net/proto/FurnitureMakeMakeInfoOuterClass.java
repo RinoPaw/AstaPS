@@ -31,13 +31,13 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 make_count = 5;</code>
+     * <code>uint32 make_count = 4;</code>
      * @return The makeCount.
      */
     int getMakeCount();
 
     /**
-     * <code>uint32 furniture_id = 2;</code>
+     * <code>uint32 furniture_id = 14;</code>
      * @return The furnitureId.
      */
     int getFurnitureId();
@@ -84,10 +84,10 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.class, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder.class);
     }
 
-    public static final int MAKE_COUNT_FIELD_NUMBER = 5;
+    public static final int MAKE_COUNT_FIELD_NUMBER = 4;
     private int makeCount_ = 0;
     /**
-     * <code>uint32 make_count = 5;</code>
+     * <code>uint32 make_count = 4;</code>
      * @return The makeCount.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
       return makeCount_;
     }
 
-    public static final int FURNITURE_ID_FIELD_NUMBER = 2;
+    public static final int FURNITURE_ID_FIELD_NUMBER = 14;
     private int furnitureId_ = 0;
     /**
-     * <code>uint32 furniture_id = 2;</code>
+     * <code>uint32 furniture_id = 14;</code>
      * @return The furnitureId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (furnitureId_ != 0) {
-        output.writeUInt32(2, furnitureId_);
-      }
       if (makeCount_ != 0) {
-        output.writeUInt32(5, makeCount_);
+        output.writeUInt32(4, makeCount_);
+      }
+      if (furnitureId_ != 0) {
+        output.writeUInt32(14, furnitureId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (furnitureId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, furnitureId_);
-      }
       if (makeCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, makeCount_);
+          .computeUInt32Size(4, makeCount_);
+      }
+      if (furnitureId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, furnitureId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
-                furnitureId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 40: {
+              case 32: {
                 makeCount_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 32
+              case 112: {
+                furnitureId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
 
       private int makeCount_ ;
       /**
-       * <code>uint32 make_count = 5;</code>
+       * <code>uint32 make_count = 4;</code>
        * @return The makeCount.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
         return makeCount_;
       }
       /**
-       * <code>uint32 make_count = 5;</code>
+       * <code>uint32 make_count = 4;</code>
        * @param value The makeCount to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 make_count = 5;</code>
+       * <code>uint32 make_count = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMakeCount() {
@@ -458,7 +458,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
 
       private int furnitureId_ ;
       /**
-       * <code>uint32 furniture_id = 2;</code>
+       * <code>uint32 furniture_id = 14;</code>
        * @return The furnitureId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
         return furnitureId_;
       }
       /**
-       * <code>uint32 furniture_id = 2;</code>
+       * <code>uint32 furniture_id = 14;</code>
        * @param value The furnitureId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 furniture_id = 2;</code>
+       * <code>uint32 furniture_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFurnitureId() {
@@ -554,8 +554,8 @@ public final class FurnitureMakeMakeInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033FurnitureMakeMakeInfo.proto\"A\n\025Furnitu" +
-      "reMakeMakeInfo\022\022\n\nmake_count\030\005 \001(\r\022\024\n\014fu" +
-      "rniture_id\030\002 \001(\rB\033\n\031emu.grasscutter.net." +
+      "reMakeMakeInfo\022\022\n\nmake_count\030\004 \001(\r\022\024\n\014fu" +
+      "rniture_id\030\016 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

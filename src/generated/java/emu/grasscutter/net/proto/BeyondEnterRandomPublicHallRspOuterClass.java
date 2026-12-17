@@ -31,14 +31,14 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
    * <pre>
-   * 7.2 DJEBHMLCFID, CmdId 20436.
+   * CmdId: 365
    * </pre>
    *
    * Protobuf type {@code BeyondEnterRandomPublicHallRsp}
@@ -82,10 +82,10 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
               emu.grasscutter.net.proto.BeyondEnterRandomPublicHallRspOuterClass.BeyondEnterRandomPublicHallRsp.class, emu.grasscutter.net.proto.BeyondEnterRandomPublicHallRspOuterClass.BeyondEnterRandomPublicHallRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 5;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -108,7 +108,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
+        output.writeInt32(5, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -116,7 +116,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
+          .computeInt32Size(5, retcode_);
       }
       return size;
     }
@@ -256,7 +256,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
     }
     /**
      * <pre>
-     * 7.2 DJEBHMLCFID, CmdId 20436.
+     * CmdId: 365
      * </pre>
      *
      * Protobuf type {@code BeyondEnterRandomPublicHallRsp}
@@ -370,11 +370,11 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 40: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -394,7 +394,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 5;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -402,7 +402,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 5;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -414,7 +414,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -491,7 +491,7 @@ public final class BeyondEnterRandomPublicHallRspOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$BeyondEnterRandomPublicHallRsp.proto\"1" +
       "\n\036BeyondEnterRandomPublicHallRsp\022\017\n\007retc" +
-      "ode\030\002 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
+      "ode\030\005 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondMainCameraGroupType {
+  BeyondMainCameraGroupType_AVATAR = 0;
+  BeyondMainCameraGroupType_ENTITY = 1;
+}

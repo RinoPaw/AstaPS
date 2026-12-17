@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FEDNOKFKNBH.proto";
+
+message WebListLevelRsp {
+  int32 code = 1;
+  string message = 2;
+  string request_id = 3;
+  FEDNOKFKNBH data = 4;
+  bytes JHCIDMDGNJM = 5;
+  string text_map_key = 6;
+}

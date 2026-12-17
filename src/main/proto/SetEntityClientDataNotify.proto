@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "EntityClientData.proto";
 
+// CmdId: 5398
 message SetEntityClientDataNotify {
-  EntityClientData entity_client_data = 8;
-  uint32 entity_id = 4;
+  uint32 entity_id = 1;
+  EntityClientData entity_client_data = 12;
 }

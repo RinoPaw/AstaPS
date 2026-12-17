@@ -31,30 +31,34 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
+     * <code>bool _is_enter_focus_mode = 8;</code>
+     * @return The isEnterFocusMode.
      */
-    int getRetcode();
+    boolean getIsEnterFocusMode();
 
     /**
-     * <code>uint32 quest_id = 3;</code>
+     * <code>uint32 quest_id = 9;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>int32 DKMKHOCJAEC = 20000;</code>
-     * @return The dKMKHOCJAEC.
+     * <code>int32 IHDMIEOAPGF = 12;</code>
+     * @return The iHDMIEOAPGF.
      */
-    int getDKMKHOCJAEC();
+    int getIHDMIEOAPGF();
 
     /**
-     * <code>bool _is_enter_focus_mode = 7;</code>
-     * @return The isEnterFocusMode.
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
      */
-    boolean getIsEnterFocusMode();
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 6774
+   * </pre>
+   *
    * Protobuf type {@code _QuestQuickLaunchRsp}
    */
   public static final class _QuestQuickLaunchRsp extends
@@ -96,21 +100,21 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp.class, emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
-    private int retcode_ = 0;
+    public static final int _IS_ENTER_FOCUS_MODE_FIELD_NUMBER = 8;
+    private boolean IsEnterFocusMode_ = false;
     /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
+     * <code>bool _is_enter_focus_mode = 8;</code>
+     * @return The isEnterFocusMode.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public boolean getIsEnterFocusMode() {
+      return IsEnterFocusMode_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 3;
+    public static final int QUEST_ID_FIELD_NUMBER = 9;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 3;</code>
+     * <code>uint32 quest_id = 9;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -118,26 +122,26 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       return questId_;
     }
 
-    public static final int DKMKHOCJAEC_FIELD_NUMBER = 20000;
-    private int dKMKHOCJAEC_ = 0;
+    public static final int IHDMIEOAPGF_FIELD_NUMBER = 12;
+    private int iHDMIEOAPGF_ = 0;
     /**
-     * <code>int32 DKMKHOCJAEC = 20000;</code>
-     * @return The dKMKHOCJAEC.
+     * <code>int32 IHDMIEOAPGF = 12;</code>
+     * @return The iHDMIEOAPGF.
      */
     @java.lang.Override
-    public int getDKMKHOCJAEC() {
-      return dKMKHOCJAEC_;
+    public int getIHDMIEOAPGF() {
+      return iHDMIEOAPGF_;
     }
 
-    public static final int _IS_ENTER_FOCUS_MODE_FIELD_NUMBER = 7;
-    private boolean IsEnterFocusMode_ = false;
+    public static final int RETCODE_FIELD_NUMBER = 15;
+    private int retcode_ = 0;
     /**
-     * <code>bool _is_enter_focus_mode = 7;</code>
-     * @return The isEnterFocusMode.
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public boolean getIsEnterFocusMode() {
-      return IsEnterFocusMode_;
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (questId_ != 0) {
-        output.writeUInt32(3, questId_);
-      }
       if (IsEnterFocusMode_ != false) {
-        output.writeBool(7, IsEnterFocusMode_);
+        output.writeBool(8, IsEnterFocusMode_);
+      }
+      if (questId_ != 0) {
+        output.writeUInt32(9, questId_);
+      }
+      if (iHDMIEOAPGF_ != 0) {
+        output.writeInt32(12, iHDMIEOAPGF_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
-      }
-      if (dKMKHOCJAEC_ != 0) {
-        output.writeInt32(20000, dKMKHOCJAEC_);
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (questId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, questId_);
-      }
       if (IsEnterFocusMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, IsEnterFocusMode_);
+          .computeBoolSize(8, IsEnterFocusMode_);
+      }
+      if (questId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, questId_);
+      }
+      if (iHDMIEOAPGF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, iHDMIEOAPGF_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
-      if (dKMKHOCJAEC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(20000, dKMKHOCJAEC_);
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -210,14 +214,14 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp other = (emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
-      if (getDKMKHOCJAEC()
-          != other.getDKMKHOCJAEC()) return false;
       if (getIsEnterFocusMode()
           != other.getIsEnterFocusMode()) return false;
+      if (getQuestId()
+          != other.getQuestId()) return false;
+      if (getIHDMIEOAPGF()
+          != other.getIHDMIEOAPGF()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +233,15 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestId();
-      hash = (37 * hash) + DKMKHOCJAEC_FIELD_NUMBER;
-      hash = (53 * hash) + getDKMKHOCJAEC();
       hash = (37 * hash) + _IS_ENTER_FOCUS_MODE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsEnterFocusMode());
+      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestId();
+      hash = (37 * hash) + IHDMIEOAPGF_FIELD_NUMBER;
+      hash = (53 * hash) + getIHDMIEOAPGF();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -336,6 +340,10 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6774
+     * </pre>
+     *
      * Protobuf type {@code _QuestQuickLaunchRsp}
      */
     public static final class Builder extends
@@ -369,10 +377,10 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
-        questId_ = 0;
-        dKMKHOCJAEC_ = 0;
         IsEnterFocusMode_ = false;
+        questId_ = 0;
+        iHDMIEOAPGF_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -407,16 +415,16 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.IsEnterFocusMode_ = IsEnterFocusMode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.questId_ = questId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dKMKHOCJAEC_ = dKMKHOCJAEC_;
+          result.iHDMIEOAPGF_ = iHDMIEOAPGF_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.IsEnterFocusMode_ = IsEnterFocusMode_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -432,17 +440,17 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp other) {
         if (other == emu.grasscutter.net.proto.QuestQuickLaunchRsp._QuestQuickLaunchRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getIsEnterFocusMode() != false) {
+          setIsEnterFocusMode(other.getIsEnterFocusMode());
         }
         if (other.getQuestId() != 0) {
           setQuestId(other.getQuestId());
         }
-        if (other.getDKMKHOCJAEC() != 0) {
-          setDKMKHOCJAEC(other.getDKMKHOCJAEC());
+        if (other.getIHDMIEOAPGF() != 0) {
+          setIHDMIEOAPGF(other.getIHDMIEOAPGF());
         }
-        if (other.getIsEnterFocusMode() != false) {
-          setIsEnterFocusMode(other.getIsEnterFocusMode());
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +476,26 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 24: {
-                questId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 56: {
-                IsEnterFocusMode_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
               case 64: {
-                retcode_ = input.readInt32();
+                IsEnterFocusMode_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 64
-              case 160000: {
-                dKMKHOCJAEC_ = input.readInt32();
+              case 72: {
+                questId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 96: {
+                iHDMIEOAPGF_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 96
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,41 +513,41 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private int retcode_ ;
+      private boolean IsEnterFocusMode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
-       * @return The retcode.
+       * <code>bool _is_enter_focus_mode = 8;</code>
+       * @return The isEnterFocusMode.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public boolean getIsEnterFocusMode() {
+        return IsEnterFocusMode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
-       * @param value The retcode to set.
+       * <code>bool _is_enter_focus_mode = 8;</code>
+       * @param value The isEnterFocusMode to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setIsEnterFocusMode(boolean value) {
 
-        retcode_ = value;
+        IsEnterFocusMode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>bool _is_enter_focus_mode = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearIsEnterFocusMode() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
+        IsEnterFocusMode_ = false;
         onChanged();
         return this;
       }
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -547,7 +555,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -559,7 +567,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -569,66 +577,66 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private int dKMKHOCJAEC_ ;
+      private int iHDMIEOAPGF_ ;
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
-       * @return The dKMKHOCJAEC.
+       * <code>int32 IHDMIEOAPGF = 12;</code>
+       * @return The iHDMIEOAPGF.
        */
       @java.lang.Override
-      public int getDKMKHOCJAEC() {
-        return dKMKHOCJAEC_;
+      public int getIHDMIEOAPGF() {
+        return iHDMIEOAPGF_;
       }
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
-       * @param value The dKMKHOCJAEC to set.
+       * <code>int32 IHDMIEOAPGF = 12;</code>
+       * @param value The iHDMIEOAPGF to set.
        * @return This builder for chaining.
        */
-      public Builder setDKMKHOCJAEC(int value) {
+      public Builder setIHDMIEOAPGF(int value) {
 
-        dKMKHOCJAEC_ = value;
+        iHDMIEOAPGF_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
+       * <code>int32 IHDMIEOAPGF = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDKMKHOCJAEC() {
+      public Builder clearIHDMIEOAPGF() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        dKMKHOCJAEC_ = 0;
+        iHDMIEOAPGF_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean IsEnterFocusMode_ ;
+      private int retcode_ ;
       /**
-       * <code>bool _is_enter_focus_mode = 7;</code>
-       * @return The isEnterFocusMode.
+       * <code>int32 retcode = 15;</code>
+       * @return The retcode.
        */
       @java.lang.Override
-      public boolean getIsEnterFocusMode() {
-        return IsEnterFocusMode_;
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>bool _is_enter_focus_mode = 7;</code>
-       * @param value The isEnterFocusMode to set.
+       * <code>int32 retcode = 15;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setIsEnterFocusMode(boolean value) {
+      public Builder setRetcode(int value) {
 
-        IsEnterFocusMode_ = value;
+        retcode_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_enter_focus_mode = 7;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsEnterFocusMode() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        IsEnterFocusMode_ = false;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -698,11 +706,11 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032_QuestQuickLaunchRsp.proto\"n\n\024_QuestQu" +
-      "ickLaunchRsp\022\017\n\007retcode\030\010 \001(\005\022\020\n\010quest_i" +
-      "d\030\003 \001(\r\022\025\n\013DKMKHOCJAEC\030\240\234\001 \001(\005\022\034\n\024_is_en" +
-      "ter_focus_mode\030\007 \001(\010B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\032_QuestQuickLaunchRsp.proto\"l\n\024_QuestQu" +
+      "ickLaunchRsp\022\034\n\024_is_enter_focus_mode\030\010 \001" +
+      "(\010\022\020\n\010quest_id\030\t \001(\r\022\023\n\013IHDMIEOAPGF\030\014 \001(" +
+      "\005\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +721,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
     internal_static__QuestQuickLaunchRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__QuestQuickLaunchRsp_descriptor,
-        new java.lang.String[] { "Retcode", "QuestId", "DKMKHOCJAEC", "IsEnterFocusMode", });
+        new java.lang.String[] { "IsEnterFocusMode", "QuestId", "IHDMIEOAPGF", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

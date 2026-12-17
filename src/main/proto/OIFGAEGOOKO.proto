@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NCIOFIPNIEN.proto";
+
+message OIFGAEGOOKO {
+  repeated NCIOFIPNIEN team_list = 1;
+  uint32 BKHCLJPPGIJ = 2;
+  uint32 difficulty = 3;
+  uint32 EJBFGPGFAPH = 4;
+}

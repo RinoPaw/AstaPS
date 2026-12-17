@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV6CardSourcePlayerOuterClass";
+
+import "ProfilePicture.proto";
+
+message _LanV6CardSourcePlayer {
+  string nickname = 2;
+  ProfilePicture profile_picture = 4;
+  string psn_id = 5;
+  uint32 uid = 6;
+  string _creator_online_id = 7;
+  string _xuid = 8;
+  string _xbox_gamertag = 9;
+}

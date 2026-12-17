@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message UnpairOp {
+  uint32 KBPJHGKOIGH = 5;
+  uint32 peer_id = 10;
+}

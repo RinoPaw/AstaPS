@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23279
+message _SceneChangeTagReq {
+  uint32 NHGJEJPPJKN = 2;
+  uint32 talk_id = 7;
+  uint32 JANPHKKMLPC = 8;
+  bool is_add = 11;
+  uint32 quest_id = 15;
+}

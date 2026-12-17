@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AvatarMirrorType.proto";
+
+message RoleCombatAvatarUse {
+  uint32 use_time = 10;
+  uint64 avatar_guid = 14;
+  _AvatarMirrorType avatar_type = 15;
+}

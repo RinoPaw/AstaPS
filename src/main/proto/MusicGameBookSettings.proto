@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MusicGameBookSettings {
+  uint32 CCOALMLNJGM = 2;
+  bool ABHEEDJJLIK = 3;
+  bool FJONGILJMJC = 4;
+  bool KFOLGKFHOLH = 9;
+  uint32 JPGJMCNHHJN = 13;
+  bool KBINBLNAEEM = 14;
+  uint32 NKKJCJNIMEM = 15;
+}

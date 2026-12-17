@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26396
+message _TemplateLoadingIdNotify {
+  uint32 _template_loading_id = 14;
+}

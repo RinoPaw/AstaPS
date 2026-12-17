@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcDungeon.proto";
+import "_UgcDungeonBrief.proto";
+
+// CmdId: 28719
+message UgcDungeonPlayAllDataNotify {
+  uint32 AHGHKPCFHKL = 1;
+  uint32 ABDOLBFKOEM = 4;
+  _UgcDungeonBrief _ugc_brief_data = 5;
+  uint32 cur_score = 7;
+  uint32 enter_type = 13;
+  _UgcDungeon _ugc_dungeon = 15;
+}

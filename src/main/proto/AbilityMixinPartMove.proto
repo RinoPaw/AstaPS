@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityMixinPartMove {
+  Vector rot = 1;
+  uint32 state = 4;
+  Vector pos = 9;
+  uint64 timestamp = 14;
+}

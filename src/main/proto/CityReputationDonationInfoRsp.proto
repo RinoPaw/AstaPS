@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CityReputationDonationOfferData.proto";
+
+// CmdId: 931
+message CityReputationDonationInfoRsp {
+  int32 retcode = 6;
+  uint32 next_refresh_time = 7;
+  uint32 city_id = 8;
+  repeated _CityReputationDonationOfferData _reputation_donation_offer_list = 9;
+  uint32 _transform_level_reward_list = 12;
+  uint32 total_accept_request_num = 13;
+}

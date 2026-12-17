@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ProductPriceTier.proto";
+
+// CmdId: 8662
+message PlayerRechargeDataNotify {
+  uint32 card_product_remain_days = 14;
+  repeated ProductPriceTier product_price_tier_list = 15;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GameProcess {
+  GameProcess_GAME_PROCESS_NORMAL = 0;
+  GameProcess_GAME_PROCESS_UGC = 1;
+  GameProcess_GAME_PROCESS_HALL = 2;
+}

@@ -31,16 +31,10 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    int getScore();
-
-    /**
-     * <code>uint32 mode_id = 3;</code>
-     * @return The modeId.
-     */
-    int getModeId();
+    int getLevelId();
 
     /**
      * <code>uint32 difficulty_level = 2;</code>
@@ -49,10 +43,16 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
     int getDifficultyLevel();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 mode_id = 3;</code>
+     * @return The modeId.
      */
-    int getLevelId();
+    int getModeId();
+
+    /**
+     * <code>uint32 score = 4;</code>
+     * @return The score.
+     */
+    int getScore();
   }
   /**
    * Protobuf type {@code PotionLevelData}
@@ -96,26 +96,15 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class, emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 4;
-    private int score_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int MODE_ID_FIELD_NUMBER = 3;
-    private int modeId_ = 0;
-    /**
-     * <code>uint32 mode_id = 3;</code>
-     * @return The modeId.
-     */
-    @java.lang.Override
-    public int getModeId() {
-      return modeId_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int DIFFICULTY_LEVEL_FIELD_NUMBER = 2;
@@ -129,15 +118,26 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       return difficultyLevel_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
+    public static final int MODE_ID_FIELD_NUMBER = 3;
+    private int modeId_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 mode_id = 3;</code>
+     * @return The modeId.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public int getModeId() {
+      return modeId_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 4;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 4;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData other = (emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData) obj;
 
-      if (getScore()
-          != other.getScore()) return false;
-      if (getModeId()
-          != other.getModeId()) return false;
-      if (getDifficultyLevel()
-          != other.getDifficultyLevel()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getDifficultyLevel()
+          != other.getDifficultyLevel()) return false;
+      if (getModeId()
+          != other.getModeId()) return false;
+      if (getScore()
+          != other.getScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + MODE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getModeId();
-      hash = (37 * hash) + DIFFICULTY_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficultyLevel();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + DIFFICULTY_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficultyLevel();
+      hash = (37 * hash) + MODE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getModeId();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        score_ = 0;
-        modeId_ = 0;
-        difficultyLevel_ = 0;
         levelId_ = 0;
+        difficultyLevel_ = 0;
+        modeId_ = 0;
+        score_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.modeId_ = modeId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.difficultyLevel_ = difficultyLevel_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.modeId_ = modeId_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
+          result.score_ = score_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData other) {
         if (other == emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.getDefaultInstance()) return this;
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getModeId() != 0) {
-          setModeId(other.getModeId());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getDifficultyLevel() != 0) {
           setDifficultyLevel(other.getDifficultyLevel());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getModeId() != 0) {
+          setModeId(other.getModeId());
+        }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -469,22 +469,22 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 difficultyLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 modeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -504,66 +504,34 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int score_ ;
+      private int levelId_ ;
       /**
-       * <code>uint32 score = 4;</code>
-       * @return The score.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getScore() {
-        return score_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 score = 4;</code>
-       * @param value The score to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(int value) {
+      public Builder setLevelId(int value) {
 
-        score_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int modeId_ ;
-      /**
-       * <code>uint32 mode_id = 3;</code>
-       * @return The modeId.
-       */
-      @java.lang.Override
-      public int getModeId() {
-        return modeId_;
-      }
-      /**
-       * <code>uint32 mode_id = 3;</code>
-       * @param value The modeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setModeId(int value) {
-
-        modeId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mode_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearModeId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        modeId_ = 0;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -585,7 +553,7 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
       public Builder setDifficultyLevel(int value) {
 
         difficultyLevel_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -594,40 +562,72 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearDifficultyLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         difficultyLevel_ = 0;
         onChanged();
         return this;
       }
 
-      private int levelId_ ;
+      private int modeId_ ;
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
+       * <code>uint32 mode_id = 3;</code>
+       * @return The modeId.
        */
       @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      public int getModeId() {
+        return modeId_;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
+       * <code>uint32 mode_id = 3;</code>
+       * @param value The modeId to set.
        * @return This builder for chaining.
        */
-      public Builder setLevelId(int value) {
+      public Builder setModeId(int value) {
 
-        levelId_ = value;
+        modeId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mode_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearModeId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        modeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 4;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 4;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 score = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearScore() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -698,8 +698,8 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025PotionLevelData.proto\"]\n\017PotionLevelDa" +
-      "ta\022\r\n\005score\030\004 \001(\r\022\017\n\007mode_id\030\003 \001(\r\022\030\n\020di" +
-      "fficulty_level\030\002 \001(\r\022\020\n\010level_id\030\001 \001(\rB\033" +
+      "ta\022\020\n\010level_id\030\001 \001(\r\022\030\n\020difficulty_level" +
+      "\030\002 \001(\r\022\017\n\007mode_id\030\003 \001(\r\022\r\n\005score\030\004 \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -711,7 +711,7 @@ public final class PotionLevelDataOuterClass extends com.google.protobuf.Generat
     internal_static_PotionLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PotionLevelData_descriptor,
-        new java.lang.String[] { "Score", "ModeId", "DifficultyLevel", "LevelId", });
+        new java.lang.String[] { "LevelId", "DifficultyLevel", "ModeId", "Score", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

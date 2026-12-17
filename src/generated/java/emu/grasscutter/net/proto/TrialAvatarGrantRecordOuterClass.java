@@ -31,16 +31,16 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 from_parent_quest_id = 2;</code>
-     * @return The fromParentQuestId.
-     */
-    int getFromParentQuestId();
-
-    /**
      * <code>uint32 grant_reason = 1;</code>
      * @return The grantReason.
      */
     int getGrantReason();
+
+    /**
+     * <code>uint32 from_parent_quest_id = 2;</code>
+     * @return The fromParentQuestId.
+     */
+    int getFromParentQuestId();
   }
   /**
    * Protobuf type {@code TrialAvatarGrantRecord}
@@ -84,17 +84,6 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.class, emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.Builder.class);
     }
 
-    public static final int FROM_PARENT_QUEST_ID_FIELD_NUMBER = 2;
-    private int fromParentQuestId_ = 0;
-    /**
-     * <code>uint32 from_parent_quest_id = 2;</code>
-     * @return The fromParentQuestId.
-     */
-    @java.lang.Override
-    public int getFromParentQuestId() {
-      return fromParentQuestId_;
-    }
-
     public static final int GRANT_REASON_FIELD_NUMBER = 1;
     private int grantReason_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
     @java.lang.Override
     public int getGrantReason() {
       return grantReason_;
+    }
+
+    public static final int FROM_PARENT_QUEST_ID_FIELD_NUMBER = 2;
+    private int fromParentQuestId_ = 0;
+    /**
+     * <code>uint32 from_parent_quest_id = 2;</code>
+     * @return The fromParentQuestId.
+     */
+    @java.lang.Override
+    public int getFromParentQuestId() {
+      return fromParentQuestId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord other = (emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord) obj;
 
-      if (getFromParentQuestId()
-          != other.getFromParentQuestId()) return false;
       if (getGrantReason()
           != other.getGrantReason()) return false;
+      if (getFromParentQuestId()
+          != other.getFromParentQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FROM_PARENT_QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFromParentQuestId();
       hash = (37 * hash) + GRANT_REASON_FIELD_NUMBER;
       hash = (53 * hash) + getGrantReason();
+      hash = (37 * hash) + FROM_PARENT_QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFromParentQuestId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fromParentQuestId_ = 0;
         grantReason_ = 0;
+        fromParentQuestId_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fromParentQuestId_ = fromParentQuestId_;
+          result.grantReason_ = grantReason_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.grantReason_ = grantReason_;
+          result.fromParentQuestId_ = fromParentQuestId_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord other) {
         if (other == emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGrantRecord.getDefaultInstance()) return this;
-        if (other.getFromParentQuestId() != 0) {
-          setFromParentQuestId(other.getFromParentQuestId());
-        }
         if (other.getGrantReason() != 0) {
           setGrantReason(other.getGrantReason());
+        }
+        if (other.getFromParentQuestId() != 0) {
+          setFromParentQuestId(other.getFromParentQuestId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 grantReason_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 fromParentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int fromParentQuestId_ ;
-      /**
-       * <code>uint32 from_parent_quest_id = 2;</code>
-       * @return The fromParentQuestId.
-       */
-      @java.lang.Override
-      public int getFromParentQuestId() {
-        return fromParentQuestId_;
-      }
-      /**
-       * <code>uint32 from_parent_quest_id = 2;</code>
-       * @param value The fromParentQuestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFromParentQuestId(int value) {
-
-        fromParentQuestId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 from_parent_quest_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFromParentQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        fromParentQuestId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int grantReason_ ;
       /**
        * <code>uint32 grant_reason = 1;</code>
@@ -473,7 +441,7 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
       public Builder setGrantReason(int value) {
 
         grantReason_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearGrantReason() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         grantReason_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fromParentQuestId_ ;
+      /**
+       * <code>uint32 from_parent_quest_id = 2;</code>
+       * @return The fromParentQuestId.
+       */
+      @java.lang.Override
+      public int getFromParentQuestId() {
+        return fromParentQuestId_;
+      }
+      /**
+       * <code>uint32 from_parent_quest_id = 2;</code>
+       * @param value The fromParentQuestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFromParentQuestId(int value) {
+
+        fromParentQuestId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 from_parent_quest_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFromParentQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        fromParentQuestId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034TrialAvatarGrantRecord.proto\"L\n\026TrialA" +
-      "vatarGrantRecord\022\034\n\024from_parent_quest_id" +
-      "\030\002 \001(\r\022\024\n\014grant_reason\030\001 \001(\rB\033\n\031emu.gras" +
+      "vatarGrantRecord\022\024\n\014grant_reason\030\001 \001(\r\022\034" +
+      "\n\024from_parent_quest_id\030\002 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class TrialAvatarGrantRecordOuterClass extends com.google.protobuf.
     internal_static_TrialAvatarGrantRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TrialAvatarGrantRecord_descriptor,
-        new java.lang.String[] { "FromParentQuestId", "GrantReason", });
+        new java.lang.String[] { "GrantReason", "FromParentQuestId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

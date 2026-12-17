@@ -31,18 +31,22 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float _cur_phlogiston = 5;</code>
+     * <code>float _cur_phlogiston = 6;</code>
      * @return The curPhlogiston.
      */
     float getCurPhlogiston();
 
     /**
-     * <code>uint32 entity_id = 4;</code>
+     * <code>uint32 entity_id = 13;</code>
      * @return The entityId.
      */
     int getEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 3987
+   * </pre>
+   *
    * Protobuf type {@code _VehiclePhlogistonNotify}
    */
   public static final class _VehiclePhlogistonNotify extends
@@ -84,10 +88,10 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.VehiclePhlogistonNotify._VehiclePhlogistonNotify.class, emu.grasscutter.net.proto.VehiclePhlogistonNotify._VehiclePhlogistonNotify.Builder.class);
     }
 
-    public static final int _CUR_PHLOGISTON_FIELD_NUMBER = 5;
+    public static final int _CUR_PHLOGISTON_FIELD_NUMBER = 6;
     private float CurPhlogiston_ = 0F;
     /**
-     * <code>float _cur_phlogiston = 5;</code>
+     * <code>float _cur_phlogiston = 6;</code>
      * @return The curPhlogiston.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
       return CurPhlogiston_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int ENTITY_ID_FIELD_NUMBER = 13;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 4;</code>
+     * <code>uint32 entity_id = 13;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(4, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(CurPhlogiston_) != 0) {
-        output.writeFloat(5, CurPhlogiston_);
+        output.writeFloat(6, CurPhlogiston_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(13, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(CurPhlogiston_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, CurPhlogiston_);
+          .computeFloatSize(6, CurPhlogiston_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, entityId_);
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3987
+     * </pre>
+     *
      * Protobuf type {@code _VehiclePhlogistonNotify}
      */
     public static final class Builder extends
@@ -399,16 +407,16 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 32: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 45: {
+              case 53: {
                 CurPhlogiston_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 45
+              } // case 53
+              case 104: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +436,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
 
       private float CurPhlogiston_ ;
       /**
-       * <code>float _cur_phlogiston = 5;</code>
+       * <code>float _cur_phlogiston = 6;</code>
        * @return The curPhlogiston.
        */
       @java.lang.Override
@@ -436,7 +444,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
         return CurPhlogiston_;
       }
       /**
-       * <code>float _cur_phlogiston = 5;</code>
+       * <code>float _cur_phlogiston = 6;</code>
        * @param value The curPhlogiston to set.
        * @return This builder for chaining.
        */
@@ -448,7 +456,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>float _cur_phlogiston = 5;</code>
+       * <code>float _cur_phlogiston = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurPhlogiston() {
@@ -460,7 +468,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -468,7 +476,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -480,7 +488,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -557,7 +565,7 @@ public final class VehiclePhlogistonNotify extends com.google.protobuf.Generated
     java.lang.String[] descriptorData = {
       "\n\036_VehiclePhlogistonNotify.proto\"F\n\030_Veh" +
       "iclePhlogistonNotify\022\027\n\017_cur_phlogiston\030" +
-      "\005 \001(\002\022\021\n\tentity_id\030\004 \001(\rB\033\n\031emu.grasscut" +
+      "\006 \001(\002\022\021\n\tentity_id\030\r \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

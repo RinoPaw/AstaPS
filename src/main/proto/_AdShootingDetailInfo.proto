@@ -2,8 +2,15 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "JDOHCNIHDEH.proto";
+import "HOIDBIHGPKM.proto";
 
 message _AdShootingDetailInfo {
-  repeated JDOHCNIHDEH level_info_list = 3;
+  message LevelInfoEntry {
+    bool MLEPDMMGPFE = 3;
+    repeated HOIDBIHGPKM AFKNMAJHPKC = 6;
+    uint32 level_id = 7;
+    bool is_finish = 8;
+    bool is_open = 14;
+  }
+  repeated _AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;
 }

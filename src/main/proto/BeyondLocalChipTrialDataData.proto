@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondChipTrialType.proto";
+import "_AchievementData.proto";
+import "_CustomData.proto";
+import "_DlcData.proto";
+import "_LevelObjectiveData.proto";
+import "_TierData.proto";
+
+message BeyondLocalChipTrialDataData {
+  uint32 id = 1;
+  BeyondChipTrialType ECJDNKBPMNO = 2;
+  oneof detail {
+    _CustomData custom_data = 100;
+    _TierData tier_data = 101;
+    _AchievementData achievement_data = 102;
+    _DlcData dlc_data = 103;
+    _LevelObjectiveData level_objective_data = 104;
+  }
+}

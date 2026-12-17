@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiWindowFrameOuterData {
+  bool NCAHOEIOHBG = 501;
+  repeated uint32 widget_list = 502;
+  uint32 MFFBLGKKJJJ = 503;
+  uint32 HHDCKGDNLNE = 504;
+  uint32 close_audio = 505;
+}

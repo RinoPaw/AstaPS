@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message _SpecialCanDoSkill {
+  bool MFHJGFFBAPF = 1;
+  repeated BeyondConfigReferenceConfig EBFHBDBNCHH = 2;
+}

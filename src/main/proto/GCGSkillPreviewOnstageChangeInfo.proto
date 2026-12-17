@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGSkillPreviewOnstageChangeInfo {
+  uint32 KAOFNNHCHKK = 1;
+  uint32 OMDLMKNALIJ = 3;
+}

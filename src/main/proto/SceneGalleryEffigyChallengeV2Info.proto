@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneGalleryEffigyChallengeV2InfoOuterClass";
+
+message SceneGalleryEffigyChallengeV2Info {
+  uint32 DMPFCLOMKEG = 1;
+  uint32 MMEFACAOMGF = 2;
+  uint32 JAOHMJJJHJB = 3;
+  uint32 PCLLMPKACIB = 4;
+  uint32 MNOIJMBLDJC = 5;
+}

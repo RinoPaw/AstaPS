@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalAsyncMsgTemplateConfigData.proto";
+
+message BeyondLocalAsyncMsgTemplateData {
+  uint32 id = 1;
+  BeyondLocalAsyncMsgTemplateConfigData data = 2;
+}

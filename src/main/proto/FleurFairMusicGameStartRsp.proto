@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6223
+message FleurFairMusicGameStartRsp {
+  uint32 music_basic_id = 6;
+  int32 retcode = 10;
+}

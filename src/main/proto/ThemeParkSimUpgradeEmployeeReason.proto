@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum ThemeParkSimUpgradeEmployeeReason {
+  ThemeParkSimUpgradeEmployeeReason_THEME_PARK_SIM_UPGRADE_EMPLOYEE_NONE = 0;
+  ThemeParkSimUpgradeEmployeeReason_THEME_PARK_SIM_UPGRADE_EMPLOYEE_BY_BUFF = 1;
+  ThemeParkSimUpgradeEmployeeReason_THEME_PARK_SIM_UPGRADE_EMPLOYEE_BY_CLIENT = 2;
+}

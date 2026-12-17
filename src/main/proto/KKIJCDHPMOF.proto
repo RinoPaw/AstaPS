@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBlueprintVariableConfig.proto";
+import "JNPNKPPNJMF.proto";
+import "OENBKIAJKMG.proto";
+import "OEPFPOGFCOO.proto";
+
+message KKIJCDHPMOF {
+  uint32 MHCIHCMILAI = 1;
+  OEPFPOGFCOO KAGENLEIBMO = 2;
+  OEPFPOGFCOO PILFPEDPAOJ = 3;
+  repeated OENBKIAJKMG node_list = 4;
+  JNPNKPPNJMF type = 5;
+  repeated BeyondBlueprintVariableConfig AGGKPHGFIHA = 6;
+}

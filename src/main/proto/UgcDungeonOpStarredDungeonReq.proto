@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22803
+message UgcDungeonOpStarredDungeonReq {
+  bool is_add = 4;
+  uint64 dungeon_guid = 13;
+}

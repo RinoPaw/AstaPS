@@ -2,11 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6682
 message UseItemReq {
-  repeated uint32 _option_idx_list = 1;
-  uint64 target_guid = 15;
-  uint32 option_idx = 4;
-  bool is_enter_mp_dungeon_team = 2;
-  uint32 count = 9;
-  uint64 guid = 6;
+  repeated uint32 _option_idx_list = 3;
+  uint64 guid = 4;
+  uint64 target_guid = 6;
+  uint32 count = 12;
+  uint32 option_idx = 13;
+  bool is_enter_mp_dungeon_team = 14;
 }

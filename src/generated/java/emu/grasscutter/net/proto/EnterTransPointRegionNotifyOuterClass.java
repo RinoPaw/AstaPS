@@ -31,18 +31,22 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 3;</code>
+     * <code>uint32 point_id = 1;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     int getSceneId();
   }
   /**
+   * <pre>
+   * CmdId: 27327
+   * </pre>
+   *
    * Protobuf type {@code EnterTransPointRegionNotify}
    */
   public static final class EnterTransPointRegionNotify extends
@@ -84,10 +88,10 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.EnterTransPointRegionNotifyOuterClass.EnterTransPointRegionNotify.class, emu.grasscutter.net.proto.EnterTransPointRegionNotifyOuterClass.EnterTransPointRegionNotify.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 3;
+    public static final int POINT_ID_FIELD_NUMBER = 1;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 3;</code>
+     * <code>uint32 point_id = 1;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
       return pointId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 4;
+    public static final int SCENE_ID_FIELD_NUMBER = 14;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pointId_ != 0) {
-        output.writeUInt32(3, pointId_);
+        output.writeUInt32(1, pointId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(4, sceneId_);
+        output.writeUInt32(14, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
       int size = 0;
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, pointId_);
+          .computeUInt32Size(1, pointId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sceneId_);
+          .computeUInt32Size(14, sceneId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27327
+     * </pre>
+     *
      * Protobuf type {@code EnterTransPointRegionNotify}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 32: {
+              } // case 8
+              case 112: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -458,7 +466,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -554,8 +562,8 @@ public final class EnterTransPointRegionNotifyOuterClass extends com.google.prot
   static {
     java.lang.String[] descriptorData = {
       "\n!EnterTransPointRegionNotify.proto\"A\n\033E" +
-      "nterTransPointRegionNotify\022\020\n\010point_id\030\003" +
-      " \001(\r\022\020\n\010scene_id\030\004 \001(\rB\033\n\031emu.grasscutte" +
+      "nterTransPointRegionNotify\022\020\n\010point_id\030\001" +
+      " \001(\r\022\020\n\010scene_id\030\016 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

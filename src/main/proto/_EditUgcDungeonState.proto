@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _EditUgcDungeonState {
+  _EditUgcDungeonState_EDIT_UGC_DUNGEON_EDIT = 0;
+  _EditUgcDungeonState_EDIT_UGC_DUNGEON_AUDIT = 1;
+  _EditUgcDungeonState_EDIT_UGC_DUNGEON_PUBLISHED = 2;
+}

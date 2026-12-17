@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28136
 message TrialAvatarFirstPassDungeonNotify {
-  uint32 trial_avatar_index_id = 3;
+  uint32 trial_avatar_index_id = 1;
 }

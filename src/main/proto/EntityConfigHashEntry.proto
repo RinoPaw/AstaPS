@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EntityConfigHashEntry {
+  uint32 job_id = 3;
+  int32 hash_value = 12;
+  uint32 entity_id = 15;
+}

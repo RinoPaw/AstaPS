@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMirrorChipTrialDataEntryData.proto";
+
+message BeyondLocalMirrorChipTrialData {
+  repeated BeyondLocalMirrorChipTrialDataEntryData IJEAFKGNJII = 1;
+  int32 primary_key_value = 2;
+  string PNFDALOHDCG = 501;
+  bool NNLBLHHPKPG = 502;
+  uint32 MEGPAKJPBJE = 503;
+  uint32 PINMHBIFKAC = 504;
+  bool HOJCGONLOPB = 505;
+}

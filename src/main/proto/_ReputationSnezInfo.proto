@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ReputationSnezState.proto";
+
+message _ReputationSnezInfo {
+  uint32 uid = 2;
+  _ReputationSnezState _reputation_state = 5;
+  uint32 next_refresh_time = 9;
+  uint32 current_stage_id = 11;
+  uint32 _current_task_id = 13;
+  repeated uint32 _finished_task_id_list = 14;
+}

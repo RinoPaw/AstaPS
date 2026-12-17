@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message KEFKBMICDIP {
+  uint32 cost_time = 3;
+  bool FLOLJGEGNFK = 6;
+  uint32 difficulty = 9;
+  uint32 FFGEMOHIBFB = 12;
+  repeated _ActivityAvatarInfo avatar_list = 14;
+}

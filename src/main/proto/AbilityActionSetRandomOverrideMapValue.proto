@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AbilityActionSetRandomOverrideMapValue {
-  float random_value = 1;
+  float random_value = 14;
 }

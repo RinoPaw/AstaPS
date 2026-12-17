@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ECPMPDEBFGJ {
+  int32 JCLHKKDGNCD = 1;
+  bool is_active = 2;
+  int32 factor_id = 3;
+  repeated uint32 GGAKBDADKMN = 4;
+  repeated uint32 MINJLOALJJM = 5;
+  repeated uint32 GJCEAGHNOHM = 6;
+  repeated uint32 NHMLPOKADLG = 7;
+}

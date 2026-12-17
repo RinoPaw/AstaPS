@@ -31,21 +31,25 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      * @return Whether the activityInfo field is set.
      */
     boolean hasActivityInfo();
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      * @return The activityInfo.
      */
     emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo getActivityInfo();
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      */
     emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 27459
+   * </pre>
+   *
    * Protobuf type {@code ActivityInfoNotify}
    */
   public static final class ActivityInfoNotify extends
@@ -88,10 +92,10 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int ACTIVITY_INFO_FIELD_NUMBER = 13;
+    public static final int ACTIVITY_INFO_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo activityInfo_;
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      * @return Whether the activityInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      * @return The activityInfo.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       return activityInfo_ == null ? emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.getDefaultInstance() : activityInfo_;
     }
     /**
-     * <code>.ActivityInfo activity_info = 13;</code>
+     * <code>.ActivityInfo activity_info = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getActivityInfo());
+        output.writeMessage(14, getActivityInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getActivityInfo());
+          .computeMessageSize(14, getActivityInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27459
+     * </pre>
+     *
      * Protobuf type {@code ActivityInfoNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 114: {
                 input.readMessage(
                     internalGetActivityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> activityInfoBuilder_;
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        * @return Whether the activityInfo field is set.
        */
       public boolean hasActivityInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        * @return The activityInfo.
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo getActivityInfo() {
@@ -453,7 +461,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public Builder setActivityInfo(emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo value) {
         if (activityInfoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public Builder setActivityInfo(
           emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public Builder mergeActivityInfo(emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo value) {
         if (activityInfoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public Builder clearActivityInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder getActivityInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         return internalGetActivityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder getActivityInfoOrBuilder() {
         if (activityInfoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.ActivityInfo activity_info = 13;</code>
+       * <code>.ActivityInfo activity_info = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo.Builder, emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfoOrBuilder> 
@@ -617,7 +625,7 @@ public final class ActivityInfoNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030ActivityInfoNotify.proto\032\022ActivityInfo" +
       ".proto\":\n\022ActivityInfoNotify\022$\n\ractivity" +
-      "_info\030\r \001(\0132\r.ActivityInfoB\033\n\031emu.grassc" +
+      "_info\030\016 \001(\0132\r.ActivityInfoB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,59 +31,42 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @return A list containing the takenLevelRewardList.
-     */
-    java.util.List<java.lang.Integer> getTakenLevelRewardListList();
-    /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @return The count of takenLevelRewardList.
-     */
-    int getTakenLevelRewardListCount();
-    /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @param index The index of the element to return.
-     * @return The takenLevelRewardList at the given index.
-     */
-    int getTakenLevelRewardList(int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
-     */
-    int getTakenRandomLevelRewardMapCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
-     */
-    boolean containsTakenRandomLevelRewardMap(
-        int key);
-    /**
-     * Use {@link #getTakenRandomLevelRewardMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getTakenRandomLevelRewardMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getTakenRandomLevelRewardMapMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
-     */
-    int getTakenRandomLevelRewardMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
-     */
-    int getTakenRandomLevelRewardMapOrThrow(
-        int key);
-
-    /**
-     * <code>uint32 level = 11;</code>
+     * <code>uint32 level = 2;</code>
      * @return The level.
      */
     int getLevel();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
+     */
+    int getNNDCBFEDDNACount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
+     */
+    boolean containsNNDCBFEDDNA(
+        int key);
+    /**
+     * Use {@link #getNNDCBFEDDNAMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getNNDCBFEDDNA();
+    /**
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getNNDCBFEDDNAMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
+     */
+    int getNNDCBFEDDNAOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
+     */
+    int getNNDCBFEDDNAOrThrow(
+        int key);
 
     /**
      * <code>uint32 offering_id = 7;</code>
@@ -92,29 +75,46 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     int getOfferingId();
 
     /**
-     * <code>bool is_first_interact = 5;</code>
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @return A list containing the takenLevelRewardList.
+     */
+    java.util.List<java.lang.Integer> getTakenLevelRewardListList();
+    /**
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @return The count of takenLevelRewardList.
+     */
+    int getTakenLevelRewardListCount();
+    /**
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @param index The index of the element to return.
+     * @return The takenLevelRewardList at the given index.
+     */
+    int getTakenLevelRewardList(int index);
+
+    /**
+     * <code>bool is_first_interact = 13;</code>
      * @return The isFirstInteract.
      */
     boolean getIsFirstInteract();
 
     /**
-     * <code>bool is_new_max_level = 14;</code>
+     * <code>bool is_new_max_level = 15;</code>
      * @return The isNewMaxLevel.
      */
     boolean getIsNewMaxLevel();
 
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      * @return Whether the offeringPariDetailData field is set.
      */
     boolean hasOfferingPariDetailData();
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      * @return The offeringPariDetailData.
      */
     emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData getOfferingPariDetailData();
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      */
     emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailDataOrBuilder getOfferingPariDetailDataOrBuilder();
 
@@ -160,8 +160,8 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
-          return internalGetTakenRandomLevelRewardMap();
+        case 4:
+          return internalGetNNDCBFEDDNA();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -181,7 +181,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      OFFERING_PARI_DETAIL_DATA(571),
+      OFFERING_PARI_DETAIL_DATA(1511),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -199,7 +199,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 571: return OFFERING_PARI_DETAIL_DATA;
+          case 1511: return OFFERING_PARI_DETAIL_DATA;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -215,43 +215,24 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
           detailCase_);
     }
 
-    public static final int TAKEN_LEVEL_REWARD_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenLevelRewardList_ =
-        emptyIntList();
+    public static final int LEVEL_FIELD_NUMBER = 2;
+    private int level_ = 0;
     /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @return A list containing the takenLevelRewardList.
+     * <code>uint32 level = 2;</code>
+     * @return The level.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTakenLevelRewardListList() {
-      return takenLevelRewardList_;
+    public int getLevel() {
+      return level_;
     }
-    /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @return The count of takenLevelRewardList.
-     */
-    public int getTakenLevelRewardListCount() {
-      return takenLevelRewardList_.size();
-    }
-    /**
-     * <code>repeated uint32 taken_level_reward_list = 15;</code>
-     * @param index The index of the element to return.
-     * @return The takenLevelRewardList at the given index.
-     */
-    public int getTakenLevelRewardList(int index) {
-      return takenLevelRewardList_.getInt(index);
-    }
-    private int takenLevelRewardListMemoizedSerializedSize = -1;
 
-    public static final int TAKEN_RANDOM_LEVEL_REWARD_MAP_FIELD_NUMBER = 20000;
-    private static final class TakenRandomLevelRewardMapDefaultEntryHolder {
+    public static final int NNDCBFEDDNA_FIELD_NUMBER = 4;
+    private static final class NNDCBFEDDNADefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_descriptor, 
+                  emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.UINT32,
                   0,
                   com.google.protobuf.WireFormat.FieldType.UINT32,
@@ -259,78 +240,67 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> takenRandomLevelRewardMap_;
+        java.lang.Integer, java.lang.Integer> nNDCBFEDDNA_;
     private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetTakenRandomLevelRewardMap() {
-      if (takenRandomLevelRewardMap_ == null) {
+    internalGetNNDCBFEDDNA() {
+      if (nNDCBFEDDNA_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry);
+            NNDCBFEDDNADefaultEntryHolder.defaultEntry);
       }
-      return takenRandomLevelRewardMap_;
+      return nNDCBFEDDNA_;
     }
-    public int getTakenRandomLevelRewardMapCount() {
-      return internalGetTakenRandomLevelRewardMap().getMap().size();
+    public int getNNDCBFEDDNACount() {
+      return internalGetNNDCBFEDDNA().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
      */
     @java.lang.Override
-    public boolean containsTakenRandomLevelRewardMap(
+    public boolean containsNNDCBFEDDNA(
         int key) {
 
-      return internalGetTakenRandomLevelRewardMap().getMap().containsKey(key);
+      return internalGetNNDCBFEDDNA().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getTakenRandomLevelRewardMapMap()} instead.
+     * Use {@link #getNNDCBFEDDNAMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMap() {
-      return getTakenRandomLevelRewardMapMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getNNDCBFEDDNA() {
+      return getNNDCBFEDDNAMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMapMap() {
-      return internalGetTakenRandomLevelRewardMap().getMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getNNDCBFEDDNAMap() {
+      return internalGetNNDCBFEDDNA().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
      */
     @java.lang.Override
-    public int getTakenRandomLevelRewardMapOrDefault(
+    public int getNNDCBFEDDNAOrDefault(
         int key,
         int defaultValue) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetTakenRandomLevelRewardMap().getMap();
+          internalGetNNDCBFEDDNA().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
      */
     @java.lang.Override
-    public int getTakenRandomLevelRewardMapOrThrow(
+    public int getNNDCBFEDDNAOrThrow(
         int key) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetTakenRandomLevelRewardMap().getMap();
+          internalGetNNDCBFEDDNA().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 11;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 11;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
     }
 
     public static final int OFFERING_ID_FIELD_NUMBER = 7;
@@ -344,10 +314,40 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return offeringId_;
     }
 
-    public static final int IS_FIRST_INTERACT_FIELD_NUMBER = 5;
+    public static final int TAKEN_LEVEL_REWARD_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList takenLevelRewardList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @return A list containing the takenLevelRewardList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTakenLevelRewardListList() {
+      return takenLevelRewardList_;
+    }
+    /**
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @return The count of takenLevelRewardList.
+     */
+    public int getTakenLevelRewardListCount() {
+      return takenLevelRewardList_.size();
+    }
+    /**
+     * <code>repeated uint32 taken_level_reward_list = 8;</code>
+     * @param index The index of the element to return.
+     * @return The takenLevelRewardList at the given index.
+     */
+    public int getTakenLevelRewardList(int index) {
+      return takenLevelRewardList_.getInt(index);
+    }
+    private int takenLevelRewardListMemoizedSerializedSize = -1;
+
+    public static final int IS_FIRST_INTERACT_FIELD_NUMBER = 13;
     private boolean isFirstInteract_ = false;
     /**
-     * <code>bool is_first_interact = 5;</code>
+     * <code>bool is_first_interact = 13;</code>
      * @return The isFirstInteract.
      */
     @java.lang.Override
@@ -355,10 +355,10 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return isFirstInteract_;
     }
 
-    public static final int IS_NEW_MAX_LEVEL_FIELD_NUMBER = 14;
+    public static final int IS_NEW_MAX_LEVEL_FIELD_NUMBER = 15;
     private boolean isNewMaxLevel_ = false;
     /**
-     * <code>bool is_new_max_level = 14;</code>
+     * <code>bool is_new_max_level = 15;</code>
      * @return The isNewMaxLevel.
      */
     @java.lang.Override
@@ -366,32 +366,32 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return isNewMaxLevel_;
     }
 
-    public static final int OFFERING_PARI_DETAIL_DATA_FIELD_NUMBER = 571;
+    public static final int OFFERING_PARI_DETAIL_DATA_FIELD_NUMBER = 1511;
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      * @return Whether the offeringPariDetailData field is set.
      */
     @java.lang.Override
     public boolean hasOfferingPariDetailData() {
-      return detailCase_ == 571;
+      return detailCase_ == 1511;
     }
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      * @return The offeringPariDetailData.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData getOfferingPariDetailData() {
-      if (detailCase_ == 571) {
+      if (detailCase_ == 1511) {
          return (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_;
       }
       return emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
     }
     /**
-     * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+     * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailDataOrBuilder getOfferingPariDetailDataOrBuilder() {
-      if (detailCase_ == 571) {
+      if (detailCase_ == 1511) {
          return (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_;
       }
       return emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
@@ -412,53 +412,55 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (isFirstInteract_ != false) {
-        output.writeBool(5, isFirstInteract_);
+      if (level_ != 0) {
+        output.writeUInt32(2, level_);
       }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetNNDCBFEDDNA(),
+          NNDCBFEDDNADefaultEntryHolder.defaultEntry,
+          4);
       if (offeringId_ != 0) {
         output.writeUInt32(7, offeringId_);
       }
-      if (level_ != 0) {
-        output.writeUInt32(11, level_);
-      }
-      if (isNewMaxLevel_ != false) {
-        output.writeBool(14, isNewMaxLevel_);
-      }
       if (getTakenLevelRewardListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(takenLevelRewardListMemoizedSerializedSize);
       }
       for (int i = 0; i < takenLevelRewardList_.size(); i++) {
         output.writeUInt32NoTag(takenLevelRewardList_.getInt(i));
       }
-      if (detailCase_ == 571) {
-        output.writeMessage(571, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
+      if (isFirstInteract_ != false) {
+        output.writeBool(13, isFirstInteract_);
       }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetTakenRandomLevelRewardMap(),
-          TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry,
-          20000);
+      if (isNewMaxLevel_ != false) {
+        output.writeBool(15, isNewMaxLevel_);
+      }
+      if (detailCase_ == 1511) {
+        output.writeMessage(1511, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isFirstInteract_ != false) {
+      if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isFirstInteract_);
+          .computeUInt32Size(2, level_);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetNNDCBFEDDNA().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        nNDCBFEDDNA__ = NNDCBFEDDNADefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(4, nNDCBFEDDNA__);
       }
       if (offeringId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, offeringId_);
-      }
-      if (level_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, level_);
-      }
-      if (isNewMaxLevel_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isNewMaxLevel_);
       }
       {
         int dataSize = 0;
@@ -474,19 +476,17 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         }
         takenLevelRewardListMemoizedSerializedSize = dataSize;
       }
-      if (detailCase_ == 571) {
+      if (isFirstInteract_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(571, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
+          .computeBoolSize(13, isFirstInteract_);
       }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetTakenRandomLevelRewardMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        takenRandomLevelRewardMap__ = TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
+      if (isNewMaxLevel_ != false) {
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, takenRandomLevelRewardMap__);
+          .computeBoolSize(15, isNewMaxLevel_);
+      }
+      if (detailCase_ == 1511) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1511, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
       }
       return size;
     }
@@ -512,21 +512,21 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData other = (emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData) obj;
 
-      if (!getTakenLevelRewardListList()
-          .equals(other.getTakenLevelRewardListList())) return false;
-      if (!internalGetTakenRandomLevelRewardMap().equals(
-          other.internalGetTakenRandomLevelRewardMap())) return false;
       if (getLevel()
           != other.getLevel()) return false;
+      if (!internalGetNNDCBFEDDNA().equals(
+          other.internalGetNNDCBFEDDNA())) return false;
       if (getOfferingId()
           != other.getOfferingId()) return false;
+      if (!getTakenLevelRewardListList()
+          .equals(other.getTakenLevelRewardListList())) return false;
       if (getIsFirstInteract()
           != other.getIsFirstInteract()) return false;
       if (getIsNewMaxLevel()
           != other.getIsNewMaxLevel()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 571:
+        case 1511:
           if (!getOfferingPariDetailData()
               .equals(other.getOfferingPariDetailData())) return false;
           break;
@@ -544,18 +544,18 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      if (!internalGetNNDCBFEDDNA().getMap().isEmpty()) {
+        hash = (37 * hash) + NNDCBFEDDNA_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetNNDCBFEDDNA().hashCode();
+      }
+      hash = (37 * hash) + OFFERING_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOfferingId();
       if (getTakenLevelRewardListCount() > 0) {
         hash = (37 * hash) + TAKEN_LEVEL_REWARD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTakenLevelRewardListList().hashCode();
       }
-      if (!internalGetTakenRandomLevelRewardMap().getMap().isEmpty()) {
-        hash = (37 * hash) + TAKEN_RANDOM_LEVEL_REWARD_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetTakenRandomLevelRewardMap().hashCode();
-      }
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-      hash = (37 * hash) + OFFERING_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOfferingId();
       hash = (37 * hash) + IS_FIRST_INTERACT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFirstInteract());
@@ -563,7 +563,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewMaxLevel());
       switch (detailCase_) {
-        case 571:
+        case 1511:
           hash = (37 * hash) + OFFERING_PARI_DETAIL_DATA_FIELD_NUMBER;
           hash = (53 * hash) + getOfferingPariDetailData().hashCode();
           break;
@@ -683,8 +683,8 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetTakenRandomLevelRewardMap();
+          case 4:
+            return internalGetNNDCBFEDDNA();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -694,8 +694,8 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetMutableTakenRandomLevelRewardMap();
+          case 4:
+            return internalGetMutableNNDCBFEDDNA();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -723,10 +723,10 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        takenLevelRewardList_ = emptyIntList();
-        internalGetMutableTakenRandomLevelRewardMap().clear();
         level_ = 0;
+        internalGetMutableNNDCBFEDDNA().clear();
         offeringId_ = 0;
+        takenLevelRewardList_ = emptyIntList();
         isFirstInteract_ = false;
         isNewMaxLevel_ = false;
         if (offeringPariDetailDataBuilder_ != null) {
@@ -769,18 +769,18 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          takenLevelRewardList_.makeImmutable();
-          result.takenLevelRewardList_ = takenLevelRewardList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.takenRandomLevelRewardMap_ = internalGetTakenRandomLevelRewardMap();
-          result.takenRandomLevelRewardMap_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.level_ = level_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.nNDCBFEDDNA_ = internalGetNNDCBFEDDNA();
+          result.nNDCBFEDDNA_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.offeringId_ = offeringId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          takenLevelRewardList_.makeImmutable();
+          result.takenLevelRewardList_ = takenLevelRewardList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isFirstInteract_ = isFirstInteract_;
@@ -793,7 +793,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       private void buildPartialOneofs(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 571 &&
+        if (detailCase_ == 1511 &&
             offeringPariDetailDataBuilder_ != null) {
           result.detail_ = offeringPariDetailDataBuilder_.build();
         }
@@ -811,25 +811,25 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData other) {
         if (other == emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.getDefaultInstance()) return this;
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
+        internalGetMutableNNDCBFEDDNA().mergeFrom(
+            other.internalGetNNDCBFEDDNA());
+        bitField0_ |= 0x00000002;
+        if (other.getOfferingId() != 0) {
+          setOfferingId(other.getOfferingId());
+        }
         if (!other.takenLevelRewardList_.isEmpty()) {
           if (takenLevelRewardList_.isEmpty()) {
             takenLevelRewardList_ = other.takenLevelRewardList_;
             takenLevelRewardList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000008;
           } else {
             ensureTakenLevelRewardListIsMutable();
             takenLevelRewardList_.addAll(other.takenLevelRewardList_);
           }
           onChanged();
-        }
-        internalGetMutableTakenRandomLevelRewardMap().mergeFrom(
-            other.internalGetTakenRandomLevelRewardMap());
-        bitField0_ |= 0x00000002;
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
-        if (other.getOfferingId() != 0) {
-          setOfferingId(other.getOfferingId());
         }
         if (other.getIsFirstInteract() != false) {
           setIsFirstInteract(other.getIsFirstInteract());
@@ -870,33 +870,32 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 40: {
-                isFirstInteract_ = input.readBool();
-                bitField0_ |= 0x00000010;
+              case 16: {
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 16
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                nNDCBFEDDNA__ = input.readMessage(
+                    NNDCBFEDDNADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableNNDCBFEDDNA().getMutableMap().put(
+                    nNDCBFEDDNA__.getKey(), nNDCBFEDDNA__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 34
               case 56: {
                 offeringId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 88: {
-                level_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 112: {
-                isNewMaxLevel_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 112
-              case 120: {
+              } // case 56
+              case 64: {
                 int v = input.readUInt32();
                 ensureTakenLevelRewardListIsMutable();
                 takenLevelRewardList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTakenLevelRewardListIsMutable();
@@ -905,23 +904,24 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
-              case 4570: {
+              } // case 66
+              case 104: {
+                isFirstInteract_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
+              case 120: {
+                isNewMaxLevel_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
+              case 12090: {
                 input.readMessage(
                     internalGetOfferingPariDetailDataFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 571;
+                detailCase_ = 1511;
                 break;
-              } // case 4570
-              case 160002: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                takenRandomLevelRewardMap__ = input.readMessage(
-                    TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableTakenRandomLevelRewardMap().getMutableMap().put(
-                    takenRandomLevelRewardMap__.getKey(), takenRandomLevelRewardMap__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160002
+              } // case 12090
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -954,179 +954,127 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
 
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList takenLevelRewardList_ = emptyIntList();
-      private void ensureTakenLevelRewardListIsMutable() {
-        if (!takenLevelRewardList_.isModifiable()) {
-          takenLevelRewardList_ = makeMutableCopy(takenLevelRewardList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int level_ ;
       /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @return A list containing the takenLevelRewardList.
+       * <code>uint32 level = 2;</code>
+       * @return The level.
        */
-      public java.util.List<java.lang.Integer>
-          getTakenLevelRewardListList() {
-        takenLevelRewardList_.makeImmutable();
-        return takenLevelRewardList_;
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
       }
       /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @return The count of takenLevelRewardList.
-       */
-      public int getTakenLevelRewardListCount() {
-        return takenLevelRewardList_.size();
-      }
-      /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @param index The index of the element to return.
-       * @return The takenLevelRewardList at the given index.
-       */
-      public int getTakenLevelRewardList(int index) {
-        return takenLevelRewardList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @param index The index to set the value at.
-       * @param value The takenLevelRewardList to set.
+       * <code>uint32 level = 2;</code>
+       * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setTakenLevelRewardList(
-          int index, int value) {
+      public Builder setLevel(int value) {
 
-        ensureTakenLevelRewardListIsMutable();
-        takenLevelRewardList_.setInt(index, value);
+        level_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @param value The takenLevelRewardList to add.
+       * <code>uint32 level = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addTakenLevelRewardList(int value) {
-
-        ensureTakenLevelRewardListIsMutable();
-        takenLevelRewardList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @param values The takenLevelRewardList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTakenLevelRewardList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTakenLevelRewardListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, takenLevelRewardList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_level_reward_list = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTakenLevelRewardList() {
-        takenLevelRewardList_ = emptyIntList();
+      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        level_ = 0;
         onChanged();
         return this;
       }
 
       private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> takenRandomLevelRewardMap_;
+          java.lang.Integer, java.lang.Integer> nNDCBFEDDNA_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetTakenRandomLevelRewardMap() {
-        if (takenRandomLevelRewardMap_ == null) {
+          internalGetNNDCBFEDDNA() {
+        if (nNDCBFEDDNA_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
-              TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry);
+              NNDCBFEDDNADefaultEntryHolder.defaultEntry);
         }
-        return takenRandomLevelRewardMap_;
+        return nNDCBFEDDNA_;
       }
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableTakenRandomLevelRewardMap() {
-        if (takenRandomLevelRewardMap_ == null) {
-          takenRandomLevelRewardMap_ = com.google.protobuf.MapField.newMapField(
-              TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry);
+          internalGetMutableNNDCBFEDDNA() {
+        if (nNDCBFEDDNA_ == null) {
+          nNDCBFEDDNA_ = com.google.protobuf.MapField.newMapField(
+              NNDCBFEDDNADefaultEntryHolder.defaultEntry);
         }
-        if (!takenRandomLevelRewardMap_.isMutable()) {
-          takenRandomLevelRewardMap_ = takenRandomLevelRewardMap_.copy();
+        if (!nNDCBFEDDNA_.isMutable()) {
+          nNDCBFEDDNA_ = nNDCBFEDDNA_.copy();
         }
         bitField0_ |= 0x00000002;
         onChanged();
-        return takenRandomLevelRewardMap_;
+        return nNDCBFEDDNA_;
       }
-      public int getTakenRandomLevelRewardMapCount() {
-        return internalGetTakenRandomLevelRewardMap().getMap().size();
+      public int getNNDCBFEDDNACount() {
+        return internalGetNNDCBFEDDNA().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
       @java.lang.Override
-      public boolean containsTakenRandomLevelRewardMap(
+      public boolean containsNNDCBFEDDNA(
           int key) {
 
-        return internalGetTakenRandomLevelRewardMap().getMap().containsKey(key);
+        return internalGetNNDCBFEDDNA().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getTakenRandomLevelRewardMapMap()} instead.
+       * Use {@link #getNNDCBFEDDNAMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMap() {
-        return getTakenRandomLevelRewardMapMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getNNDCBFEDDNA() {
+        return getNNDCBFEDDNAMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMapMap() {
-        return internalGetTakenRandomLevelRewardMap().getMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getNNDCBFEDDNAMap() {
+        return internalGetNNDCBFEDDNA().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
       @java.lang.Override
-      public int getTakenRandomLevelRewardMapOrDefault(
+      public int getNNDCBFEDDNAOrDefault(
           int key,
           int defaultValue) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetTakenRandomLevelRewardMap().getMap();
+            internalGetNNDCBFEDDNA().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
       @java.lang.Override
-      public int getTakenRandomLevelRewardMapOrThrow(
+      public int getNNDCBFEDDNAOrThrow(
           int key) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetTakenRandomLevelRewardMap().getMap();
+            internalGetNNDCBFEDDNA().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearTakenRandomLevelRewardMap() {
+      public Builder clearNNDCBFEDDNA() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableTakenRandomLevelRewardMap().getMutableMap()
+        internalGetMutableNNDCBFEDDNA().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
-      public Builder removeTakenRandomLevelRewardMap(
+      public Builder removeNNDCBFEDDNA(
           int key) {
 
-        internalGetMutableTakenRandomLevelRewardMap().getMutableMap()
+        internalGetMutableNNDCBFEDDNA().getMutableMap()
             .remove(key);
         return this;
       }
@@ -1135,63 +1083,31 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableTakenRandomLevelRewardMap() {
+          getMutableNNDCBFEDDNA() {
         bitField0_ |= 0x00000002;
-        return internalGetMutableTakenRandomLevelRewardMap().getMutableMap();
+        return internalGetMutableNNDCBFEDDNA().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
-      public Builder putTakenRandomLevelRewardMap(
+      public Builder putNNDCBFEDDNA(
           int key,
           int value) {
 
 
-        internalGetMutableTakenRandomLevelRewardMap().getMutableMap()
+        internalGetMutableNNDCBFEDDNA().getMutableMap()
             .put(key, value);
         bitField0_ |= 0x00000002;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; NNDCBFEDDNA = 4;</code>
        */
-      public Builder putAllTakenRandomLevelRewardMap(
+      public Builder putAllNNDCBFEDDNA(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableTakenRandomLevelRewardMap().getMutableMap()
+        internalGetMutableNNDCBFEDDNA().getMutableMap()
             .putAll(values);
         bitField0_ |= 0x00000002;
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 11;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 11;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        level_ = 0;
-        onChanged();
         return this;
       }
 
@@ -1212,7 +1128,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       public Builder setOfferingId(int value) {
 
         offeringId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1221,15 +1137,99 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearOfferingId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         offeringId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList takenLevelRewardList_ = emptyIntList();
+      private void ensureTakenLevelRewardListIsMutable() {
+        if (!takenLevelRewardList_.isModifiable()) {
+          takenLevelRewardList_ = makeMutableCopy(takenLevelRewardList_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @return A list containing the takenLevelRewardList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTakenLevelRewardListList() {
+        takenLevelRewardList_.makeImmutable();
+        return takenLevelRewardList_;
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @return The count of takenLevelRewardList.
+       */
+      public int getTakenLevelRewardListCount() {
+        return takenLevelRewardList_.size();
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @param index The index of the element to return.
+       * @return The takenLevelRewardList at the given index.
+       */
+      public int getTakenLevelRewardList(int index) {
+        return takenLevelRewardList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The takenLevelRewardList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTakenLevelRewardList(
+          int index, int value) {
+
+        ensureTakenLevelRewardListIsMutable();
+        takenLevelRewardList_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @param value The takenLevelRewardList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTakenLevelRewardList(int value) {
+
+        ensureTakenLevelRewardListIsMutable();
+        takenLevelRewardList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @param values The takenLevelRewardList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTakenLevelRewardList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTakenLevelRewardListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, takenLevelRewardList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_level_reward_list = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTakenLevelRewardList() {
+        takenLevelRewardList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
       private boolean isFirstInteract_ ;
       /**
-       * <code>bool is_first_interact = 5;</code>
+       * <code>bool is_first_interact = 13;</code>
        * @return The isFirstInteract.
        */
       @java.lang.Override
@@ -1237,7 +1237,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return isFirstInteract_;
       }
       /**
-       * <code>bool is_first_interact = 5;</code>
+       * <code>bool is_first_interact = 13;</code>
        * @param value The isFirstInteract to set.
        * @return This builder for chaining.
        */
@@ -1249,7 +1249,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_first_interact = 5;</code>
+       * <code>bool is_first_interact = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFirstInteract() {
@@ -1261,7 +1261,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
 
       private boolean isNewMaxLevel_ ;
       /**
-       * <code>bool is_new_max_level = 14;</code>
+       * <code>bool is_new_max_level = 15;</code>
        * @return The isNewMaxLevel.
        */
       @java.lang.Override
@@ -1269,7 +1269,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return isNewMaxLevel_;
       }
       /**
-       * <code>bool is_new_max_level = 14;</code>
+       * <code>bool is_new_max_level = 15;</code>
        * @param value The isNewMaxLevel to set.
        * @return This builder for chaining.
        */
@@ -1281,7 +1281,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_new_max_level = 14;</code>
+       * <code>bool is_new_max_level = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewMaxLevel() {
@@ -1294,33 +1294,33 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData, emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.Builder, emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailDataOrBuilder> offeringPariDetailDataBuilder_;
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        * @return Whether the offeringPariDetailData field is set.
        */
       @java.lang.Override
       public boolean hasOfferingPariDetailData() {
-        return detailCase_ == 571;
+        return detailCase_ == 1511;
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        * @return The offeringPariDetailData.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData getOfferingPariDetailData() {
         if (offeringPariDetailDataBuilder_ == null) {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             return (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_;
           }
           return emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
         } else {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             return offeringPariDetailDataBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
         }
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       public Builder setOfferingPariDetailData(emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData value) {
         if (offeringPariDetailDataBuilder_ == null) {
@@ -1330,11 +1330,11 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         } else {
           offeringPariDetailDataBuilder_.setMessage(value);
         }
-        detailCase_ = 571;
+        detailCase_ = 1511;
         return this;
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       public Builder setOfferingPariDetailData(
           emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.Builder builderForValue) {
@@ -1344,15 +1344,15 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         } else {
           offeringPariDetailDataBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 571;
+        detailCase_ = 1511;
         return this;
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       public Builder mergeOfferingPariDetailData(emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData value) {
         if (offeringPariDetailDataBuilder_ == null) {
-          if (detailCase_ == 571 &&
+          if (detailCase_ == 1511 &&
               detail_ != emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.newBuilder((emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1361,27 +1361,27 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
           }
           onChanged();
         } else {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             offeringPariDetailDataBuilder_.mergeFrom(value);
           } else {
             offeringPariDetailDataBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 571;
+        detailCase_ = 1511;
         return this;
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       public Builder clearOfferingPariDetailData() {
         if (offeringPariDetailDataBuilder_ == null) {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1390,33 +1390,33 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       public emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.Builder getOfferingPariDetailDataBuilder() {
         return internalGetOfferingPariDetailDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailDataOrBuilder getOfferingPariDetailDataOrBuilder() {
-        if ((detailCase_ == 571) && (offeringPariDetailDataBuilder_ != null)) {
+        if ((detailCase_ == 1511) && (offeringPariDetailDataBuilder_ != null)) {
           return offeringPariDetailDataBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 571) {
+          if (detailCase_ == 1511) {
             return (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_;
           }
           return emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
         }
       }
       /**
-       * <code>._OfferingPariDetailData offering_pari_detail_data = 571;</code>
+       * <code>._OfferingPariDetailData offering_pari_detail_data = 1511;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData, emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.Builder, emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailDataOrBuilder> 
           internalGetOfferingPariDetailDataFieldBuilder() {
         if (offeringPariDetailDataBuilder_ == null) {
-          if (!(detailCase_ == 571)) {
+          if (!(detailCase_ == 1511)) {
             detail_ = emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData.getDefaultInstance();
           }
           offeringPariDetailDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1426,7 +1426,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 571;
+        detailCase_ = 1511;
         onChanged();
         return offeringPariDetailDataBuilder_;
       }
@@ -1488,10 +1488,10 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_PlayerOfferingData_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_descriptor;
+    internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_fieldAccessorTable;
+      internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1502,17 +1502,16 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030PlayerOfferingData.proto\032\035_OfferingPar" +
-      "iDetailData.proto\"\367\002\n\022PlayerOfferingData" +
-      "\022\037\n\027taken_level_reward_list\030\017 \003(\r\022[\n\035tak" +
-      "en_random_level_reward_map\030\240\234\001 \003(\01322.Pla" +
-      "yerOfferingData.TakenRandomLevelRewardMa" +
-      "pEntry\022\r\n\005level\030\013 \001(\r\022\023\n\013offering_id\030\007 \001" +
-      "(\r\022\031\n\021is_first_interact\030\005 \001(\010\022\030\n\020is_new_" +
-      "max_level\030\016 \001(\010\022>\n\031offering_pari_detail_" +
-      "data\030\273\004 \001(\0132\030._OfferingPariDetailDataH\000\032" +
-      "@\n\036TakenRandomLevelRewardMapEntry\022\013\n\003key" +
-      "\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\010\n\006detailB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "iDetailData.proto\"\307\002\n\022PlayerOfferingData" +
+      "\022\r\n\005level\030\002 \001(\r\0229\n\013NNDCBFEDDNA\030\004 \003(\0132$.P" +
+      "layerOfferingData.NNDCBFEDDNAEntry\022\023\n\013of" +
+      "fering_id\030\007 \001(\r\022\037\n\027taken_level_reward_li" +
+      "st\030\010 \003(\r\022\031\n\021is_first_interact\030\r \001(\010\022\030\n\020i" +
+      "s_new_max_level\030\017 \001(\010\022>\n\031offering_pari_d" +
+      "etail_data\030\347\013 \001(\0132\030._OfferingPariDetailD" +
+      "ataH\000\0322\n\020NNDCBFEDDNAEntry\022\013\n\003key\030\001 \001(\r\022\r" +
+      "\n\005value\030\002 \001(\r:\0028\001B\010\n\006detailB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1524,12 +1523,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     internal_static_PlayerOfferingData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerOfferingData_descriptor,
-        new java.lang.String[] { "TakenLevelRewardList", "TakenRandomLevelRewardMap", "Level", "OfferingId", "IsFirstInteract", "IsNewMaxLevel", "OfferingPariDetailData", "Detail", });
-    internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_descriptor =
+        new java.lang.String[] { "Level", "NNDCBFEDDNA", "OfferingId", "TakenLevelRewardList", "IsFirstInteract", "IsNewMaxLevel", "OfferingPariDetailData", "Detail", });
+    internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_descriptor =
       internal_static_PlayerOfferingData_descriptor.getNestedType(0);
-    internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_fieldAccessorTable = new
+    internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_PlayerOfferingData_TakenRandomLevelRewardMapEntry_descriptor,
+        internal_static_PlayerOfferingData_NNDCBFEDDNAEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.OfferingPariDetailData.getDescriptor();

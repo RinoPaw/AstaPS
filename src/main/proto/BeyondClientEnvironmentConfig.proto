@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientEnvironmentBasicInfoConfig.proto";
+import "BeyondClientEnvironmentLightInfoConfig.proto";
+import "BeyondClientEnvironmentWeatherInfoConfig.proto";
+
+message BeyondClientEnvironmentConfig {
+  BeyondClientEnvironmentBasicInfoConfig basic_info = 1;
+  BeyondClientEnvironmentLightInfoConfig light_info = 2;
+  BeyondClientEnvironmentWeatherInfoConfig weather_info = 3;
+  uint32 PFGMJFMMIAJ = 4;
+}

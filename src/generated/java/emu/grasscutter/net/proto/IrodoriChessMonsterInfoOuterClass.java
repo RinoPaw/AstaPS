@@ -31,6 +31,18 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
+     */
+    int getMonsterId();
+
+    /**
+     * <code>uint32 level = 2;</code>
+     * @return The level.
+     */
+    int getLevel();
+
+    /**
      * <code>repeated uint32 affix_list = 3;</code>
      * @return A list containing the affixList.
      */
@@ -48,22 +60,10 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
     int getAffixList(int index);
 
     /**
-     * <code>uint32 level = 2;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
      * <code>uint32 grant_points = 4;</code>
      * @return The grantPoints.
      */
     int getGrantPoints();
-
-    /**
-     * <code>uint32 monster_id = 1;</code>
-     * @return The monsterId.
-     */
-    int getMonsterId();
   }
   /**
    * Protobuf type {@code IrodoriChessMonsterInfo}
@@ -108,6 +108,28 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo.class, emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo.Builder.class);
     }
 
+    public static final int MONSTER_ID_FIELD_NUMBER = 1;
+    private int monsterId_ = 0;
+    /**
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
+     */
+    @java.lang.Override
+    public int getMonsterId() {
+      return monsterId_;
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 2;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 2;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
     public static final int AFFIX_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList affixList_ =
@@ -138,17 +160,6 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
     }
     private int affixListMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_FIELD_NUMBER = 2;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 2;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
     public static final int GRANT_POINTS_FIELD_NUMBER = 4;
     private int grantPoints_ = 0;
     /**
@@ -158,17 +169,6 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public int getGrantPoints() {
       return grantPoints_;
-    }
-
-    public static final int MONSTER_ID_FIELD_NUMBER = 1;
-    private int monsterId_ = 0;
-    /**
-     * <code>uint32 monster_id = 1;</code>
-     * @return The monsterId.
-     */
-    @java.lang.Override
-    public int getMonsterId() {
-      return monsterId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -256,14 +256,14 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo other = (emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo) obj;
 
-      if (!getAffixListList()
-          .equals(other.getAffixListList())) return false;
-      if (getLevel()
-          != other.getLevel()) return false;
-      if (getGrantPoints()
-          != other.getGrantPoints()) return false;
       if (getMonsterId()
           != other.getMonsterId()) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
+      if (!getAffixListList()
+          .equals(other.getAffixListList())) return false;
+      if (getGrantPoints()
+          != other.getGrantPoints()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -275,16 +275,16 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMonsterId();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
       if (getAffixListCount() > 0) {
         hash = (37 * hash) + AFFIX_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAffixListList().hashCode();
       }
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
       hash = (37 * hash) + GRANT_POINTS_FIELD_NUMBER;
       hash = (53 * hash) + getGrantPoints();
-      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMonsterId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -416,10 +416,10 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        affixList_ = emptyIntList();
-        level_ = 0;
-        grantPoints_ = 0;
         monsterId_ = 0;
+        level_ = 0;
+        affixList_ = emptyIntList();
+        grantPoints_ = 0;
         return this;
       }
 
@@ -454,17 +454,17 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          affixList_.makeImmutable();
-          result.affixList_ = affixList_;
+          result.monsterId_ = monsterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.level_ = level_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.grantPoints_ = grantPoints_;
+          affixList_.makeImmutable();
+          result.affixList_ = affixList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.monsterId_ = monsterId_;
+          result.grantPoints_ = grantPoints_;
         }
       }
 
@@ -480,25 +480,25 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo other) {
         if (other == emu.grasscutter.net.proto.IrodoriChessMonsterInfoOuterClass.IrodoriChessMonsterInfo.getDefaultInstance()) return this;
+        if (other.getMonsterId() != 0) {
+          setMonsterId(other.getMonsterId());
+        }
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
         if (!other.affixList_.isEmpty()) {
           if (affixList_.isEmpty()) {
             affixList_ = other.affixList_;
             affixList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureAffixListIsMutable();
             affixList_.addAll(other.affixList_);
           }
           onChanged();
         }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
         if (other.getGrantPoints() != 0) {
           setGrantPoints(other.getGrantPoints());
-        }
-        if (other.getMonsterId() != 0) {
-          setMonsterId(other.getMonsterId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -526,7 +526,7 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 monsterId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -552,7 +552,7 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
               } // case 26
               case 32: {
                 grantPoints_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -572,86 +572,34 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
-      private void ensureAffixListIsMutable() {
-        if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int monsterId_ ;
       /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @return A list containing the affixList.
+       * <code>uint32 monster_id = 1;</code>
+       * @return The monsterId.
        */
-      public java.util.List<java.lang.Integer>
-          getAffixListList() {
-        affixList_.makeImmutable();
-        return affixList_;
+      @java.lang.Override
+      public int getMonsterId() {
+        return monsterId_;
       }
       /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @return The count of affixList.
-       */
-      public int getAffixListCount() {
-        return affixList_.size();
-      }
-      /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The affixList at the given index.
-       */
-      public int getAffixList(int index) {
-        return affixList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The affixList to set.
+       * <code>uint32 monster_id = 1;</code>
+       * @param value The monsterId to set.
        * @return This builder for chaining.
        */
-      public Builder setAffixList(
-          int index, int value) {
+      public Builder setMonsterId(int value) {
 
-        ensureAffixListIsMutable();
-        affixList_.setInt(index, value);
+        monsterId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @param value The affixList to add.
+       * <code>uint32 monster_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addAffixList(int value) {
-
-        ensureAffixListIsMutable();
-        affixList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @param values The affixList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAffixList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAffixListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, affixList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 affix_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+      public Builder clearMonsterId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        monsterId_ = 0;
         onChanged();
         return this;
       }
@@ -688,6 +636,90 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
         return this;
       }
 
+      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private void ensureAffixListIsMutable() {
+        if (!affixList_.isModifiable()) {
+          affixList_ = makeMutableCopy(affixList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @return A list containing the affixList.
+       */
+      public java.util.List<java.lang.Integer>
+          getAffixListList() {
+        affixList_.makeImmutable();
+        return affixList_;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @return The count of affixList.
+       */
+      public int getAffixListCount() {
+        return affixList_.size();
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The affixList at the given index.
+       */
+      public int getAffixList(int index) {
+        return affixList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The affixList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAffixList(
+          int index, int value) {
+
+        ensureAffixListIsMutable();
+        affixList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @param value The affixList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAffixList(int value) {
+
+        ensureAffixListIsMutable();
+        affixList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @param values The affixList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAffixList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureAffixListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, affixList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAffixList() {
+        affixList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
       private int grantPoints_ ;
       /**
        * <code>uint32 grant_points = 4;</code>
@@ -705,7 +737,7 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
       public Builder setGrantPoints(int value) {
 
         grantPoints_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -714,40 +746,8 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearGrantPoints() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        grantPoints_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int monsterId_ ;
-      /**
-       * <code>uint32 monster_id = 1;</code>
-       * @return The monsterId.
-       */
-      @java.lang.Override
-      public int getMonsterId() {
-        return monsterId_;
-      }
-      /**
-       * <code>uint32 monster_id = 1;</code>
-       * @param value The monsterId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMonsterId(int value) {
-
-        monsterId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 monster_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMonsterId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        monsterId_ = 0;
+        grantPoints_ = 0;
         onChanged();
         return this;
       }
@@ -818,9 +818,9 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035IrodoriChessMonsterInfo.proto\"f\n\027Irodo" +
-      "riChessMonsterInfo\022\022\n\naffix_list\030\003 \003(\r\022\r" +
-      "\n\005level\030\002 \001(\r\022\024\n\014grant_points\030\004 \001(\r\022\022\n\nm" +
-      "onster_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "riChessMonsterInfo\022\022\n\nmonster_id\030\001 \001(\r\022\r" +
+      "\n\005level\030\002 \001(\r\022\022\n\naffix_list\030\003 \003(\r\022\024\n\014gra" +
+      "nt_points\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -832,7 +832,7 @@ public final class IrodoriChessMonsterInfoOuterClass extends com.google.protobuf
     internal_static_IrodoriChessMonsterInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriChessMonsterInfo_descriptor,
-        new java.lang.String[] { "AffixList", "Level", "GrantPoints", "MonsterId", });
+        new java.lang.String[] { "MonsterId", "Level", "AffixList", "GrantPoints", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

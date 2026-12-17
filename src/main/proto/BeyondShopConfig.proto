@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message BeyondShopConfig {
+  int32 CMKECIJHBCF = 1;
+  BeyondConfigReferenceConfig shop_template_reference = 2;
+  string shop_name = 3;
+}

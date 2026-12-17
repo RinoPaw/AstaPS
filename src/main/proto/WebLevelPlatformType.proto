@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum WebLevelPlatformType {
+  WebLevelPlatformType_UNSPECIFIED = 0;
+  WebLevelPlatformType_IOS = 1;
+  WebLevelPlatformType_ANDROID = 2;
+  WebLevelPlatformType_PC_HANDLE = 3;
+  WebLevelPlatformType_PC_KEYBOARD = 4;
+  WebLevelPlatformType_WEB = 5;
+}

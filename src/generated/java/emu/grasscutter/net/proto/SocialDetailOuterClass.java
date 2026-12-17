@@ -31,16 +31,34 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string ip_code = 26;</code>
-     * @return The ipCode.
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
      */
-    java.lang.String getIpCode();
+    int getUid();
+
     /**
-     * <code>string ip_code = 26;</code>
-     * @return The bytes for ipCode.
+     * <code>string nickname = 2;</code>
+     * @return The nickname.
+     */
+    java.lang.String getNickname();
+    /**
+     * <code>string nickname = 2;</code>
+     * @return The bytes for nickname.
      */
     com.google.protobuf.ByteString
-        getIpCodeBytes();
+        getNicknameBytes();
+
+    /**
+     * <code>uint32 level = 3;</code>
+     * @return The level.
+     */
+    int getLevel();
+
+    /**
+     * <code>uint32 avatar_id = 4;</code>
+     * @return The avatarId.
+     */
+    int getAvatarId();
 
     /**
      * <code>string signature = 5;</code>
@@ -55,16 +73,25 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         getSignatureBytes();
 
     /**
-     * <code>string _xuid = 30;</code>
-     * @return The xuid.
+     * <code>.Birthday birthday = 6;</code>
+     * @return Whether the birthday field is set.
      */
-    java.lang.String getXuid();
+    boolean hasBirthday();
     /**
-     * <code>string _xuid = 30;</code>
-     * @return The bytes for xuid.
+     * <code>.Birthday birthday = 6;</code>
+     * @return The birthday.
      */
-    com.google.protobuf.ByteString
-        getXuidBytes();
+    emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday();
+    /**
+     * <code>.Birthday birthday = 6;</code>
+     */
+    emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder();
+
+    /**
+     * <code>uint32 world_level = 7;</code>
+     * @return The worldLevel.
+     */
+    int getWorldLevel();
 
     /**
      * <code>repeated uint32 reserved_list = 8;</code>
@@ -84,6 +111,65 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     int getReservedList(int index);
 
     /**
+     * <code>.FriendOnlineState online_state = 9;</code>
+     * @return The enum numeric value on the wire for onlineState.
+     */
+    int getOnlineStateValue();
+    /**
+     * <code>.FriendOnlineState online_state = 9;</code>
+     * @return The onlineState.
+     */
+    emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState();
+
+    /**
+     * <code>uint32 param = 10;</code>
+     * @return The param.
+     */
+    int getParam();
+
+    /**
+     * <code>bool is_friend = 11;</code>
+     * @return The isFriend.
+     */
+    boolean getIsFriend();
+
+    /**
+     * <code>bool is_mp_mode_available = 12;</code>
+     * @return The isMpModeAvailable.
+     */
+    boolean getIsMpModeAvailable();
+
+    /**
+     * <code>string online_id = 13;</code>
+     * @return The onlineId.
+     */
+    java.lang.String getOnlineId();
+    /**
+     * <code>string online_id = 13;</code>
+     * @return The bytes for onlineId.
+     */
+    com.google.protobuf.ByteString
+        getOnlineIdBytes();
+
+    /**
+     * <code>uint32 name_card_id = 14;</code>
+     * @return The nameCardId.
+     */
+    int getNameCardId();
+
+    /**
+     * <code>bool is_in_blacklist = 15;</code>
+     * @return The isInBlacklist.
+     */
+    boolean getIsInBlacklist();
+
+    /**
+     * <code>bool is_chat_no_disturb = 16;</code>
+     * @return The isChatNoDisturb.
+     */
+    boolean getIsChatNoDisturb();
+
+    /**
      * <code>string remark_name = 17;</code>
      * @return The remarkName.
      */
@@ -96,28 +182,28 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         getRemarkNameBytes();
 
     /**
-     * <code>string _xbox_gamertag = 29;</code>
-     * @return The xboxGamertag.
+     * <code>uint32 finish_achievement_num = 18;</code>
+     * @return The finishAchievementNum.
      */
-    java.lang.String getXboxGamertag();
-    /**
-     * <code>string _xbox_gamertag = 29;</code>
-     * @return The bytes for xboxGamertag.
-     */
-    com.google.protobuf.ByteString
-        getXboxGamertagBytes();
+    int getFinishAchievementNum();
 
     /**
-     * <code>string nickname = 2;</code>
-     * @return The nickname.
+     * <code>uint32 tower_floor_index = 19;</code>
+     * @return The towerFloorIndex.
      */
-    java.lang.String getNickname();
+    int getTowerFloorIndex();
+
     /**
-     * <code>string nickname = 2;</code>
-     * @return The bytes for nickname.
+     * <code>uint32 tower_level_index = 20;</code>
+     * @return The towerLevelIndex.
      */
-    com.google.protobuf.ByteString
-        getNicknameBytes();
+    int getTowerLevelIndex();
+
+    /**
+     * <code>bool is_show_avatar = 21;</code>
+     * @return The isShowAvatar.
+     */
+    boolean getIsShowAvatar();
 
     /**
      * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
@@ -144,18 +230,6 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         int index);
 
     /**
-     * <code>string online_id = 13;</code>
-     * @return The onlineId.
-     */
-    java.lang.String getOnlineId();
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The bytes for onlineId.
-     */
-    com.google.protobuf.ByteString
-        getOnlineIdBytes();
-
-    /**
      * <code>repeated uint32 show_name_card_id_list = 23;</code>
      * @return A list containing the showNameCardIdList.
      */
@@ -173,48 +247,15 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     int getShowNameCardIdList(int index);
 
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return A list containing the bJDNNEJJPOL.
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+     * @return The enum numeric value on the wire for friendEnterHomeOption.
      */
-    java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList();
+    int getFriendEnterHomeOptionValue();
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return The count of bJDNNEJJPOL.
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+     * @return The friendEnterHomeOption.
      */
-    int getBJDNNEJJPOLCount();
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @param index The index of the element to return.
-     * @return The bJDNNEJJPOL at the given index.
-     */
-    emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index);
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-     */
-    java.util.List<java.lang.Integer>
-    getBJDNNEJJPOLValueList();
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-     */
-    int getBJDNNEJJPOLValue(int index);
-
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     * @return Whether the birthday field is set.
-     */
-    boolean hasBirthday();
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     * @return The birthday.
-     */
-    emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday();
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     */
-    emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder();
+    emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption();
 
     /**
      * <code>.ProfilePicture profile_picture = 25;</code>
@@ -232,63 +273,16 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>uint32 finish_achievement_num = 18;</code>
-     * @return The finishAchievementNum.
+     * <code>string ip_code = 26;</code>
+     * @return The ipCode.
      */
-    int getFinishAchievementNum();
-
+    java.lang.String getIpCode();
     /**
-     * <code>uint32 OMGDPJCAAAI = 44;</code>
-     * @return The oMGDPJCAAAI.
+     * <code>string ip_code = 26;</code>
+     * @return The bytes for ipCode.
      */
-    int getOMGDPJCAAAI();
-
-    /**
-     * <code>bool is_chat_no_disturb = 16;</code>
-     * @return The isChatNoDisturb.
-     */
-    boolean getIsChatNoDisturb();
-
-    /**
-     * <code>bool is_in_blacklist = 15;</code>
-     * @return The isInBlacklist.
-     */
-    boolean getIsInBlacklist();
-
-    /**
-     * <code>bool is_show_avatar = 21;</code>
-     * @return The isShowAvatar.
-     */
-    boolean getIsShowAvatar();
-
-    /**
-     * <code>bool is_mp_mode_available = 12;</code>
-     * @return The isMpModeAvailable.
-     */
-    boolean getIsMpModeAvailable();
-
-    /**
-     * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-     * @return The enum numeric value on the wire for dataVersion.
-     */
-    int getDataVersionValue();
-    /**
-     * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-     * @return The dataVersion.
-     */
-    emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType getDataVersion();
-
-    /**
-     * <code>uint32 EBHKKOIGCAO = 41;</code>
-     * @return The eBHKKOIGCAO.
-     */
-    int getEBHKKOIGCAO();
-
-    /**
-     * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
-     * @return The leyLineChallengeLastBestTime.
-     */
-    int getLeyLineChallengeLastBestTime();
+    com.google.protobuf.ByteString
+        getIpCodeBytes();
 
     /**
      * <code>uint32 _role_combat_round = 27;</code>
@@ -297,92 +291,34 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     int getRoleCombatRound();
 
     /**
-     * <code>uint32 name_card_id = 14;</code>
-     * @return The nameCardId.
-     */
-    int getNameCardId();
-
-    /**
-     * <code>.FriendOnlineState online_state = 9;</code>
-     * @return The enum numeric value on the wire for onlineState.
-     */
-    int getOnlineStateValue();
-    /**
-     * <code>.FriendOnlineState online_state = 9;</code>
-     * @return The onlineState.
-     */
-    emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState();
-
-    /**
-     * <code>uint32 level = 3;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
-     * <code>uint32 param = 10;</code>
-     * @return The param.
-     */
-    int getParam();
-
-    /**
-     * <code>uint32 tower_level_index = 20;</code>
-     * @return The towerLevelIndex.
-     */
-    int getTowerLevelIndex();
-
-    /**
-     * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
-     * @return The leyLineChallengeLastDifficulty.
-     */
-    int getLeyLineChallengeLastDifficulty();
-
-    /**
      * <code>uint32 _role_combat_difficulty_id = 28;</code>
      * @return The roleCombatDifficultyId.
      */
     int getRoleCombatDifficultyId();
 
     /**
-     * <code>uint32 tower_floor_index = 19;</code>
-     * @return The towerFloorIndex.
+     * <code>string _xbox_gamertag = 29;</code>
+     * @return The xboxGamertag.
      */
-    int getTowerFloorIndex();
+    java.lang.String getXboxGamertag();
+    /**
+     * <code>string _xbox_gamertag = 29;</code>
+     * @return The bytes for xboxGamertag.
+     */
+    com.google.protobuf.ByteString
+        getXboxGamertagBytes();
 
     /**
-     * <code>uint32 _friendship_max_count = 34;</code>
-     * @return The friendshipMaxCount.
+     * <code>string _xuid = 30;</code>
+     * @return The xuid.
      */
-    int getFriendshipMaxCount();
-
+    java.lang.String getXuid();
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-     * @return The enum numeric value on the wire for friendEnterHomeOption.
+     * <code>string _xuid = 30;</code>
+     * @return The bytes for xuid.
      */
-    int getFriendEnterHomeOptionValue();
-    /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-     * @return The friendEnterHomeOption.
-     */
-    emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption();
-
-    /**
-     * <code>uint32 world_level = 7;</code>
-     * @return The worldLevel.
-     */
-    int getWorldLevel();
-
-    /**
-     * <code>uint32 _tower_star_count = 35;</code>
-     * @return The towerStarCount.
-     */
-    int getTowerStarCount();
-
-    /**
-     * <code>uint32 _ley_line_challenge_last_schedule_id = 39;</code>
-     * @return The leyLineChallengeLastScheduleId.
-     */
-    int getLeyLineChallengeLastScheduleId();
+    com.google.protobuf.ByteString
+        getXuidBytes();
 
     /**
      * <code>.PlatformType platform_type = 31;</code>
@@ -396,22 +332,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType();
 
     /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
+     * <code>uint32 _role_combat_star_num = 32;</code>
+     * @return The roleCombatStarNum.
      */
-    int getUid();
-
-    /**
-     * <code>bool LDKHOKLNEBP = 42;</code>
-     * @return The lDKHOKLNEBP.
-     */
-    boolean getLDKHOKLNEBP();
-
-    /**
-     * <code>bool is_friend = 11;</code>
-     * @return The isFriend.
-     */
-    boolean getIsFriend();
+    int getRoleCombatStarNum();
 
     /**
      * <code>bool _is_show_constellation_num = 33;</code>
@@ -420,22 +344,98 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     boolean getIsShowConstellationNum();
 
     /**
-     * <code>bool LMBOLJGNPMP = 40;</code>
-     * @return The lMBOLJGNPMP.
+     * <code>uint32 _friendship_max_count = 34;</code>
+     * @return The friendshipMaxCount.
      */
-    boolean getLMBOLJGNPMP();
+    int getFriendshipMaxCount();
 
     /**
-     * <code>uint32 avatar_id = 4;</code>
-     * @return The avatarId.
+     * <code>uint32 _tower_star_count = 35;</code>
+     * @return The towerStarCount.
      */
-    int getAvatarId();
+    int getTowerStarCount();
 
     /**
-     * <code>uint32 _role_combat_star_num = 32;</code>
-     * @return The roleCombatStarNum.
+     * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+     * @return The enum numeric value on the wire for dataVersion.
      */
-    int getRoleCombatStarNum();
+    int getDataVersionValue();
+    /**
+     * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+     * @return The dataVersion.
+     */
+    emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType getDataVersion();
+
+    /**
+     * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
+     * @return The leyLineChallengeLastDifficulty.
+     */
+    int getLeyLineChallengeLastDifficulty();
+
+    /**
+     * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
+     * @return The leyLineChallengeLastBestTime.
+     */
+    int getLeyLineChallengeLastBestTime();
+
+    /**
+     * <code>uint32 _ley_line_challenge_last_schedule_id = 39;</code>
+     * @return The leyLineChallengeLastScheduleId.
+     */
+    int getLeyLineChallengeLastScheduleId();
+
+    /**
+     * <code>bool LJAHOACOHGC = 40;</code>
+     * @return The lJAHOACOHGC.
+     */
+    boolean getLJAHOACOHGC();
+
+    /**
+     * <code>uint32 NCJJONLDCOE = 41;</code>
+     * @return The nCJJONLDCOE.
+     */
+    int getNCJJONLDCOE();
+
+    /**
+     * <code>bool ADNLOELOIHA = 42;</code>
+     * @return The aDNLOELOIHA.
+     */
+    boolean getADNLOELOIHA();
+
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return A list containing the mHNAJPOGEPB.
+     */
+    java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return The count of mHNAJPOGEPB.
+     */
+    int getMHNAJPOGEPBCount();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @param index The index of the element to return.
+     * @return The mHNAJPOGEPB at the given index.
+     */
+    emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index);
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
+     */
+    java.util.List<java.lang.Integer>
+    getMHNAJPOGEPBValueList();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
+     */
+    int getMHNAJPOGEPBValue(int index);
+
+    /**
+     * <code>uint32 ACFFHLBBFMI = 44;</code>
+     * @return The aCFFHLBBFMI.
+     */
+    int getACFFHLBBFMI();
   }
   /**
    * Protobuf type {@code SocialDetail}
@@ -459,21 +459,21 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private SocialDetail() {
-      ipCode_ = "";
-      signature_ = "";
-      Xuid_ = "";
-      reservedList_ = emptyIntList();
-      remarkName_ = "";
-      XboxGamertag_ = "";
       nickname_ = "";
-      showAvatarInfoList_ = java.util.Collections.emptyList();
-      onlineId_ = "";
-      showNameCardIdList_ = emptyIntList();
-      bJDNNEJJPOL_ = emptyIntList();
-      dataVersion_ = 0;
+      signature_ = "";
+      reservedList_ = emptyIntList();
       onlineState_ = 0;
+      onlineId_ = "";
+      remarkName_ = "";
+      showAvatarInfoList_ = java.util.Collections.emptyList();
+      showNameCardIdList_ = emptyIntList();
       friendEnterHomeOption_ = 0;
+      ipCode_ = "";
+      XboxGamertag_ = "";
+      Xuid_ = "";
       platformType_ = 0;
+      dataVersion_ = 0;
+      mHNAJPOGEPB_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -621,6 +621,505 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
+    public static final int UID_FIELD_NUMBER = 1;
+    private int uid_ = 0;
+    /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    @java.lang.Override
+    public int getUid() {
+      return uid_;
+    }
+
+    public static final int NICKNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object nickname_ = "";
+    /**
+     * <code>string nickname = 2;</code>
+     * @return The nickname.
+     */
+    @java.lang.Override
+    public java.lang.String getNickname() {
+      java.lang.Object ref = nickname_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        nickname_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string nickname = 2;</code>
+     * @return The bytes for nickname.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNicknameBytes() {
+      java.lang.Object ref = nickname_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nickname_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 3;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 3;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
+    public static final int AVATAR_ID_FIELD_NUMBER = 4;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 4;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
+    public static final int SIGNATURE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object signature_ = "";
+    /**
+     * <code>string signature = 5;</code>
+     * @return The signature.
+     */
+    @java.lang.Override
+    public java.lang.String getSignature() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        signature_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string signature = 5;</code>
+     * @return The bytes for signature.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSignatureBytes() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        signature_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
+    /**
+     * <code>.Birthday birthday = 6;</code>
+     * @return Whether the birthday field is set.
+     */
+    @java.lang.Override
+    public boolean hasBirthday() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Birthday birthday = 6;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday() {
+      return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
+    }
+    /**
+     * <code>.Birthday birthday = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
+      return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
+    }
+
+    public static final int WORLD_LEVEL_FIELD_NUMBER = 7;
+    private int worldLevel_ = 0;
+    /**
+     * <code>uint32 world_level = 7;</code>
+     * @return The worldLevel.
+     */
+    @java.lang.Override
+    public int getWorldLevel() {
+      return worldLevel_;
+    }
+
+    public static final int RESERVED_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList reservedList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 reserved_list = 8;</code>
+     * @return A list containing the reservedList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getReservedListList() {
+      return reservedList_;
+    }
+    /**
+     * <code>repeated uint32 reserved_list = 8;</code>
+     * @return The count of reservedList.
+     */
+    public int getReservedListCount() {
+      return reservedList_.size();
+    }
+    /**
+     * <code>repeated uint32 reserved_list = 8;</code>
+     * @param index The index of the element to return.
+     * @return The reservedList at the given index.
+     */
+    public int getReservedList(int index) {
+      return reservedList_.getInt(index);
+    }
+    private int reservedListMemoizedSerializedSize = -1;
+
+    public static final int ONLINE_STATE_FIELD_NUMBER = 9;
+    private int onlineState_ = 0;
+    /**
+     * <code>.FriendOnlineState online_state = 9;</code>
+     * @return The enum numeric value on the wire for onlineState.
+     */
+    @java.lang.Override public int getOnlineStateValue() {
+      return onlineState_;
+    }
+    /**
+     * <code>.FriendOnlineState online_state = 9;</code>
+     * @return The onlineState.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState() {
+      emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState result = emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.forNumber(onlineState_);
+      return result == null ? emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.UNRECOGNIZED : result;
+    }
+
+    public static final int PARAM_FIELD_NUMBER = 10;
+    private int param_ = 0;
+    /**
+     * <code>uint32 param = 10;</code>
+     * @return The param.
+     */
+    @java.lang.Override
+    public int getParam() {
+      return param_;
+    }
+
+    public static final int IS_FRIEND_FIELD_NUMBER = 11;
+    private boolean isFriend_ = false;
+    /**
+     * <code>bool is_friend = 11;</code>
+     * @return The isFriend.
+     */
+    @java.lang.Override
+    public boolean getIsFriend() {
+      return isFriend_;
+    }
+
+    public static final int IS_MP_MODE_AVAILABLE_FIELD_NUMBER = 12;
+    private boolean isMpModeAvailable_ = false;
+    /**
+     * <code>bool is_mp_mode_available = 12;</code>
+     * @return The isMpModeAvailable.
+     */
+    @java.lang.Override
+    public boolean getIsMpModeAvailable() {
+      return isMpModeAvailable_;
+    }
+
+    public static final int ONLINE_ID_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object onlineId_ = "";
+    /**
+     * <code>string online_id = 13;</code>
+     * @return The onlineId.
+     */
+    @java.lang.Override
+    public java.lang.String getOnlineId() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        onlineId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string online_id = 13;</code>
+     * @return The bytes for onlineId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOnlineIdBytes() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        onlineId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_CARD_ID_FIELD_NUMBER = 14;
+    private int nameCardId_ = 0;
+    /**
+     * <code>uint32 name_card_id = 14;</code>
+     * @return The nameCardId.
+     */
+    @java.lang.Override
+    public int getNameCardId() {
+      return nameCardId_;
+    }
+
+    public static final int IS_IN_BLACKLIST_FIELD_NUMBER = 15;
+    private boolean isInBlacklist_ = false;
+    /**
+     * <code>bool is_in_blacklist = 15;</code>
+     * @return The isInBlacklist.
+     */
+    @java.lang.Override
+    public boolean getIsInBlacklist() {
+      return isInBlacklist_;
+    }
+
+    public static final int IS_CHAT_NO_DISTURB_FIELD_NUMBER = 16;
+    private boolean isChatNoDisturb_ = false;
+    /**
+     * <code>bool is_chat_no_disturb = 16;</code>
+     * @return The isChatNoDisturb.
+     */
+    @java.lang.Override
+    public boolean getIsChatNoDisturb() {
+      return isChatNoDisturb_;
+    }
+
+    public static final int REMARK_NAME_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remarkName_ = "";
+    /**
+     * <code>string remark_name = 17;</code>
+     * @return The remarkName.
+     */
+    @java.lang.Override
+    public java.lang.String getRemarkName() {
+      java.lang.Object ref = remarkName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remarkName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string remark_name = 17;</code>
+     * @return The bytes for remarkName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkNameBytes() {
+      java.lang.Object ref = remarkName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remarkName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FINISH_ACHIEVEMENT_NUM_FIELD_NUMBER = 18;
+    private int finishAchievementNum_ = 0;
+    /**
+     * <code>uint32 finish_achievement_num = 18;</code>
+     * @return The finishAchievementNum.
+     */
+    @java.lang.Override
+    public int getFinishAchievementNum() {
+      return finishAchievementNum_;
+    }
+
+    public static final int TOWER_FLOOR_INDEX_FIELD_NUMBER = 19;
+    private int towerFloorIndex_ = 0;
+    /**
+     * <code>uint32 tower_floor_index = 19;</code>
+     * @return The towerFloorIndex.
+     */
+    @java.lang.Override
+    public int getTowerFloorIndex() {
+      return towerFloorIndex_;
+    }
+
+    public static final int TOWER_LEVEL_INDEX_FIELD_NUMBER = 20;
+    private int towerLevelIndex_ = 0;
+    /**
+     * <code>uint32 tower_level_index = 20;</code>
+     * @return The towerLevelIndex.
+     */
+    @java.lang.Override
+    public int getTowerLevelIndex() {
+      return towerLevelIndex_;
+    }
+
+    public static final int IS_SHOW_AVATAR_FIELD_NUMBER = 21;
+    private boolean isShowAvatar_ = false;
+    /**
+     * <code>bool is_show_avatar = 21;</code>
+     * @return The isShowAvatar.
+     */
+    @java.lang.Override
+    public boolean getIsShowAvatar() {
+      return isShowAvatar_;
+    }
+
+    public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_;
+    /**
+     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> getShowAvatarInfoListList() {
+      return showAvatarInfoList_;
+    }
+    /**
+     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
+        getShowAvatarInfoListOrBuilderList() {
+      return showAvatarInfoList_;
+    }
+    /**
+     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     */
+    @java.lang.Override
+    public int getShowAvatarInfoListCount() {
+      return showAvatarInfoList_.size();
+    }
+    /**
+     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getShowAvatarInfoList(int index) {
+      return showAvatarInfoList_.get(index);
+    }
+    /**
+     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
+        int index) {
+      return showAvatarInfoList_.get(index);
+    }
+
+    public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 23;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList showNameCardIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 show_name_card_id_list = 23;</code>
+     * @return A list containing the showNameCardIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getShowNameCardIdListList() {
+      return showNameCardIdList_;
+    }
+    /**
+     * <code>repeated uint32 show_name_card_id_list = 23;</code>
+     * @return The count of showNameCardIdList.
+     */
+    public int getShowNameCardIdListCount() {
+      return showNameCardIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 show_name_card_id_list = 23;</code>
+     * @param index The index of the element to return.
+     * @return The showNameCardIdList at the given index.
+     */
+    public int getShowNameCardIdList(int index) {
+      return showNameCardIdList_.getInt(index);
+    }
+    private int showNameCardIdListMemoizedSerializedSize = -1;
+
+    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 24;
+    private int friendEnterHomeOption_ = 0;
+    /**
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+     * @return The enum numeric value on the wire for friendEnterHomeOption.
+     */
+    @java.lang.Override public int getFriendEnterHomeOptionValue() {
+      return friendEnterHomeOption_;
+    }
+    /**
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+     * @return The friendEnterHomeOption.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
+      emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption result = emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.forNumber(friendEnterHomeOption_);
+      return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
+    }
+
+    public static final int PROFILE_PICTURE_FIELD_NUMBER = 25;
+    private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
+    /**
+     * <code>.ProfilePicture profile_picture = 25;</code>
+     * @return Whether the profilePicture field is set.
+     */
+    @java.lang.Override
+    public boolean hasProfilePicture() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.ProfilePicture profile_picture = 25;</code>
+     * @return The profilePicture.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
+      return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
+    }
+    /**
+     * <code>.ProfilePicture profile_picture = 25;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
+      return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
+    }
+
     public static final int IP_CODE_FIELD_NUMBER = 26;
     @SuppressWarnings("serial")
     private volatile java.lang.Object ipCode_ = "";
@@ -660,39 +1159,61 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int SIGNATURE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object signature_ = "";
+    public static final int _ROLE_COMBAT_ROUND_FIELD_NUMBER = 27;
+    private int RoleCombatRound_ = 0;
     /**
-     * <code>string signature = 5;</code>
-     * @return The signature.
+     * <code>uint32 _role_combat_round = 27;</code>
+     * @return The roleCombatRound.
      */
     @java.lang.Override
-    public java.lang.String getSignature() {
-      java.lang.Object ref = signature_;
+    public int getRoleCombatRound() {
+      return RoleCombatRound_;
+    }
+
+    public static final int _ROLE_COMBAT_DIFFICULTY_ID_FIELD_NUMBER = 28;
+    private int RoleCombatDifficultyId_ = 0;
+    /**
+     * <code>uint32 _role_combat_difficulty_id = 28;</code>
+     * @return The roleCombatDifficultyId.
+     */
+    @java.lang.Override
+    public int getRoleCombatDifficultyId() {
+      return RoleCombatDifficultyId_;
+    }
+
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 29;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object XboxGamertag_ = "";
+    /**
+     * <code>string _xbox_gamertag = 29;</code>
+     * @return The xboxGamertag.
+     */
+    @java.lang.Override
+    public java.lang.String getXboxGamertag() {
+      java.lang.Object ref = XboxGamertag_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        signature_ = s;
+        XboxGamertag_ = s;
         return s;
       }
     }
     /**
-     * <code>string signature = 5;</code>
-     * @return The bytes for signature.
+     * <code>string _xbox_gamertag = 29;</code>
+     * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getSignatureBytes() {
-      java.lang.Object ref = signature_;
+        getXboxGamertagBytes() {
+      java.lang.Object ref = XboxGamertag_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        signature_ = b;
+        XboxGamertag_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -738,438 +1259,66 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int RESERVED_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reservedList_ =
-        emptyIntList();
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 31;
+    private int platformType_ = 0;
     /**
-     * <code>repeated uint32 reserved_list = 8;</code>
-     * @return A list containing the reservedList.
+     * <code>.PlatformType platform_type = 31;</code>
+     * @return The enum numeric value on the wire for platformType.
      */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getReservedListList() {
-      return reservedList_;
+    @java.lang.Override public int getPlatformTypeValue() {
+      return platformType_;
     }
     /**
-     * <code>repeated uint32 reserved_list = 8;</code>
-     * @return The count of reservedList.
+     * <code>.PlatformType platform_type = 31;</code>
+     * @return The platformType.
      */
-    public int getReservedListCount() {
-      return reservedList_.size();
-    }
-    /**
-     * <code>repeated uint32 reserved_list = 8;</code>
-     * @param index The index of the element to return.
-     * @return The reservedList at the given index.
-     */
-    public int getReservedList(int index) {
-      return reservedList_.getInt(index);
-    }
-    private int reservedListMemoizedSerializedSize = -1;
-
-    public static final int REMARK_NAME_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object remarkName_ = "";
-    /**
-     * <code>string remark_name = 17;</code>
-     * @return The remarkName.
-     */
-    @java.lang.Override
-    public java.lang.String getRemarkName() {
-      java.lang.Object ref = remarkName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        remarkName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string remark_name = 17;</code>
-     * @return The bytes for remarkName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRemarkNameBytes() {
-      java.lang.Object ref = remarkName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        remarkName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    @java.lang.Override public emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType() {
+      emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType result = emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.forNumber(platformType_);
+      return result == null ? emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.UNRECOGNIZED : result;
     }
 
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 29;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object XboxGamertag_ = "";
+    public static final int _ROLE_COMBAT_STAR_NUM_FIELD_NUMBER = 32;
+    private int RoleCombatStarNum_ = 0;
     /**
-     * <code>string _xbox_gamertag = 29;</code>
-     * @return The xboxGamertag.
+     * <code>uint32 _role_combat_star_num = 32;</code>
+     * @return The roleCombatStarNum.
      */
     @java.lang.Override
-    public java.lang.String getXboxGamertag() {
-      java.lang.Object ref = XboxGamertag_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        XboxGamertag_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string _xbox_gamertag = 29;</code>
-     * @return The bytes for xboxGamertag.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getXboxGamertagBytes() {
-      java.lang.Object ref = XboxGamertag_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        XboxGamertag_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getRoleCombatStarNum() {
+      return RoleCombatStarNum_;
     }
 
-    public static final int NICKNAME_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object nickname_ = "";
+    public static final int _IS_SHOW_CONSTELLATION_NUM_FIELD_NUMBER = 33;
+    private boolean IsShowConstellationNum_ = false;
     /**
-     * <code>string nickname = 2;</code>
-     * @return The nickname.
+     * <code>bool _is_show_constellation_num = 33;</code>
+     * @return The isShowConstellationNum.
      */
     @java.lang.Override
-    public java.lang.String getNickname() {
-      java.lang.Object ref = nickname_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        nickname_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string nickname = 2;</code>
-     * @return The bytes for nickname.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNicknameBytes() {
-      java.lang.Object ref = nickname_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        nickname_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public boolean getIsShowConstellationNum() {
+      return IsShowConstellationNum_;
     }
 
-    public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 22;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_;
+    public static final int _FRIENDSHIP_MAX_COUNT_FIELD_NUMBER = 34;
+    private int FriendshipMaxCount_ = 0;
     /**
-     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
+     * <code>uint32 _friendship_max_count = 34;</code>
+     * @return The friendshipMaxCount.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> getShowAvatarInfoListList() {
-      return showAvatarInfoList_;
-    }
-    /**
-     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
-        getShowAvatarInfoListOrBuilderList() {
-      return showAvatarInfoList_;
-    }
-    /**
-     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
-     */
-    @java.lang.Override
-    public int getShowAvatarInfoListCount() {
-      return showAvatarInfoList_.size();
-    }
-    /**
-     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getShowAvatarInfoList(int index) {
-      return showAvatarInfoList_.get(index);
-    }
-    /**
-     * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
-        int index) {
-      return showAvatarInfoList_.get(index);
+    public int getFriendshipMaxCount() {
+      return FriendshipMaxCount_;
     }
 
-    public static final int ONLINE_ID_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object onlineId_ = "";
+    public static final int _TOWER_STAR_COUNT_FIELD_NUMBER = 35;
+    private int TowerStarCount_ = 0;
     /**
-     * <code>string online_id = 13;</code>
-     * @return The onlineId.
+     * <code>uint32 _tower_star_count = 35;</code>
+     * @return The towerStarCount.
      */
     @java.lang.Override
-    public java.lang.String getOnlineId() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        onlineId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The bytes for onlineId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOnlineIdBytes() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        onlineId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 23;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList showNameCardIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 show_name_card_id_list = 23;</code>
-     * @return A list containing the showNameCardIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getShowNameCardIdListList() {
-      return showNameCardIdList_;
-    }
-    /**
-     * <code>repeated uint32 show_name_card_id_list = 23;</code>
-     * @return The count of showNameCardIdList.
-     */
-    public int getShowNameCardIdListCount() {
-      return showNameCardIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 show_name_card_id_list = 23;</code>
-     * @param index The index of the element to return.
-     * @return The showNameCardIdList at the given index.
-     */
-    public int getShowNameCardIdList(int index) {
-      return showNameCardIdList_.getInt(index);
-    }
-    private int showNameCardIdListMemoizedSerializedSize = -1;
-
-    public static final int BJDNNEJJPOL_FIELD_NUMBER = 43;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bJDNNEJJPOL_ =
-        emptyIntList();
-    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
-        emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> bJDNNEJJPOL_converter_ =
-            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
-                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>() {
-              public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType convert(int from) {
-                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType result = emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.forNumber(from);
-                return result == null ? emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.UNRECOGNIZED : result;
-              }
-            };
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return A list containing the bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList() {
-      return new com.google.protobuf.Internal.IntListAdapter<
-          emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return The count of bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public int getBJDNNEJJPOLCount() {
-      return bJDNNEJJPOL_.size();
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @param index The index of the element to return.
-     * @return The bJDNNEJJPOL at the given index.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index) {
-      return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-    getBJDNNEJJPOLValueList() {
-      return bJDNNEJJPOL_;
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-     */
-    @java.lang.Override
-    public int getBJDNNEJJPOLValue(int index) {
-      return bJDNNEJJPOL_.getInt(index);
-    }
-    private int bJDNNEJJPOLMemoizedSerializedSize;
-
-    public static final int BIRTHDAY_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     * @return Whether the birthday field is set.
-     */
-    @java.lang.Override
-    public boolean hasBirthday() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     * @return The birthday.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday() {
-      return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
-    }
-    /**
-     * <code>.Birthday birthday = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
-      return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
-    }
-
-    public static final int PROFILE_PICTURE_FIELD_NUMBER = 25;
-    private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
-    /**
-     * <code>.ProfilePicture profile_picture = 25;</code>
-     * @return Whether the profilePicture field is set.
-     */
-    @java.lang.Override
-    public boolean hasProfilePicture() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.ProfilePicture profile_picture = 25;</code>
-     * @return The profilePicture.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
-      return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-    }
-    /**
-     * <code>.ProfilePicture profile_picture = 25;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
-      return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-    }
-
-    public static final int FINISH_ACHIEVEMENT_NUM_FIELD_NUMBER = 18;
-    private int finishAchievementNum_ = 0;
-    /**
-     * <code>uint32 finish_achievement_num = 18;</code>
-     * @return The finishAchievementNum.
-     */
-    @java.lang.Override
-    public int getFinishAchievementNum() {
-      return finishAchievementNum_;
-    }
-
-    public static final int OMGDPJCAAAI_FIELD_NUMBER = 44;
-    private int oMGDPJCAAAI_ = 0;
-    /**
-     * <code>uint32 OMGDPJCAAAI = 44;</code>
-     * @return The oMGDPJCAAAI.
-     */
-    @java.lang.Override
-    public int getOMGDPJCAAAI() {
-      return oMGDPJCAAAI_;
-    }
-
-    public static final int IS_CHAT_NO_DISTURB_FIELD_NUMBER = 16;
-    private boolean isChatNoDisturb_ = false;
-    /**
-     * <code>bool is_chat_no_disturb = 16;</code>
-     * @return The isChatNoDisturb.
-     */
-    @java.lang.Override
-    public boolean getIsChatNoDisturb() {
-      return isChatNoDisturb_;
-    }
-
-    public static final int IS_IN_BLACKLIST_FIELD_NUMBER = 15;
-    private boolean isInBlacklist_ = false;
-    /**
-     * <code>bool is_in_blacklist = 15;</code>
-     * @return The isInBlacklist.
-     */
-    @java.lang.Override
-    public boolean getIsInBlacklist() {
-      return isInBlacklist_;
-    }
-
-    public static final int IS_SHOW_AVATAR_FIELD_NUMBER = 21;
-    private boolean isShowAvatar_ = false;
-    /**
-     * <code>bool is_show_avatar = 21;</code>
-     * @return The isShowAvatar.
-     */
-    @java.lang.Override
-    public boolean getIsShowAvatar() {
-      return isShowAvatar_;
-    }
-
-    public static final int IS_MP_MODE_AVAILABLE_FIELD_NUMBER = 12;
-    private boolean isMpModeAvailable_ = false;
-    /**
-     * <code>bool is_mp_mode_available = 12;</code>
-     * @return The isMpModeAvailable.
-     */
-    @java.lang.Override
-    public boolean getIsMpModeAvailable() {
-      return isMpModeAvailable_;
+    public int getTowerStarCount() {
+      return TowerStarCount_;
     }
 
     public static final int DATA_VERSION_FIELD_NUMBER = 36;
@@ -1190,15 +1339,15 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.UNRECOGNIZED : result;
     }
 
-    public static final int EBHKKOIGCAO_FIELD_NUMBER = 41;
-    private int eBHKKOIGCAO_ = 0;
+    public static final int _LEY_LINE_CHALLENGE_LAST_DIFFICULTY_FIELD_NUMBER = 37;
+    private int LeyLineChallengeLastDifficulty_ = 0;
     /**
-     * <code>uint32 EBHKKOIGCAO = 41;</code>
-     * @return The eBHKKOIGCAO.
+     * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
+     * @return The leyLineChallengeLastDifficulty.
      */
     @java.lang.Override
-    public int getEBHKKOIGCAO() {
-      return eBHKKOIGCAO_;
+    public int getLeyLineChallengeLastDifficulty() {
+      return LeyLineChallengeLastDifficulty_;
     }
 
     public static final int _LEY_LINE_CHALLENGE_LAST_BEST_TIME_FIELD_NUMBER = 38;
@@ -1212,163 +1361,6 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return LeyLineChallengeLastBestTime_;
     }
 
-    public static final int _ROLE_COMBAT_ROUND_FIELD_NUMBER = 27;
-    private int RoleCombatRound_ = 0;
-    /**
-     * <code>uint32 _role_combat_round = 27;</code>
-     * @return The roleCombatRound.
-     */
-    @java.lang.Override
-    public int getRoleCombatRound() {
-      return RoleCombatRound_;
-    }
-
-    public static final int NAME_CARD_ID_FIELD_NUMBER = 14;
-    private int nameCardId_ = 0;
-    /**
-     * <code>uint32 name_card_id = 14;</code>
-     * @return The nameCardId.
-     */
-    @java.lang.Override
-    public int getNameCardId() {
-      return nameCardId_;
-    }
-
-    public static final int ONLINE_STATE_FIELD_NUMBER = 9;
-    private int onlineState_ = 0;
-    /**
-     * <code>.FriendOnlineState online_state = 9;</code>
-     * @return The enum numeric value on the wire for onlineState.
-     */
-    @java.lang.Override public int getOnlineStateValue() {
-      return onlineState_;
-    }
-    /**
-     * <code>.FriendOnlineState online_state = 9;</code>
-     * @return The onlineState.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState() {
-      emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState result = emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.forNumber(onlineState_);
-      return result == null ? emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.UNRECOGNIZED : result;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 3;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 3;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
-    public static final int PARAM_FIELD_NUMBER = 10;
-    private int param_ = 0;
-    /**
-     * <code>uint32 param = 10;</code>
-     * @return The param.
-     */
-    @java.lang.Override
-    public int getParam() {
-      return param_;
-    }
-
-    public static final int TOWER_LEVEL_INDEX_FIELD_NUMBER = 20;
-    private int towerLevelIndex_ = 0;
-    /**
-     * <code>uint32 tower_level_index = 20;</code>
-     * @return The towerLevelIndex.
-     */
-    @java.lang.Override
-    public int getTowerLevelIndex() {
-      return towerLevelIndex_;
-    }
-
-    public static final int _LEY_LINE_CHALLENGE_LAST_DIFFICULTY_FIELD_NUMBER = 37;
-    private int LeyLineChallengeLastDifficulty_ = 0;
-    /**
-     * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
-     * @return The leyLineChallengeLastDifficulty.
-     */
-    @java.lang.Override
-    public int getLeyLineChallengeLastDifficulty() {
-      return LeyLineChallengeLastDifficulty_;
-    }
-
-    public static final int _ROLE_COMBAT_DIFFICULTY_ID_FIELD_NUMBER = 28;
-    private int RoleCombatDifficultyId_ = 0;
-    /**
-     * <code>uint32 _role_combat_difficulty_id = 28;</code>
-     * @return The roleCombatDifficultyId.
-     */
-    @java.lang.Override
-    public int getRoleCombatDifficultyId() {
-      return RoleCombatDifficultyId_;
-    }
-
-    public static final int TOWER_FLOOR_INDEX_FIELD_NUMBER = 19;
-    private int towerFloorIndex_ = 0;
-    /**
-     * <code>uint32 tower_floor_index = 19;</code>
-     * @return The towerFloorIndex.
-     */
-    @java.lang.Override
-    public int getTowerFloorIndex() {
-      return towerFloorIndex_;
-    }
-
-    public static final int _FRIENDSHIP_MAX_COUNT_FIELD_NUMBER = 34;
-    private int FriendshipMaxCount_ = 0;
-    /**
-     * <code>uint32 _friendship_max_count = 34;</code>
-     * @return The friendshipMaxCount.
-     */
-    @java.lang.Override
-    public int getFriendshipMaxCount() {
-      return FriendshipMaxCount_;
-    }
-
-    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 24;
-    private int friendEnterHomeOption_ = 0;
-    /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-     * @return The enum numeric value on the wire for friendEnterHomeOption.
-     */
-    @java.lang.Override public int getFriendEnterHomeOptionValue() {
-      return friendEnterHomeOption_;
-    }
-    /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-     * @return The friendEnterHomeOption.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
-      emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption result = emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.forNumber(friendEnterHomeOption_);
-      return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
-    }
-
-    public static final int WORLD_LEVEL_FIELD_NUMBER = 7;
-    private int worldLevel_ = 0;
-    /**
-     * <code>uint32 world_level = 7;</code>
-     * @return The worldLevel.
-     */
-    @java.lang.Override
-    public int getWorldLevel() {
-      return worldLevel_;
-    }
-
-    public static final int _TOWER_STAR_COUNT_FIELD_NUMBER = 35;
-    private int TowerStarCount_ = 0;
-    /**
-     * <code>uint32 _tower_star_count = 35;</code>
-     * @return The towerStarCount.
-     */
-    @java.lang.Override
-    public int getTowerStarCount() {
-      return TowerStarCount_;
-    }
-
     public static final int _LEY_LINE_CHALLENGE_LAST_SCHEDULE_ID_FIELD_NUMBER = 39;
     private int LeyLineChallengeLastScheduleId_ = 0;
     /**
@@ -1380,99 +1372,107 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return LeyLineChallengeLastScheduleId_;
     }
 
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 31;
-    private int platformType_ = 0;
+    public static final int LJAHOACOHGC_FIELD_NUMBER = 40;
+    private boolean lJAHOACOHGC_ = false;
     /**
-     * <code>.PlatformType platform_type = 31;</code>
-     * @return The enum numeric value on the wire for platformType.
-     */
-    @java.lang.Override public int getPlatformTypeValue() {
-      return platformType_;
-    }
-    /**
-     * <code>.PlatformType platform_type = 31;</code>
-     * @return The platformType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType() {
-      emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType result = emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.forNumber(platformType_);
-      return result == null ? emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.UNRECOGNIZED : result;
-    }
-
-    public static final int UID_FIELD_NUMBER = 1;
-    private int uid_ = 0;
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
+     * <code>bool LJAHOACOHGC = 40;</code>
+     * @return The lJAHOACOHGC.
      */
     @java.lang.Override
-    public int getUid() {
-      return uid_;
+    public boolean getLJAHOACOHGC() {
+      return lJAHOACOHGC_;
     }
 
-    public static final int LDKHOKLNEBP_FIELD_NUMBER = 42;
-    private boolean lDKHOKLNEBP_ = false;
+    public static final int NCJJONLDCOE_FIELD_NUMBER = 41;
+    private int nCJJONLDCOE_ = 0;
     /**
-     * <code>bool LDKHOKLNEBP = 42;</code>
-     * @return The lDKHOKLNEBP.
+     * <code>uint32 NCJJONLDCOE = 41;</code>
+     * @return The nCJJONLDCOE.
      */
     @java.lang.Override
-    public boolean getLDKHOKLNEBP() {
-      return lDKHOKLNEBP_;
+    public int getNCJJONLDCOE() {
+      return nCJJONLDCOE_;
     }
 
-    public static final int IS_FRIEND_FIELD_NUMBER = 11;
-    private boolean isFriend_ = false;
+    public static final int ADNLOELOIHA_FIELD_NUMBER = 42;
+    private boolean aDNLOELOIHA_ = false;
     /**
-     * <code>bool is_friend = 11;</code>
-     * @return The isFriend.
+     * <code>bool ADNLOELOIHA = 42;</code>
+     * @return The aDNLOELOIHA.
      */
     @java.lang.Override
-    public boolean getIsFriend() {
-      return isFriend_;
+    public boolean getADNLOELOIHA() {
+      return aDNLOELOIHA_;
     }
 
-    public static final int _IS_SHOW_CONSTELLATION_NUM_FIELD_NUMBER = 33;
-    private boolean IsShowConstellationNum_ = false;
+    public static final int MHNAJPOGEPB_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ =
+        emptyIntList();
+    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
+        emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> mHNAJPOGEPB_converter_ =
+            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
+                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>() {
+              public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType convert(int from) {
+                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType result = emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.forNumber(from);
+                return result == null ? emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.UNRECOGNIZED : result;
+              }
+            };
     /**
-     * <code>bool _is_show_constellation_num = 33;</code>
-     * @return The isShowConstellationNum.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return A list containing the mHNAJPOGEPB.
      */
     @java.lang.Override
-    public boolean getIsShowConstellationNum() {
-      return IsShowConstellationNum_;
+    public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList() {
+      return new com.google.protobuf.Internal.IntListAdapter<
+          emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(mHNAJPOGEPB_, mHNAJPOGEPB_converter_);
     }
-
-    public static final int LMBOLJGNPMP_FIELD_NUMBER = 40;
-    private boolean lMBOLJGNPMP_ = false;
     /**
-     * <code>bool LMBOLJGNPMP = 40;</code>
-     * @return The lMBOLJGNPMP.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return The count of mHNAJPOGEPB.
      */
     @java.lang.Override
-    public boolean getLMBOLJGNPMP() {
-      return lMBOLJGNPMP_;
+    public int getMHNAJPOGEPBCount() {
+      return mHNAJPOGEPB_.size();
     }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 4;
-    private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 4;</code>
-     * @return The avatarId.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @param index The index of the element to return.
+     * @return The mHNAJPOGEPB at the given index.
      */
     @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
+    public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index) {
+      return mHNAJPOGEPB_converter_.convert(mHNAJPOGEPB_.getInt(index));
     }
-
-    public static final int _ROLE_COMBAT_STAR_NUM_FIELD_NUMBER = 32;
-    private int RoleCombatStarNum_ = 0;
     /**
-     * <code>uint32 _role_combat_star_num = 32;</code>
-     * @return The roleCombatStarNum.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
      */
     @java.lang.Override
-    public int getRoleCombatStarNum() {
-      return RoleCombatStarNum_;
+    public java.util.List<java.lang.Integer>
+    getMHNAJPOGEPBValueList() {
+      return mHNAJPOGEPB_;
+    }
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
+     */
+    @java.lang.Override
+    public int getMHNAJPOGEPBValue(int index) {
+      return mHNAJPOGEPB_.getInt(index);
+    }
+    private int mHNAJPOGEPBMemoizedSerializedSize;
+
+    public static final int ACFFHLBBFMI_FIELD_NUMBER = 44;
+    private int aCFFHLBBFMI_ = 0;
+    /**
+     * <code>uint32 ACFFHLBBFMI = 44;</code>
+     * @return The aCFFHLBBFMI.
+     */
+    @java.lang.Override
+    public int getACFFHLBBFMI() {
+      return aCFFHLBBFMI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1615,24 +1615,24 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       if (LeyLineChallengeLastScheduleId_ != 0) {
         output.writeUInt32(39, LeyLineChallengeLastScheduleId_);
       }
-      if (lMBOLJGNPMP_ != false) {
-        output.writeBool(40, lMBOLJGNPMP_);
+      if (lJAHOACOHGC_ != false) {
+        output.writeBool(40, lJAHOACOHGC_);
       }
-      if (eBHKKOIGCAO_ != 0) {
-        output.writeUInt32(41, eBHKKOIGCAO_);
+      if (nCJJONLDCOE_ != 0) {
+        output.writeUInt32(41, nCJJONLDCOE_);
       }
-      if (lDKHOKLNEBP_ != false) {
-        output.writeBool(42, lDKHOKLNEBP_);
+      if (aDNLOELOIHA_ != false) {
+        output.writeBool(42, aDNLOELOIHA_);
       }
-      if (getBJDNNEJJPOLList().size() > 0) {
+      if (getMHNAJPOGEPBList().size() > 0) {
         output.writeUInt32NoTag(346);
-        output.writeUInt32NoTag(bJDNNEJJPOLMemoizedSerializedSize);
+        output.writeUInt32NoTag(mHNAJPOGEPBMemoizedSerializedSize);
       }
-      for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
-        output.writeEnumNoTag(bJDNNEJJPOL_.getInt(i));
+      for (int i = 0; i < mHNAJPOGEPB_.size(); i++) {
+        output.writeEnumNoTag(mHNAJPOGEPB_.getInt(i));
       }
-      if (oMGDPJCAAAI_ != 0) {
-        output.writeUInt32(44, oMGDPJCAAAI_);
+      if (aCFFHLBBFMI_ != 0) {
+        output.writeUInt32(44, aCFFHLBBFMI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1816,33 +1816,33 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(39, LeyLineChallengeLastScheduleId_);
       }
-      if (lMBOLJGNPMP_ != false) {
+      if (lJAHOACOHGC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(40, lMBOLJGNPMP_);
+          .computeBoolSize(40, lJAHOACOHGC_);
       }
-      if (eBHKKOIGCAO_ != 0) {
+      if (nCJJONLDCOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(41, eBHKKOIGCAO_);
+          .computeUInt32Size(41, nCJJONLDCOE_);
       }
-      if (lDKHOKLNEBP_ != false) {
+      if (aDNLOELOIHA_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(42, lDKHOKLNEBP_);
+          .computeBoolSize(42, aDNLOELOIHA_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
+        for (int i = 0; i < mHNAJPOGEPB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeEnumSizeNoTag(bJDNNEJJPOL_.getInt(i));
+            .computeEnumSizeNoTag(mHNAJPOGEPB_.getInt(i));
         }
         size += dataSize;
-        if (!getBJDNNEJJPOLList().isEmpty()) {  size += 2;
+        if (!getMHNAJPOGEPBList().isEmpty()) {  size += 2;
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
-        }bJDNNEJJPOLMemoizedSerializedSize = dataSize;
+        }mHNAJPOGEPBMemoizedSerializedSize = dataSize;
       }
-      if (oMGDPJCAAAI_ != 0) {
+      if (aCFFHLBBFMI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(44, oMGDPJCAAAI_);
+          .computeUInt32Size(44, aCFFHLBBFMI_);
       }
       return size;
     }
@@ -1869,95 +1869,95 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail other = (emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail) obj;
 
-      if (!getIpCode()
-          .equals(other.getIpCode())) return false;
-      if (!getSignature()
-          .equals(other.getSignature())) return false;
-      if (!getXuid()
-          .equals(other.getXuid())) return false;
-      if (!getReservedListList()
-          .equals(other.getReservedListList())) return false;
-      if (!getRemarkName()
-          .equals(other.getRemarkName())) return false;
-      if (!getXboxGamertag()
-          .equals(other.getXboxGamertag())) return false;
+      if (getUid()
+          != other.getUid()) return false;
       if (!getNickname()
           .equals(other.getNickname())) return false;
-      if (!getShowAvatarInfoListList()
-          .equals(other.getShowAvatarInfoListList())) return false;
-      if (!getOnlineId()
-          .equals(other.getOnlineId())) return false;
-      if (!getShowNameCardIdListList()
-          .equals(other.getShowNameCardIdListList())) return false;
-      if (!bJDNNEJJPOL_.equals(other.bJDNNEJJPOL_)) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
+      if (!getSignature()
+          .equals(other.getSignature())) return false;
       if (hasBirthday() != other.hasBirthday()) return false;
       if (hasBirthday()) {
         if (!getBirthday()
             .equals(other.getBirthday())) return false;
       }
+      if (getWorldLevel()
+          != other.getWorldLevel()) return false;
+      if (!getReservedListList()
+          .equals(other.getReservedListList())) return false;
+      if (onlineState_ != other.onlineState_) return false;
+      if (getParam()
+          != other.getParam()) return false;
+      if (getIsFriend()
+          != other.getIsFriend()) return false;
+      if (getIsMpModeAvailable()
+          != other.getIsMpModeAvailable()) return false;
+      if (!getOnlineId()
+          .equals(other.getOnlineId())) return false;
+      if (getNameCardId()
+          != other.getNameCardId()) return false;
+      if (getIsInBlacklist()
+          != other.getIsInBlacklist()) return false;
+      if (getIsChatNoDisturb()
+          != other.getIsChatNoDisturb()) return false;
+      if (!getRemarkName()
+          .equals(other.getRemarkName())) return false;
+      if (getFinishAchievementNum()
+          != other.getFinishAchievementNum()) return false;
+      if (getTowerFloorIndex()
+          != other.getTowerFloorIndex()) return false;
+      if (getTowerLevelIndex()
+          != other.getTowerLevelIndex()) return false;
+      if (getIsShowAvatar()
+          != other.getIsShowAvatar()) return false;
+      if (!getShowAvatarInfoListList()
+          .equals(other.getShowAvatarInfoListList())) return false;
+      if (!getShowNameCardIdListList()
+          .equals(other.getShowNameCardIdListList())) return false;
+      if (friendEnterHomeOption_ != other.friendEnterHomeOption_) return false;
       if (hasProfilePicture() != other.hasProfilePicture()) return false;
       if (hasProfilePicture()) {
         if (!getProfilePicture()
             .equals(other.getProfilePicture())) return false;
       }
-      if (getFinishAchievementNum()
-          != other.getFinishAchievementNum()) return false;
-      if (getOMGDPJCAAAI()
-          != other.getOMGDPJCAAAI()) return false;
-      if (getIsChatNoDisturb()
-          != other.getIsChatNoDisturb()) return false;
-      if (getIsInBlacklist()
-          != other.getIsInBlacklist()) return false;
-      if (getIsShowAvatar()
-          != other.getIsShowAvatar()) return false;
-      if (getIsMpModeAvailable()
-          != other.getIsMpModeAvailable()) return false;
-      if (dataVersion_ != other.dataVersion_) return false;
-      if (getEBHKKOIGCAO()
-          != other.getEBHKKOIGCAO()) return false;
-      if (getLeyLineChallengeLastBestTime()
-          != other.getLeyLineChallengeLastBestTime()) return false;
+      if (!getIpCode()
+          .equals(other.getIpCode())) return false;
       if (getRoleCombatRound()
           != other.getRoleCombatRound()) return false;
-      if (getNameCardId()
-          != other.getNameCardId()) return false;
-      if (onlineState_ != other.onlineState_) return false;
-      if (getLevel()
-          != other.getLevel()) return false;
-      if (getParam()
-          != other.getParam()) return false;
-      if (getTowerLevelIndex()
-          != other.getTowerLevelIndex()) return false;
-      if (getLeyLineChallengeLastDifficulty()
-          != other.getLeyLineChallengeLastDifficulty()) return false;
       if (getRoleCombatDifficultyId()
           != other.getRoleCombatDifficultyId()) return false;
-      if (getTowerFloorIndex()
-          != other.getTowerFloorIndex()) return false;
-      if (getFriendshipMaxCount()
-          != other.getFriendshipMaxCount()) return false;
-      if (friendEnterHomeOption_ != other.friendEnterHomeOption_) return false;
-      if (getWorldLevel()
-          != other.getWorldLevel()) return false;
-      if (getTowerStarCount()
-          != other.getTowerStarCount()) return false;
-      if (getLeyLineChallengeLastScheduleId()
-          != other.getLeyLineChallengeLastScheduleId()) return false;
+      if (!getXboxGamertag()
+          .equals(other.getXboxGamertag())) return false;
+      if (!getXuid()
+          .equals(other.getXuid())) return false;
       if (platformType_ != other.platformType_) return false;
-      if (getUid()
-          != other.getUid()) return false;
-      if (getLDKHOKLNEBP()
-          != other.getLDKHOKLNEBP()) return false;
-      if (getIsFriend()
-          != other.getIsFriend()) return false;
-      if (getIsShowConstellationNum()
-          != other.getIsShowConstellationNum()) return false;
-      if (getLMBOLJGNPMP()
-          != other.getLMBOLJGNPMP()) return false;
-      if (getAvatarId()
-          != other.getAvatarId()) return false;
       if (getRoleCombatStarNum()
           != other.getRoleCombatStarNum()) return false;
+      if (getIsShowConstellationNum()
+          != other.getIsShowConstellationNum()) return false;
+      if (getFriendshipMaxCount()
+          != other.getFriendshipMaxCount()) return false;
+      if (getTowerStarCount()
+          != other.getTowerStarCount()) return false;
+      if (dataVersion_ != other.dataVersion_) return false;
+      if (getLeyLineChallengeLastDifficulty()
+          != other.getLeyLineChallengeLastDifficulty()) return false;
+      if (getLeyLineChallengeLastBestTime()
+          != other.getLeyLineChallengeLastBestTime()) return false;
+      if (getLeyLineChallengeLastScheduleId()
+          != other.getLeyLineChallengeLastScheduleId()) return false;
+      if (getLJAHOACOHGC()
+          != other.getLJAHOACOHGC()) return false;
+      if (getNCJJONLDCOE()
+          != other.getNCJJONLDCOE()) return false;
+      if (getADNLOELOIHA()
+          != other.getADNLOELOIHA()) return false;
+      if (!mHNAJPOGEPB_.equals(other.mHNAJPOGEPB_)) return false;
+      if (getACFFHLBBFMI()
+          != other.getACFFHLBBFMI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1969,114 +1969,114 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IP_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getIpCode().hashCode();
-      hash = (37 * hash) + SIGNATURE_FIELD_NUMBER;
-      hash = (53 * hash) + getSignature().hashCode();
-      hash = (37 * hash) + _XUID_FIELD_NUMBER;
-      hash = (53 * hash) + getXuid().hashCode();
-      if (getReservedListCount() > 0) {
-        hash = (37 * hash) + RESERVED_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getReservedListList().hashCode();
-      }
-      hash = (37 * hash) + REMARK_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getRemarkName().hashCode();
-      hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
-      hash = (53 * hash) + getXboxGamertag().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
       hash = (53 * hash) + getNickname().hashCode();
-      if (getShowAvatarInfoListCount() > 0) {
-        hash = (37 * hash) + SHOW_AVATAR_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getShowAvatarInfoListList().hashCode();
-      }
-      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOnlineId().hashCode();
-      if (getShowNameCardIdListCount() > 0) {
-        hash = (37 * hash) + SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getShowNameCardIdListList().hashCode();
-      }
-      if (getBJDNNEJJPOLCount() > 0) {
-        hash = (37 * hash) + BJDNNEJJPOL_FIELD_NUMBER;
-        hash = (53 * hash) + bJDNNEJJPOL_.hashCode();
-      }
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + SIGNATURE_FIELD_NUMBER;
+      hash = (53 * hash) + getSignature().hashCode();
       if (hasBirthday()) {
         hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
         hash = (53 * hash) + getBirthday().hashCode();
       }
+      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getWorldLevel();
+      if (getReservedListCount() > 0) {
+        hash = (37 * hash) + RESERVED_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getReservedListList().hashCode();
+      }
+      hash = (37 * hash) + ONLINE_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + onlineState_;
+      hash = (37 * hash) + PARAM_FIELD_NUMBER;
+      hash = (53 * hash) + getParam();
+      hash = (37 * hash) + IS_FRIEND_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFriend());
+      hash = (37 * hash) + IS_MP_MODE_AVAILABLE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsMpModeAvailable());
+      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOnlineId().hashCode();
+      hash = (37 * hash) + NAME_CARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getNameCardId();
+      hash = (37 * hash) + IS_IN_BLACKLIST_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsInBlacklist());
+      hash = (37 * hash) + IS_CHAT_NO_DISTURB_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsChatNoDisturb());
+      hash = (37 * hash) + REMARK_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRemarkName().hashCode();
+      hash = (37 * hash) + FINISH_ACHIEVEMENT_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getFinishAchievementNum();
+      hash = (37 * hash) + TOWER_FLOOR_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getTowerFloorIndex();
+      hash = (37 * hash) + TOWER_LEVEL_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getTowerLevelIndex();
+      hash = (37 * hash) + IS_SHOW_AVATAR_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsShowAvatar());
+      if (getShowAvatarInfoListCount() > 0) {
+        hash = (37 * hash) + SHOW_AVATAR_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getShowAvatarInfoListList().hashCode();
+      }
+      if (getShowNameCardIdListCount() > 0) {
+        hash = (37 * hash) + SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getShowNameCardIdListList().hashCode();
+      }
+      hash = (37 * hash) + FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER;
+      hash = (53 * hash) + friendEnterHomeOption_;
       if (hasProfilePicture()) {
         hash = (37 * hash) + PROFILE_PICTURE_FIELD_NUMBER;
         hash = (53 * hash) + getProfilePicture().hashCode();
       }
-      hash = (37 * hash) + FINISH_ACHIEVEMENT_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getFinishAchievementNum();
-      hash = (37 * hash) + OMGDPJCAAAI_FIELD_NUMBER;
-      hash = (53 * hash) + getOMGDPJCAAAI();
-      hash = (37 * hash) + IS_CHAT_NO_DISTURB_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsChatNoDisturb());
-      hash = (37 * hash) + IS_IN_BLACKLIST_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInBlacklist());
-      hash = (37 * hash) + IS_SHOW_AVATAR_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsShowAvatar());
-      hash = (37 * hash) + IS_MP_MODE_AVAILABLE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsMpModeAvailable());
-      hash = (37 * hash) + DATA_VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + dataVersion_;
-      hash = (37 * hash) + EBHKKOIGCAO_FIELD_NUMBER;
-      hash = (53 * hash) + getEBHKKOIGCAO();
-      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_BEST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getLeyLineChallengeLastBestTime();
+      hash = (37 * hash) + IP_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getIpCode().hashCode();
       hash = (37 * hash) + _ROLE_COMBAT_ROUND_FIELD_NUMBER;
       hash = (53 * hash) + getRoleCombatRound();
-      hash = (37 * hash) + NAME_CARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getNameCardId();
-      hash = (37 * hash) + ONLINE_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + onlineState_;
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-      hash = (37 * hash) + PARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getParam();
-      hash = (37 * hash) + TOWER_LEVEL_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getTowerLevelIndex();
-      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getLeyLineChallengeLastDifficulty();
       hash = (37 * hash) + _ROLE_COMBAT_DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRoleCombatDifficultyId();
-      hash = (37 * hash) + TOWER_FLOOR_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getTowerFloorIndex();
-      hash = (37 * hash) + _FRIENDSHIP_MAX_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getFriendshipMaxCount();
-      hash = (37 * hash) + FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER;
-      hash = (53 * hash) + friendEnterHomeOption_;
-      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getWorldLevel();
-      hash = (37 * hash) + _TOWER_STAR_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getTowerStarCount();
-      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_SCHEDULE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLeyLineChallengeLastScheduleId();
+      hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
+      hash = (53 * hash) + getXboxGamertag().hashCode();
+      hash = (37 * hash) + _XUID_FIELD_NUMBER;
+      hash = (53 * hash) + getXuid().hashCode();
       hash = (37 * hash) + PLATFORM_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + platformType_;
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
-      hash = (37 * hash) + LDKHOKLNEBP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLDKHOKLNEBP());
-      hash = (37 * hash) + IS_FRIEND_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFriend());
+      hash = (37 * hash) + _ROLE_COMBAT_STAR_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getRoleCombatStarNum();
       hash = (37 * hash) + _IS_SHOW_CONSTELLATION_NUM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsShowConstellationNum());
-      hash = (37 * hash) + LMBOLJGNPMP_FIELD_NUMBER;
+      hash = (37 * hash) + _FRIENDSHIP_MAX_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getFriendshipMaxCount();
+      hash = (37 * hash) + _TOWER_STAR_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getTowerStarCount();
+      hash = (37 * hash) + DATA_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + dataVersion_;
+      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getLeyLineChallengeLastDifficulty();
+      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_BEST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getLeyLineChallengeLastBestTime();
+      hash = (37 * hash) + _LEY_LINE_CHALLENGE_LAST_SCHEDULE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLeyLineChallengeLastScheduleId();
+      hash = (37 * hash) + LJAHOACOHGC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLMBOLJGNPMP());
-      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarId();
-      hash = (37 * hash) + _ROLE_COMBAT_STAR_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getRoleCombatStarNum();
+          getLJAHOACOHGC());
+      hash = (37 * hash) + NCJJONLDCOE_FIELD_NUMBER;
+      hash = (53 * hash) + getNCJJONLDCOE();
+      hash = (37 * hash) + ADNLOELOIHA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getADNLOELOIHA());
+      if (getMHNAJPOGEPBCount() > 0) {
+        hash = (37 * hash) + MHNAJPOGEPB_FIELD_NUMBER;
+        hash = (53 * hash) + mHNAJPOGEPB_.hashCode();
+      }
+      hash = (37 * hash) + ACFFHLBBFMI_FIELD_NUMBER;
+      hash = (53 * hash) + getACFFHLBBFMI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2207,8 +2207,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetShowAvatarInfoListFieldBuilder();
           internalGetBirthdayFieldBuilder();
+          internalGetShowAvatarInfoListFieldBuilder();
           internalGetProfilePictureFieldBuilder();
         }
       }
@@ -2217,64 +2217,64 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
-        ipCode_ = "";
-        signature_ = "";
-        Xuid_ = "";
-        reservedList_ = emptyIntList();
-        remarkName_ = "";
-        XboxGamertag_ = "";
+        uid_ = 0;
         nickname_ = "";
+        level_ = 0;
+        avatarId_ = 0;
+        signature_ = "";
+        birthday_ = null;
+        if (birthdayBuilder_ != null) {
+          birthdayBuilder_.dispose();
+          birthdayBuilder_ = null;
+        }
+        worldLevel_ = 0;
+        reservedList_ = emptyIntList();
+        onlineState_ = 0;
+        param_ = 0;
+        isFriend_ = false;
+        isMpModeAvailable_ = false;
+        onlineId_ = "";
+        nameCardId_ = 0;
+        isInBlacklist_ = false;
+        isChatNoDisturb_ = false;
+        remarkName_ = "";
+        finishAchievementNum_ = 0;
+        towerFloorIndex_ = 0;
+        towerLevelIndex_ = 0;
+        isShowAvatar_ = false;
         if (showAvatarInfoListBuilder_ == null) {
           showAvatarInfoList_ = java.util.Collections.emptyList();
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onlineId_ = "";
+        bitField0_ = (bitField0_ & ~0x00200000);
         showNameCardIdList_ = emptyIntList();
-        bJDNNEJJPOL_ = emptyIntList();
-        birthday_ = null;
-        if (birthdayBuilder_ != null) {
-          birthdayBuilder_.dispose();
-          birthdayBuilder_ = null;
-        }
+        friendEnterHomeOption_ = 0;
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
           profilePictureBuilder_ = null;
         }
-        finishAchievementNum_ = 0;
-        oMGDPJCAAAI_ = 0;
-        isChatNoDisturb_ = false;
-        isInBlacklist_ = false;
-        isShowAvatar_ = false;
-        isMpModeAvailable_ = false;
-        dataVersion_ = 0;
-        eBHKKOIGCAO_ = 0;
-        LeyLineChallengeLastBestTime_ = 0;
+        ipCode_ = "";
         RoleCombatRound_ = 0;
-        nameCardId_ = 0;
-        onlineState_ = 0;
-        level_ = 0;
-        param_ = 0;
-        towerLevelIndex_ = 0;
-        LeyLineChallengeLastDifficulty_ = 0;
         RoleCombatDifficultyId_ = 0;
-        towerFloorIndex_ = 0;
-        FriendshipMaxCount_ = 0;
-        friendEnterHomeOption_ = 0;
-        worldLevel_ = 0;
-        TowerStarCount_ = 0;
-        LeyLineChallengeLastScheduleId_ = 0;
+        XboxGamertag_ = "";
+        Xuid_ = "";
         platformType_ = 0;
-        uid_ = 0;
-        lDKHOKLNEBP_ = false;
-        isFriend_ = false;
-        IsShowConstellationNum_ = false;
-        lMBOLJGNPMP_ = false;
-        avatarId_ = 0;
         RoleCombatStarNum_ = 0;
+        IsShowConstellationNum_ = false;
+        FriendshipMaxCount_ = 0;
+        TowerStarCount_ = 0;
+        dataVersion_ = 0;
+        LeyLineChallengeLastDifficulty_ = 0;
+        LeyLineChallengeLastBestTime_ = 0;
+        LeyLineChallengeLastScheduleId_ = 0;
+        lJAHOACOHGC_ = false;
+        nCJJONLDCOE_ = 0;
+        aDNLOELOIHA_ = false;
+        mHNAJPOGEPB_ = emptyIntList();
+        aCFFHLBBFMI_ = 0;
         return this;
       }
 
@@ -2310,9 +2310,9 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail result) {
         if (showAvatarInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0)) {
+          if (((bitField0_ & 0x00200000) != 0)) {
             showAvatarInfoList_ = java.util.Collections.unmodifiableList(showAvatarInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000080);
+            bitField0_ = (bitField0_ & ~0x00200000);
           }
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
@@ -2323,107 +2323,106 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ipCode_ = ipCode_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.signature_ = signature_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.Xuid_ = Xuid_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          reservedList_.makeImmutable();
-          result.reservedList_ = reservedList_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.remarkName_ = remarkName_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.XboxGamertag_ = XboxGamertag_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.nickname_ = nickname_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.onlineId_ = onlineId_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.level_ = level_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          showNameCardIdList_.makeImmutable();
-          result.showNameCardIdList_ = showNameCardIdList_;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.avatarId_ = avatarId_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          bJDNNEJJPOL_.makeImmutable();
-          result.bJDNNEJJPOL_ = bJDNNEJJPOL_;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.signature_ = signature_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000800) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.birthday_ = birthdayBuilder_ == null
               ? birthday_
               : birthdayBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.worldLevel_ = worldLevel_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          reservedList_.makeImmutable();
+          result.reservedList_ = reservedList_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.onlineState_ = onlineState_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.param_ = param_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.isFriend_ = isFriend_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.isMpModeAvailable_ = isMpModeAvailable_;
+        }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.profilePicture_ = profilePictureBuilder_ == null
-              ? profilePicture_
-              : profilePictureBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          result.onlineId_ = onlineId_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.finishAchievementNum_ = finishAchievementNum_;
+          result.nameCardId_ = nameCardId_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.oMGDPJCAAAI_ = oMGDPJCAAAI_;
+          result.isInBlacklist_ = isInBlacklist_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
           result.isChatNoDisturb_ = isChatNoDisturb_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.isInBlacklist_ = isInBlacklist_;
+          result.remarkName_ = remarkName_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.isShowAvatar_ = isShowAvatar_;
+          result.finishAchievementNum_ = finishAchievementNum_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.isMpModeAvailable_ = isMpModeAvailable_;
-        }
-        if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.dataVersion_ = dataVersion_;
-        }
-        if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.eBHKKOIGCAO_ = eBHKKOIGCAO_;
-        }
-        if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.LeyLineChallengeLastBestTime_ = LeyLineChallengeLastBestTime_;
-        }
-        if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.RoleCombatRound_ = RoleCombatRound_;
-        }
-        if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.nameCardId_ = nameCardId_;
-        }
-        if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.onlineState_ = onlineState_;
-        }
-        if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.level_ = level_;
-        }
-        if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.param_ = param_;
-        }
-        if (((from_bitField0_ & 0x08000000) != 0)) {
-          result.towerLevelIndex_ = towerLevelIndex_;
-        }
-        if (((from_bitField0_ & 0x10000000) != 0)) {
-          result.LeyLineChallengeLastDifficulty_ = LeyLineChallengeLastDifficulty_;
-        }
-        if (((from_bitField0_ & 0x20000000) != 0)) {
-          result.RoleCombatDifficultyId_ = RoleCombatDifficultyId_;
-        }
-        if (((from_bitField0_ & 0x40000000) != 0)) {
           result.towerFloorIndex_ = towerFloorIndex_;
         }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.towerLevelIndex_ = towerLevelIndex_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.isShowAvatar_ = isShowAvatar_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          showNameCardIdList_.makeImmutable();
+          result.showNameCardIdList_ = showNameCardIdList_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.friendEnterHomeOption_ = friendEnterHomeOption_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.profilePicture_ = profilePictureBuilder_ == null
+              ? profilePicture_
+              : profilePictureBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.ipCode_ = ipCode_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.RoleCombatRound_ = RoleCombatRound_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.RoleCombatDifficultyId_ = RoleCombatDifficultyId_;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          result.XboxGamertag_ = XboxGamertag_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          result.Xuid_ = Xuid_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          result.platformType_ = platformType_;
+        }
         if (((from_bitField0_ & 0x80000000) != 0)) {
-          result.FriendshipMaxCount_ = FriendshipMaxCount_;
+          result.RoleCombatStarNum_ = RoleCombatStarNum_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -2431,40 +2430,41 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial1(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail result) {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
-          result.friendEnterHomeOption_ = friendEnterHomeOption_;
+          result.IsShowConstellationNum_ = IsShowConstellationNum_;
         }
         if (((from_bitField1_ & 0x00000002) != 0)) {
-          result.worldLevel_ = worldLevel_;
+          result.FriendshipMaxCount_ = FriendshipMaxCount_;
         }
         if (((from_bitField1_ & 0x00000004) != 0)) {
           result.TowerStarCount_ = TowerStarCount_;
         }
         if (((from_bitField1_ & 0x00000008) != 0)) {
-          result.LeyLineChallengeLastScheduleId_ = LeyLineChallengeLastScheduleId_;
+          result.dataVersion_ = dataVersion_;
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {
-          result.platformType_ = platformType_;
+          result.LeyLineChallengeLastDifficulty_ = LeyLineChallengeLastDifficulty_;
         }
         if (((from_bitField1_ & 0x00000020) != 0)) {
-          result.uid_ = uid_;
+          result.LeyLineChallengeLastBestTime_ = LeyLineChallengeLastBestTime_;
         }
         if (((from_bitField1_ & 0x00000040) != 0)) {
-          result.lDKHOKLNEBP_ = lDKHOKLNEBP_;
+          result.LeyLineChallengeLastScheduleId_ = LeyLineChallengeLastScheduleId_;
         }
         if (((from_bitField1_ & 0x00000080) != 0)) {
-          result.isFriend_ = isFriend_;
+          result.lJAHOACOHGC_ = lJAHOACOHGC_;
         }
         if (((from_bitField1_ & 0x00000100) != 0)) {
-          result.IsShowConstellationNum_ = IsShowConstellationNum_;
+          result.nCJJONLDCOE_ = nCJJONLDCOE_;
         }
         if (((from_bitField1_ & 0x00000200) != 0)) {
-          result.lMBOLJGNPMP_ = lMBOLJGNPMP_;
+          result.aDNLOELOIHA_ = aDNLOELOIHA_;
         }
         if (((from_bitField1_ & 0x00000400) != 0)) {
-          result.avatarId_ = avatarId_;
+          mHNAJPOGEPB_.makeImmutable();
+          result.mHNAJPOGEPB_ = mHNAJPOGEPB_;
         }
         if (((from_bitField1_ & 0x00000800) != 0)) {
-          result.RoleCombatStarNum_ = RoleCombatStarNum_;
+          result.aCFFHLBBFMI_ = aCFFHLBBFMI_;
         }
       }
 
@@ -2480,52 +2480,90 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail other) {
         if (other == emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.getDefaultInstance()) return this;
-        if (!other.getIpCode().isEmpty()) {
-          ipCode_ = other.ipCode_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
         }
-        if (!other.getSignature().isEmpty()) {
-          signature_ = other.signature_;
+        if (!other.getNickname().isEmpty()) {
+          nickname_ = other.nickname_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getXuid().isEmpty()) {
-          Xuid_ = other.Xuid_;
-          bitField0_ |= 0x00000004;
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
+        if (other.getAvatarId() != 0) {
+          setAvatarId(other.getAvatarId());
+        }
+        if (!other.getSignature().isEmpty()) {
+          signature_ = other.signature_;
+          bitField0_ |= 0x00000010;
           onChanged();
+        }
+        if (other.hasBirthday()) {
+          mergeBirthday(other.getBirthday());
+        }
+        if (other.getWorldLevel() != 0) {
+          setWorldLevel(other.getWorldLevel());
         }
         if (!other.reservedList_.isEmpty()) {
           if (reservedList_.isEmpty()) {
             reservedList_ = other.reservedList_;
             reservedList_.makeImmutable();
-            bitField0_ |= 0x00000008;
+            bitField0_ |= 0x00000080;
           } else {
             ensureReservedListIsMutable();
             reservedList_.addAll(other.reservedList_);
           }
           onChanged();
         }
+        if (other.onlineState_ != 0) {
+          setOnlineStateValue(other.getOnlineStateValue());
+        }
+        if (other.getParam() != 0) {
+          setParam(other.getParam());
+        }
+        if (other.getIsFriend() != false) {
+          setIsFriend(other.getIsFriend());
+        }
+        if (other.getIsMpModeAvailable() != false) {
+          setIsMpModeAvailable(other.getIsMpModeAvailable());
+        }
+        if (!other.getOnlineId().isEmpty()) {
+          onlineId_ = other.onlineId_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (other.getNameCardId() != 0) {
+          setNameCardId(other.getNameCardId());
+        }
+        if (other.getIsInBlacklist() != false) {
+          setIsInBlacklist(other.getIsInBlacklist());
+        }
+        if (other.getIsChatNoDisturb() != false) {
+          setIsChatNoDisturb(other.getIsChatNoDisturb());
+        }
         if (!other.getRemarkName().isEmpty()) {
           remarkName_ = other.remarkName_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00010000;
           onChanged();
         }
-        if (!other.getXboxGamertag().isEmpty()) {
-          XboxGamertag_ = other.XboxGamertag_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getFinishAchievementNum() != 0) {
+          setFinishAchievementNum(other.getFinishAchievementNum());
         }
-        if (!other.getNickname().isEmpty()) {
-          nickname_ = other.nickname_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getTowerFloorIndex() != 0) {
+          setTowerFloorIndex(other.getTowerFloorIndex());
+        }
+        if (other.getTowerLevelIndex() != 0) {
+          setTowerLevelIndex(other.getTowerLevelIndex());
+        }
+        if (other.getIsShowAvatar() != false) {
+          setIsShowAvatar(other.getIsShowAvatar());
         }
         if (showAvatarInfoListBuilder_ == null) {
           if (!other.showAvatarInfoList_.isEmpty()) {
             if (showAvatarInfoList_.isEmpty()) {
               showAvatarInfoList_ = other.showAvatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000080);
+              bitField0_ = (bitField0_ & ~0x00200000);
             } else {
               ensureShowAvatarInfoListIsMutable();
               showAvatarInfoList_.addAll(other.showAvatarInfoList_);
@@ -2538,7 +2576,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
               showAvatarInfoListBuilder_.dispose();
               showAvatarInfoListBuilder_ = null;
               showAvatarInfoList_ = other.showAvatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000080);
+              bitField0_ = (bitField0_ & ~0x00200000);
               showAvatarInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetShowAvatarInfoListFieldBuilder() : null;
@@ -2547,131 +2585,93 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
             }
           }
         }
-        if (!other.getOnlineId().isEmpty()) {
-          onlineId_ = other.onlineId_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
         if (!other.showNameCardIdList_.isEmpty()) {
           if (showNameCardIdList_.isEmpty()) {
             showNameCardIdList_ = other.showNameCardIdList_;
             showNameCardIdList_.makeImmutable();
-            bitField0_ |= 0x00000200;
+            bitField0_ |= 0x00400000;
           } else {
             ensureShowNameCardIdListIsMutable();
             showNameCardIdList_.addAll(other.showNameCardIdList_);
           }
           onChanged();
         }
-        if (!other.bJDNNEJJPOL_.isEmpty()) {
-          if (bJDNNEJJPOL_.isEmpty()) {
-            bJDNNEJJPOL_ = other.bJDNNEJJPOL_;
-            bJDNNEJJPOL_.makeImmutable();
-            bitField0_ |= 0x00000400;
-          } else {
-            ensureBJDNNEJJPOLIsMutable();
-            bJDNNEJJPOL_.addAll(other.bJDNNEJJPOL_);
-          }
-          onChanged();
-        }
-        if (other.hasBirthday()) {
-          mergeBirthday(other.getBirthday());
+        if (other.friendEnterHomeOption_ != 0) {
+          setFriendEnterHomeOptionValue(other.getFriendEnterHomeOptionValue());
         }
         if (other.hasProfilePicture()) {
           mergeProfilePicture(other.getProfilePicture());
         }
-        if (other.getFinishAchievementNum() != 0) {
-          setFinishAchievementNum(other.getFinishAchievementNum());
-        }
-        if (other.getOMGDPJCAAAI() != 0) {
-          setOMGDPJCAAAI(other.getOMGDPJCAAAI());
-        }
-        if (other.getIsChatNoDisturb() != false) {
-          setIsChatNoDisturb(other.getIsChatNoDisturb());
-        }
-        if (other.getIsInBlacklist() != false) {
-          setIsInBlacklist(other.getIsInBlacklist());
-        }
-        if (other.getIsShowAvatar() != false) {
-          setIsShowAvatar(other.getIsShowAvatar());
-        }
-        if (other.getIsMpModeAvailable() != false) {
-          setIsMpModeAvailable(other.getIsMpModeAvailable());
-        }
-        if (other.dataVersion_ != 0) {
-          setDataVersionValue(other.getDataVersionValue());
-        }
-        if (other.getEBHKKOIGCAO() != 0) {
-          setEBHKKOIGCAO(other.getEBHKKOIGCAO());
-        }
-        if (other.getLeyLineChallengeLastBestTime() != 0) {
-          setLeyLineChallengeLastBestTime(other.getLeyLineChallengeLastBestTime());
+        if (!other.getIpCode().isEmpty()) {
+          ipCode_ = other.ipCode_;
+          bitField0_ |= 0x02000000;
+          onChanged();
         }
         if (other.getRoleCombatRound() != 0) {
           setRoleCombatRound(other.getRoleCombatRound());
         }
-        if (other.getNameCardId() != 0) {
-          setNameCardId(other.getNameCardId());
-        }
-        if (other.onlineState_ != 0) {
-          setOnlineStateValue(other.getOnlineStateValue());
-        }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
-        if (other.getParam() != 0) {
-          setParam(other.getParam());
-        }
-        if (other.getTowerLevelIndex() != 0) {
-          setTowerLevelIndex(other.getTowerLevelIndex());
-        }
-        if (other.getLeyLineChallengeLastDifficulty() != 0) {
-          setLeyLineChallengeLastDifficulty(other.getLeyLineChallengeLastDifficulty());
-        }
         if (other.getRoleCombatDifficultyId() != 0) {
           setRoleCombatDifficultyId(other.getRoleCombatDifficultyId());
         }
-        if (other.getTowerFloorIndex() != 0) {
-          setTowerFloorIndex(other.getTowerFloorIndex());
+        if (!other.getXboxGamertag().isEmpty()) {
+          XboxGamertag_ = other.XboxGamertag_;
+          bitField0_ |= 0x10000000;
+          onChanged();
         }
-        if (other.getFriendshipMaxCount() != 0) {
-          setFriendshipMaxCount(other.getFriendshipMaxCount());
-        }
-        if (other.friendEnterHomeOption_ != 0) {
-          setFriendEnterHomeOptionValue(other.getFriendEnterHomeOptionValue());
-        }
-        if (other.getWorldLevel() != 0) {
-          setWorldLevel(other.getWorldLevel());
-        }
-        if (other.getTowerStarCount() != 0) {
-          setTowerStarCount(other.getTowerStarCount());
-        }
-        if (other.getLeyLineChallengeLastScheduleId() != 0) {
-          setLeyLineChallengeLastScheduleId(other.getLeyLineChallengeLastScheduleId());
+        if (!other.getXuid().isEmpty()) {
+          Xuid_ = other.Xuid_;
+          bitField0_ |= 0x20000000;
+          onChanged();
         }
         if (other.platformType_ != 0) {
           setPlatformTypeValue(other.getPlatformTypeValue());
         }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
-        }
-        if (other.getLDKHOKLNEBP() != false) {
-          setLDKHOKLNEBP(other.getLDKHOKLNEBP());
-        }
-        if (other.getIsFriend() != false) {
-          setIsFriend(other.getIsFriend());
+        if (other.getRoleCombatStarNum() != 0) {
+          setRoleCombatStarNum(other.getRoleCombatStarNum());
         }
         if (other.getIsShowConstellationNum() != false) {
           setIsShowConstellationNum(other.getIsShowConstellationNum());
         }
-        if (other.getLMBOLJGNPMP() != false) {
-          setLMBOLJGNPMP(other.getLMBOLJGNPMP());
+        if (other.getFriendshipMaxCount() != 0) {
+          setFriendshipMaxCount(other.getFriendshipMaxCount());
         }
-        if (other.getAvatarId() != 0) {
-          setAvatarId(other.getAvatarId());
+        if (other.getTowerStarCount() != 0) {
+          setTowerStarCount(other.getTowerStarCount());
         }
-        if (other.getRoleCombatStarNum() != 0) {
-          setRoleCombatStarNum(other.getRoleCombatStarNum());
+        if (other.dataVersion_ != 0) {
+          setDataVersionValue(other.getDataVersionValue());
+        }
+        if (other.getLeyLineChallengeLastDifficulty() != 0) {
+          setLeyLineChallengeLastDifficulty(other.getLeyLineChallengeLastDifficulty());
+        }
+        if (other.getLeyLineChallengeLastBestTime() != 0) {
+          setLeyLineChallengeLastBestTime(other.getLeyLineChallengeLastBestTime());
+        }
+        if (other.getLeyLineChallengeLastScheduleId() != 0) {
+          setLeyLineChallengeLastScheduleId(other.getLeyLineChallengeLastScheduleId());
+        }
+        if (other.getLJAHOACOHGC() != false) {
+          setLJAHOACOHGC(other.getLJAHOACOHGC());
+        }
+        if (other.getNCJJONLDCOE() != 0) {
+          setNCJJONLDCOE(other.getNCJJONLDCOE());
+        }
+        if (other.getADNLOELOIHA() != false) {
+          setADNLOELOIHA(other.getADNLOELOIHA());
+        }
+        if (!other.mHNAJPOGEPB_.isEmpty()) {
+          if (mHNAJPOGEPB_.isEmpty()) {
+            mHNAJPOGEPB_ = other.mHNAJPOGEPB_;
+            mHNAJPOGEPB_.makeImmutable();
+            bitField1_ |= 0x00000400;
+          } else {
+            ensureMHNAJPOGEPBIsMutable();
+            mHNAJPOGEPB_.addAll(other.mHNAJPOGEPB_);
+          }
+          onChanged();
+        }
+        if (other.getACFFHLBBFMI() != 0) {
+          setACFFHLBBFMI(other.getACFFHLBBFMI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2699,39 +2699,39 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField1_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 nickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 avatarId_ = input.readUInt32();
-                bitField1_ |= 0x00000400;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 42: {
                 signature_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
                 input.readMessage(
                     internalGetBirthdayFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 56: {
                 worldLevel_ = input.readUInt32();
-                bitField1_ |= 0x00000002;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
@@ -2752,37 +2752,37 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
               } // case 66
               case 72: {
                 onlineState_ = input.readEnum();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
                 param_ = input.readUInt32();
-                bitField0_ |= 0x04000000;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
                 isFriend_ = input.readBool();
-                bitField1_ |= 0x00000080;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               case 96: {
                 isMpModeAvailable_ = input.readBool();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 106: {
                 onlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 106
               case 112: {
                 nameCardId_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
                 isInBlacklist_ = input.readBool();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
               case 128: {
@@ -2792,27 +2792,27 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
               } // case 128
               case 138: {
                 remarkName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 138
               case 144: {
                 finishAchievementNum_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 144
               case 152: {
                 towerFloorIndex_ = input.readUInt32();
-                bitField0_ |= 0x40000000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 152
               case 160: {
                 towerLevelIndex_ = input.readUInt32();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 160
               case 168: {
                 isShowAvatar_ = input.readBool();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 168
               case 178: {
@@ -2846,59 +2846,59 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
               } // case 186
               case 192: {
                 friendEnterHomeOption_ = input.readEnum();
-                bitField1_ |= 0x00000001;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 192
               case 202: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 202
               case 210: {
                 ipCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x02000000;
                 break;
               } // case 210
               case 216: {
                 RoleCombatRound_ = input.readUInt32();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 216
               case 224: {
                 RoleCombatDifficultyId_ = input.readUInt32();
-                bitField0_ |= 0x20000000;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 224
               case 234: {
                 XboxGamertag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x10000000;
                 break;
               } // case 234
               case 242: {
                 Xuid_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x20000000;
                 break;
               } // case 242
               case 248: {
                 platformType_ = input.readEnum();
-                bitField1_ |= 0x00000010;
+                bitField0_ |= 0x40000000;
                 break;
               } // case 248
               case 256: {
                 RoleCombatStarNum_ = input.readUInt32();
-                bitField1_ |= 0x00000800;
+                bitField0_ |= 0x80000000;
                 break;
               } // case 256
               case 264: {
                 IsShowConstellationNum_ = input.readBool();
-                bitField1_ |= 0x00000100;
+                bitField1_ |= 0x00000001;
                 break;
               } // case 264
               case 272: {
                 FriendshipMaxCount_ = input.readUInt32();
-                bitField0_ |= 0x80000000;
+                bitField1_ |= 0x00000002;
                 break;
               } // case 272
               case 280: {
@@ -2908,58 +2908,58 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
               } // case 280
               case 288: {
                 dataVersion_ = input.readEnum();
-                bitField0_ |= 0x00080000;
+                bitField1_ |= 0x00000008;
                 break;
               } // case 288
               case 296: {
                 LeyLineChallengeLastDifficulty_ = input.readUInt32();
-                bitField0_ |= 0x10000000;
+                bitField1_ |= 0x00000010;
                 break;
               } // case 296
               case 304: {
                 LeyLineChallengeLastBestTime_ = input.readUInt32();
-                bitField0_ |= 0x00200000;
+                bitField1_ |= 0x00000020;
                 break;
               } // case 304
               case 312: {
                 LeyLineChallengeLastScheduleId_ = input.readUInt32();
-                bitField1_ |= 0x00000008;
+                bitField1_ |= 0x00000040;
                 break;
               } // case 312
               case 320: {
-                lMBOLJGNPMP_ = input.readBool();
-                bitField1_ |= 0x00000200;
+                lJAHOACOHGC_ = input.readBool();
+                bitField1_ |= 0x00000080;
                 break;
               } // case 320
               case 328: {
-                eBHKKOIGCAO_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
+                nCJJONLDCOE_ = input.readUInt32();
+                bitField1_ |= 0x00000100;
                 break;
               } // case 328
               case 336: {
-                lDKHOKLNEBP_ = input.readBool();
-                bitField1_ |= 0x00000040;
+                aDNLOELOIHA_ = input.readBool();
+                bitField1_ |= 0x00000200;
                 break;
               } // case 336
               case 344: {
                 int tmpRaw = input.readEnum();
-                ensureBJDNNEJJPOLIsMutable();
-                bJDNNEJJPOL_.addInt(tmpRaw);
+                ensureMHNAJPOGEPBIsMutable();
+                mHNAJPOGEPB_.addInt(tmpRaw);
                 break;
               } // case 344
               case 346: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureBJDNNEJJPOLIsMutable();
+                ensureMHNAJPOGEPBIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  bJDNNEJJPOL_.addInt(input.readEnum());
+                  mHNAJPOGEPB_.addInt(input.readEnum());
                 }
                 input.popLimit(limit);
                 break;
               } // case 346
               case 352: {
-                oMGDPJCAAAI_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                aCFFHLBBFMI_ = input.readUInt32();
+                bitField1_ |= 0x00000800;
                 break;
               } // case 352
               default: {
@@ -2980,446 +2980,34 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       private int bitField0_;
       private int bitField1_;
 
-      private java.lang.Object ipCode_ = "";
+      private int uid_ ;
       /**
-       * <code>string ip_code = 26;</code>
-       * @return The ipCode.
+       * <code>uint32 uid = 1;</code>
+       * @return The uid.
        */
-      public java.lang.String getIpCode() {
-        java.lang.Object ref = ipCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          ipCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
       }
       /**
-       * <code>string ip_code = 26;</code>
-       * @return The bytes for ipCode.
-       */
-      public com.google.protobuf.ByteString
-          getIpCodeBytes() {
-        java.lang.Object ref = ipCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          ipCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string ip_code = 26;</code>
-       * @param value The ipCode to set.
+       * <code>uint32 uid = 1;</code>
+       * @param value The uid to set.
        * @return This builder for chaining.
        */
-      public Builder setIpCode(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ipCode_ = value;
+      public Builder setUid(int value) {
+
+        uid_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string ip_code = 26;</code>
+       * <code>uint32 uid = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIpCode() {
-        ipCode_ = getDefaultInstance().getIpCode();
+      public Builder clearUid() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string ip_code = 26;</code>
-       * @param value The bytes for ipCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIpCodeBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        ipCode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object signature_ = "";
-      /**
-       * <code>string signature = 5;</code>
-       * @return The signature.
-       */
-      public java.lang.String getSignature() {
-        java.lang.Object ref = signature_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          signature_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @return The bytes for signature.
-       */
-      public com.google.protobuf.ByteString
-          getSignatureBytes() {
-        java.lang.Object ref = signature_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          signature_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @param value The signature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSignature(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        signature_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSignature() {
-        signature_ = getDefaultInstance().getSignature();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @param value The bytes for signature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSignatureBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        signature_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object Xuid_ = "";
-      /**
-       * <code>string _xuid = 30;</code>
-       * @return The xuid.
-       */
-      public java.lang.String getXuid() {
-        java.lang.Object ref = Xuid_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          Xuid_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string _xuid = 30;</code>
-       * @return The bytes for xuid.
-       */
-      public com.google.protobuf.ByteString
-          getXuidBytes() {
-        java.lang.Object ref = Xuid_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          Xuid_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _xuid = 30;</code>
-       * @param value The xuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXuid(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        Xuid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xuid = 30;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearXuid() {
-        Xuid_ = getDefaultInstance().getXuid();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xuid = 30;</code>
-       * @param value The bytes for xuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXuidBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        Xuid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList reservedList_ = emptyIntList();
-      private void ensureReservedListIsMutable() {
-        if (!reservedList_.isModifiable()) {
-          reservedList_ = makeMutableCopy(reservedList_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @return A list containing the reservedList.
-       */
-      public java.util.List<java.lang.Integer>
-          getReservedListList() {
-        reservedList_.makeImmutable();
-        return reservedList_;
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @return The count of reservedList.
-       */
-      public int getReservedListCount() {
-        return reservedList_.size();
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @param index The index of the element to return.
-       * @return The reservedList at the given index.
-       */
-      public int getReservedList(int index) {
-        return reservedList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @param index The index to set the value at.
-       * @param value The reservedList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReservedList(
-          int index, int value) {
-
-        ensureReservedListIsMutable();
-        reservedList_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @param value The reservedList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addReservedList(int value) {
-
-        ensureReservedListIsMutable();
-        reservedList_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @param values The reservedList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllReservedList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureReservedListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, reservedList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reserved_list = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReservedList() {
-        reservedList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object remarkName_ = "";
-      /**
-       * <code>string remark_name = 17;</code>
-       * @return The remarkName.
-       */
-      public java.lang.String getRemarkName() {
-        java.lang.Object ref = remarkName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          remarkName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string remark_name = 17;</code>
-       * @return The bytes for remarkName.
-       */
-      public com.google.protobuf.ByteString
-          getRemarkNameBytes() {
-        java.lang.Object ref = remarkName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          remarkName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string remark_name = 17;</code>
-       * @param value The remarkName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRemarkName(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        remarkName_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string remark_name = 17;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRemarkName() {
-        remarkName_ = getDefaultInstance().getRemarkName();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string remark_name = 17;</code>
-       * @param value The bytes for remarkName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRemarkNameBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        remarkName_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object XboxGamertag_ = "";
-      /**
-       * <code>string _xbox_gamertag = 29;</code>
-       * @return The xboxGamertag.
-       */
-      public java.lang.String getXboxGamertag() {
-        java.lang.Object ref = XboxGamertag_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          XboxGamertag_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string _xbox_gamertag = 29;</code>
-       * @return The bytes for xboxGamertag.
-       */
-      public com.google.protobuf.ByteString
-          getXboxGamertagBytes() {
-        java.lang.Object ref = XboxGamertag_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          XboxGamertag_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _xbox_gamertag = 29;</code>
-       * @param value The xboxGamertag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXboxGamertag(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        XboxGamertag_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xbox_gamertag = 29;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearXboxGamertag() {
-        XboxGamertag_ = getDefaultInstance().getXboxGamertag();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xbox_gamertag = 29;</code>
-       * @param value The bytes for xboxGamertag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXboxGamertagBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        XboxGamertag_ = value;
-        bitField0_ |= 0x00000020;
+        uid_ = 0;
         onChanged();
         return this;
       }
@@ -3467,7 +3055,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         nickname_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -3477,7 +3065,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearNickname() {
         nickname_ = getDefaultInstance().getNickname();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -3491,7 +3079,894 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         nickname_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private int level_ ;
+      /**
+       * <code>uint32 level = 3;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
+      }
+      /**
+       * <code>uint32 level = 3;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        level_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 4;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 4;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object signature_ = "";
+      /**
+       * <code>string signature = 5;</code>
+       * @return The signature.
+       */
+      public java.lang.String getSignature() {
+        java.lang.Object ref = signature_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          signature_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @return The bytes for signature.
+       */
+      public com.google.protobuf.ByteString
+          getSignatureBytes() {
+        java.lang.Object ref = signature_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          signature_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @param value The signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignature(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        signature_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSignature() {
+        signature_ = getDefaultInstance().getSignature();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @param value The bytes for signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignatureBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        signature_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> birthdayBuilder_;
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       * @return Whether the birthday field is set.
+       */
+      public boolean hasBirthday() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       * @return The birthday.
+       */
+      public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday() {
+        if (birthdayBuilder_ == null) {
+          return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
+        } else {
+          return birthdayBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public Builder setBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
+        if (birthdayBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          birthday_ = value;
+        } else {
+          birthdayBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public Builder setBirthday(
+          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder builderForValue) {
+        if (birthdayBuilder_ == null) {
+          birthday_ = builderForValue.build();
+        } else {
+          birthdayBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public Builder mergeBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
+        if (birthdayBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            birthday_ != null &&
+            birthday_ != emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance()) {
+            getBirthdayBuilder().mergeFrom(value);
+          } else {
+            birthday_ = value;
+          }
+        } else {
+          birthdayBuilder_.mergeFrom(value);
+        }
+        if (birthday_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public Builder clearBirthday() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        birthday_ = null;
+        if (birthdayBuilder_ != null) {
+          birthdayBuilder_.dispose();
+          birthdayBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder getBirthdayBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetBirthdayFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
+        if (birthdayBuilder_ != null) {
+          return birthdayBuilder_.getMessageOrBuilder();
+        } else {
+          return birthday_ == null ?
+              emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
+        }
+      }
+      /**
+       * <code>.Birthday birthday = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> 
+          internalGetBirthdayFieldBuilder() {
+        if (birthdayBuilder_ == null) {
+          birthdayBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder>(
+                  getBirthday(),
+                  getParentForChildren(),
+                  isClean());
+          birthday_ = null;
+        }
+        return birthdayBuilder_;
+      }
+
+      private int worldLevel_ ;
+      /**
+       * <code>uint32 world_level = 7;</code>
+       * @return The worldLevel.
+       */
+      @java.lang.Override
+      public int getWorldLevel() {
+        return worldLevel_;
+      }
+      /**
+       * <code>uint32 world_level = 7;</code>
+       * @param value The worldLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWorldLevel(int value) {
+
+        worldLevel_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 world_level = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWorldLevel() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        worldLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList reservedList_ = emptyIntList();
+      private void ensureReservedListIsMutable() {
+        if (!reservedList_.isModifiable()) {
+          reservedList_ = makeMutableCopy(reservedList_);
+        }
+        bitField0_ |= 0x00000080;
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @return A list containing the reservedList.
+       */
+      public java.util.List<java.lang.Integer>
+          getReservedListList() {
+        reservedList_.makeImmutable();
+        return reservedList_;
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @return The count of reservedList.
+       */
+      public int getReservedListCount() {
+        return reservedList_.size();
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @param index The index of the element to return.
+       * @return The reservedList at the given index.
+       */
+      public int getReservedList(int index) {
+        return reservedList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The reservedList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReservedList(
+          int index, int value) {
+
+        ensureReservedListIsMutable();
+        reservedList_.setInt(index, value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @param value The reservedList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addReservedList(int value) {
+
+        ensureReservedListIsMutable();
+        reservedList_.addInt(value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @param values The reservedList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllReservedList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureReservedListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, reservedList_);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 reserved_list = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReservedList() {
+        reservedList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+
+      private int onlineState_ = 0;
+      /**
+       * <code>.FriendOnlineState online_state = 9;</code>
+       * @return The enum numeric value on the wire for onlineState.
+       */
+      @java.lang.Override public int getOnlineStateValue() {
+        return onlineState_;
+      }
+      /**
+       * <code>.FriendOnlineState online_state = 9;</code>
+       * @param value The enum numeric value on the wire for onlineState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineStateValue(int value) {
+        onlineState_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.FriendOnlineState online_state = 9;</code>
+       * @return The onlineState.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState() {
+        emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState result = emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.forNumber(onlineState_);
+        return result == null ? emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.FriendOnlineState online_state = 9;</code>
+       * @param value The onlineState to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineState(emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000100;
+        onlineState_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.FriendOnlineState online_state = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOnlineState() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onlineState_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param_ ;
+      /**
+       * <code>uint32 param = 10;</code>
+       * @return The param.
+       */
+      @java.lang.Override
+      public int getParam() {
+        return param_;
+      }
+      /**
+       * <code>uint32 param = 10;</code>
+       * @param value The param to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam(int value) {
+
+        param_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 param = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        param_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFriend_ ;
+      /**
+       * <code>bool is_friend = 11;</code>
+       * @return The isFriend.
+       */
+      @java.lang.Override
+      public boolean getIsFriend() {
+        return isFriend_;
+      }
+      /**
+       * <code>bool is_friend = 11;</code>
+       * @param value The isFriend to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFriend(boolean value) {
+
+        isFriend_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_friend = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFriend() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        isFriend_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isMpModeAvailable_ ;
+      /**
+       * <code>bool is_mp_mode_available = 12;</code>
+       * @return The isMpModeAvailable.
+       */
+      @java.lang.Override
+      public boolean getIsMpModeAvailable() {
+        return isMpModeAvailable_;
+      }
+      /**
+       * <code>bool is_mp_mode_available = 12;</code>
+       * @param value The isMpModeAvailable to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsMpModeAvailable(boolean value) {
+
+        isMpModeAvailable_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_mp_mode_available = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsMpModeAvailable() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        isMpModeAvailable_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object onlineId_ = "";
+      /**
+       * <code>string online_id = 13;</code>
+       * @return The onlineId.
+       */
+      public java.lang.String getOnlineId() {
+        java.lang.Object ref = onlineId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          onlineId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 13;</code>
+       * @return The bytes for onlineId.
+       */
+      public com.google.protobuf.ByteString
+          getOnlineIdBytes() {
+        java.lang.Object ref = onlineId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          onlineId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 13;</code>
+       * @param value The onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineId(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOnlineId() {
+        onlineId_ = getDefaultInstance().getOnlineId();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 13;</code>
+       * @param value The bytes for onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineIdBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private int nameCardId_ ;
+      /**
+       * <code>uint32 name_card_id = 14;</code>
+       * @return The nameCardId.
+       */
+      @java.lang.Override
+      public int getNameCardId() {
+        return nameCardId_;
+      }
+      /**
+       * <code>uint32 name_card_id = 14;</code>
+       * @param value The nameCardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameCardId(int value) {
+
+        nameCardId_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 name_card_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNameCardId() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        nameCardId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isInBlacklist_ ;
+      /**
+       * <code>bool is_in_blacklist = 15;</code>
+       * @return The isInBlacklist.
+       */
+      @java.lang.Override
+      public boolean getIsInBlacklist() {
+        return isInBlacklist_;
+      }
+      /**
+       * <code>bool is_in_blacklist = 15;</code>
+       * @param value The isInBlacklist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsInBlacklist(boolean value) {
+
+        isInBlacklist_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_in_blacklist = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsInBlacklist() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        isInBlacklist_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isChatNoDisturb_ ;
+      /**
+       * <code>bool is_chat_no_disturb = 16;</code>
+       * @return The isChatNoDisturb.
+       */
+      @java.lang.Override
+      public boolean getIsChatNoDisturb() {
+        return isChatNoDisturb_;
+      }
+      /**
+       * <code>bool is_chat_no_disturb = 16;</code>
+       * @param value The isChatNoDisturb to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsChatNoDisturb(boolean value) {
+
+        isChatNoDisturb_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_chat_no_disturb = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsChatNoDisturb() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        isChatNoDisturb_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remarkName_ = "";
+      /**
+       * <code>string remark_name = 17;</code>
+       * @return The remarkName.
+       */
+      public java.lang.String getRemarkName() {
+        java.lang.Object ref = remarkName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remarkName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string remark_name = 17;</code>
+       * @return The bytes for remarkName.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkNameBytes() {
+        java.lang.Object ref = remarkName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remarkName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string remark_name = 17;</code>
+       * @param value The remarkName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkName(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        remarkName_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string remark_name = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemarkName() {
+        remarkName_ = getDefaultInstance().getRemarkName();
+        bitField0_ = (bitField0_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string remark_name = 17;</code>
+       * @param value The bytes for remarkName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkNameBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        remarkName_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private int finishAchievementNum_ ;
+      /**
+       * <code>uint32 finish_achievement_num = 18;</code>
+       * @return The finishAchievementNum.
+       */
+      @java.lang.Override
+      public int getFinishAchievementNum() {
+        return finishAchievementNum_;
+      }
+      /**
+       * <code>uint32 finish_achievement_num = 18;</code>
+       * @param value The finishAchievementNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinishAchievementNum(int value) {
+
+        finishAchievementNum_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 finish_achievement_num = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishAchievementNum() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        finishAchievementNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int towerFloorIndex_ ;
+      /**
+       * <code>uint32 tower_floor_index = 19;</code>
+       * @return The towerFloorIndex.
+       */
+      @java.lang.Override
+      public int getTowerFloorIndex() {
+        return towerFloorIndex_;
+      }
+      /**
+       * <code>uint32 tower_floor_index = 19;</code>
+       * @param value The towerFloorIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTowerFloorIndex(int value) {
+
+        towerFloorIndex_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 tower_floor_index = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTowerFloorIndex() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        towerFloorIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int towerLevelIndex_ ;
+      /**
+       * <code>uint32 tower_level_index = 20;</code>
+       * @return The towerLevelIndex.
+       */
+      @java.lang.Override
+      public int getTowerLevelIndex() {
+        return towerLevelIndex_;
+      }
+      /**
+       * <code>uint32 tower_level_index = 20;</code>
+       * @param value The towerLevelIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTowerLevelIndex(int value) {
+
+        towerLevelIndex_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 tower_level_index = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTowerLevelIndex() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        towerLevelIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isShowAvatar_ ;
+      /**
+       * <code>bool is_show_avatar = 21;</code>
+       * @return The isShowAvatar.
+       */
+      @java.lang.Override
+      public boolean getIsShowAvatar() {
+        return isShowAvatar_;
+      }
+      /**
+       * <code>bool is_show_avatar = 21;</code>
+       * @param value The isShowAvatar to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsShowAvatar(boolean value) {
+
+        isShowAvatar_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_show_avatar = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsShowAvatar() {
+        bitField0_ = (bitField0_ & ~0x00100000);
+        isShowAvatar_ = false;
         onChanged();
         return this;
       }
@@ -3499,9 +3974,9 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       private java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
         java.util.Collections.emptyList();
       private void ensureShowAvatarInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000080) != 0)) {
+        if (!((bitField0_ & 0x00200000) != 0)) {
           showAvatarInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo>(showAvatarInfoList_);
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00200000;
          }
       }
 
@@ -3645,7 +4120,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
           showAvatarInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000080);
+          bitField0_ = (bitField0_ & ~0x00200000);
           onChanged();
         } else {
           showAvatarInfoListBuilder_.clear();
@@ -3722,7 +4197,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           showAvatarInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder>(
                   showAvatarInfoList_,
-                  ((bitField0_ & 0x00000080) != 0),
+                  ((bitField0_ & 0x00200000) != 0),
                   getParentForChildren(),
                   isClean());
           showAvatarInfoList_ = null;
@@ -3730,84 +4205,12 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return showAvatarInfoListBuilder_;
       }
 
-      private java.lang.Object onlineId_ = "";
-      /**
-       * <code>string online_id = 13;</code>
-       * @return The onlineId.
-       */
-      public java.lang.String getOnlineId() {
-        java.lang.Object ref = onlineId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          onlineId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @return The bytes for onlineId.
-       */
-      public com.google.protobuf.ByteString
-          getOnlineIdBytes() {
-        java.lang.Object ref = onlineId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          onlineId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @param value The onlineId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineId(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOnlineId() {
-        onlineId_ = getDefaultInstance().getOnlineId();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @param value The bytes for onlineId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineIdBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.Internal.IntList showNameCardIdList_ = emptyIntList();
       private void ensureShowNameCardIdListIsMutable() {
         if (!showNameCardIdList_.isModifiable()) {
           showNameCardIdList_ = makeMutableCopy(showNameCardIdList_);
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00400000;
       }
       /**
        * <code>repeated uint32 show_name_card_id_list = 23;</code>
@@ -3844,7 +4247,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
         ensureShowNameCardIdListIsMutable();
         showNameCardIdList_.setInt(index, value);
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -3857,7 +4260,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
         ensureShowNameCardIdListIsMutable();
         showNameCardIdList_.addInt(value);
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -3871,7 +4274,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         ensureShowNameCardIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, showNameCardIdList_);
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -3881,266 +4284,61 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearShowNameCardIdList() {
         showNameCardIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bJDNNEJJPOL_ = emptyIntList();
-      private void ensureBJDNNEJJPOLIsMutable() {
-        if (!bJDNNEJJPOL_.isModifiable()) {
-          bJDNNEJJPOL_ = makeMutableCopy(bJDNNEJJPOL_);
-        }
-        bitField0_ |= 0x00000400;
-      }
+      private int friendEnterHomeOption_ = 0;
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @return A list containing the bJDNNEJJPOL.
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+       * @return The enum numeric value on the wire for friendEnterHomeOption.
        */
-      public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList() {
-        return new com.google.protobuf.Internal.IntListAdapter<
-            emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
+      @java.lang.Override public int getFriendEnterHomeOptionValue() {
+        return friendEnterHomeOption_;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @return The count of bJDNNEJJPOL.
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+       * @param value The enum numeric value on the wire for friendEnterHomeOption to set.
+       * @return This builder for chaining.
        */
-      public int getBJDNNEJJPOLCount() {
-        return bJDNNEJJPOL_.size();
+      public Builder setFriendEnterHomeOptionValue(int value) {
+        friendEnterHomeOption_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param index The index of the element to return.
-       * @return The bJDNNEJJPOL at the given index.
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+       * @return The friendEnterHomeOption.
        */
-      public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index) {
-        return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
+      @java.lang.Override
+      public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
+        emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption result = emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.forNumber(friendEnterHomeOption_);
+        return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param index The index to set the value at.
-       * @param value The bJDNNEJJPOL to set.
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
+       * @param value The friendEnterHomeOption to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setBJDNNEJJPOL(
-          int index, emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
+      public Builder setFriendEnterHomeOption(emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption value) {
         java.util.Objects.requireNonNull(value);
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.setInt(index, value.getNumber());
+        bitField0_ |= 0x00800000;
+        friendEnterHomeOption_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param value The bJDNNEJJPOL to add.
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
        * @return This builder for chaining.
        */
-      public Builder addBJDNNEJJPOL(emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
-        java.util.Objects.requireNonNull(value);
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.addInt(value.getNumber());
+      public Builder clearFriendEnterHomeOption() {
+        bitField0_ = (bitField0_ & ~0x00800000);
+        friendEnterHomeOption_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param values The bJDNNEJJPOL to add.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBJDNNEJJPOL(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> values) {
-        ensureBJDNNEJJPOLIsMutable();
-        for (emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value : values) {
-          bJDNNEJJPOL_.addInt(value.getNumber());
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBJDNNEJJPOL() {
-        bJDNNEJJPOL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000400);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-       */
-      public java.util.List<java.lang.Integer>
-      getBJDNNEJJPOLValueList() {
-        bJDNNEJJPOL_.makeImmutable();
-        return bJDNNEJJPOL_;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param index The index of the value to return.
-       * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-       */
-      public int getBJDNNEJJPOLValue(int index) {
-        return bJDNNEJJPOL_.getInt(index);
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param index The index to set the value at.
-       * @param value The enum numeric value on the wire for bJDNNEJJPOL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBJDNNEJJPOLValue(
-          int index, int value) {
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.setInt(index, value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param value The enum numeric value on the wire for bJDNNEJJPOL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBJDNNEJJPOLValue(int value) {
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.addInt(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 43;</code>
-       * @param values The enum numeric values on the wire for bJDNNEJJPOL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBJDNNEJJPOLValue(
-          java.lang.Iterable<java.lang.Integer> values) {
-        ensureBJDNNEJJPOLIsMutable();
-        for (int value : values) {
-          bJDNNEJJPOL_.addInt(value);
-        }
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> birthdayBuilder_;
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       * @return Whether the birthday field is set.
-       */
-      public boolean hasBirthday() {
-        return ((bitField0_ & 0x00000800) != 0);
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       * @return The birthday.
-       */
-      public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday() {
-        if (birthdayBuilder_ == null) {
-          return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
-        } else {
-          return birthdayBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public Builder setBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
-        if (birthdayBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          birthday_ = value;
-        } else {
-          birthdayBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public Builder setBirthday(
-          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder builderForValue) {
-        if (birthdayBuilder_ == null) {
-          birthday_ = builderForValue.build();
-        } else {
-          birthdayBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public Builder mergeBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
-        if (birthdayBuilder_ == null) {
-          if (((bitField0_ & 0x00000800) != 0) &&
-            birthday_ != null &&
-            birthday_ != emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance()) {
-            getBirthdayBuilder().mergeFrom(value);
-          } else {
-            birthday_ = value;
-          }
-        } else {
-          birthdayBuilder_.mergeFrom(value);
-        }
-        if (birthday_ != null) {
-          bitField0_ |= 0x00000800;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public Builder clearBirthday() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        birthday_ = null;
-        if (birthdayBuilder_ != null) {
-          birthdayBuilder_.dispose();
-          birthdayBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder getBirthdayBuilder() {
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return internalGetBirthdayFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
-        if (birthdayBuilder_ != null) {
-          return birthdayBuilder_.getMessageOrBuilder();
-        } else {
-          return birthday_ == null ?
-              emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
-        }
-      }
-      /**
-       * <code>.Birthday birthday = 6;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> 
-          internalGetBirthdayFieldBuilder() {
-        if (birthdayBuilder_ == null) {
-          birthdayBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder>(
-                  getBirthday(),
-                  getParentForChildren(),
-                  isClean());
-          birthday_ = null;
-        }
-        return birthdayBuilder_;
       }
 
       private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
@@ -4151,7 +4349,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
-        return ((bitField0_ & 0x00001000) != 0);
+        return ((bitField0_ & 0x01000000) != 0);
       }
       /**
        * <code>.ProfilePicture profile_picture = 25;</code>
@@ -4174,7 +4372,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         } else {
           profilePictureBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -4188,7 +4386,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         } else {
           profilePictureBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -4197,7 +4395,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0) &&
+          if (((bitField0_ & 0x01000000) != 0) &&
             profilePicture_ != null &&
             profilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
             getProfilePictureBuilder().mergeFrom(value);
@@ -4208,7 +4406,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           profilePictureBuilder_.mergeFrom(value);
         }
         if (profilePicture_ != null) {
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         return this;
@@ -4217,7 +4415,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * <code>.ProfilePicture profile_picture = 25;</code>
        */
       public Builder clearProfilePicture() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
@@ -4230,7 +4428,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * <code>.ProfilePicture profile_picture = 25;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
@@ -4262,310 +4460,74 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return profilePictureBuilder_;
       }
 
-      private int finishAchievementNum_ ;
+      private java.lang.Object ipCode_ = "";
       /**
-       * <code>uint32 finish_achievement_num = 18;</code>
-       * @return The finishAchievementNum.
+       * <code>string ip_code = 26;</code>
+       * @return The ipCode.
        */
-      @java.lang.Override
-      public int getFinishAchievementNum() {
-        return finishAchievementNum_;
+      public java.lang.String getIpCode() {
+        java.lang.Object ref = ipCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          ipCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 finish_achievement_num = 18;</code>
-       * @param value The finishAchievementNum to set.
+       * <code>string ip_code = 26;</code>
+       * @return The bytes for ipCode.
+       */
+      public com.google.protobuf.ByteString
+          getIpCodeBytes() {
+        java.lang.Object ref = ipCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          ipCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string ip_code = 26;</code>
+       * @param value The ipCode to set.
        * @return This builder for chaining.
        */
-      public Builder setFinishAchievementNum(int value) {
-
-        finishAchievementNum_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 finish_achievement_num = 18;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFinishAchievementNum() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        finishAchievementNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int oMGDPJCAAAI_ ;
-      /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
-       * @return The oMGDPJCAAAI.
-       */
-      @java.lang.Override
-      public int getOMGDPJCAAAI() {
-        return oMGDPJCAAAI_;
-      }
-      /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
-       * @param value The oMGDPJCAAAI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOMGDPJCAAAI(int value) {
-
-        oMGDPJCAAAI_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOMGDPJCAAAI() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        oMGDPJCAAAI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isChatNoDisturb_ ;
-      /**
-       * <code>bool is_chat_no_disturb = 16;</code>
-       * @return The isChatNoDisturb.
-       */
-      @java.lang.Override
-      public boolean getIsChatNoDisturb() {
-        return isChatNoDisturb_;
-      }
-      /**
-       * <code>bool is_chat_no_disturb = 16;</code>
-       * @param value The isChatNoDisturb to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsChatNoDisturb(boolean value) {
-
-        isChatNoDisturb_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_chat_no_disturb = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsChatNoDisturb() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        isChatNoDisturb_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isInBlacklist_ ;
-      /**
-       * <code>bool is_in_blacklist = 15;</code>
-       * @return The isInBlacklist.
-       */
-      @java.lang.Override
-      public boolean getIsInBlacklist() {
-        return isInBlacklist_;
-      }
-      /**
-       * <code>bool is_in_blacklist = 15;</code>
-       * @param value The isInBlacklist to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInBlacklist(boolean value) {
-
-        isInBlacklist_ = value;
-        bitField0_ |= 0x00010000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_in_blacklist = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsInBlacklist() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        isInBlacklist_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isShowAvatar_ ;
-      /**
-       * <code>bool is_show_avatar = 21;</code>
-       * @return The isShowAvatar.
-       */
-      @java.lang.Override
-      public boolean getIsShowAvatar() {
-        return isShowAvatar_;
-      }
-      /**
-       * <code>bool is_show_avatar = 21;</code>
-       * @param value The isShowAvatar to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsShowAvatar(boolean value) {
-
-        isShowAvatar_ = value;
-        bitField0_ |= 0x00020000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_show_avatar = 21;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsShowAvatar() {
-        bitField0_ = (bitField0_ & ~0x00020000);
-        isShowAvatar_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isMpModeAvailable_ ;
-      /**
-       * <code>bool is_mp_mode_available = 12;</code>
-       * @return The isMpModeAvailable.
-       */
-      @java.lang.Override
-      public boolean getIsMpModeAvailable() {
-        return isMpModeAvailable_;
-      }
-      /**
-       * <code>bool is_mp_mode_available = 12;</code>
-       * @param value The isMpModeAvailable to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsMpModeAvailable(boolean value) {
-
-        isMpModeAvailable_ = value;
-        bitField0_ |= 0x00040000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_mp_mode_available = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsMpModeAvailable() {
-        bitField0_ = (bitField0_ & ~0x00040000);
-        isMpModeAvailable_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int dataVersion_ = 0;
-      /**
-       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-       * @return The enum numeric value on the wire for dataVersion.
-       */
-      @java.lang.Override public int getDataVersionValue() {
-        return dataVersion_;
-      }
-      /**
-       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-       * @param value The enum numeric value on the wire for dataVersion to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDataVersionValue(int value) {
-        dataVersion_ = value;
-        bitField0_ |= 0x00080000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-       * @return The dataVersion.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType getDataVersion() {
-        emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType result = emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.forNumber(dataVersion_);
-        return result == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
-       * @param value The dataVersion to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setDataVersion(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType value) {
+      public Builder setIpCode(
+          java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00080000;
-        dataVersion_ = value.getNumber();
+        ipCode_ = value;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
       /**
-       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * <code>string ip_code = 26;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDataVersion() {
-        bitField0_ = (bitField0_ & ~0x00080000);
-        dataVersion_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eBHKKOIGCAO_ ;
-      /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
-       * @return The eBHKKOIGCAO.
-       */
-      @java.lang.Override
-      public int getEBHKKOIGCAO() {
-        return eBHKKOIGCAO_;
-      }
-      /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
-       * @param value The eBHKKOIGCAO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEBHKKOIGCAO(int value) {
-
-        eBHKKOIGCAO_ = value;
-        bitField0_ |= 0x00100000;
+      public Builder clearIpCode() {
+        ipCode_ = getDefaultInstance().getIpCode();
+        bitField0_ = (bitField0_ & ~0x02000000);
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
+       * <code>string ip_code = 26;</code>
+       * @param value The bytes for ipCode to set.
        * @return This builder for chaining.
        */
-      public Builder clearEBHKKOIGCAO() {
-        bitField0_ = (bitField0_ & ~0x00100000);
-        eBHKKOIGCAO_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int LeyLineChallengeLastBestTime_ ;
-      /**
-       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
-       * @return The leyLineChallengeLastBestTime.
-       */
-      @java.lang.Override
-      public int getLeyLineChallengeLastBestTime() {
-        return LeyLineChallengeLastBestTime_;
-      }
-      /**
-       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
-       * @param value The leyLineChallengeLastBestTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLeyLineChallengeLastBestTime(int value) {
-
-        LeyLineChallengeLastBestTime_ = value;
-        bitField0_ |= 0x00200000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLeyLineChallengeLastBestTime() {
-        bitField0_ = (bitField0_ & ~0x00200000);
-        LeyLineChallengeLastBestTime_ = 0;
+      public Builder setIpCodeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        ipCode_ = value;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
@@ -4587,7 +4549,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder setRoleCombatRound(int value) {
 
         RoleCombatRound_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -4596,220 +4558,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearRoleCombatRound() {
-        bitField0_ = (bitField0_ & ~0x00400000);
-        RoleCombatRound_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nameCardId_ ;
-      /**
-       * <code>uint32 name_card_id = 14;</code>
-       * @return The nameCardId.
-       */
-      @java.lang.Override
-      public int getNameCardId() {
-        return nameCardId_;
-      }
-      /**
-       * <code>uint32 name_card_id = 14;</code>
-       * @param value The nameCardId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameCardId(int value) {
-
-        nameCardId_ = value;
-        bitField0_ |= 0x00800000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 name_card_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNameCardId() {
-        bitField0_ = (bitField0_ & ~0x00800000);
-        nameCardId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int onlineState_ = 0;
-      /**
-       * <code>.FriendOnlineState online_state = 9;</code>
-       * @return The enum numeric value on the wire for onlineState.
-       */
-      @java.lang.Override public int getOnlineStateValue() {
-        return onlineState_;
-      }
-      /**
-       * <code>.FriendOnlineState online_state = 9;</code>
-       * @param value The enum numeric value on the wire for onlineState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineStateValue(int value) {
-        onlineState_ = value;
-        bitField0_ |= 0x01000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FriendOnlineState online_state = 9;</code>
-       * @return The onlineState.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState getOnlineState() {
-        emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState result = emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.forNumber(onlineState_);
-        return result == null ? emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.FriendOnlineState online_state = 9;</code>
-       * @param value The onlineState to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineState(emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x01000000;
-        onlineState_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FriendOnlineState online_state = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOnlineState() {
-        bitField0_ = (bitField0_ & ~0x01000000);
-        onlineState_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 3;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 3;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x02000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x02000000);
-        level_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int param_ ;
-      /**
-       * <code>uint32 param = 10;</code>
-       * @return The param.
-       */
-      @java.lang.Override
-      public int getParam() {
-        return param_;
-      }
-      /**
-       * <code>uint32 param = 10;</code>
-       * @param value The param to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam(int value) {
-
-        param_ = value;
-        bitField0_ |= 0x04000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 param = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam() {
         bitField0_ = (bitField0_ & ~0x04000000);
-        param_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int towerLevelIndex_ ;
-      /**
-       * <code>uint32 tower_level_index = 20;</code>
-       * @return The towerLevelIndex.
-       */
-      @java.lang.Override
-      public int getTowerLevelIndex() {
-        return towerLevelIndex_;
-      }
-      /**
-       * <code>uint32 tower_level_index = 20;</code>
-       * @param value The towerLevelIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTowerLevelIndex(int value) {
-
-        towerLevelIndex_ = value;
-        bitField0_ |= 0x08000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 tower_level_index = 20;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTowerLevelIndex() {
-        bitField0_ = (bitField0_ & ~0x08000000);
-        towerLevelIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int LeyLineChallengeLastDifficulty_ ;
-      /**
-       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
-       * @return The leyLineChallengeLastDifficulty.
-       */
-      @java.lang.Override
-      public int getLeyLineChallengeLastDifficulty() {
-        return LeyLineChallengeLastDifficulty_;
-      }
-      /**
-       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
-       * @param value The leyLineChallengeLastDifficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLeyLineChallengeLastDifficulty(int value) {
-
-        LeyLineChallengeLastDifficulty_ = value;
-        bitField0_ |= 0x10000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLeyLineChallengeLastDifficulty() {
-        bitField0_ = (bitField0_ & ~0x10000000);
-        LeyLineChallengeLastDifficulty_ = 0;
+        RoleCombatRound_ = 0;
         onChanged();
         return this;
       }
@@ -4831,7 +4581,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder setRoleCombatDifficultyId(int value) {
 
         RoleCombatDifficultyId_ = value;
-        bitField0_ |= 0x20000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -4840,40 +4590,268 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearRoleCombatDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x20000000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         RoleCombatDifficultyId_ = 0;
         onChanged();
         return this;
       }
 
-      private int towerFloorIndex_ ;
+      private java.lang.Object XboxGamertag_ = "";
       /**
-       * <code>uint32 tower_floor_index = 19;</code>
-       * @return The towerFloorIndex.
+       * <code>string _xbox_gamertag = 29;</code>
+       * @return The xboxGamertag.
        */
-      @java.lang.Override
-      public int getTowerFloorIndex() {
-        return towerFloorIndex_;
+      public java.lang.String getXboxGamertag() {
+        java.lang.Object ref = XboxGamertag_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          XboxGamertag_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 tower_floor_index = 19;</code>
-       * @param value The towerFloorIndex to set.
+       * <code>string _xbox_gamertag = 29;</code>
+       * @return The bytes for xboxGamertag.
+       */
+      public com.google.protobuf.ByteString
+          getXboxGamertagBytes() {
+        java.lang.Object ref = XboxGamertag_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          XboxGamertag_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _xbox_gamertag = 29;</code>
+       * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
-      public Builder setTowerFloorIndex(int value) {
+      public Builder setXboxGamertag(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        XboxGamertag_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xbox_gamertag = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearXboxGamertag() {
+        XboxGamertag_ = getDefaultInstance().getXboxGamertag();
+        bitField0_ = (bitField0_ & ~0x10000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xbox_gamertag = 29;</code>
+       * @param value The bytes for xboxGamertag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXboxGamertagBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        XboxGamertag_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
 
-        towerFloorIndex_ = value;
+      private java.lang.Object Xuid_ = "";
+      /**
+       * <code>string _xuid = 30;</code>
+       * @return The xuid.
+       */
+      public java.lang.String getXuid() {
+        java.lang.Object ref = Xuid_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          Xuid_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _xuid = 30;</code>
+       * @return The bytes for xuid.
+       */
+      public com.google.protobuf.ByteString
+          getXuidBytes() {
+        java.lang.Object ref = Xuid_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          Xuid_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _xuid = 30;</code>
+       * @param value The xuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXuid(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        Xuid_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xuid = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearXuid() {
+        Xuid_ = getDefaultInstance().getXuid();
+        bitField0_ = (bitField0_ & ~0x20000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xuid = 30;</code>
+       * @param value The bytes for xuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXuidBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        Xuid_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+
+      private int platformType_ = 0;
+      /**
+       * <code>.PlatformType platform_type = 31;</code>
+       * @return The enum numeric value on the wire for platformType.
+       */
+      @java.lang.Override public int getPlatformTypeValue() {
+        return platformType_;
+      }
+      /**
+       * <code>.PlatformType platform_type = 31;</code>
+       * @param value The enum numeric value on the wire for platformType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlatformTypeValue(int value) {
+        platformType_ = value;
         bitField0_ |= 0x40000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 tower_floor_index = 19;</code>
+       * <code>.PlatformType platform_type = 31;</code>
+       * @return The platformType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType() {
+        emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType result = emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.forNumber(platformType_);
+        return result == null ? emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.PlatformType platform_type = 31;</code>
+       * @param value The platformType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearTowerFloorIndex() {
+      public Builder setPlatformType(emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x40000000;
+        platformType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.PlatformType platform_type = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlatformType() {
         bitField0_ = (bitField0_ & ~0x40000000);
-        towerFloorIndex_ = 0;
+        platformType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int RoleCombatStarNum_ ;
+      /**
+       * <code>uint32 _role_combat_star_num = 32;</code>
+       * @return The roleCombatStarNum.
+       */
+      @java.lang.Override
+      public int getRoleCombatStarNum() {
+        return RoleCombatStarNum_;
+      }
+      /**
+       * <code>uint32 _role_combat_star_num = 32;</code>
+       * @param value The roleCombatStarNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoleCombatStarNum(int value) {
+
+        RoleCombatStarNum_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _role_combat_star_num = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoleCombatStarNum() {
+        bitField0_ = (bitField0_ & ~0x80000000);
+        RoleCombatStarNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean IsShowConstellationNum_ ;
+      /**
+       * <code>bool _is_show_constellation_num = 33;</code>
+       * @return The isShowConstellationNum.
+       */
+      @java.lang.Override
+      public boolean getIsShowConstellationNum() {
+        return IsShowConstellationNum_;
+      }
+      /**
+       * <code>bool _is_show_constellation_num = 33;</code>
+       * @param value The isShowConstellationNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsShowConstellationNum(boolean value) {
+
+        IsShowConstellationNum_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_show_constellation_num = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsShowConstellationNum() {
+        bitField1_ = (bitField1_ & ~0x00000001);
+        IsShowConstellationNum_ = false;
         onChanged();
         return this;
       }
@@ -4895,7 +4873,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder setFriendshipMaxCount(int value) {
 
         FriendshipMaxCount_ = value;
-        bitField0_ |= 0x80000000;
+        bitField1_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -4904,92 +4882,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearFriendshipMaxCount() {
-        bitField0_ = (bitField0_ & ~0x80000000);
-        FriendshipMaxCount_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int friendEnterHomeOption_ = 0;
-      /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-       * @return The enum numeric value on the wire for friendEnterHomeOption.
-       */
-      @java.lang.Override public int getFriendEnterHomeOptionValue() {
-        return friendEnterHomeOption_;
-      }
-      /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-       * @param value The enum numeric value on the wire for friendEnterHomeOption to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFriendEnterHomeOptionValue(int value) {
-        friendEnterHomeOption_ = value;
-        bitField1_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-       * @return The friendEnterHomeOption.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
-        emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption result = emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.forNumber(friendEnterHomeOption_);
-        return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-       * @param value The friendEnterHomeOption to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setFriendEnterHomeOption(emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption value) {
-        java.util.Objects.requireNonNull(value);
-        bitField1_ |= 0x00000001;
-        friendEnterHomeOption_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 24;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFriendEnterHomeOption() {
-        bitField1_ = (bitField1_ & ~0x00000001);
-        friendEnterHomeOption_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int worldLevel_ ;
-      /**
-       * <code>uint32 world_level = 7;</code>
-       * @return The worldLevel.
-       */
-      @java.lang.Override
-      public int getWorldLevel() {
-        return worldLevel_;
-      }
-      /**
-       * <code>uint32 world_level = 7;</code>
-       * @param value The worldLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWorldLevel(int value) {
-
-        worldLevel_ = value;
-        bitField1_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 world_level = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWorldLevel() {
         bitField1_ = (bitField1_ & ~0x00000002);
-        worldLevel_ = 0;
+        FriendshipMaxCount_ = 0;
         onChanged();
         return this;
       }
@@ -5026,6 +4920,122 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
+      private int dataVersion_ = 0;
+      /**
+       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * @return The enum numeric value on the wire for dataVersion.
+       */
+      @java.lang.Override public int getDataVersionValue() {
+        return dataVersion_;
+      }
+      /**
+       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * @param value The enum numeric value on the wire for dataVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDataVersionValue(int value) {
+        dataVersion_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * @return The dataVersion.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType getDataVersion() {
+        emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType result = emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.forNumber(dataVersion_);
+        return result == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * @param value The dataVersion to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setDataVersion(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField1_ |= 0x00000008;
+        dataVersion_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SocialDetail._DetailVersionType data_version = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDataVersion() {
+        bitField1_ = (bitField1_ & ~0x00000008);
+        dataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int LeyLineChallengeLastDifficulty_ ;
+      /**
+       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
+       * @return The leyLineChallengeLastDifficulty.
+       */
+      @java.lang.Override
+      public int getLeyLineChallengeLastDifficulty() {
+        return LeyLineChallengeLastDifficulty_;
+      }
+      /**
+       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
+       * @param value The leyLineChallengeLastDifficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLeyLineChallengeLastDifficulty(int value) {
+
+        LeyLineChallengeLastDifficulty_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _ley_line_challenge_last_difficulty = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLeyLineChallengeLastDifficulty() {
+        bitField1_ = (bitField1_ & ~0x00000010);
+        LeyLineChallengeLastDifficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int LeyLineChallengeLastBestTime_ ;
+      /**
+       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
+       * @return The leyLineChallengeLastBestTime.
+       */
+      @java.lang.Override
+      public int getLeyLineChallengeLastBestTime() {
+        return LeyLineChallengeLastBestTime_;
+      }
+      /**
+       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
+       * @param value The leyLineChallengeLastBestTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLeyLineChallengeLastBestTime(int value) {
+
+        LeyLineChallengeLastBestTime_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _ley_line_challenge_last_best_time = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLeyLineChallengeLastBestTime() {
+        bitField1_ = (bitField1_ & ~0x00000020);
+        LeyLineChallengeLastBestTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int LeyLineChallengeLastScheduleId_ ;
       /**
        * <code>uint32 _ley_line_challenge_last_schedule_id = 39;</code>
@@ -5043,7 +5053,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder setLeyLineChallengeLastScheduleId(int value) {
 
         LeyLineChallengeLastScheduleId_ = value;
-        bitField1_ |= 0x00000008;
+        bitField1_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -5052,284 +5062,274 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearLeyLineChallengeLastScheduleId() {
-        bitField1_ = (bitField1_ & ~0x00000008);
+        bitField1_ = (bitField1_ & ~0x00000040);
         LeyLineChallengeLastScheduleId_ = 0;
         onChanged();
         return this;
       }
 
-      private int platformType_ = 0;
+      private boolean lJAHOACOHGC_ ;
       /**
-       * <code>.PlatformType platform_type = 31;</code>
-       * @return The enum numeric value on the wire for platformType.
-       */
-      @java.lang.Override public int getPlatformTypeValue() {
-        return platformType_;
-      }
-      /**
-       * <code>.PlatformType platform_type = 31;</code>
-       * @param value The enum numeric value on the wire for platformType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlatformTypeValue(int value) {
-        platformType_ = value;
-        bitField1_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlatformType platform_type = 31;</code>
-       * @return The platformType.
+       * <code>bool LJAHOACOHGC = 40;</code>
+       * @return The lJAHOACOHGC.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType() {
-        emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType result = emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.forNumber(platformType_);
-        return result == null ? emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.UNRECOGNIZED : result;
+      public boolean getLJAHOACOHGC() {
+        return lJAHOACOHGC_;
       }
       /**
-       * <code>.PlatformType platform_type = 31;</code>
-       * @param value The platformType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>bool LJAHOACOHGC = 40;</code>
+       * @param value The lJAHOACOHGC to set.
        * @return This builder for chaining.
        */
-      public Builder setPlatformType(emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField1_ |= 0x00000010;
-        platformType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlatformType platform_type = 31;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlatformType() {
-        bitField1_ = (bitField1_ & ~0x00000010);
-        platformType_ = 0;
-        onChanged();
-        return this;
-      }
+      public Builder setLJAHOACOHGC(boolean value) {
 
-      private int uid_ ;
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return The uid.
-       */
-      @java.lang.Override
-      public int getUid() {
-        return uid_;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @param value The uid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUid(int value) {
-
-        uid_ = value;
-        bitField1_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUid() {
-        bitField1_ = (bitField1_ & ~0x00000020);
-        uid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean lDKHOKLNEBP_ ;
-      /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
-       * @return The lDKHOKLNEBP.
-       */
-      @java.lang.Override
-      public boolean getLDKHOKLNEBP() {
-        return lDKHOKLNEBP_;
-      }
-      /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
-       * @param value The lDKHOKLNEBP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLDKHOKLNEBP(boolean value) {
-
-        lDKHOKLNEBP_ = value;
-        bitField1_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLDKHOKLNEBP() {
-        bitField1_ = (bitField1_ & ~0x00000040);
-        lDKHOKLNEBP_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isFriend_ ;
-      /**
-       * <code>bool is_friend = 11;</code>
-       * @return The isFriend.
-       */
-      @java.lang.Override
-      public boolean getIsFriend() {
-        return isFriend_;
-      }
-      /**
-       * <code>bool is_friend = 11;</code>
-       * @param value The isFriend to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFriend(boolean value) {
-
-        isFriend_ = value;
+        lJAHOACOHGC_ = value;
         bitField1_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_friend = 11;</code>
+       * <code>bool LJAHOACOHGC = 40;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsFriend() {
+      public Builder clearLJAHOACOHGC() {
         bitField1_ = (bitField1_ & ~0x00000080);
-        isFriend_ = false;
+        lJAHOACOHGC_ = false;
         onChanged();
         return this;
       }
 
-      private boolean IsShowConstellationNum_ ;
+      private int nCJJONLDCOE_ ;
       /**
-       * <code>bool _is_show_constellation_num = 33;</code>
-       * @return The isShowConstellationNum.
+       * <code>uint32 NCJJONLDCOE = 41;</code>
+       * @return The nCJJONLDCOE.
        */
       @java.lang.Override
-      public boolean getIsShowConstellationNum() {
-        return IsShowConstellationNum_;
+      public int getNCJJONLDCOE() {
+        return nCJJONLDCOE_;
       }
       /**
-       * <code>bool _is_show_constellation_num = 33;</code>
-       * @param value The isShowConstellationNum to set.
+       * <code>uint32 NCJJONLDCOE = 41;</code>
+       * @param value The nCJJONLDCOE to set.
        * @return This builder for chaining.
        */
-      public Builder setIsShowConstellationNum(boolean value) {
+      public Builder setNCJJONLDCOE(int value) {
 
-        IsShowConstellationNum_ = value;
+        nCJJONLDCOE_ = value;
         bitField1_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_show_constellation_num = 33;</code>
+       * <code>uint32 NCJJONLDCOE = 41;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsShowConstellationNum() {
+      public Builder clearNCJJONLDCOE() {
         bitField1_ = (bitField1_ & ~0x00000100);
-        IsShowConstellationNum_ = false;
+        nCJJONLDCOE_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean lMBOLJGNPMP_ ;
+      private boolean aDNLOELOIHA_ ;
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
-       * @return The lMBOLJGNPMP.
+       * <code>bool ADNLOELOIHA = 42;</code>
+       * @return The aDNLOELOIHA.
        */
       @java.lang.Override
-      public boolean getLMBOLJGNPMP() {
-        return lMBOLJGNPMP_;
+      public boolean getADNLOELOIHA() {
+        return aDNLOELOIHA_;
       }
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
-       * @param value The lMBOLJGNPMP to set.
+       * <code>bool ADNLOELOIHA = 42;</code>
+       * @param value The aDNLOELOIHA to set.
        * @return This builder for chaining.
        */
-      public Builder setLMBOLJGNPMP(boolean value) {
+      public Builder setADNLOELOIHA(boolean value) {
 
-        lMBOLJGNPMP_ = value;
+        aDNLOELOIHA_ = value;
         bitField1_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
+       * <code>bool ADNLOELOIHA = 42;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLMBOLJGNPMP() {
+      public Builder clearADNLOELOIHA() {
         bitField1_ = (bitField1_ & ~0x00000200);
-        lMBOLJGNPMP_ = false;
+        aDNLOELOIHA_ = false;
         onChanged();
         return this;
       }
 
-      private int avatarId_ ;
-      /**
-       * <code>uint32 avatar_id = 4;</code>
-       * @return The avatarId.
-       */
-      @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
-      }
-      /**
-       * <code>uint32 avatar_id = 4;</code>
-       * @param value The avatarId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarId(int value) {
-
-        avatarId_ = value;
+      private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ = emptyIntList();
+      private void ensureMHNAJPOGEPBIsMutable() {
+        if (!mHNAJPOGEPB_.isModifiable()) {
+          mHNAJPOGEPB_ = makeMutableCopy(mHNAJPOGEPB_);
+        }
         bitField1_ |= 0x00000400;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @return A list containing the mHNAJPOGEPB.
+       */
+      public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList() {
+        return new com.google.protobuf.Internal.IntListAdapter<
+            emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(mHNAJPOGEPB_, mHNAJPOGEPB_converter_);
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @return The count of mHNAJPOGEPB.
+       */
+      public int getMHNAJPOGEPBCount() {
+        return mHNAJPOGEPB_.size();
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param index The index of the element to return.
+       * @return The mHNAJPOGEPB at the given index.
+       */
+      public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index) {
+        return mHNAJPOGEPB_converter_.convert(mHNAJPOGEPB_.getInt(index));
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param index The index to set the value at.
+       * @param value The mHNAJPOGEPB to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setMHNAJPOGEPB(
+          int index, emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.setInt(index, value.getNumber());
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 4;</code>
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param value The mHNAJPOGEPB to add.
        * @return This builder for chaining.
        */
-      public Builder clearAvatarId() {
+      public Builder addMHNAJPOGEPB(emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.addInt(value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param values The mHNAJPOGEPB to add.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMHNAJPOGEPB(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> values) {
+        ensureMHNAJPOGEPBIsMutable();
+        for (emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value : values) {
+          mHNAJPOGEPB_.addInt(value.getNumber());
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMHNAJPOGEPB() {
+        mHNAJPOGEPB_ = emptyIntList();
         bitField1_ = (bitField1_ & ~0x00000400);
-        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
+       */
+      public java.util.List<java.lang.Integer>
+      getMHNAJPOGEPBValueList() {
+        mHNAJPOGEPB_.makeImmutable();
+        return mHNAJPOGEPB_;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
+       */
+      public int getMHNAJPOGEPBValue(int index) {
+        return mHNAJPOGEPB_.getInt(index);
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param index The index to set the value at.
+       * @param value The enum numeric value on the wire for mHNAJPOGEPB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMHNAJPOGEPBValue(
+          int index, int value) {
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param value The enum numeric value on the wire for mHNAJPOGEPB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMHNAJPOGEPBValue(int value) {
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 43;</code>
+       * @param values The enum numeric values on the wire for mHNAJPOGEPB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMHNAJPOGEPBValue(
+          java.lang.Iterable<java.lang.Integer> values) {
+        ensureMHNAJPOGEPBIsMutable();
+        for (int value : values) {
+          mHNAJPOGEPB_.addInt(value);
+        }
         onChanged();
         return this;
       }
 
-      private int RoleCombatStarNum_ ;
+      private int aCFFHLBBFMI_ ;
       /**
-       * <code>uint32 _role_combat_star_num = 32;</code>
-       * @return The roleCombatStarNum.
+       * <code>uint32 ACFFHLBBFMI = 44;</code>
+       * @return The aCFFHLBBFMI.
        */
       @java.lang.Override
-      public int getRoleCombatStarNum() {
-        return RoleCombatStarNum_;
+      public int getACFFHLBBFMI() {
+        return aCFFHLBBFMI_;
       }
       /**
-       * <code>uint32 _role_combat_star_num = 32;</code>
-       * @param value The roleCombatStarNum to set.
+       * <code>uint32 ACFFHLBBFMI = 44;</code>
+       * @param value The aCFFHLBBFMI to set.
        * @return This builder for chaining.
        */
-      public Builder setRoleCombatStarNum(int value) {
+      public Builder setACFFHLBBFMI(int value) {
 
-        RoleCombatStarNum_ = value;
+        aCFFHLBBFMI_ = value;
         bitField1_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _role_combat_star_num = 32;</code>
+       * <code>uint32 ACFFHLBBFMI = 44;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoleCombatStarNum() {
+      public Builder clearACFFHLBBFMI() {
         bitField1_ = (bitField1_ & ~0x00000800);
-        RoleCombatStarNum_ = 0;
+        aCFFHLBBFMI_ = 0;
         onChanged();
         return this;
       }
@@ -5404,38 +5404,38 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       "ion.proto\032\027FriendOnlineState.proto\032\022Plat" +
       "formType.proto\032\024ProfilePicture.proto\032\032So" +
       "cialShowAvatarInfo.proto\"\373\n\n\014SocialDetai" +
-      "l\022\017\n\007ip_code\030\032 \001(\t\022\021\n\tsignature\030\005 \001(\t\022\r\n" +
-      "\005_xuid\030\036 \001(\t\022\025\n\rreserved_list\030\010 \003(\r\022\023\n\013r" +
-      "emark_name\030\021 \001(\t\022\026\n\016_xbox_gamertag\030\035 \001(\t" +
-      "\022\020\n\010nickname\030\002 \001(\t\0224\n\025show_avatar_info_l" +
-      "ist\030\026 \003(\0132\025.SocialShowAvatarInfo\022\021\n\tonli" +
-      "ne_id\030\r \001(\t\022\036\n\026show_name_card_id_list\030\027 " +
-      "\003(\r\022&\n\013BJDNNEJJPOL\030+ \003(\0162\021.FeatureBlockT" +
-      "ype\022\033\n\010birthday\030\006 \001(\0132\t.Birthday\022(\n\017prof" +
-      "ile_picture\030\031 \001(\0132\017.ProfilePicture\022\036\n\026fi" +
-      "nish_achievement_num\030\022 \001(\r\022\023\n\013OMGDPJCAAA" +
-      "I\030, \001(\r\022\032\n\022is_chat_no_disturb\030\020 \001(\010\022\027\n\017i" +
-      "s_in_blacklist\030\017 \001(\010\022\026\n\016is_show_avatar\030\025" +
-      " \001(\010\022\034\n\024is_mp_mode_available\030\014 \001(\010\0226\n\014da" +
-      "ta_version\030$ \001(\0162 .SocialDetail._DetailV" +
-      "ersionType\022\023\n\013EBHKKOIGCAO\030) \001(\r\022*\n\"_ley_" +
-      "line_challenge_last_best_time\030& \001(\r\022\032\n\022_" +
-      "role_combat_round\030\033 \001(\r\022\024\n\014name_card_id\030" +
-      "\016 \001(\r\022(\n\014online_state\030\t \001(\0162\022.FriendOnli" +
-      "neState\022\r\n\005level\030\003 \001(\r\022\r\n\005param\030\n \001(\r\022\031\n" +
-      "\021tower_level_index\030\024 \001(\r\022+\n#_ley_line_ch" +
-      "allenge_last_difficulty\030% \001(\r\022\"\n\032_role_c" +
-      "ombat_difficulty_id\030\034 \001(\r\022\031\n\021tower_floor" +
-      "_index\030\023 \001(\r\022\035\n\025_friendship_max_count\030\" " +
-      "\001(\r\0228\n\030friend_enter_home_option\030\030 \001(\0162\026." +
-      "FriendEnterHomeOption\022\023\n\013world_level\030\007 \001" +
-      "(\r\022\031\n\021_tower_star_count\030# \001(\r\022,\n$_ley_li" +
-      "ne_challenge_last_schedule_id\030\' \001(\r\022$\n\rp" +
-      "latform_type\030\037 \001(\0162\r.PlatformType\022\013\n\003uid" +
-      "\030\001 \001(\r\022\023\n\013LDKHOKLNEBP\030* \001(\010\022\021\n\tis_friend" +
-      "\030\013 \001(\010\022\"\n\032_is_show_constellation_num\030! \001" +
-      "(\010\022\023\n\013LMBOLJGNPMP\030( \001(\010\022\021\n\tavatar_id\030\004 \001" +
-      "(\r\022\035\n\025_role_combat_star_num\030  \001(\r\"s\n\022_De" +
+      "l\022\013\n\003uid\030\001 \001(\r\022\020\n\010nickname\030\002 \001(\t\022\r\n\005leve" +
+      "l\030\003 \001(\r\022\021\n\tavatar_id\030\004 \001(\r\022\021\n\tsignature\030" +
+      "\005 \001(\t\022\033\n\010birthday\030\006 \001(\0132\t.Birthday\022\023\n\013wo" +
+      "rld_level\030\007 \001(\r\022\025\n\rreserved_list\030\010 \003(\r\022(" +
+      "\n\014online_state\030\t \001(\0162\022.FriendOnlineState" +
+      "\022\r\n\005param\030\n \001(\r\022\021\n\tis_friend\030\013 \001(\010\022\034\n\024is" +
+      "_mp_mode_available\030\014 \001(\010\022\021\n\tonline_id\030\r " +
+      "\001(\t\022\024\n\014name_card_id\030\016 \001(\r\022\027\n\017is_in_black" +
+      "list\030\017 \001(\010\022\032\n\022is_chat_no_disturb\030\020 \001(\010\022\023" +
+      "\n\013remark_name\030\021 \001(\t\022\036\n\026finish_achievemen" +
+      "t_num\030\022 \001(\r\022\031\n\021tower_floor_index\030\023 \001(\r\022\031" +
+      "\n\021tower_level_index\030\024 \001(\r\022\026\n\016is_show_ava" +
+      "tar\030\025 \001(\010\0224\n\025show_avatar_info_list\030\026 \003(\013" +
+      "2\025.SocialShowAvatarInfo\022\036\n\026show_name_car" +
+      "d_id_list\030\027 \003(\r\0228\n\030friend_enter_home_opt" +
+      "ion\030\030 \001(\0162\026.FriendEnterHomeOption\022(\n\017pro" +
+      "file_picture\030\031 \001(\0132\017.ProfilePicture\022\017\n\007i" +
+      "p_code\030\032 \001(\t\022\032\n\022_role_combat_round\030\033 \001(\r" +
+      "\022\"\n\032_role_combat_difficulty_id\030\034 \001(\r\022\026\n\016" +
+      "_xbox_gamertag\030\035 \001(\t\022\r\n\005_xuid\030\036 \001(\t\022$\n\rp" +
+      "latform_type\030\037 \001(\0162\r.PlatformType\022\035\n\025_ro" +
+      "le_combat_star_num\030  \001(\r\022\"\n\032_is_show_con" +
+      "stellation_num\030! \001(\010\022\035\n\025_friendship_max_" +
+      "count\030\" \001(\r\022\031\n\021_tower_star_count\030# \001(\r\0226" +
+      "\n\014data_version\030$ \001(\0162 .SocialDetail._Det" +
+      "ailVersionType\022+\n#_ley_line_challenge_la" +
+      "st_difficulty\030% \001(\r\022*\n\"_ley_line_challen" +
+      "ge_last_best_time\030& \001(\r\022,\n$_ley_line_cha" +
+      "llenge_last_schedule_id\030\' \001(\r\022\023\n\013LJAHOAC" +
+      "OHGC\030( \001(\010\022\023\n\013NCJJONLDCOE\030) \001(\r\022\023\n\013ADNLO" +
+      "ELOIHA\030* \001(\010\022&\n\013MHNAJPOGEPB\030+ \003(\0162\021.Feat" +
+      "ureBlockType\022\023\n\013ACFFHLBBFMI\030, \001(\r\"s\n\022_De" +
       "tailVersionType\022#\n\037_DetailVersionType_VE" +
       "RSION_NONE\020\000\022\033\n\027_DetailVersionType_V_50\020" +
       "\001\022\033\n\027_DetailVersionType_V_57\020\002B\033\n\031emu.gr" +
@@ -5457,7 +5457,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     internal_static_SocialDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SocialDetail_descriptor,
-        new java.lang.String[] { "IpCode", "Signature", "Xuid", "ReservedList", "RemarkName", "XboxGamertag", "Nickname", "ShowAvatarInfoList", "OnlineId", "ShowNameCardIdList", "BJDNNEJJPOL", "Birthday", "ProfilePicture", "FinishAchievementNum", "OMGDPJCAAAI", "IsChatNoDisturb", "IsInBlacklist", "IsShowAvatar", "IsMpModeAvailable", "DataVersion", "EBHKKOIGCAO", "LeyLineChallengeLastBestTime", "RoleCombatRound", "NameCardId", "OnlineState", "Level", "Param", "TowerLevelIndex", "LeyLineChallengeLastDifficulty", "RoleCombatDifficultyId", "TowerFloorIndex", "FriendshipMaxCount", "FriendEnterHomeOption", "WorldLevel", "TowerStarCount", "LeyLineChallengeLastScheduleId", "PlatformType", "Uid", "LDKHOKLNEBP", "IsFriend", "IsShowConstellationNum", "LMBOLJGNPMP", "AvatarId", "RoleCombatStarNum", });
+        new java.lang.String[] { "Uid", "Nickname", "Level", "AvatarId", "Signature", "Birthday", "WorldLevel", "ReservedList", "OnlineState", "Param", "IsFriend", "IsMpModeAvailable", "OnlineId", "NameCardId", "IsInBlacklist", "IsChatNoDisturb", "RemarkName", "FinishAchievementNum", "TowerFloorIndex", "TowerLevelIndex", "IsShowAvatar", "ShowAvatarInfoList", "ShowNameCardIdList", "FriendEnterHomeOption", "ProfilePicture", "IpCode", "RoleCombatRound", "RoleCombatDifficultyId", "XboxGamertag", "Xuid", "PlatformType", "RoleCombatStarNum", "IsShowConstellationNum", "FriendshipMaxCount", "TowerStarCount", "DataVersion", "LeyLineChallengeLastDifficulty", "LeyLineChallengeLastBestTime", "LeyLineChallengeLastScheduleId", "LJAHOACOHGC", "NCJJONLDCOE", "ADNLOELOIHA", "MHNAJPOGEPB", "ACFFHLBBFMI", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BirthdayOuterClass.getDescriptor();
     emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.getDescriptor();

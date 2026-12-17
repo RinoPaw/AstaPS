@@ -31,42 +31,46 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+     * <code>uint32 uid = 6;</code>
+     * @return The uid.
      */
-    java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> 
-        getShowAvatarInfoListList();
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getShowAvatarInfoList(int index);
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    int getShowAvatarInfoListCount();
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
-        getShowAvatarInfoListOrBuilderList();
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
-        int index);
+    int getUid();
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 uid = 9;</code>
-     * @return The uid.
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
      */
-    int getUid();
+    java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> 
+        getShowAvatarInfoListList();
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getShowAvatarInfoList(int index);
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    int getShowAvatarInfoListCount();
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+        getShowAvatarInfoListOrBuilderList();
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
+        int index);
   }
   /**
+   * <pre>
+   * CmdId: 24655
+   * </pre>
+   *
    * Protobuf type {@code GetFriendShowAvatarInfoRsp}
    */
   public static final class GetFriendShowAvatarInfoRsp extends
@@ -109,51 +113,21 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
               emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp.class, emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp.Builder.class);
     }
 
-    public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_;
+    public static final int UID_FIELD_NUMBER = 6;
+    private int uid_ = 0;
     /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+     * <code>uint32 uid = 6;</code>
+     * @return The uid.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getShowAvatarInfoListList() {
-      return showAvatarInfoList_;
-    }
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
-        getShowAvatarInfoListOrBuilderList() {
-      return showAvatarInfoList_;
-    }
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    @java.lang.Override
-    public int getShowAvatarInfoListCount() {
-      return showAvatarInfoList_.size();
-    }
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getShowAvatarInfoList(int index) {
-      return showAvatarInfoList_.get(index);
-    }
-    /**
-     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
-        int index) {
-      return showAvatarInfoList_.get(index);
+    public int getUid() {
+      return uid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -161,15 +135,45 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       return retcode_;
     }
 
-    public static final int UID_FIELD_NUMBER = 9;
-    private int uid_ = 0;
+    public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_;
     /**
-     * <code>uint32 uid = 9;</code>
-     * @return The uid.
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
      */
     @java.lang.Override
-    public int getUid() {
-      return uid_;
+    public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getShowAvatarInfoListList() {
+      return showAvatarInfoList_;
+    }
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+        getShowAvatarInfoListOrBuilderList() {
+      return showAvatarInfoList_;
+    }
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    @java.lang.Override
+    public int getShowAvatarInfoListCount() {
+      return showAvatarInfoList_.size();
+    }
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getShowAvatarInfoList(int index) {
+      return showAvatarInfoList_.get(index);
+    }
+    /**
+     * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
+        int index) {
+      return showAvatarInfoList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,26 +190,26 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
-      }
       if (uid_ != 0) {
-        output.writeUInt32(9, uid_);
+        output.writeUInt32(6, uid_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
       }
       for (int i = 0; i < showAvatarInfoList_.size(); i++) {
-        output.writeMessage(12, showAvatarInfoList_.get(i));
+        output.writeMessage(10, showAvatarInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
-      }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, uid_);
+          .computeUInt32Size(6, uid_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
       }
 
           {
@@ -240,12 +244,12 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp other = (emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp) obj;
 
-      if (!getShowAvatarInfoListList()
-          .equals(other.getShowAvatarInfoListList())) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getUid()
           != other.getUid()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getShowAvatarInfoListList()
+          .equals(other.getShowAvatarInfoListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,14 +261,14 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getShowAvatarInfoListCount() > 0) {
         hash = (37 * hash) + SHOW_AVATAR_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getShowAvatarInfoListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -363,6 +367,10 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24655
+     * </pre>
+     *
      * Protobuf type {@code GetFriendShowAvatarInfoRsp}
      */
     public static final class Builder extends
@@ -396,15 +404,15 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        uid_ = 0;
+        retcode_ = 0;
         if (showAvatarInfoListBuilder_ == null) {
           showAvatarInfoList_ = java.util.Collections.emptyList();
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        uid_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -439,9 +447,9 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp result) {
         if (showAvatarInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             showAvatarInfoList_ = java.util.Collections.unmodifiableList(showAvatarInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
@@ -451,11 +459,11 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
 
       private void buildPartial0(emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.uid_ = uid_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uid_ = uid_;
         }
       }
 
@@ -471,11 +479,17 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp other) {
         if (other == emu.grasscutter.net.proto.GetFriendShowAvatarInfoRspOuterClass.GetFriendShowAvatarInfoRsp.getDefaultInstance()) return this;
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (showAvatarInfoListBuilder_ == null) {
           if (!other.showAvatarInfoList_.isEmpty()) {
             if (showAvatarInfoList_.isEmpty()) {
               showAvatarInfoList_ = other.showAvatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureShowAvatarInfoListIsMutable();
               showAvatarInfoList_.addAll(other.showAvatarInfoList_);
@@ -488,7 +502,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
               showAvatarInfoListBuilder_.dispose();
               showAvatarInfoListBuilder_ = null;
               showAvatarInfoList_ = other.showAvatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               showAvatarInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetShowAvatarInfoListFieldBuilder() : null;
@@ -496,12 +510,6 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
               showAvatarInfoListBuilder_.addAllMessages(other.showAvatarInfoList_);
             }
           }
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -527,17 +535,17 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 48: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 72: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 72: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
               } // case 72
-              case 98: {
+              case 82: {
                 emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.parser(),
@@ -549,7 +557,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
                   showAvatarInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -567,12 +575,76 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private int uid_ ;
+      /**
+       * <code>uint32 uid = 6;</code>
+       * @return The uid.
+       */
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
+      }
+      /**
+       * <code>uint32 uid = 6;</code>
+       * @param value The uid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUid(int value) {
+
+        uid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 uid = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
         java.util.Collections.emptyList();
       private void ensureShowAvatarInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           showAvatarInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo>(showAvatarInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -580,7 +652,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
           emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> showAvatarInfoListBuilder_;
 
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getShowAvatarInfoListList() {
         if (showAvatarInfoListBuilder_ == null) {
@@ -590,7 +662,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public int getShowAvatarInfoListCount() {
         if (showAvatarInfoListBuilder_ == null) {
@@ -600,7 +672,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getShowAvatarInfoList(int index) {
         if (showAvatarInfoListBuilder_ == null) {
@@ -610,7 +682,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder setShowAvatarInfoList(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
@@ -625,7 +697,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder setShowAvatarInfoList(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -639,7 +711,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder addShowAvatarInfoList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
         if (showAvatarInfoListBuilder_ == null) {
@@ -653,7 +725,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder addShowAvatarInfoList(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
@@ -668,7 +740,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder addShowAvatarInfoList(
           emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -682,7 +754,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder addShowAvatarInfoList(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -696,7 +768,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder addAllShowAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> values) {
@@ -711,12 +783,12 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
           showAvatarInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           showAvatarInfoListBuilder_.clear();
@@ -724,7 +796,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public Builder removeShowAvatarInfoList(int index) {
         if (showAvatarInfoListBuilder_ == null) {
@@ -737,14 +809,14 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder getShowAvatarInfoListBuilder(
           int index) {
         return internalGetShowAvatarInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getShowAvatarInfoListOrBuilder(
           int index) {
@@ -754,7 +826,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
            getShowAvatarInfoListOrBuilderList() {
@@ -765,14 +837,14 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addShowAvatarInfoListBuilder() {
         return internalGetShowAvatarInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addShowAvatarInfoListBuilder(
           int index) {
@@ -780,7 +852,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
             index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 12;</code>
+       * <code>repeated .ShowAvatarInfo show_avatar_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder> 
            getShowAvatarInfoListBuilderList() {
@@ -793,76 +865,12 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
           showAvatarInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder>(
                   showAvatarInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           showAvatarInfoList_ = null;
         }
         return showAvatarInfoListBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int uid_ ;
-      /**
-       * <code>uint32 uid = 9;</code>
-       * @return The uid.
-       */
-      @java.lang.Override
-      public int getUid() {
-        return uid_;
-      }
-      /**
-       * <code>uint32 uid = 9;</code>
-       * @param value The uid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUid(int value) {
-
-        uid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 uid = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        uid_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:GetFriendShowAvatarInfoRsp)
@@ -932,9 +940,9 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n GetFriendShowAvatarInfoRsp.proto\032\024Show" +
       "AvatarInfo.proto\"j\n\032GetFriendShowAvatarI" +
-      "nfoRsp\022.\n\025show_avatar_info_list\030\014 \003(\0132\017." +
-      "ShowAvatarInfo\022\017\n\007retcode\030\007 \001(\005\022\013\n\003uid\030\t" +
-      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "nfoRsp\022\013\n\003uid\030\006 \001(\r\022\017\n\007retcode\030\t \001(\005\022.\n\025" +
+      "show_avatar_info_list\030\n \003(\0132\017.ShowAvatar" +
+      "InfoB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -947,7 +955,7 @@ public final class GetFriendShowAvatarInfoRspOuterClass extends com.google.proto
     internal_static_GetFriendShowAvatarInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetFriendShowAvatarInfoRsp_descriptor,
-        new java.lang.String[] { "ShowAvatarInfoList", "Retcode", "Uid", });
+        new java.lang.String[] { "Uid", "Retcode", "ShowAvatarInfoList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.getDescriptor();
   }

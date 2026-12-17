@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AranaraCollectionState.proto";
+
+// CmdId: 22735
+message AddAranaraCollectionNotify {
+  uint32 collection_type = 1;
+  AranaraCollectionState NCJMELCDDFB = 8;
+  AranaraCollectionState OBOAEHBDDKJ = 10;
+  uint32 collection_id = 14;
+}

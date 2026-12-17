@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MichiaeMatsuriRemoveChallengeMarkNotify.proto";
+
+message IMOOCCJCFMO {
+  repeated MichiaeMatsuriRemoveChallengeMarkNotify mark_list = 1;
+  repeated uint32 LGAKMFFLJNK = 2;
+  bool MKNBOPOEDAJ = 3;
+  bool LOBLADCGKHA = 4;
+}

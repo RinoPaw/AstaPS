@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatFinishedLevelInfo.proto";
+import "RoleCombatRoundAvatarInfo.proto";
+import "Uint32Pair.proto";
+
+message RoleCombatRecord {
+  repeated uint32 star_round_id_list = 2;
+  Uint32Pair PCLPBBABDKC = 3;
+  repeated uint32 FKOOIFDMFGB = 4;
+  Uint32Pair KFINMOFAKFF = 5;
+  repeated Uint32Pair MNGKMGECOFB = 6;
+  repeated uint32 ADBMFENBNGB = 7;
+  repeated RoleCombatFinishedLevelInfo finished_level_list = 8;
+  Uint32Pair KOJALIMGKMM = 9;
+  uint32 total_cost_time = 10;
+  uint32 difficulty_id = 11;
+  repeated RoleCombatRoundAvatarInfo round_avatar_info_list = 12;
+  uint32 EDNKEELEABM = 13;
+  uint32 POIOKJCHMGO = 14;
+  uint32 DMNGJKAJKPN = 15;
+}

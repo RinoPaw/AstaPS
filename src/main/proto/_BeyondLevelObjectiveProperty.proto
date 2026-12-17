@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalLevelObjectiveConfigData.proto";
+
+message _BeyondLevelObjectiveProperty {
+  BeyondLocalLevelObjectiveConfigData AGOAJKPJONO = 1;
+}

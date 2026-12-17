@@ -307,7 +307,7 @@ final class WorldInteractionRegressionTest {
                 GetDungeonEntryExploreConditionReq.newBuilder()
                         .setSceneId(SCENE)
                         .setDungeonEntryConfigId(entryId)
-                        .setDungeonEntryScenePointId(pointId);
+                        .setPointId(pointId);
         handler.handle(session, new byte[0], req.build().toByteArray());
         assertEquals(
                 10,
@@ -325,7 +325,7 @@ final class WorldInteractionRegressionTest {
         assertEquals(PacketOpcodes.DungeonEntryToBeExploreNotify, session.last.getOpcode());
 
         handler.handle(
-                session, new byte[0], req.setDungeonEntryScenePointId(777).build().toByteArray());
+                session, new byte[0], req.setPointId(777).build().toByteArray());
         assertNotEquals(
                 0,
                 GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData()).getRetcode());

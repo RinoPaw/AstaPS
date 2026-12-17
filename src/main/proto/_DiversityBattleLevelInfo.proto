@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "FPFLLDHMCIB.proto";
+import "LeyLineChallengeTeam.proto";
 import "_DiversityBattleSocialBrief.proto";
 
 message _DiversityBattleLevelInfo {
-  _DiversityBattleSocialBrief _record_social_brief = 7;
-  repeated FPFLLDHMCIB team_list = 13;
+  _DiversityBattleSocialBrief _record_social_brief = 2;
+  repeated LeyLineChallengeTeam team_list = 12;
 }

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondDlcRewardType {
+  BeyondDlcRewardType_CHEST = 0;
+  BeyondDlcRewardType_TICKET = 1;
+  BeyondDlcRewardType_CUSTOM = 2;
+  BeyondDlcRewardType_CURRENCY = 3;
+  BeyondDlcRewardType_OFFICIAL4 = 4;
+  BeyondDlcRewardType_OFFICIAL5 = 5;
+  BeyondDlcRewardType_OFFICIAL6 = 6;
+  BeyondDlcRewardType_OFFICIAL7 = 7;
+  BeyondDlcRewardType_OFFICIAL8 = 8;
+  BeyondDlcRewardType_OFFICIAL9 = 9;
+  BeyondDlcRewardType_OFFICIAL10 = 10;
+  BeyondDlcRewardType_OFFICIAL11 = 11;
+}

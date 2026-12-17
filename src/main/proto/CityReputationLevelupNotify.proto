@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22801
+message CityReputationLevelupNotify {
+  uint32 level = 13;
+  uint32 city_id = 14;
+}

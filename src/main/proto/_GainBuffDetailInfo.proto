@@ -2,9 +2,18 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "HPIBBLDNIME.proto";
+import "_ActivityAvatarInfo.proto";
 
 message _GainBuffDetailInfo {
-  repeated HPIBBLDNIME level_info_list = 5;
-  uint32 difficulty = 8;
+  message LevelInfoEntry {
+    bool is_open = 2;
+    uint32 CGNBMPBNMJN = 3;
+    bool is_finish = 5;
+    uint32 best_score = 8;
+    uint32 level_id = 10;
+    uint32 HJDBDANDMDF = 13;
+    repeated _ActivityAvatarInfo HPLBMFLHGCG = 14;
+  }
+  repeated _GainBuffDetailInfo.LevelInfoEntry level_info_list = 10;
+  uint32 difficulty = 11;
 }

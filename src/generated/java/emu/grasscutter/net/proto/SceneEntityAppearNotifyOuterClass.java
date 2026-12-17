@@ -31,47 +31,51 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo> 
         getEntityListList();
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityList(int index);
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     int getEntityListCount();
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
         getEntityListOrBuilderList();
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityListOrBuilder(
         int index);
 
     /**
-     * <code>.VisionType appear_type = 9;</code>
+     * <code>.VisionType appear_type = 11;</code>
      * @return The enum numeric value on the wire for appearType.
      */
     int getAppearTypeValue();
     /**
-     * <code>.VisionType appear_type = 9;</code>
+     * <code>.VisionType appear_type = 11;</code>
      * @return The appearType.
      */
     emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType getAppearType();
 
     /**
-     * <code>uint32 param = 1;</code>
+     * <code>uint32 param = 14;</code>
      * @return The param.
      */
     int getParam();
   }
   /**
+   * <pre>
+   * CmdId: 23648
+   * </pre>
+   *
    * Protobuf type {@code SceneEntityAppearNotify}
    */
   public static final class SceneEntityAppearNotify extends
@@ -115,18 +119,18 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.SceneEntityAppearNotifyOuterClass.SceneEntityAppearNotify.class, emu.grasscutter.net.proto.SceneEntityAppearNotifyOuterClass.SceneEntityAppearNotify.Builder.class);
     }
 
-    public static final int ENTITY_LIST_FIELD_NUMBER = 2;
+    public static final int ENTITY_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo> entityList_;
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo> getEntityListList() {
       return entityList_;
     }
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
@@ -134,21 +138,21 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
       return entityList_;
     }
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     @java.lang.Override
     public int getEntityListCount() {
       return entityList_.size();
     }
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityList(int index) {
       return entityList_.get(index);
     }
     /**
-     * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+     * <code>repeated .SceneEntityInfo entity_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityListOrBuilder(
@@ -156,17 +160,17 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
       return entityList_.get(index);
     }
 
-    public static final int APPEAR_TYPE_FIELD_NUMBER = 9;
+    public static final int APPEAR_TYPE_FIELD_NUMBER = 11;
     private int appearType_ = 0;
     /**
-     * <code>.VisionType appear_type = 9;</code>
+     * <code>.VisionType appear_type = 11;</code>
      * @return The enum numeric value on the wire for appearType.
      */
     @java.lang.Override public int getAppearTypeValue() {
       return appearType_;
     }
     /**
-     * <code>.VisionType appear_type = 9;</code>
+     * <code>.VisionType appear_type = 11;</code>
      * @return The appearType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType getAppearType() {
@@ -174,10 +178,10 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
       return result == null ? emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.UNRECOGNIZED : result;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 1;
+    public static final int PARAM_FIELD_NUMBER = 14;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 1;</code>
+     * <code>uint32 param = 14;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -199,23 +203,19 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (param_ != 0) {
-        output.writeUInt32(1, param_);
-      }
       for (int i = 0; i < entityList_.size(); i++) {
-        output.writeMessage(2, entityList_.get(i));
+        output.writeMessage(7, entityList_.get(i));
       }
       if (appearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
-        output.writeEnum(9, appearType_);
+        output.writeEnum(11, appearType_);
+      }
+      if (param_ != 0) {
+        output.writeUInt32(14, param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (param_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, param_);
-      }
 
           {
             final int count = entityList_.size();
@@ -227,7 +227,11 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
           }
       if (appearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, appearType_);
+          .computeEnumSize(11, appearType_);
+      }
+      if (param_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, param_);
       }
       return size;
     }
@@ -375,6 +379,10 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23648
+     * </pre>
+     *
      * Protobuf type {@code SceneEntityAppearNotify}
      */
     public static final class Builder extends
@@ -539,12 +547,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
-                param_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 18: {
+              case 58: {
                 emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.parser(),
@@ -556,12 +559,17 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
                   entityListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 72: {
+              } // case 58
+              case 88: {
                 appearType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 88
+              case 112: {
+                param_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -592,7 +600,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> entityListBuilder_;
 
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo> getEntityListList() {
         if (entityListBuilder_ == null) {
@@ -602,7 +610,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public int getEntityListCount() {
         if (entityListBuilder_ == null) {
@@ -612,7 +620,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityList(int index) {
         if (entityListBuilder_ == null) {
@@ -622,7 +630,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder setEntityList(
           int index, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
@@ -637,7 +645,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder setEntityList(
           int index, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -651,7 +659,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder addEntityList(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (entityListBuilder_ == null) {
@@ -665,7 +673,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder addEntityList(
           int index, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
@@ -680,7 +688,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder addEntityList(
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -694,7 +702,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder addEntityList(
           int index, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -708,7 +716,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder addAllEntityList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo> values) {
@@ -723,7 +731,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder clearEntityList() {
         if (entityListBuilder_ == null) {
@@ -736,7 +744,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public Builder removeEntityList(int index) {
         if (entityListBuilder_ == null) {
@@ -749,14 +757,14 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder getEntityListBuilder(
           int index) {
         return internalGetEntityListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityListOrBuilder(
           int index) {
@@ -766,7 +774,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
            getEntityListOrBuilderList() {
@@ -777,14 +785,14 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder addEntityListBuilder() {
         return internalGetEntityListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder addEntityListBuilder(
           int index) {
@@ -792,7 +800,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneEntityInfo entity_list = 2;</code>
+       * <code>repeated .SceneEntityInfo entity_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder> 
            getEntityListBuilderList() {
@@ -815,14 +823,14 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
 
       private int appearType_ = 0;
       /**
-       * <code>.VisionType appear_type = 9;</code>
+       * <code>.VisionType appear_type = 11;</code>
        * @return The enum numeric value on the wire for appearType.
        */
       @java.lang.Override public int getAppearTypeValue() {
         return appearType_;
       }
       /**
-       * <code>.VisionType appear_type = 9;</code>
+       * <code>.VisionType appear_type = 11;</code>
        * @param value The enum numeric value on the wire for appearType to set.
        * @return This builder for chaining.
        */
@@ -833,7 +841,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.VisionType appear_type = 9;</code>
+       * <code>.VisionType appear_type = 11;</code>
        * @return The appearType.
        */
       @java.lang.Override
@@ -842,7 +850,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return result == null ? emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.VisionType appear_type = 9;</code>
+       * <code>.VisionType appear_type = 11;</code>
        * @param value The appearType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -855,7 +863,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.VisionType appear_type = 9;</code>
+       * <code>.VisionType appear_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppearType() {
@@ -867,7 +875,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
 
       private int param_ ;
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 14;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -875,7 +883,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return param_;
       }
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 14;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -887,7 +895,7 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -964,9 +972,9 @@ public final class SceneEntityAppearNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035SceneEntityAppearNotify.proto\032\025SceneEn" +
       "tityInfo.proto\032\020VisionType.proto\"q\n\027Scen" +
-      "eEntityAppearNotify\022%\n\013entity_list\030\002 \003(\013" +
-      "2\020.SceneEntityInfo\022 \n\013appear_type\030\t \001(\0162" +
-      "\013.VisionType\022\r\n\005param\030\001 \001(\rB\033\n\031emu.grass" +
+      "eEntityAppearNotify\022%\n\013entity_list\030\007 \003(\013" +
+      "2\020.SceneEntityInfo\022 \n\013appear_type\030\013 \001(\0162" +
+      "\013.VisionType\022\r\n\005param\030\016 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTimePointInfoUintConfig.proto";
+
+message BeyondClientEnvironmentColorConfig {
+  int32 value_type = 1;
+  uint32 input_value = 2;
+  repeated BeyondTimePointInfoUintConfig time_point_list = 3;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CurrentPhase.proto";
+
+message LFAKMHNAMAN {
+  _CurrentPhase MHMACIJHHNM = 1;
+  uint64 EFIMLBDJKAK = 2;
+}

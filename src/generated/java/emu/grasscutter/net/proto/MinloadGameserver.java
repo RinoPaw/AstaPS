@@ -31,15 +31,15 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-     * @return The enum numeric value on the wire for bEOALGIPDPJ.
+     * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+     * @return The enum numeric value on the wire for bKNFDAIOKOL.
      */
-    int getBEOALGIPDPJValue();
+    int getBKNFDAIOKOLValue();
     /**
-     * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-     * @return The bEOALGIPDPJ.
+     * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+     * @return The bKNFDAIOKOL.
      */
-    emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ getBEOALGIPDPJ();
+    emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess getBKNFDAIOKOL();
   }
   /**
    * Protobuf type {@code _MinloadGameserver}
@@ -63,7 +63,7 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _MinloadGameserver() {
-      bEOALGIPDPJ_ = 0;
+      bKNFDAIOKOL_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -84,22 +84,22 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver.class, emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver.Builder.class);
     }
 
-    public static final int BEOALGIPDPJ_FIELD_NUMBER = 20000;
-    private int bEOALGIPDPJ_ = 0;
+    public static final int BKNFDAIOKOL_FIELD_NUMBER = 1;
+    private int bKNFDAIOKOL_ = 0;
     /**
-     * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-     * @return The enum numeric value on the wire for bEOALGIPDPJ.
+     * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+     * @return The enum numeric value on the wire for bKNFDAIOKOL.
      */
-    @java.lang.Override public int getBEOALGIPDPJValue() {
-      return bEOALGIPDPJ_;
+    @java.lang.Override public int getBKNFDAIOKOLValue() {
+      return bKNFDAIOKOL_;
     }
     /**
-     * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-     * @return The bEOALGIPDPJ.
+     * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+     * @return The bKNFDAIOKOL.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ getBEOALGIPDPJ() {
-      emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ result = emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.forNumber(bEOALGIPDPJ_);
-      return result == null ? emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess getBKNFDAIOKOL() {
+      emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess result = emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.forNumber(bKNFDAIOKOL_);
+      return result == null ? emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -116,16 +116,16 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bEOALGIPDPJ_ != emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.MMPPAHOHHBJ_GAME_PROCESS_NORMAL.getNumber()) {
-        output.writeEnum(20000, bEOALGIPDPJ_);
+      if (bKNFDAIOKOL_ != emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.GameProcess_GAME_PROCESS_NORMAL.getNumber()) {
+        output.writeEnum(1, bKNFDAIOKOL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bEOALGIPDPJ_ != emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.MMPPAHOHHBJ_GAME_PROCESS_NORMAL.getNumber()) {
+      if (bKNFDAIOKOL_ != emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.GameProcess_GAME_PROCESS_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20000, bEOALGIPDPJ_);
+          .computeEnumSize(1, bKNFDAIOKOL_);
       }
       return size;
     }
@@ -151,7 +151,7 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver other = (emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver) obj;
 
-      if (bEOALGIPDPJ_ != other.bEOALGIPDPJ_) return false;
+      if (bKNFDAIOKOL_ != other.bKNFDAIOKOL_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -163,8 +163,8 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BEOALGIPDPJ_FIELD_NUMBER;
-      hash = (53 * hash) + bEOALGIPDPJ_;
+      hash = (37 * hash) + BKNFDAIOKOL_FIELD_NUMBER;
+      hash = (53 * hash) + bKNFDAIOKOL_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -296,7 +296,7 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bEOALGIPDPJ_ = 0;
+        bKNFDAIOKOL_ = 0;
         return this;
       }
 
@@ -331,7 +331,7 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bEOALGIPDPJ_ = bEOALGIPDPJ_;
+          result.bKNFDAIOKOL_ = bKNFDAIOKOL_;
         }
       }
 
@@ -347,8 +347,8 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver other) {
         if (other == emu.grasscutter.net.proto.MinloadGameserver._MinloadGameserver.getDefaultInstance()) return this;
-        if (other.bEOALGIPDPJ_ != 0) {
-          setBEOALGIPDPJValue(other.getBEOALGIPDPJValue());
+        if (other.bKNFDAIOKOL_ != 0) {
+          setBKNFDAIOKOLValue(other.getBKNFDAIOKOLValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -374,11 +374,11 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                bEOALGIPDPJ_ = input.readEnum();
+              case 8: {
+                bKNFDAIOKOL_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -396,54 +396,54 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int bEOALGIPDPJ_ = 0;
+      private int bKNFDAIOKOL_ = 0;
       /**
-       * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-       * @return The enum numeric value on the wire for bEOALGIPDPJ.
+       * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+       * @return The enum numeric value on the wire for bKNFDAIOKOL.
        */
-      @java.lang.Override public int getBEOALGIPDPJValue() {
-        return bEOALGIPDPJ_;
+      @java.lang.Override public int getBKNFDAIOKOLValue() {
+        return bKNFDAIOKOL_;
       }
       /**
-       * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-       * @param value The enum numeric value on the wire for bEOALGIPDPJ to set.
+       * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+       * @param value The enum numeric value on the wire for bKNFDAIOKOL to set.
        * @return This builder for chaining.
        */
-      public Builder setBEOALGIPDPJValue(int value) {
-        bEOALGIPDPJ_ = value;
+      public Builder setBKNFDAIOKOLValue(int value) {
+        bKNFDAIOKOL_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-       * @return The bEOALGIPDPJ.
+       * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+       * @return The bKNFDAIOKOL.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ getBEOALGIPDPJ() {
-        emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ result = emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.forNumber(bEOALGIPDPJ_);
-        return result == null ? emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess getBKNFDAIOKOL() {
+        emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess result = emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.forNumber(bKNFDAIOKOL_);
+        return result == null ? emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess.UNRECOGNIZED : result;
       }
       /**
-       * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
-       * @param value The bEOALGIPDPJ to set.
+       * <code>.GameProcess BKNFDAIOKOL = 1;</code>
+       * @param value The bKNFDAIOKOL to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setBEOALGIPDPJ(emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.MMPPAHOHHBJ value) {
+      public Builder setBKNFDAIOKOL(emu.grasscutter.net.proto.GameProcessOuterClass.GameProcess value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000001;
-        bEOALGIPDPJ_ = value.getNumber();
+        bKNFDAIOKOL_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.MMPPAHOHHBJ BEOALGIPDPJ = 20000;</code>
+       * <code>.GameProcess BKNFDAIOKOL = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBEOALGIPDPJ() {
+      public Builder clearBKNFDAIOKOL() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bEOALGIPDPJ_ = 0;
+        bKNFDAIOKOL_ = 0;
         onChanged();
         return this;
       }
@@ -513,24 +513,24 @@ public final class MinloadGameserver extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030_MinloadGameserver.proto\032\021MMPPAHOHHBJ." +
-      "proto\"9\n\022_MinloadGameserver\022#\n\013BEOALGIPD" +
-      "PJ\030\240\234\001 \001(\0162\014.MMPPAHOHHBJB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "\n\030_MinloadGameserver.proto\032\021GameProcess." +
+      "proto\"7\n\022_MinloadGameserver\022!\n\013BKNFDAIOK" +
+      "OL\030\001 \001(\0162\014.GameProcessB\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GameProcessOuterClass.getDescriptor(),
         });
     internal_static__MinloadGameserver_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__MinloadGameserver_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MinloadGameserver_descriptor,
-        new java.lang.String[] { "BEOALGIPDPJ", });
+        new java.lang.String[] { "BKNFDAIOKOL", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.MMPPAHOHHBJOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GameProcessOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

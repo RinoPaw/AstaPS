@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalMpActionBulletDamageRatioCurveData.proto";
+import "BeyondMpActionAttackTag.proto";
+
+message BeyondLocalMpActionAttackParamConfigData {
+  float damage_percent = 2;
+  float damage_extra = 3;
+  BeyondEnumType element_type = 4;
+  float element_durability = 5;
+  BeyondEnumType strike_type = 6;
+  BeyondEnumType attack_type = 7;
+  float en_break = 8;
+  bool ignore_attacker_property = 9;
+  bool true_damage = 10;
+  repeated BeyondMpActionAttackTag attack_tag_list = 11;
+  int32 LNFNENJPDAJ = 20;
+  BeyondEnumType damage_attenuation_type = 21;
+  BeyondLocalMpActionBulletDamageRatioCurveData bullet_damage_ratio_curve = 25;
+  float extra_shield_break = 26;
+  float shield_pierce_ratio = 27;
+}

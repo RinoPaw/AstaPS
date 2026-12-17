@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26133
 message HomeChangeBgmNotify {
-  uint32 bgm_id = 7;
+  uint32 bgm_id = 1;
 }

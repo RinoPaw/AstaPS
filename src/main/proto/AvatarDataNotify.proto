@@ -6,15 +6,16 @@ import "AvatarInfo.proto";
 import "AvatarRenameInfo.proto";
 import "AvatarTeam.proto";
 
+// CmdId: 3249
 message AvatarDataNotify {
-  repeated uint32 backup_avatar_team_order_list = 15;
-  repeated AvatarInfo avatar_list = 6;
-  repeated uint32 owned_costume_list = 13;
+  repeated uint32 owned_trace_effect_list = 1;
+  repeated AvatarInfo avatar_list = 3;
   map<uint32, AvatarTeam> avatar_team_map = 5;
-  repeated AvatarRenameInfo avatar_rename_list = 11;
-  repeated uint32 _owned_trace_effect_list = 14;
-  repeated uint64 temp_avatar_guid_list = 9;
-  repeated uint32 owned_flycloak_list = 4;
-  uint64 choose_avatar_guid = 3;
-  uint32 cur_avatar_team_id = 12;
+  repeated uint64 temp_avatar_guid_list = 6;
+  repeated uint32 owned_costume_list = 9;
+  uint64 choose_avatar_guid = 10;
+  repeated AvatarRenameInfo avatar_rename_list = 12;
+  repeated uint32 owned_flycloak_list = 13;
+  repeated uint32 backup_avatar_team_order_list = 14;
+  uint32 cur_avatar_team_id = 15;
 }

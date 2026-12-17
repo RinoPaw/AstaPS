@@ -32,7 +32,7 @@ public final class GetBeyondGachaInfoReqOuterClass extends com.google.protobuf.G
   }
   /**
    * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
+   * CmdId: 26042
    * </pre>
    *
    * Protobuf type {@code GetBeyondGachaInfoReq}
@@ -223,7 +223,7 @@ public final class GetBeyondGachaInfoReqOuterClass extends com.google.protobuf.G
     }
     /**
      * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
+     * CmdId: 26042
      * </pre>
      *
      * Protobuf type {@code GetBeyondGachaInfoReq}

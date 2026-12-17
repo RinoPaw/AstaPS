@@ -1,7 +1,8 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 1973
 message GetReliquaryDustSelectRsp {
-  int32 retcode = 15;
+  int32 retcode = 10;
 }

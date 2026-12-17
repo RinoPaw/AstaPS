@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MusicGameBookRecord {
+  bool _is_reward_claimed = 3;
+  uint32 _beatmap_id = 6;
+  uint32 max_score = 10;
+  repeated uint32 GEFGNJNPBDE = 14;
+}

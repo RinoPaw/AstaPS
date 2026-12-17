@@ -31,10 +31,10 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 HOAOJBKJFLE = 8;</code>
-     * @return The hOAOJBKJFLE.
+     * <code>uint32 FHBPEEFOPHB = 4;</code>
+     * @return The fHBPEEFOPHB.
      */
-    int getHOAOJBKJFLE();
+    int getFHBPEEFOPHB();
   }
   /**
    * Protobuf type {@code _AutochessDetailInfo}
@@ -78,15 +78,15 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo.class, emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo.Builder.class);
     }
 
-    public static final int HOAOJBKJFLE_FIELD_NUMBER = 8;
-    private int hOAOJBKJFLE_ = 0;
+    public static final int FHBPEEFOPHB_FIELD_NUMBER = 4;
+    private int fHBPEEFOPHB_ = 0;
     /**
-     * <code>uint32 HOAOJBKJFLE = 8;</code>
-     * @return The hOAOJBKJFLE.
+     * <code>uint32 FHBPEEFOPHB = 4;</code>
+     * @return The fHBPEEFOPHB.
      */
     @java.lang.Override
-    public int getHOAOJBKJFLE() {
-      return hOAOJBKJFLE_;
+    public int getFHBPEEFOPHB() {
+      return fHBPEEFOPHB_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hOAOJBKJFLE_ != 0) {
-        output.writeUInt32(8, hOAOJBKJFLE_);
+      if (fHBPEEFOPHB_ != 0) {
+        output.writeUInt32(4, fHBPEEFOPHB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hOAOJBKJFLE_ != 0) {
+      if (fHBPEEFOPHB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, hOAOJBKJFLE_);
+          .computeUInt32Size(4, fHBPEEFOPHB_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo other = (emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo) obj;
 
-      if (getHOAOJBKJFLE()
-          != other.getHOAOJBKJFLE()) return false;
+      if (getFHBPEEFOPHB()
+          != other.getFHBPEEFOPHB()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + HOAOJBKJFLE_FIELD_NUMBER;
-      hash = (53 * hash) + getHOAOJBKJFLE();
+      hash = (37 * hash) + FHBPEEFOPHB_FIELD_NUMBER;
+      hash = (53 * hash) + getFHBPEEFOPHB();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hOAOJBKJFLE_ = 0;
+        fHBPEEFOPHB_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hOAOJBKJFLE_ = hOAOJBKJFLE_;
+          result.fHBPEEFOPHB_ = fHBPEEFOPHB_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo other) {
         if (other == emu.grasscutter.net.proto.AutochessDetailInfo._AutochessDetailInfo.getDefaultInstance()) return this;
-        if (other.getHOAOJBKJFLE() != 0) {
-          setHOAOJBKJFLE(other.getHOAOJBKJFLE());
+        if (other.getFHBPEEFOPHB() != 0) {
+          setFHBPEEFOPHB(other.getFHBPEEFOPHB());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 64: {
-                hOAOJBKJFLE_ = input.readUInt32();
+              case 32: {
+                fHBPEEFOPHB_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private int hOAOJBKJFLE_ ;
+      private int fHBPEEFOPHB_ ;
       /**
-       * <code>uint32 HOAOJBKJFLE = 8;</code>
-       * @return The hOAOJBKJFLE.
+       * <code>uint32 FHBPEEFOPHB = 4;</code>
+       * @return The fHBPEEFOPHB.
        */
       @java.lang.Override
-      public int getHOAOJBKJFLE() {
-        return hOAOJBKJFLE_;
+      public int getFHBPEEFOPHB() {
+        return fHBPEEFOPHB_;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 8;</code>
-       * @param value The hOAOJBKJFLE to set.
+       * <code>uint32 FHBPEEFOPHB = 4;</code>
+       * @param value The fHBPEEFOPHB to set.
        * @return This builder for chaining.
        */
-      public Builder setHOAOJBKJFLE(int value) {
+      public Builder setFHBPEEFOPHB(int value) {
 
-        hOAOJBKJFLE_ = value;
+        fHBPEEFOPHB_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 8;</code>
+       * <code>uint32 FHBPEEFOPHB = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHOAOJBKJFLE() {
+      public Builder clearFHBPEEFOPHB() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        hOAOJBKJFLE_ = 0;
+        fHBPEEFOPHB_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_AutochessDetailInfo.proto\"+\n\024_Autoche" +
-      "ssDetailInfo\022\023\n\013HOAOJBKJFLE\030\010 \001(\rB\033\n\031emu" +
+      "ssDetailInfo\022\023\n\013FHBPEEFOPHB\030\004 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class AutochessDetailInfo extends com.google.protobuf.GeneratedFile
     internal_static__AutochessDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AutochessDetailInfo_descriptor,
-        new java.lang.String[] { "HOAOJBKJFLE", });
+        new java.lang.String[] { "FHBPEEFOPHB", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

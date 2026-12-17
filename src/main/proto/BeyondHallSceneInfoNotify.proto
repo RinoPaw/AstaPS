@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallSlot.proto";
+
+// CmdId: 979
+message BeyondHallSceneInfoNotify {
+  uint32 scene_id = 12;
+  BeyondHallSlot slot = 15;
+}

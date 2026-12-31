@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2784
-message BossChestActivateNotify {
-  repeated uint32 qualify_uid_list = 1;
-  uint32 entity_id = 12;
-}

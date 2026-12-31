@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "FriendGift_HaveRecvGiftNotifyOuterClass";
-
-// CmdId: 9731
-message FriendGift_HaveRecvGiftNotify {
-  uint32 schedule_id = 4;
-}

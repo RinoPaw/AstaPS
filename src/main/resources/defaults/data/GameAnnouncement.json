@@ -3,10 +3,10 @@
   "list": [
     {
       "ann_id": 1,
-      "title": "<strong>Welcome to Grasscutter!</strong>",
+      "title": "<strong>Welcome to AstaPS!</strong>",
       "subtitle": "Welcome!",
       "banner": "{{DISPATCH_PUBLIC}}/hk4e/announcement/assets/banner/1.jpg",
-      "content": "<p>Hi there!</p><p>First of all, welcome to Grasscutter. If you have any issues, please let us know so that Lawnmower can help you!</p><br><p><strong>〓Discord〓</strong></p><a href=\"https://discord.gg/T5vZU6UyeG\">https://discord.gg/T5vZU6UyeG</a><br><br><p><strong>〓GitHub〓</strong><a href=\"https://github.com/Grasscutters/Grasscutter\">https://github.com/Grasscutters/Grasscutter</a>",
+      "content": "<p>Hi there!</p><p>Welcome to AstaPS 7.3.0! Enjoy your adventure.</p><br><p><strong>〓GitHub〓</strong></p><a href=\"https://github.com/MeChen618/AstaPS\">https://github.com/MeChen618/AstaPS</a>",
       "lang": "en-US"
     },
     {

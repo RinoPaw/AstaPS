@@ -35,6 +35,8 @@ public final class RegionHandler implements Router {
     private static String regionListResponseCN;
     private static com.google.protobuf.ByteString regionConfigEncrypted;
     private static com.google.protobuf.ByteString regionConfigEncryptedCN;
+    private static com.google.protobuf.ByteString regionCustomConfigEncryptedOS;
+    private static com.google.protobuf.ByteString regionCustomConfigEncryptedCN;
 
     public RegionHandler() {
         try { // Read and initialize region data.
@@ -102,6 +104,10 @@ public final class RegionHandler implements Router {
                             lr(GAME_INFO.accessAddress, GAME_INFO.bindAddress),
                             lr(GAME_INFO.accessPort, GAME_INFO.bindPort)));
 
+        // Pre-compute RSA-encrypted cur_region custom configs for both OS (sdkenv=2) and CN (sdkenv=0).
+        regionCustomConfigEncryptedOS = buildRegionCustomConfigEncrypted(false);
+        regionCustomConfigEncryptedCN = buildRegionCustomConfigEncrypted(true);
+
         configuredRegions.forEach(region -> {
             // Create a region info object.
             var regionInfo =
@@ -114,7 +120,7 @@ public final class RegionHandler implements Router {
                     QueryCurrRegionHttpRsp.newBuilder()
                             .setRegionInfo(regionInfo)
                             .setClientSecretKey(ByteString.copyFrom(Crypto.DISPATCH_SEED))
-                            .setRegionCustomConfigEncrypted(buildRegionCustomConfigEncrypted())
+                            .setRegionCustomConfigEncrypted(regionCustomConfigEncryptedOS)
                             .build();
             regionTitles.put(
                     region.Name,
@@ -188,6 +194,14 @@ public final class RegionHandler implements Router {
         routes.get("/query_server_address", RegionHandler::queryServerAddress);
     }
 
+    /** Returns true when a client version string identifies a China (CN) build. */
+    static boolean isCnClientVersion(String versionName) {
+        if (versionName == null || versionName.isEmpty()) return false;
+        return versionName.startsWith("CNREL")
+                || versionName.startsWith("CN")
+                || versionName.toLowerCase(Locale.ROOT).contains("cnrel");
+    }
+
     /**
      * Handle query region list request.
      *
@@ -195,66 +209,23 @@ public final class RegionHandler implements Router {
      * @route /query_region_list
      */
     private static void queryRegionList(Context ctx) {
-        // Get logger and query parameters.
-        Logger logger = Grasscutter.getLogger();
-        if (ctx.queryParamMap().containsKey("version")
-                && ctx.queryParamMap().containsKey("platform")) {
+        boolean isCn = false;
+        if (ctx.queryParamMap().containsKey("version")) {
             String versionName = ctx.queryParam("version");
-            String versionCode = versionName.substring(0, 8);
-            String platformName = ctx.queryParam("platform");
-
-            // Determine the region list to use based on the version and platform.
-            if ("CNRELiOS".equals(versionCode)
-                    || "CNRELWin".equals(versionCode)
-                    || "CNRELAnd".equals(versionCode)) {
-                // Use the CN region list.
-                QueryAllRegionsEvent event =
-                        new QueryAllRegionsEvent(buildRegionListResponse(ctx, true));
-                event.call();
-
-                // Respond with the event result.
-                ctx.result(event.getRegionList());
-            } else if ("OSRELiOS".equals(versionCode)
-                    || "OSRELWin".equals(versionCode)
-                    || "OSRELAnd".equals(versionCode)) {
-                // Use the OS region list.
-                QueryAllRegionsEvent event =
-                        new QueryAllRegionsEvent(buildRegionListResponse(ctx, false));
-                event.call();
-
-                // Respond with the event result.
-                ctx.result(event.getRegionList());
-            } else {
-                /*
-                 * String regionListResponse = "CP///////////wE=";
-                 * QueryAllRegionsEvent event = new QueryAllRegionsEvent(regionListResponse);
-                 * event.call();
-                 * ctx.result(event.getRegionList());
-                 * return;
-                 */
-                // Use the default region list.
-                QueryAllRegionsEvent event =
-                        new QueryAllRegionsEvent(buildRegionListResponse(ctx, false));
-                event.call();
-
-                // Respond with the event result.
-                ctx.result(event.getRegionList());
-            }
-        } else {
-            // Use the default region list.
-            QueryAllRegionsEvent event =
-                    new QueryAllRegionsEvent(buildRegionListResponse(ctx, false));
-            event.call();
-
-            // Respond with the event result.
-            ctx.result(event.getRegionList());
+            isCn = isCnClientVersion(versionName);
         }
+
+        QueryAllRegionsEvent event =
+                new QueryAllRegionsEvent(buildRegionListResponse(ctx, isCn));
+        event.call();
+        ctx.result(event.getRegionList());
+
         // Log the request to the console.
         Grasscutter.getLogger()
                 .info(
                         String.format(
-                                "[Dispatch] Client %s request: query_region_list",
-                                Utils.address(ctx)));
+                                "[Dispatch] Client %s request: query_region_list (cn=%s)",
+                                Utils.address(ctx), isCn));
     }
 
     /**
@@ -452,6 +423,10 @@ public final class RegionHandler implements Router {
      * therefore has to be RSA. Two fields, two algorithms; neither substitutes for the other.
      */
     private static JsonObject buildRegionCustomConfig() {
+        return buildRegionCustomConfig(false);
+    }
+
+    static JsonObject buildRegionCustomConfig(boolean cn) {
         var hiddenIcons = new JsonArray();
         hiddenIcons.add(40);
         hiddenIcons.add(41);
@@ -461,7 +436,7 @@ public final class RegionHandler implements Router {
         codeSwitch.add(4334);
 
         var customConfig = new JsonObject();
-        customConfig.addProperty("sdkenv", "2");
+        customConfig.addProperty("sdkenv", cn ? "0" : "2");
         customConfig.addProperty("checkdevice", "false");
         customConfig.addProperty("loadPatch", "false");
         customConfig.addProperty("showexception", String.valueOf(GameConstants.DEBUG));
@@ -481,13 +456,17 @@ public final class RegionHandler implements Router {
      * compact string.
      */
     private static ByteString buildRegionCustomConfigEncrypted() {
-        return encryptRegionCustomConfig(new Gson().toJson(buildRegionCustomConfig()));
+        return buildRegionCustomConfigEncrypted(false);
+    }
+
+    private static ByteString buildRegionCustomConfigEncrypted(boolean cn) {
+        return encryptRegionCustomConfig(new Gson().toJson(buildRegionCustomConfig(cn)));
     }
 
     /**
      * Chunked RSA/PKCS#1 v1.5 encryption using the public key derived from the server signing key.
      *
-     * <p>The client decrypts this with the public key patched in by Astrolabe/LunaGC, so the
+     * <p>The client decrypts this with the public key patched in by Astrolabe/AstaPS, so the
      * matching private key has to be turned back into a public key and used to encrypt - signing
      * with the private key would not work. A missing key or unavailable algorithm yields an empty
      * string, letting the client fall back to its defaults rather than failing the whole dispatch
@@ -532,11 +511,22 @@ public final class RegionHandler implements Router {
      */
     private static QueryCurrRegionHttpRsp buildRegionQuery(
             Context ctx, RegionData configuredRegion, RegionInfo hotfixRegion) {
+        String versionName = ctx.queryParam("version");
+        boolean isCn = isCnClientVersion(versionName);
+        ByteString customCfgEncrypted =
+                isCn
+                        ? (regionCustomConfigEncryptedCN != null
+                                ? regionCustomConfigEncryptedCN
+                                : buildRegionCustomConfigEncrypted(true))
+                        : (regionCustomConfigEncryptedOS != null
+                                ? regionCustomConfigEncryptedOS
+                                : buildRegionCustomConfigEncrypted(false));
+
         QueryCurrRegionHttpRsp baseQuery =
                 configuredRegion == null
                         ? QueryCurrRegionHttpRsp.newBuilder()
                                 .setClientSecretKey(ByteString.copyFrom(Crypto.DISPATCH_SEED))
-                                .setRegionCustomConfigEncrypted(buildRegionCustomConfigEncrypted())
+                                .setRegionCustomConfigEncrypted(customCfgEncrypted)
                                 .build()
                         : configuredRegion.getRegionQuery();
         RegionInfo.Builder regionInfo =
@@ -548,8 +538,60 @@ public final class RegionHandler implements Router {
         if (configuredRegion != null) {
             regionInfo.setGateserverPort(baseQuery.getRegionInfo().getGateserverPort());
         }
+        var dispatchBase = getEffectiveDispatchDomain(ctx);
+        applyDefaultBeyondUrls(regionInfo, dispatchBase);
+        if (regionInfo.getGameBiz().isEmpty()) {
+            regionInfo.setGameBiz(isCn ? "hk4e_cn" : "hk4e_global");
+        }
 
-        return baseQuery.toBuilder().setRegionInfo(regionInfo).build();
+        return baseQuery.toBuilder()
+                .setRegionInfo(regionInfo)
+                .setRegionCustomConfigEncrypted(customCfgEncrypted)
+                .build();
+    }
+
+    /**
+     * Fills missing Beyond / Miliastra Wonderland HTTP URLs in RegionInfo so CN/OS 7.3 clients do
+     * not fail immediately with empty endpoint errors.
+     */
+    static void applyDefaultBeyondUrls(RegionInfo.Builder regionInfo, String dispatchBase) {
+        if (regionInfo == null || dispatchBase == null || dispatchBase.isEmpty()) {
+            return;
+        }
+        String base = dispatchBase;
+        while (base.endsWith("/")) {
+            base = base.substring(0, base.length() - 1);
+        }
+        if (regionInfo.getBeyondDownloadUrl().isEmpty()) {
+            regionInfo.setBeyondDownloadUrl(base + "/beyond/download");
+        }
+        if (regionInfo.getBeyondFileserverUrl().isEmpty()) {
+            regionInfo.setBeyondFileserverUrl(base + "/beyond/file");
+        }
+        if (regionInfo.getBeyondProfilePictureUrl().isEmpty()) {
+            regionInfo.setBeyondProfilePictureUrl(base + "/beyond/profile");
+        }
+        if (regionInfo.getBeyondClientFrontUrl().isEmpty()) {
+            regionInfo.setBeyondClientFrontUrl(base + "/beyond/front");
+        }
+        if (regionInfo.getBeyondClientBackUrl().isEmpty()) {
+            regionInfo.setBeyondClientBackUrl(base + "/beyond/back");
+        }
+        if (regionInfo.getBeyondClientStaticUrl().isEmpty()) {
+            regionInfo.setBeyondClientStaticUrl(base + "/beyond/static");
+        }
+        if (regionInfo.getBeyondClientFeedbackUrl().isEmpty()) {
+            regionInfo.setBeyondClientFeedbackUrl(base + "/beyond/feedback");
+        }
+        if (regionInfo.getBeyondClientCreatorFeedbackUrl().isEmpty()) {
+            regionInfo.setBeyondClientCreatorFeedbackUrl(base + "/beyond/creator_feedback");
+        }
+        if (regionInfo.getBeyondCommunityUrl().isEmpty()) {
+            regionInfo.setBeyondCommunityUrl(base + "/beyond/community");
+        }
+        if (regionInfo.getBeyondVersionHighlightUrl().isEmpty()) {
+            regionInfo.setBeyondVersionHighlightUrl(base + "/beyond/highlight");
+        }
     }
 
     public static void queryServerAddress(Context ctx) {
@@ -586,8 +628,13 @@ public final class RegionHandler implements Router {
      * @return A {@link QueryCurrRegionHttpRsp} object.
      */
     public static QueryCurrRegionHttpRsp getCurrentRegion() {
-        return Grasscutter.getRunMode() == ServerRunMode.HYBRID
-                ? regions.get("os_usa").getRegionQuery()
-                : null;
+        if (Grasscutter.getRunMode() != ServerRunMode.HYBRID) {
+            return null;
+        }
+        var data = regions.get("os_usa");
+        if (data == null && !regions.isEmpty()) {
+            data = regions.values().iterator().next();
+        }
+        return data == null ? null : data.getRegionQuery();
     }
 }

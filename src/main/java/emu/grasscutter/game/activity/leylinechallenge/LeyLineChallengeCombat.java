@@ -567,13 +567,24 @@ public final class LeyLineChallengeCombat {
         return StygianGalleryPackets.list(run.currentGalleryInfo());
     }
 
+    public enum ExitResult { NOT_ACTIVE, HANDLED, TRANSFER_FAILED }
+
     public static boolean exit(Player p) {
+        return quitDungeon(p) == ExitResult.HANDLED;
+    }
+
+    public static ExitResult quitDungeon(Player p) {
         Run run = p == null || p.getScene() == null ? null : RUNS.get(p.getScene());
-        if (run == null) return false;
+        if (run == null) return ExitResult.NOT_ACTIVE;
         // A guest may leave without cancelling the host's ongoing encounter.
         boolean closeRoom = p == run.scene.getWorld().getHost();
-        if (closeRoom) run.cancel();
         var participants = closeRoom ? List.copyOf(run.scene.getPlayers()) : List.of(p);
+        // Keep the completed solo run available for another quit request if the return
+        // transfer is rejected. A host closing a shared room must still stop it for everyone.
+        boolean deferClose = closeRoom && !run.scene.getWorld().isMultiplayer()
+                && participants.size() == 1 && participants.get(0) == p
+                && run.rounds.phase() == StygianRounds.Phase.COMPLETE;
+        if (closeRoom && !deferClose) run.cancel();
         for (var member : participants) {
             if (run.scene.getDungeonManager() != null) {
                 run.scene.getDungeonManager().unsetTrialTeam(member);
@@ -592,8 +603,10 @@ public final class LeyLineChallengeCombat {
                             run.scene.getId(),
                             previous,
                             moved);
+            if (deferClose && !moved) return ExitResult.TRANSFER_FAILED;
         }
-        return true;
+        if (deferClose) run.cancel();
+        return ExitResult.HANDLED;
     }
 
     public static boolean interrupt(Player p, int gallery) {

@@ -15,7 +15,9 @@ public class HandlerGetShopReq extends PacketHandler {
         PacketGetShopRsp response;
         // Building the listing also refreshes the same counters used by purchases.
         synchronized (player.getInventory()) {
-            response = new PacketGetShopRsp(player, req.getShopType());
+            response =
+                    new PacketGetShopRsp(
+                            player, session.getServer().getShopSystem(), req.getShopType());
         }
         session.send(response);
     }

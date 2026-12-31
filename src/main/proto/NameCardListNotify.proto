@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2572
-message NameCardListNotify {
-  repeated uint32 name_card_list = 13;
-}

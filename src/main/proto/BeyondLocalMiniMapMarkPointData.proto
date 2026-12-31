@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalMiniMapMarkPointData {
-  string icon_name = 501;
-  int32 base_map_frame_color = 502;
-}

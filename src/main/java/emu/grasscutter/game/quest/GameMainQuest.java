@@ -248,8 +248,6 @@ public class GameMainQuest {
     }
 
     public void finish() {
-        // Avoid recursion from child finish() in GameQuest
-        // when auto finishing all child quests with QUEST_STATE_UNFINISHED (below)
         synchronized (this) {
             if (this.isFinished || this.state == ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
                 Grasscutter.getLogger()
@@ -268,11 +266,17 @@ public class GameMainQuest {
         }
 
         this.clearTrialAvatars();
-        this.getOwner()
-                .getQuestManager()
-                .queueEvent(
-                        QuestContent.QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL,
-                        this.getParentQuestId());
+        var questManager = this.getOwner().getQuestManager();
+        // Closing a parent retires its unfinished children from the client, without claiming
+        // they ran their finish actions or rewards. Keep the persisted branch history intact.
+        for (var child : this.getChildQuests().values()) {
+            if (child.isRetiredWithParent()) {
+                this.getOwner().sendPacket(new PacketDelQuestNotify(child.getSubQuestId()));
+            }
+        }
+        questManager.queueEvent(
+                QuestContent.QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL, this.getParentQuestId());
+        questManager.flushFinishedQuestUpdates();
 
         this.getOwner().getSession().send(new PacketFinishedParentQuestUpdateNotify(this));
         this.getOwner().getSession().send(new PacketCodexDataUpdateNotify(this));
@@ -308,6 +312,14 @@ public class GameMainQuest {
 
     /** 先确定奖励分支，再发布任务状态变化，避免结算抢在完成动作前执行。 */
     synchronized boolean prepareRewardIndexActions(List<QuestData.QuestExecParam> actions) {
+        return rewardIndexActions(actions, true);
+    }
+
+    synchronized boolean canPrepareRewardIndexActions(List<QuestData.QuestExecParam> actions) {
+        return rewardIndexActions(actions, false);
+    }
+
+    private boolean rewardIndexActions(List<QuestData.QuestExecParam> actions, boolean commit) {
         if (actions == null) return true;
         Integer selected = null;
         for (var action : actions) {
@@ -325,7 +337,8 @@ public class GameMainQuest {
             }
             selected = next;
         }
-        return selected == null || updateRewardIndex(String.valueOf(selected));
+        return selected == null || (commit ? updateRewardIndex(String.valueOf(selected))
+                : ((!isFinished && state != ParentQuestState.PARENT_QUEST_STATE_FINISHED) || selected == rewardIndex));
     }
 
     public synchronized boolean tryGrantCompletionReward() {
@@ -673,6 +686,11 @@ public class GameMainQuest {
                 getOwner().getQuestManager().checkQuestAlreadyFulfilled(quest);
             }
         }
+        // Serialize recovery with queued quest transitions. A stale login snapshot
+        // must not start a sibling in a newer instance of the same quest line.
+        if (QuestManager.isQuestingActive() && !isFinished()) {
+            QuestManager.eventExecutor.submit(() -> WorldQuestContinuations.onLogin(this));
+        }
     }
 
     public synchronized boolean rememberRegisteredGroup(QuestGroupSuite suite) {
@@ -708,8 +726,7 @@ public class GameMainQuest {
                                 paramStr,
                                 params);
 
-                if (progressChanged)
-                    getOwner().sendPacket(new PacketQuestProgressUpdateNotify(subQuestWithCond));
+                if (progressChanged) notifyQuestProgressUpdate(subQuestWithCond);
                 boolean shouldFail =
                         LogicType.calculate(
                                 subQuestWithCond.getQuestData().getFailCondComb(),
@@ -765,6 +782,11 @@ public class GameMainQuest {
                             || type == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL;
             if (!liveState && !matchesContentEvent(type, event)) continue;
             boolean satisfied = system.triggerContent(quest, condition, paramStr, params);
+            if (satisfied && type == QuestContent.QUEST_CONTENT_INTERACT_GADGET
+                    && condition.getCount() > 1 && progress[i] != 1) {
+                satisfied = quest.recordGadgetInteraction(progress, i, condition);
+                changed = true; // Save partial counts even before the completion flag changes.
+            }
             if (liveState) {
                 int previous = progress[i];
                 QuestProgress.recordCurrent(progress, i, satisfied);
@@ -781,9 +803,15 @@ public class GameMainQuest {
             List<GameQuest> subQuestsWithCond =
                     getChildQuests().values().stream()
                             .filter(p -> shouldHandleFinishEvent(p, condType))
+                            // A parent closer can cancel other active siblings on this same event.
+                            .sorted(Comparator.comparing((GameQuest q) -> q.getQuestData().isFinishParent())
+                                    .thenComparingInt(q -> q.getQuestData().getOrder())
+                                    .thenComparingInt(GameQuest::getSubQuestId))
                             .toList();
 
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
+                if (isFinished()) break;
+                if (subQuestWithCond.getState() != QuestState.QUEST_STATE_UNFINISHED) continue;
                 val finishCond = subQuestWithCond.getQuestData().getFinishCond();
                 boolean progressChanged =
                         updateContentProgress(
@@ -795,8 +823,7 @@ public class GameMainQuest {
                                 paramStr,
                                 params);
 
-                if (progressChanged)
-                    getOwner().sendPacket(new PacketQuestProgressUpdateNotify(subQuestWithCond));
+                if (progressChanged) notifyQuestProgressUpdate(subQuestWithCond);
                 boolean shouldFinish =
                         LogicType.calculate(
                                 subQuestWithCond.getQuestData().getFinishCondComb(),
@@ -830,6 +857,16 @@ public class GameMainQuest {
         }
     }
 
+    private void notifyQuestProgressUpdate(GameQuest subQuest) {
+        var owner = getOwner();
+        var manager = owner.getQuestManager();
+        if (manager != null) {
+            manager.sendQuestProgressUpdate(subQuest);
+        } else {
+            owner.sendPacket(new PacketQuestProgressUpdateNotify(subQuest));
+        }
+    }
+
     public void save() {
         DatabaseHelper.saveQuest(this);
     }
@@ -841,7 +878,10 @@ public class GameMainQuest {
 
     private void clearTrialAvatars() {
         var team = this.getOwner().getTeamManager();
-        if (team != null) team.removeQuestTrialAvatars(this.parentQuestId);
+        if (team != null) {
+            team.removeQuestTrialAvatars(this.parentQuestId);
+            team.unlockAvatarTeamForQuest(this.parentQuestId);
+        }
     }
 
     public ParentQuest toProto(boolean withChildQuests) {
@@ -855,7 +895,7 @@ public class GameMainQuest {
 
         if (withChildQuests) {
             for (var quest : this.getChildQuests().values()) {
-                if (quest.getState() != QuestState.QUEST_STATE_UNSTARTED) {
+                if (quest.getState() != QuestState.QUEST_STATE_UNSTARTED && !quest.isRetiredWithParent()) {
                     var childQuest =
                             ChildQuest.newBuilder()
                                     .setQuestId(quest.getSubQuestId())

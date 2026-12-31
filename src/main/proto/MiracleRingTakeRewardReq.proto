@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23269
-message MiracleRingTakeRewardReq {
-  uint32 gadget_id = 6;
-  uint32 gadget_entity_id = 9;
-}

@@ -7,7 +7,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.*;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
-import emu.grasscutter.data.excels.monster.MonsterData.HpDrops;
+import emu.grasscutter.data.excels.monster.MonsterData;
 import emu.grasscutter.game.ability.ArlecchinoBurstBoL;
 import emu.grasscutter.game.ability.BurstInvulnHelper;
 import emu.grasscutter.game.avatar.Avatar;
@@ -28,6 +28,7 @@ import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.objects.*;
 import java.util.*;
 import java.util.concurrent.ThreadLocalRandom;
+import java.util.function.IntConsumer;
 import lombok.Getter;
 
 public class EnergyManager extends BasePlayerManager {
@@ -419,29 +420,30 @@ public class EnergyManager extends BasePlayerManager {
     public void handleMonsterEnergyDrop(
             EntityMonster monster, float hpBeforeDamage, float hpAfterDamage) {
 
-        MonsterType type = monster.getMonsterData().getType();
-        if (type != MonsterType.MONSTER_ORDINARY && type != MonsterType.MONSTER_BOSS) {
-            return;
-        }
+        forEachEnergyDrop(monster.getMonsterData(), hpBeforeDamage, hpAfterDamage,
+                monster.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP),
+                id -> generateElemBallDrops(monster, id));
+    }
 
-        float maxHp = monster.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP);
-        float thresholdBefore = hpBeforeDamage / maxHp;
-        float thresholdAfter = hpAfterDamage / maxHp;
+    static void forEachEnergyDrop(
+            MonsterData data, float before, float after, float maxHp, IntConsumer emit) {
+        if (data == null || !Float.isFinite(before) || !Float.isFinite(after)
+                || before <= 0 || after >= before) return;
+        MonsterType type = data.getType();
+        if (type != MonsterType.MONSTER_ORDINARY && type != MonsterType.MONSTER_BOSS) return;
 
-        for (HpDrops drop : monster.getMonsterData().getHpDrops()) {
-            if (drop.getDropId() == 0) {
-                continue;
+        if (Float.isFinite(maxHp) && maxHp > 0 && data.getHpDrops() != null) {
+            float from = before / maxHp;
+            float to = after / maxHp;
+            for (var drop : data.getHpDrops()) {
+                if (drop == null || drop.getDropId() <= 0
+                        || drop.getHpPercent() <= 0 || drop.getHpPercent() > 100) continue;
+                float threshold = drop.getHpPercent() / 100.0f;
+                if (from > threshold && to <= threshold) emit.accept(drop.getDropId());
             }
-
-            float threshold = drop.getHpPercent() / 100.0f;
-            if (threshold < thresholdBefore && threshold >= thresholdAfter) {
-                this.generateElemBallDrops(monster, drop.getDropId());
-            }
         }
-
-        if (hpAfterDamage <= 0 && monster.getMonsterData().getKillDropId() != 0) {
-            this.generateElemBallDrops(monster, monster.getMonsterData().getKillDropId());
-        }
+        // Kill drops are independent of the optional threshold list.
+        if (after <= 0 && data.getKillDropId() > 0) emit.accept(data.getKillDropId());
     }
 
     private void generateElemBall(int ballId, Position position, int count) {

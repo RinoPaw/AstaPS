@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8341
-message _UseTreasureKeyReq {
-  uint32 material_id = 5;
-}

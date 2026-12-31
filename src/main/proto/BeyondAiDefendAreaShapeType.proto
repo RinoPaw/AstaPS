@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondAiDefendAreaShapeType {
-  BeyondAiDefendAreaShapeType_SPHERE = 0;
-  BeyondAiDefendAreaShapeType_CYLINDER = 1;
-}

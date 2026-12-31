@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9076
-message GCGInviteBattleNotify {
-  uint32 confirm_end_time = 1;
-  uint32 festival_mode_type = 13;
-}

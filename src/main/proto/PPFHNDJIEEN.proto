@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message PPFHNDJIEEN {
-  uint32 _curve_group_id = 5;
-  uint32 state = 14;
-}

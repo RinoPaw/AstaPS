@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25523
-message ReliquaryPromoteReq {
-  uint64 item_guid = 9;
-  uint64 target_guid = 11;
-}

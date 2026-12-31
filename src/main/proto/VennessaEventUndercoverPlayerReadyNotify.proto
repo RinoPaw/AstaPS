@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27399
-message VennessaEventUndercoverPlayerReadyNotify {
-  int32 retcode = 14;
-}

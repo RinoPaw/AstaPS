@@ -274,12 +274,13 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
 
             session.getPlayer().getCombatInvokeHandler().addEntry(entry.getForwardType(), entry);
         }
-        // Flush even when this notify arrives outside UnionCmd (needed for MP motion/skill sync).
-        session.getPlayer().getCombatInvokeHandler().update(session.getPlayer());
-
-        // A standalone notify has no UnionCmdNotify after it to apply its hits. Inside a batch they
-        // wait for the end of it, after the ability invokes (shields, modifiers) sent alongside.
-        if (!HandlerUnionCmdNotify.isHandlingBatch()) applyQueuedAttacks(session.getPlayer());
+        // Standalone notifies arrive outside UnionCmd (needed for MP motion/skill sync), so flush
+        // and apply queued hits right away. Inside a UnionCmd batch, HandlerUnionCmdNotify flushes
+        // the whole batch once after processing all sub-commands (including ability invokes).
+        if (!HandlerUnionCmdNotify.isHandlingBatch()) {
+            session.getPlayer().getCombatInvokeHandler().update(session.getPlayer());
+            applyQueuedAttacks(session.getPlayer());
+        }
     }
 
     static void applyQueuedAttacks(emu.grasscutter.game.player.Player player) {

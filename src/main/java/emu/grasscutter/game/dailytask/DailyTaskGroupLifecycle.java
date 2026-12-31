@@ -437,7 +437,7 @@ public final class DailyTaskGroupLifecycle {
             var triggers = new LinkedHashMap<String, Integer>();
             for (var t : group.triggers.values()) {
                 if (scripts.getTriggersByEvent(t.getEvent()).contains(t))
-                    triggers.put(t.getName(), scripts.getTriggerInvocationCount(t.getName()));
+                    triggers.put(t.getName(), scripts.getTriggerInvocationCount(t));
             }
             var regions = new ArrayList<>(scripts.getRegisteredRegionConfigs(plan.group));
             var value =

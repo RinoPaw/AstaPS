@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message PHNBANNODHK {
-  repeated uint32 tag_list = 2;
-  string KOIADAOLOCF = 6;
-}

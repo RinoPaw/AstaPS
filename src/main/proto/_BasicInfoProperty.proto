@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _BasicInfoProperty {
-  string name = 1;
-  bool is_static = 2;
-  uint32 icon_id = 3;
-}

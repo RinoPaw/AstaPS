@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalMiniMapMarkRangeData {
-  int32 range_type = 501;
-  int32 base_map_frame_color = 502;
-  float range = 503;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _RogueBallEnterInfo {
-  uint32 _auto_chess_equip_id = 6;
-  bool _is_restart = 9;
-}

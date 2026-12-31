@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _PuzzleFighterTimedEffect {
-  uint32 _effect_type = 1;
-  uint64 end_time_ms = 5;
-}

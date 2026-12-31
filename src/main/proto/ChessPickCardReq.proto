@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message ChessPickCardReq {
-  uint32 card_id = 1;
-  uint32 card_index = 2;
-}

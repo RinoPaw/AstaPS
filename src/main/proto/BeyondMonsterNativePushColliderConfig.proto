@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondMonsterNativePushColliderConfig {
-  int32 push_collider_index = 1;
-  bool is_initial_active = 2;
-}

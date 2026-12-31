@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _MonsterChessPveDeployedSpecialUnitInfo {
-  uint32 special_unit_id = 6;
-  uint32 guid = 8;
-  uint32 _grid_index = 15;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24912
-message HomeBlockNotify {
-  uint32 end_time = 1;
-}

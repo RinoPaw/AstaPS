@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29597
-message MpBlockNotify {
-  bool LPCOKEOACGJ = 3;
-  uint32 end_time = 7;
-}

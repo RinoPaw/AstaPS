@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1333
-message RoleCombatTakeNormalRewardReq {
-  repeated uint32 reward_level_list = 2;
-  repeated uint32 tarot_reward_level_list = 13;
-}

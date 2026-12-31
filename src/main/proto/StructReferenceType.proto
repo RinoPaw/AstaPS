@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum StructReferenceType {
-  StructReferenceType_NONE = 0;
-  StructReferenceType_STRUCT = 1;
-  StructReferenceType_KV_PAIR = 2;
-}

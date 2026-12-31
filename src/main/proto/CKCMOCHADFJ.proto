@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message CKCMOCHADFJ {
-  map<uint32, uint32> NHFLNFCKFHE = 3;
-}

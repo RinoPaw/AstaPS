@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondClientMultiLanguageSubInfoConfig {
-  uint32 language_type = 1;
-  string translated_text = 2;
-}

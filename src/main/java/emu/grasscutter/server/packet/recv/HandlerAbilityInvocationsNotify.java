@@ -20,6 +20,9 @@ public class HandlerAbilityInvocationsNotify extends PacketHandler {
             player.getAbilityManager().onAbilityInvoke(entry);
             player.getAbilityInvokeHandler().addEntry(entry.getForwardType(), entry);
         }
+        if (!HandlerUnionCmdNotify.isHandlingBatch()) {
+            player.getAbilityInvokeHandler().update(player);
+        }
         player.getAbilityManager().flushPendingBoL();
 
         // The patched server drains Skirk's temporary mode resource on every

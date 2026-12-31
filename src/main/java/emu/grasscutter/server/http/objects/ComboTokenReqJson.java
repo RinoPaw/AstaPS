@@ -9,7 +9,9 @@ public class ComboTokenReqJson {
 
     public static class LoginTokenData {
         public String uid;
+        public String aid;
         public String token;
+        public String game_token;
         public boolean guest;
     }
 }

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum FilterType {
-  FilterType_ALL = 0;
-  FilterType_AIR = 1;
-  FilterType_WATER = 2;
-}

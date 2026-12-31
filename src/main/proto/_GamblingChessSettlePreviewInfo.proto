@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_GamblingChessGameSettleInfo.proto";
-
-message _GamblingChessSettlePreviewInfo {
-  _GamblingChessGameSettleInfo _game_settle_list = 4;
-}

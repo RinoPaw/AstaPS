@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "RoleCombatCard.proto";
-
-message _CardResult {
-  repeated RoleCombatCard card_list = 9;
-}

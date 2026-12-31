@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26765
-message AvatarCardChangeRsp {
-  int32 retcode = 9;
-}

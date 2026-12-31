@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalTimePointData {
-  int32 ELGCJIAPJJI = 1;
-  int32 CCLNJIMCJNJ = 2;
-}

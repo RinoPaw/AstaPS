@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27375
-message _GamblingChessCancelVoteRsp {
-  uint32 game_id = 2;
-  int32 retcode = 11;
-}

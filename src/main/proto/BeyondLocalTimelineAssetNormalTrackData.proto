@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalTimelineAssetNormalTrackData {
-  string name = 501;
-  bool is_active = 502;
-  bool is_collapsed = 503;
-}

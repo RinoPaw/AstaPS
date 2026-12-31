@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _SetLevelNameOp {
-  bool DODAGKEIHMK = 4;
-  string _level_name = 11;
-}

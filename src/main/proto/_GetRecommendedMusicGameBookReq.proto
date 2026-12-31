@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9953
-message _GetRecommendedMusicGameBookReq {
-  uint32 language_type = 9;
-  bool is_refresh = 13;
-}

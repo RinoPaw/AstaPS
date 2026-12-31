@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum WidgetExtraCdType {
-  WidgetExtraCdType_NONE = 0;
-  WidgetExtraCdType_E_SKILL_SHARED = 1;
-}

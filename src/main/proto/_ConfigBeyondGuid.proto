@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _ConfigBeyondGuid {
-  uint32 HINOIIGJACJ = 1;
-  uint32 APEDOABGGHG = 2;
-  uint32 FHNIBBHCCDD = 3;
-}

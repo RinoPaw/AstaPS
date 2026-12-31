@@ -85,6 +85,7 @@ final class DungeonSettlementTest {
         manager.quitDungeon();
         manager.finishDungeon();
         assertTrue(manager.isEnded());
+        assertFalse(manager.isFinishedSuccessfully());
         assertEquals(List.of(QUIT), settlements);
         assertEquals(List.of(0), scripts.results);
         assertEquals(List.of(QUEST_CONTENT_FAIL_DUNGEON), player.events.types());
@@ -104,9 +105,39 @@ final class DungeonSettlementTest {
         assertFalse(player.getPlayerProgress().getCompletedDungeons().contains(DUNGEON));
     }
 
+    @Test
+    void requiredSkipSettlesTheActualRunOnceWithNativeScriptAndQuestEvent() {
+        var data = manager.getDungeonData();
+        var previous = GameData.getDungeonDataMap().put(DUNGEON, data);
+        try {
+            var system = new DungeonSystem(null);
+            player.setSceneId(player.getScene().getId());
+            player.setEnterSceneToken(982);
+            player.setSceneLoadState(Player.SceneLoadState.LOADED);
+            manager.onPlayerLoaded(player);
+            manager.notePostEntry(player, 981); // stale packet cannot witness this entry
+            assertFalse(manager.awaitQuestSkipEntry(player, 981));
+            manager.notePostEntry(player, 982);
+            assertTrue(system.finishForQuestSkip(player, DUNGEON, () -> true));
+            assertTrue(system.finishForQuestSkip(player, DUNGEON, () -> true));
+            assertTrue(manager.isFinishedSuccessfully());
+            assertEquals(List.of(COMPLETED), settlements);
+            assertEquals(List.of(1), scripts.results);
+            assertEquals(1L, player.events.types().stream().filter(t -> t == QUEST_CONTENT_FINISH_DUNGEON).count());
+            assertEquals(1, player.saves);
+        } finally {
+            if (previous == null) GameData.getDungeonDataMap().remove(DUNGEON);
+            else GameData.getDungeonDataMap().put(DUNGEON, previous);
+        }
+    }
+
     private static final class RecordingPlayer extends Player {
         private final QuestEventRecorder events = new QuestEventRecorder(this);
 
+        int saves;
+        @Override public boolean isOnline() { return true; }
+        @Override public void save() { saves++; }
+        @Override public void sendPacket(emu.grasscutter.net.packet.BasePacket ignored) {}
         private RecordingPlayer() {
             setUid(991839);
             getPlayerProgress().setPlayer(this);

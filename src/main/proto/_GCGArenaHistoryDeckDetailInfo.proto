@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _GCGArenaHistoryDeckDetailInfo {
-  repeated uint32 character_card_list = 3;
-  uint32 _win_count = 13;
-  repeated uint32 card_list = 14;
-}

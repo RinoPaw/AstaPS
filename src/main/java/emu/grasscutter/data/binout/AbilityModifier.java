@@ -6,8 +6,10 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
+import emu.grasscutter.data.binout.config.fields.ConfigCombat.AttackEvent;
 import emu.grasscutter.data.common.DynamicFloat;
 import emu.grasscutter.game.props.ElementType;
+import emu.grasscutter.utils.JsonAdapters;
 import java.io.IOException;
 import java.io.Serializable;
 import java.util.List;
@@ -321,6 +323,8 @@ public class AbilityModifier implements Serializable {
         @SerializedName("$type")
         public Type type;
 
+        public AttackEvent attackEvent;
+
         public String target;
 
         // "Normal" is a real death, "Disappear" is the entity fading out or flying away: wildlife
@@ -421,6 +425,11 @@ public class AbilityModifier implements Serializable {
         public Map<String, Object> born;
 
         public String abilityName;
+
+        // TriggerAbility can override the destination's defaults for this invocation.
+        @JsonAdapter(JsonAdapters.AbilitySpecialsAdapter.class)
+        public Map<String, Float> abilitySpecials;
+
         public String globalValueKey;
         public String abilityFormula;
         public String srcTarget, dstTarget;

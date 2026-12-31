@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondShopSellGoodConfig.proto";
-
-message BeyondShopAllSellGoodsConfig {
-  repeated BeyondShopSellGoodConfig NOIIJDIEADO = 1;
-}

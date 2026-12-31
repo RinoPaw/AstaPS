@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum NFPHDOCAKNF {
-  NFPHDOCAKNF_FREE = 0;
-  NFPHDOCAKNF_PAID = 1;
-  NFPHDOCAKNF_REWARD = 2;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message AbilityMixinAvatarDrawPlaySyncMixin {
-  repeated uint32 ODGOPJMGPOP = 3;
-  bool is_host = 7;
-  repeated uint32 GJDHJDOKIKE = 15;
-}

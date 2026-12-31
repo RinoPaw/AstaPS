@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalAbsoluteRouteData.proto";
-
-message _AbsoluteRoute {
-  BeyondLocalAbsoluteRouteData data = 1;
-}

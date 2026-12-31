@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 20663
-message ThemeParkSimAvatarQuestAcceptReq {
-  uint32 _avatar_quest_id = 8;
-}

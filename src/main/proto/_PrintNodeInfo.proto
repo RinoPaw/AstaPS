@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _PrintNodeInfo {
-  uint64 dungeon_guid = 1;
-  string DNFINMNKBBB = 2;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _ConfigStructId {
-  uint32 KHJHAIJLBPC = 1;
-}

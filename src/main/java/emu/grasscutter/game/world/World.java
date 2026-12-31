@@ -63,11 +63,12 @@ public class World implements Iterable<Player> {
     private int worldLevel;
 
     @Getter private boolean isMultiplayer = false;
-    @Getter private boolean timeLocked;
+    @Getter private volatile boolean timeLocked;
 
+    private final Object clockState = new Object();
     private long lastUpdateTime;
     @Getter protected int tickCount = 0;
-    @Getter private boolean isPaused = false;
+    @Getter private volatile boolean isPaused = false;
     @Getter private long currentWorldTime;
 
     private static final ExecutorService eventExecutor =
@@ -677,7 +678,7 @@ public class World implements Iterable<Player> {
 
         // store updated world time every 60 seconds. (in-game hour)
         if (this.tickCount % 60 == 0 && !this.timeLocked) {
-            this.getHost().updatePlayerGameTime(this.currentWorldTime);
+            persistWorldClock();
         }
 
         this.tickCount++;
@@ -688,6 +689,10 @@ public class World implements Iterable<Player> {
 
     /** Returns the in-game world time in real milliseconds. */
     public long getWorldTime() {
+        synchronized (clockState) { return worldTimeLocked(); }
+    }
+
+    private long worldTimeLocked() {
         if (!this.isPaused && !this.timeLocked) {
             var newUpdateTime = System.currentTimeMillis();
             this.currentWorldTime += (newUpdateTime - lastUpdateTime);
@@ -735,16 +740,12 @@ public class World implements Iterable<Player> {
         // Check if this world is a multiplayer world.
         if (this.isMultiplayer) return;
 
-        // Update the world time.
-        this.getWorldTime();
-        this.updateTime();
-
-        // If the world is being un-paused, update the last update time.
-        if (this.isPaused != paused && !paused) {
-            this.lastUpdateTime = System.currentTimeMillis();
+        synchronized (clockState) {
+            worldTimeLocked();
+            if (isPaused != paused && !paused) lastUpdateTime = System.currentTimeMillis();
+            isPaused = paused;
         }
-
-        this.isPaused = paused;
+        updateTime();
         this.getPlayers().forEach(player -> player.setPaused(paused));
         this.getScenes().forEach((key, scene) -> scene.setPaused(paused));
     }
@@ -755,7 +756,7 @@ public class World implements Iterable<Player> {
      * @param gameTime The time in game minutes.
      */
     public void changeTime(long gameTime) {
-        this.currentWorldTime = gameTime;
+        synchronized (clockState) { this.currentWorldTime = gameTime; }
     }
 
     /**
@@ -765,20 +766,48 @@ public class World implements Iterable<Player> {
      * @param days The number of days to add.
      */
     public void changeTime(int time, int days) {
-        // Check if the time is locked.
-        if (this.timeLocked) return;
+        synchronized (clockState) {
+            if (timeLocked) return;
+            int currentTime = (int) (worldTimeLocked() / 1000 % 1440);
+            int diff = time - currentTime;
+            if (diff < 0) diff += 1440;
+            currentWorldTime += (days * 1440L + diff) * 1000L;
+            getHost().recordPlayerGameTime(currentWorldTime);
+        }
+        publishClockTick();
+    }
 
-        // Calculate time differences.
-        var currentTime = this.getGameTime();
-        var diff = time - currentTime;
-        if (diff < 0) diff = 1440 + diff;
+    /** Quest skips keep the clock's lock and natural-tick timestamp; no transient unlock is visible. */
+    public void advanceQuestClock(java.util.function.LongUnaryOperator earliest) {
+        synchronized (clockState) {
+            long now = worldTimeLocked() / 1000;
+            long targetMinute = earliest.applyAsLong(now);
+            if (targetMinute <= now) return;
+            currentWorldTime += (targetMinute - now) * 1000L;
+            getHost().recordPlayerGameTime(currentWorldTime);
+        }
+        publishClockTick();
+        updateTime();
+    }
 
-        // Update the world time.
-        this.currentWorldTime += days * 1440 * 1000L + diff * 1000L;
+    public void persistWorldClock() {
+        synchronized (clockState) {
+            if (!getHost().recordPlayerGameTime(worldTimeLocked())) return;
+        }
+        getHost().save();
+    }
 
-        // Update all players.
-        this.host.updatePlayerGameTime(currentWorldTime);
-        this.players.forEach(player ->
+    public void setHostGameTime(long time) {
+        synchronized (clockState) {
+            currentWorldTime = time;
+            if (!getHost().recordPlayerGameTime(time)) return;
+        }
+        getHost().save();
+    }
+
+    private void publishClockTick() {
+        getHost().save();
+        getPlayers().forEach(player ->
                 player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK));
     }
 
@@ -794,17 +823,15 @@ public class World implements Iterable<Player> {
      * @param locked True if the world time should be locked.
      */
     public void lockTime(boolean locked) {
-        if (this.timeLocked != locked) {
-            // Bank the running time, and restart the clock so locked time is not counted later.
-            this.getWorldTime();
-            this.lastUpdateTime = System.currentTimeMillis();
-            Grasscutter.getLogger()
-                    .info(
-                            "Game time for uid {} is now {}.",
-                            this.getHost().getUid(),
-                            locked ? "locked" : "unlocked");
+        synchronized (clockState) {
+            if (timeLocked != locked) {
+                worldTimeLocked();
+                lastUpdateTime = System.currentTimeMillis();
+                Grasscutter.getLogger().info("Game time for uid {} is now {}.",
+                        getHost().getUid(), locked ? "locked" : "unlocked");
+            }
+            timeLocked = locked;
         }
-        this.timeLocked = locked;
 
         // Notify players of the locking.
         this.updateTime();

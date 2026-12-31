@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 22820
-message RemoveMutelistRsp {
-  uint32 target_uid = 10;
-  int32 retcode = 14;
-}

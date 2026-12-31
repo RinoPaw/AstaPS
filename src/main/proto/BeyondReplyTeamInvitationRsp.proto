@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24500
-message BeyondReplyTeamInvitationRsp {
-  uint64 LGOFMKEPANA = 14;
-  int32 retcode = 15;
-}

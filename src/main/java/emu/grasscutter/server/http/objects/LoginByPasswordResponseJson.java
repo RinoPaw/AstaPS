@@ -13,6 +13,16 @@ public class LoginByPasswordResponseJson {
         public ExtUserInfoData ext_user_info;
         public String reactivate_action_ticket;
         public String bind_email_action_ticket;
+        public String realname_operation;
+        public Boolean device_grant_required;
+        public Boolean safe_moblie_required;
+        public RealnameInfo realname_info;
+    }
+
+    public static class RealnameInfo {
+        public boolean required = false;
+        public String action_type = "";
+        public String action_ticket = "";
     }
 
     public static class TokenData {

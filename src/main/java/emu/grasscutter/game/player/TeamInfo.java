@@ -3,6 +3,7 @@ package emu.grasscutter.game.player;
 import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 
 import dev.morphia.annotations.Entity;
+import dev.morphia.annotations.PostLoad;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam;
 import java.util.*;
@@ -20,6 +21,13 @@ public final class TeamInfo {
     public TeamInfo(List<Integer> avatars) {
         this.name = "";
         this.avatars = avatars;
+    }
+
+    @PostLoad
+    private void restoreMissingFields() {
+        if (name == null) name = "";
+        if (avatars == null) avatars = new ArrayList<>();
+        else avatars.removeIf(Objects::isNull);
     }
 
     public String getName() {

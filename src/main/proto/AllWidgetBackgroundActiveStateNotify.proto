@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 4681
-message AllWidgetBackgroundActiveStateNotify {
-  repeated uint32 background_active_widget_list = 15;
-}

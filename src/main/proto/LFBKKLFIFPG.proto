@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message LFBKKLFIFPG {
-  string tag_id = 1;
-  string CGJLKBGHGAI = 2;
-}

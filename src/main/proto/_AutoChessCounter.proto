@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _AutoChessCounter {
-  uint32 value = 1;
-  uint32 type = 10;
-}

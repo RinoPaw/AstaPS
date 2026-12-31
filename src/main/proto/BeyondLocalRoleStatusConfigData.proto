@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalRoleStatusConfigData {
-  repeated uint32 IMOGJMIILJH = 1;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9332
-message BeyondCostumeTransferEffectReq {
-  uint32 transfer_effect_id = 4;
-}

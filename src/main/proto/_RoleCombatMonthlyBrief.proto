@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _RoleCombatMonthlyBrief {
-  uint32 schedule_id = 3;
-  uint32 max_finish_round_id = 7;
-  uint32 difficulty_id = 14;
-}

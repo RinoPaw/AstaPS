@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message NOENOFOMIGO {
-  float IFGGFMBDEJK = 1;
-  float AGJPJANLFKO = 4;
-  uint32 FLEMGEHPNKC = 12;
-}

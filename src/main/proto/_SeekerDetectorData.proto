@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_SeekerDetectorMark.proto";
-
-message _SeekerDetectorData {
-  repeated _SeekerDetectorMark _config_list = 11;
-}

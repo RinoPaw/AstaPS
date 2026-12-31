@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1621
-message BeyondSocialLikeReadedRsp {
-  int32 retcode = 9;
-}

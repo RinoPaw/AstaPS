@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26616
-message CoopProgressUpdateNotify {
-  uint32 cur_coop_point = 4;
-  bool is_have_progress = 7;
-}

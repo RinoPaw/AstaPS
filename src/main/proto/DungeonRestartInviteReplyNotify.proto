@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7477
-message DungeonRestartInviteReplyNotify {
-  uint32 player_uid = 1;
-  bool is_accept = 8;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26476
-message ClientHashDebugNotify {
-  uint32 job_id = 5;
-}

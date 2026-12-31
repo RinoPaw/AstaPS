@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondRefuseRecvGiftInfo {
-  bool is_refuse_recv_gift = 5;
-}

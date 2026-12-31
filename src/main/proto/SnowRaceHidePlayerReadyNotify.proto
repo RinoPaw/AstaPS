@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9011
-message SnowRaceHidePlayerReadyNotify {
-  int32 retcode = 5;
-}

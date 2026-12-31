@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum EnterCurveType {
-  EnterCurveType_NONE = 0;
-  EnterCurveType_OCEAN_CURRENT = 1;
-}

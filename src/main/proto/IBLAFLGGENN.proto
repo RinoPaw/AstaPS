@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message IBLAFLGGENN {
-  uint32 OFJGHLGCLJN = 8;
-  uint32 DIAJFENHLGI = 12;
-  uint32 owner_uid = 15;
-}

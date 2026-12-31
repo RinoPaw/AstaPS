@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 5948
-message SnezhnayaTrainCallRsp {
-  uint32 ban_tips_id = 3;
-  int32 retcode = 12;
-}

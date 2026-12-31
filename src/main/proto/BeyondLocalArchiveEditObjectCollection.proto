@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalEditObjectData.proto";
-
-message BeyondLocalArchiveEditObjectCollection {
-  repeated BeyondLocalEditObjectData edit_object_list = 1;
-}

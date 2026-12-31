@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 21936
-message TakeReunionSignInRewardReq {
-  uint32 reward_day = 3;
-  uint32 config_id = 8;
-}

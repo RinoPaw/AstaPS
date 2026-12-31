@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum FNIAJNANAGN {
-  FNIAJNANAGN_DEFAULT = 0;
-  FNIAJNANAGN_MOVE = 1;
-  FNIAJNANAGN_OFFICIAL = 2;
-}

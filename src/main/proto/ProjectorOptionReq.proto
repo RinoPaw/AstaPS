@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 592
-message ProjectorOptionReq {
-  uint32 op_type = 3;
-  uint32 entity_id = 11;
-}

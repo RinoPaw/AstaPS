@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27123
-message GetGameTimeLockedQuestListRsp {
-  repeated uint32 game_time_locked_quest_list = 10;
-  int32 retcode = 12;
-}

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _UgcTriggerConditionMonsterWaveDeactive {
-  uint32 _monster_wave_guid = 8;
-}

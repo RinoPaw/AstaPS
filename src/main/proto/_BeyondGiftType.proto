@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum _BeyondGiftType {
-  _BeyondGiftType_NONE = 0;
-  _BeyondGiftType_GACHA = 1;
-  _BeyondGiftType_SHOP = 2;
-}

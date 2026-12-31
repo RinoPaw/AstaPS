@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondMonsterSkillEditCardGlobalConfig {
-  uint32 monster_id = 1;
-  string skill_desc = 2;
-  uint32 CHOGGHKNDKK = 3;
-}

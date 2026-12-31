@@ -187,9 +187,14 @@ public final class HttpServer {
             routes.error(
                     404,
                     ctx -> {
+                        if (ctx.method() == io.javalin.http.HandlerType.POST
+                                || ctx.method() == io.javalin.http.HandlerType.PUT
+                                || ctx.method() == io.javalin.http.HandlerType.PATCH) {
+                            emu.grasscutter.server.http.handlers.LogHandler.drainRequestBody(ctx);
+                        }
                         ctx.status(200);
                         ctx.contentType(ContentType.APPLICATION_JSON);
-                        ctx.result("{\"retcode\":0,\"message\":\"OK\",\"data\":{}}");
+                        ctx.result("{\"code\":0,\"retcode\":0,\"message\":\"OK\",\"data\":{}}");
                     });
         }
     }

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _InfoServerParamDictionary {
-  uint32 DMIKNBPDKCF = 1;
-  uint32 GANOEMKJKII = 2;
-  uint32 HAODAKAJMKM = 3;
-}

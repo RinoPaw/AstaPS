@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalMeasureLineData.proto";
-
-message BeyondLocalLevelMeasureLineListData {
-  repeated BeyondLocalMeasureLineData measure_lines = 1;
-}

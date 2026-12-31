@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions / 讨论与问答
+    url: https://github.com/MeChen618/AstaPS/discussions
+    about: Ask deployment/usage questions or discuss ideas with the community / 环境配置求助、使用问答或一般讨论
+  - name: AstaLauncher Issues / 启动器问题反馈
+    url: https://github.com/MeChen618/AstaLauncher/issues
+    about: Report Windows one-click launcher, portable MongoDB setup, or client patch issues / 反馈 Windows 一键启动器、便携 MongoDB 或客户端补丁问题
+  - name: Security Advisory / 私密报告安全漏洞
+    url: https://github.com/MeChen618/AstaPS/security/advisories/new
+    about: Report security vulnerabilities privately instead of opening a public issue / 私密上报安全漏洞，请勿公开提交

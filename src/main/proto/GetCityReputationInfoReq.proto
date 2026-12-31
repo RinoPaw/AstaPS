@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27847
-message GetCityReputationInfoReq {
-  uint32 city_id = 10;
-}

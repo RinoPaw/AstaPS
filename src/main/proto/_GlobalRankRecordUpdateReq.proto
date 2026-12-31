@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 36929
-message _GlobalRankRecordUpdateReq {
-  uint32 _rank_record_type = 4;
-  bool BLHDKGKCIEB = 6;
-}

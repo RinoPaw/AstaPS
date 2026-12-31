@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26268
-message MusicGameBookModListRsp {
-  int32 retcode = 2;
-  repeated uint32 GEFGNJNPBDE = 3;
-}

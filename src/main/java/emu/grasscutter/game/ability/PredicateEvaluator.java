@@ -82,6 +82,13 @@ public final class PredicateEvaluator {
 
     private static GameEntity resolveTarget(
             Map<String, Object> pred, Ability ability, GameEntity owner, GameEntity defaultTarget) {
+        // The movement controller stores Odette's alternating strike flag locally. The
+        // active avatar can change between ticks and must not reset this summon's sequence.
+        if ("_ABILITY_Odette_Partner_AutoAttack_Toggle".equals(pred.get("key"))
+                && ability != null && ability.getData() != null
+                && "Avatar_Odette_ElementalArt_Partner_MoveAsist".equals(ability.getData().abilityName)) {
+            return ability.getOwner();
+        }
         Object t = pred.get("target");
         if (!(t instanceof String s)) return defaultTarget;
         return switch (s) {

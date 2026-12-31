@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24622
-message HomeSetBlueprintSlotOptionReq {
-  bool is_allow_copy = 6;
-  uint32 slot_id = 8;
-}

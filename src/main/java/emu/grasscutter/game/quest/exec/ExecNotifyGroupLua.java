@@ -20,14 +20,15 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
 
     public boolean executeForState(GameQuest quest, QuestState actionState, String... params) {
         if (params == null || params.length < 2) return false;
-        final int sceneId, groupId;
+        final int sceneId;
         try {
             sceneId = Integer.parseInt(params[0]);
-            groupId = Integer.parseInt(params[1]);
         } catch (NumberFormatException e) {
             return false;
         }
-        if (sceneId <= 0 || groupId <= 0) return false;
+        // The scene is scalar. The second field can list multiple target groups.
+        int[] groupIds = ExecRegisterDynamicGroupOnly.parseGroupIds(params[1]);
+        if (sceneId <= 0 || groupIds.length == 0) return false;
 
         var player = quest.getOwner();
         var world = player.getWorld();
@@ -41,34 +42,36 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
         QuestState stateWhenQueuedForScene = quest.getState();
         Runnable dispatch =
                 () -> {
-                    boolean sceneGone = world.getScenes().get(sceneId) != scene;
-                    if (player.getWorld() != world
-                            || !canDeliver(
-                                    stateWhenQueuedForScene,
-                                    quest.getState(),
-                                    sceneId,
-                                    player.getSceneId(),
-                                    sceneGone)) {
-                        return;
-                    }
-                    // The destination group can be outside the visible grid. Resolve
-                    // and register it before dispatching the native Lua quest event.
-                    if (scriptManager.getGroupById(groupId) == null) {
-                        Grasscutter.getLogger()
-                                .warn(
-                                        "Quest {} could not notify Lua group {} in scene {}",
-                                        quest.getSubQuestId(),
-                                        groupId,
-                                        sceneId);
-                        return;
-                    }
-                    scriptManager.callEvent(
-                            new ScriptArgs(
-                                            groupId,
-                                            eventTypeFor(actionState),
+                    for (int groupId : groupIds) {
+                        boolean sceneGone = world.getScenes().get(sceneId) != scene;
+                        if (player.getWorld() != world
+                                || !canDeliver(
+                                        stateWhenQueuedForScene,
+                                        quest.getState(),
+                                        sceneId,
+                                        player.getSceneId(),
+                                        sceneGone)) {
+                            return;
+                        }
+                        // The destination group can be outside the visible grid. Resolve
+                        // and register it before dispatching the native Lua quest event.
+                        if (scriptManager.getGroupById(groupId) == null) {
+                            Grasscutter.getLogger()
+                                    .warn(
+                                            "Quest {} could not notify Lua group {} in scene {}",
                                             quest.getSubQuestId(),
-                                            questSucceeded(actionState))
-                                    .setEventSource(quest.getSubQuestId()));
+                                            groupId,
+                                            sceneId);
+                            continue;
+                        }
+                        scriptManager.callEvent(
+                                new ScriptArgs(
+                                                groupId,
+                                                eventTypeFor(actionState),
+                                                quest.getSubQuestId(),
+                                                questSucceeded(actionState))
+                                        .setEventSource(quest.getSubQuestId()));
+                    }
                 };
 
         // Scene 3 may exist and finish its initial load before the player returns
@@ -80,9 +83,8 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
             } else {
                 Grasscutter.getLogger()
                         .warn(
-                                "Quest {} Lua group {} cannot initialize scripts in scene {}",
+                                "Quest {} Lua notification cannot initialize scripts in scene {}",
                                 quest.getSubQuestId(),
-                                groupId,
                                 sceneId);
             }
         });

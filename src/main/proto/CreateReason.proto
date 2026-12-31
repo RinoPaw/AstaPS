@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum CreateReason {
-  CreateReason_CREATE_NONE = 0;
-  CreateReason_CREATE_QUEST = 1;
-  CreateReason_CREATE_ENERGY = 2;
-}

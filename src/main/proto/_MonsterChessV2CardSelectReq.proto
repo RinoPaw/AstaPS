@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_MonsterChessV2CardSelectReqOuterClass";
-
-// CmdId: 22926
-message _MonsterChessV2CardSelectReq {
-  uint32 card_id = 10;
-}

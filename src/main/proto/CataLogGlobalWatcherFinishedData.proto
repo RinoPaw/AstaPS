@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message CataLogGlobalWatcherFinishedData {
-  repeated uint32 finished_global_watcher_list = 1;
-  uint32 catalog_type = 14;
-}

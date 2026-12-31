@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum UpdateType {
-  UpdateType_INVALUE = 0;
-  UpdateType_ADD = 1;
-  UpdateType_SET = 2;
-}

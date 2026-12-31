@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "BeyondTimelineAssetCustomData_Effect__LocalOuterClass";
-
-message BeyondTimelineAssetCustomData_Effect__Local {
-  string remark = 501;
-  float BDIGAOECIML = 502;
-}

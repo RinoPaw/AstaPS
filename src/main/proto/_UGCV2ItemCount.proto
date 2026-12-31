@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_UGCV2ItemCountOuterClass";
-
-message _UGCV2ItemCount {
-  uint32 item_num = 5;
-  uint32 item_id = 10;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message NOJBMMEEBDO {
-  bool FCFMEHNHDBF = 1;
-  uint64 GIIFEDDHIHP = 2;
-}

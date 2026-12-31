@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalUiPrototypeReferenceData {
-  uint32 ANKJEFNIKDP = 501;
-}

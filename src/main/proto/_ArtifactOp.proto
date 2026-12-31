@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _ArtifactOp {
-  uint32 _artifact_id = 1;
-}

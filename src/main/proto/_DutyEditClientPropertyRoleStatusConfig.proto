@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalRoleStatusConfigData.proto";
-
-message _DutyEditClientPropertyRoleStatusConfig {
-  BeyondLocalRoleStatusConfigData AGOAJKPJONO = 1;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 21761
-message CraftingAuxInitReq {
-  uint32 item_id = 6;
-  string client_params = 13;
-}

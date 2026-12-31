@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum _ActiveOrFinishedType {
-  _ActiveOrFinishedType_NONE = 0;
-  _ActiveOrFinishedType_ACTIVE = 1;
-  _ActiveOrFinishedType_FINISHED = 2;
-}

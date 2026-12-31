@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondCustomMapImageConfig {
-  int32 image_asset_id = 1;
-}

@@ -23,12 +23,15 @@ import emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarEx
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.TakeoffEquipReqOuterClass.TakeoffEquipReq;
 import emu.grasscutter.net.proto.TakeoffEquipRspOuterClass.TakeoffEquipRsp;
+import emu.grasscutter.net.proto.UseItemReqOuterClass.UseItemReq;
+import emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp;
 import emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq;
 import emu.grasscutter.net.proto.WearEquipRspOuterClass.WearEquipRsp;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerAvatarExpeditionGetRewardReq;
 import emu.grasscutter.server.packet.recv.HandlerTakeoffEquipReq;
+import emu.grasscutter.server.packet.recv.HandlerUseItemReq;
 import emu.grasscutter.server.packet.recv.HandlerWearEquipReq;
 import emu.grasscutter.utils.JsonUtils;
 import java.util.ArrayList;
@@ -186,6 +189,50 @@ class EconomyRegressionTest {
         } finally {
             restore(costumes, costumeId, originalCostume);
             restore(gliders, gliderId, originalGlider);
+        }
+    }
+
+    @Test
+    void selectChestAcceptsEitherChoiceFieldWithoutConsumingAmbiguousRequests() throws Exception {
+        var server = TestPlayers.server();
+        setServerSystem(server, "inventorySystem", new InventorySystem(server));
+        var player = new RecordingPlayer();
+        var session = player.session(server);
+        var chest = JsonUtils.decode(
+                """
+                {"id":115043,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_CHEST_BATCH_USE",
+                 "stackLimit":2000,"itemUse":[{"useOp":"ITEM_USE_CHEST_SELECT_ITEM",
+                 "useParam":["101116:1,101117:1,101118:1,101119:1,101120:1"]}]}
+                """,
+                ItemData.class);
+        chest.onLoad();
+        var held = new GameItem(chest, 3);
+        player.inventory.heldItem = held;
+        var items = GameData.getItemDataMap();
+        var old = items.put(101117, material(101117));
+        try {
+            var handler = new HandlerUseItemReq();
+            var req = UseItemReq.newBuilder().setGuid(4).setCount(1).addOptionIdxList(2);
+            handler.handle(session, null, req.build().toByteArray());
+            assertEquals(0, UseItemRsp.parseFrom(player.packets.getLast().getData()).getRetcode());
+            assertEquals(1, player.inventory.getFirstItem(101117).getCount());
+            assertEquals(2, held.getCount());
+
+            req.setOptionIdx(2).addOptionIdxList(1);
+            handler.handle(session, null, req.build().toByteArray());
+            req.clearOptionIdxList().addOptionIdxList(3);
+            handler.handle(session, null, req.build().toByteArray());
+            req.clearOptionIdx().clearOptionIdxList().addOptionIdxList(6);
+            handler.handle(session, null, req.build().toByteArray());
+            assertEquals(2, held.getCount());
+            assertEquals(1, player.inventory.getFirstItem(101117).getCount());
+
+            req.clearOptionIdxList().setOptionIdx(2);
+            handler.handle(session, null, req.build().toByteArray());
+            assertEquals(1, held.getCount());
+            assertEquals(2, player.inventory.getFirstItem(101117).getCount());
+        } finally {
+            restore(items, 101117, old);
         }
     }
 

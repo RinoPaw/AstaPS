@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondBornPointConfig {
-  int32 id = 1;
-  repeated uint32 MBFAJCICODO = 2;
-  int32 point_id = 3;
-}

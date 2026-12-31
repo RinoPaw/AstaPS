@@ -36,6 +36,16 @@ public class ItemUseOpenRandomChest extends ItemUseInt {
             for (var entry : data) {
                 var definition = GameData.getItemDataMap().get(entry.getItemId());
                 if (definition == null || entry.getItemCount() <= 0) return false;
+                // A missing glider definition must fail before any currency in the same
+                // bundle is credited. Inventory admission alone checks only the action type.
+                if (definition.isUseOnGain() && definition.getItemUseActions() != null) {
+                    for (var action : definition.getItemUseActions()) {
+                        if (action instanceof ItemUseGainFlycloak cloak
+                                && !GameData.getAvatarFlycloakDataMap().containsKey(cloak.getI())) {
+                            return false;
+                        }
+                    }
+                }
                 if (definition.getItemType() == ItemType.ITEM_RELIQUARY) {
                     reliquaryItems.add(entry);
                 } else {

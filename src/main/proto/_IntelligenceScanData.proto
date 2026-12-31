@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _IntelligenceScanData {
-  uint32 id = 5;
-  uint32 avatar_id = 8;
-}

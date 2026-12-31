@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondMiniMapMarkRangeConfig {
-  int32 range_type = 1;
-  int32 base_map_frame_color = 2;
-  float range = 3;
-}

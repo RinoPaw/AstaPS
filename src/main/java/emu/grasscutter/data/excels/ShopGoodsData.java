@@ -29,6 +29,10 @@ public class ShopGoodsData extends GameResource {
             alternate = {"secondarySheetId"})
     private int subTabId;
 
+    private String precondition;
+    private List<String> preconditionParamList;
+    private transient List<Integer> preGoodsIdList = List.of();
+
     private String refreshType;
     private transient ShopInfo.ShopRefreshType refreshTypeEnum;
 
@@ -40,6 +44,23 @@ public class ShopGoodsData extends GameResource {
         // constructor - one null would throw out of loadShop's forEach and cost every
         // remaining shop, not just this row.
         if (this.costItems == null) this.costItems = List.of();
+
+        if ("SHOP_PRECONDITION_SPECIFY".equals(this.precondition)
+                && this.preconditionParamList != null
+                && !this.preconditionParamList.isEmpty()) {
+            var parsed = new java.util.ArrayList<Integer>();
+            for (String raw : this.preconditionParamList) {
+                if (raw == null || raw.isBlank()) continue;
+                try {
+                    int id = Integer.parseInt(raw.trim());
+                    if (id > 0) parsed.add(id);
+                } catch (NumberFormatException ignored) {
+                }
+            }
+            this.preGoodsIdList = List.copyOf(parsed);
+        } else {
+            this.preGoodsIdList = List.of();
+        }
 
         if (this.refreshType == null) this.refreshTypeEnum = ShopInfo.ShopRefreshType.NONE;
         else {
@@ -105,6 +126,10 @@ public class ShopGoodsData extends GameResource {
 
     public int getSubTabId() {
         return subTabId;
+    }
+
+    public List<Integer> getPreGoodsIdList() {
+        return preGoodsIdList;
     }
 
     public ShopInfo.ShopRefreshType getRefreshType() {

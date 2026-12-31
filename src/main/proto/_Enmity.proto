@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _Enmity {
-  float LMDNDPMBJFJ = 1;
-  bool FNGKILHAJFC = 2;
-  bool JLILHCNCCEK = 3;
-}

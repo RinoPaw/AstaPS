@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondUiBuffListItemBaseConfig {
-  string name = 1;
-  uint32 style_id = 2;
-  bool JCAHMHDPHGD = 3;
-}

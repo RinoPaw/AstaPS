@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalMonsterAiBasicParamData {
-  uint32 monster_template_id = 1;
-  int32 OOFPOOIJFKA = 2;
-}

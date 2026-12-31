@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3402
-message EchoNotify {
-  uint32 seq_id = 6;
-  string content = 12;
-}

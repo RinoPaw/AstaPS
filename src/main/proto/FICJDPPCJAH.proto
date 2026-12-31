@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message FICJDPPCJAH {
-  uint32 _artifact_id = 5;
-  uint32 guid = 10;
-}

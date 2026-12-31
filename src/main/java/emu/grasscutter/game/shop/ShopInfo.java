@@ -39,7 +39,7 @@ public class ShopInfo {
         this.buyLimit = sgd.getBuyLimit();
 
         this.minLevel = sgd.getMinPlayerLevel();
-        this.maxLevel = sgd.getMaxPlayerLevel();
+        this.maxLevel = sgd.getMaxPlayerLevel() > 0 ? sgd.getMaxPlayerLevel() : 99;
         var costItems = sgd.getCostItems();
         this.costItemList =
                 costItems == null
@@ -48,6 +48,8 @@ public class ShopInfo {
                                 .filter(x -> x != null && x.getId() != 0)
                                 .map(x -> new ItemParamData(x.getId(), x.getCount()))
                                 .toList();
+        var preGoods = sgd.getPreGoodsIdList();
+        this.preGoodsIdList = preGoods == null ? new ArrayList<>() : new ArrayList<>(preGoods);
         this.secondarySheetId = sgd.getSubTabId();
         this.shopRefreshType = sgd.getRefreshType();
         this.shopRefreshParam = sgd.getRefreshParam();

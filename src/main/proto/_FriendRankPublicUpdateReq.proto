@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 30587
-message _FriendRankPublicUpdateReq {
-  bool is_show_record = 10;
-  uint32 _rank_record_key = 13;
-}

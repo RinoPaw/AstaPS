@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message GCGTavernNpcInfo {
-  uint32 scene_point_id = 1;
-  uint32 level_id = 4;
-  uint32 id = 6;
-}

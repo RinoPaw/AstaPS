@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2965
-message _GCGServerSeqNotify {
-  uint32 server_seq = 12;
-  bool MLAOOJPMNKF = 15;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26889
-message _AdventurerStatueDriftBottleReplyReq {
-  uint32 _sticker_id = 5;
-  fixed64 guid = 15;
-}

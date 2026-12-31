@@ -16,18 +16,19 @@ import java.util.*;
 public final class AnnouncementsHandler implements Router {
     private static void getAnnouncement(Context ctx) {
         String data = "";
-        if (Objects.equals(
-                ctx.endpoint().path, "/common/hk4e_global/announcement/api/getAnnContent")) {
+        String ep = ctx.endpoint().path;
+        if (Objects.equals(ep, "/common/hk4e_global/announcement/api/getAnnContent")
+                || Objects.equals(ep, "/common/hk4e_cn/announcement/api/getAnnContent")) {
             try {
                 data = FileUtils.readToString(DataLoader.load("GameAnnouncement.json"));
             } catch (Exception e) {
                 if (e.getClass() == IOException.class) {
                     Grasscutter.getLogger()
-                            .info("Unable to read file 'GameAnnouncementList.json'. \n" + e);
+                            .info("Unable to read file 'GameAnnouncement.json'. \n" + e);
                 }
             }
-        } else if (Objects.equals(
-                ctx.endpoint().path, "/common/hk4e_global/announcement/api/getAnnList")) {
+        } else if (Objects.equals(ep, "/common/hk4e_global/announcement/api/getAnnList")
+                || Objects.equals(ep, "/common/hk4e_cn/announcement/api/getAnnList")) {
             try {
                 data = FileUtils.readToString(DataLoader.load("GameAnnouncementList.json"));
             } catch (Exception e) {
@@ -109,12 +110,41 @@ public final class AnnouncementsHandler implements Router {
                 routes,
                 "/common/hk4e_global/announcement/api/getAnnContent",
                 AnnouncementsHandler::getAnnouncement);
-        // hk4e-sdk-os.hoyoverse.com
+        // hk4e-api.mihoyo.com & hk4e-api-static.mihoyo.com (CN client)
+        this.allRoutes(
+                routes,
+                "/common/hk4e_cn/announcement/api/getAlertPic",
+                new HttpJsonResponse(
+                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"total\":0,\"list\":[]}}"));
+        this.allRoutes(
+                routes,
+                "/common/hk4e_cn/announcement/api/getAlertAnn",
+                new HttpJsonResponse(
+                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"alert\":false,\"alert_id\":0,\"remind\":true}}"));
+        this.allRoutes(
+                routes,
+                "/common/hk4e_cn/announcement/api/getAnnList",
+                AnnouncementsHandler::getAnnouncement);
+        this.allRoutes(
+                routes,
+                "/common/hk4e_cn/announcement/api/getAnnContent",
+                AnnouncementsHandler::getAnnouncement);
+        // hk4e-sdk-os.hoyoverse.com & hk4e-sdk.mihoyo.com
         this.allRoutes(
                 routes,
                 "/hk4e_global/mdk/shopwindow/shopwindow/listPriceTier",
                 new HttpJsonResponse(
                         "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"suggest_currency\":\"USD\",\"tiers\":[]}}"));
+        this.allRoutes(
+                routes,
+                "/hk4e_cn/mdk/shopwindow/shopwindow/listPriceTier",
+                new HttpJsonResponse(
+                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"suggest_currency\":\"CNY\",\"tiers\":[]}}"));
+        this.allRoutes(
+                routes,
+                "/hk4e_cn/mdk/shopwindow/shopwindow/listPriceTierV2",
+                new HttpJsonResponse(
+                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"suggest_currency\":\"CNY\",\"tiers\":[]}}"));
 
         routes.get("/hk4e/announcement/*", AnnouncementsHandler::getPageResources);
     }

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 20369
-message _TakeWorldWatcherRewardBatchReq {
-  repeated uint32 watcher_id_list = 6;
-}

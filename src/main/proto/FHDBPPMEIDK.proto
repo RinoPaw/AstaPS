@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum FHDBPPMEIDK {
-  FHDBPPMEIDK_UNSPECIFIED = 0;
-  FHDBPPMEIDK_REC = 1;
-  FHDBPPMEIDK_NOT_REC = 2;
-}

@@ -40,12 +40,20 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
         var schedule = LeyLineChallengeData.currentSchedule();
         int scheduleId = schedule == null ? 0 : schedule.id();
         long now = System.currentTimeMillis() / 1000;
-        boolean active = schedule != null && now >= schedule.begin() && now <= schedule.end();
+        boolean active = LeyLineChallengeData.isScheduleActive(schedule);
 
         // Activity id (5269) and native activity type (5701) are distinct identifiers.
         activityInfo.setActivityType(ActivityType.NEW_ACTIVITY_LEY_LINE_CHALLENGE.getValue());
         activityInfo.setIsStarting(active);
         activityInfo.setIsFinished(false);
+        if (active && schedule != null) {
+            activityInfo.setScheduleId(scheduleId);
+            if (activityInfo.getEndTime() <= now) {
+                activityInfo.setBeginTime((int) schedule.begin());
+                activityInfo.setFirstDayStartTime((int) schedule.begin());
+                activityInfo.setEndTime((int) schedule.end());
+            }
+        }
 
         var detail = _LeyLineChallengeDetailInfo.newBuilder();
         detail.setData(buildSummaryState(schedule, active));

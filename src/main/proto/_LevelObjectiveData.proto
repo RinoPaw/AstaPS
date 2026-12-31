@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalChipLevelObjectiveTrialData.proto";
-
-message _LevelObjectiveData {
-  BeyondLocalChipLevelObjectiveTrialData data = 1;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3538
-message RoleCombatSetTeamRsp {
-  int32 retcode = 14;
-}

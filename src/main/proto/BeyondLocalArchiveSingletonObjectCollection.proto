@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "NJMNDIEJGAN.proto";
-
-message BeyondLocalArchiveSingletonObjectCollection {
-  NJMNDIEJGAN AIAAFGFEALD = 1;
-}

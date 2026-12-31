@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message JMLAGIHLFJD {
-  string comment = 1;
-  float x = 2;
-  float y = 3;
-}

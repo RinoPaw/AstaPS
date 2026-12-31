@@ -39,6 +39,8 @@ services:
       mongodb-run:
         condition: service_healthy
     user: "${ASTAPS_UID:-1000}:${ASTAPS_GID:-1000}"
+    environment:
+      ASTAPS_DEFAULT_MONGO_HOST: mongodb-run
     working_dir: /runtime
     volumes:
       - ./docker_volumes/astaps-run:/runtime

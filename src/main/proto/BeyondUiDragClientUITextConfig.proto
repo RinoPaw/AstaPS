@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondUiDragClientUITextConfig {
-  bool can_drag = 2;
-  bool show_scroll_bar = 3;
-}

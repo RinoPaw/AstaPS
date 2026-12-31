@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3726
-message HomeClearGroupRecordRsp {
-  uint32 group_id = 8;
-  int32 retcode = 14;
-}

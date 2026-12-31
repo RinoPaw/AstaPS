@@ -577,6 +577,14 @@ public final class GameData {
     private static final Int2ObjectMap<WeatherData> weatherDataMap = new Int2ObjectOpenHashMap<>();
 
     @Getter
+    private static final Int2ObjectMap<emu.grasscutter.data.excels.world.LevelTagData>
+            levelTagDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<emu.grasscutter.data.excels.world.LevelTagGroupData>
+            levelTagGroupDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
     private static final Int2ObjectMap<WorldAreaData> worldAreaDataMap =
             new Int2ObjectOpenHashMap<>();
 

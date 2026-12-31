@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _LevelScoreLevelInfo {
-  uint32 level_type = 10;
-  repeated uint64 HCJFJJIGKKB = 11;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2612
-message DungeonCandidateTeamRefuseNotify {
-  uint32 player_uid = 10;
-}

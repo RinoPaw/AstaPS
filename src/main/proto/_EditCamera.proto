@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "AIKKHLMABBJ.proto";
-
-message _EditCamera {
-  AIKKHLMABBJ data = 1;
-}

@@ -18,18 +18,10 @@ public final class ExecLockPoint extends QuestExecHandler {
                 || condition.getType() == null
                 || params == null
                 || params.length != 2) return false;
-        int sceneId;
-        var pointIds = new LinkedHashSet<Integer>();
-        try {
-            sceneId = Integer.parseInt(params[0]);
-            for (var value : params[1].split(",", -1)) {
-                int pointId = Integer.parseInt(value.trim());
-                if (!validPoint(sceneId, pointId)) return false;
-                pointIds.add(pointId);
-            }
-        } catch (NumberFormatException | NullPointerException e) {
-            return false;
-        }
+        var points = parsePoints(params);
+        if (points == null) return false;
+        int sceneId = points.sceneId();
+        var pointIds = points.ids();
         var manager = quest.getOwner().getProgressManager();
         return switch (condition.getType()) {
             case QUEST_EXEC_HIDE_SCENE_POINT ->
@@ -42,6 +34,24 @@ public final class ExecLockPoint extends QuestExecHandler {
             }
             default -> false;
         };
+    }
+
+    record Points(int sceneId, LinkedHashSet<Integer> ids) {}
+
+    static Points parsePoints(String[] params) {
+        if (params == null || params.length < 2 || params[0] == null || params[1] == null) return null;
+        try {
+            int sceneId = Integer.parseInt(params[0].trim());
+            var ids = new LinkedHashSet<Integer>();
+            for (String value : params[1].split(",", -1)) {
+                int id = Integer.parseInt(value.trim());
+                if (!validPoint(sceneId, id)) return null;
+                ids.add(id);
+            }
+            return new Points(sceneId, ids);
+        } catch (NumberFormatException e) {
+            return null;
+        }
     }
 
     static boolean validPoint(int sceneId, int pointId) {

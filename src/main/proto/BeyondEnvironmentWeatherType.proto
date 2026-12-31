@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondEnvironmentWeatherType {
-  BeyondEnvironmentWeatherType_WEATHER_NONE = 0;
-  BeyondEnvironmentWeatherType_WEATHER_FOG = 1;
-}

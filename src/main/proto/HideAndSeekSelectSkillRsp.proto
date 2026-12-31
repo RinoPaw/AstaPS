@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29607
-message HideAndSeekSelectSkillRsp {
-  repeated uint32 skill_list = 2;
-  int32 retcode = 10;
-}

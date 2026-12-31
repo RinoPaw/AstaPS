@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24073
-message ScenePlayOutofRegionNotify {
-  uint32 play_id = 10;
-}

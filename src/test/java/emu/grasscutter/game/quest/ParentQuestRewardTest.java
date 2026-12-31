@@ -23,9 +23,11 @@ import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.quest.exec.ExecSetQuestVar;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
+import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.scripts.ScriptLoader;
+import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameSession;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.lang.reflect.Field;
@@ -146,6 +148,34 @@ final class ParentQuestRewardTest {
         assertEquals(1, player.inventory.admissions);
     }
 
+    @ParameterizedTest
+    @ValueSource(ints = {2003918, 2003920})
+    void sameEventSiblingSelectsRewardBeforeParentClosesAndReplayDoesNotPayAgain(int siblingId)
+            throws Exception {
+        var server = TestPlayers.server();
+        var field = GameServer.class.getDeclaredField("questSystem");
+        field.setAccessible(true);
+        field.set(server, new QuestSystem(server));
+        new GameSession(server).setPlayer(player);
+        attachSceneAndActivities();
+
+        String conditions = ",finishCond:[{type:'QUEST_CONTENT_COMPLETE_TALK',param:[123]}],"
+                + "failCond:[],gainItems:[]";
+        child().setConfig(gson.fromJson("{subId:" + SUB + ",mainId:" + MAIN
+                + conditions + ",finishParent:true}", QuestData.class));
+        var sibling = new GameQuest(parent, gson.fromJson("{subId:" + siblingId + ",mainId:" + MAIN
+                + conditions + ",finishExec:" + selector("1") + "}", QuestData.class));
+        sibling.setState(QuestState.QUEST_STATE_UNFINISHED);
+        parent.getChildQuests().put(sibling.getSubQuestId(), sibling);
+
+        parent.tryFinishSubQuests(QuestContent.QUEST_CONTENT_COMPLETE_TALK, "", 123);
+        parent.tryFinishSubQuests(QuestContent.QUEST_CONTENT_COMPLETE_TALK, "", 123);
+        assertTrue(parent.isFinished());
+        assertEquals(Map.of(ITEM, 2), player.inventory.grants);
+        assertEquals(QuestState.QUEST_STATE_FINISHED, sibling.getState());
+        assertEquals(1, parent.getRewardIndex());
+    }
+
     @Test
     void finalSubquestAppliesItsRewardIndexBeforeClosingTheParent() throws Exception {
         configure("[]", selector("1"), "[]", true);
@@ -188,6 +218,55 @@ final class ParentQuestRewardTest {
         assertFalse(parent.isFinished());
         assertTrue(player.inventory.grants.isEmpty());
         assertEquals(0, player.inventory.admissions);
+    }
+
+    @Test
+    void cancelledOrRejectedSkipCannotRunItsClockOrTalkEffects() {
+        var veto = new GameQuest(parent, child().getQuestData()) {
+            @Override boolean allowCompletion() { return false; }
+        };
+        veto.setState(QuestState.QUEST_STATE_UNFINISHED);
+        assertFalse(veto.finishForSkip(() -> fail("veto reached preflight"), () -> fail("veto ran effects")));
+        assertEquals(QuestState.QUEST_STATE_UNFINISHED, veto.getState());
+        configure("[]", selector("bad"), "[]", true);
+        assertFalse(child().finishForSkip(() -> {}, () -> fail("invalid reward ran effects")));
+        assertFalse(parent.isFinished());
+        assertEquals(QuestState.QUEST_STATE_UNFINISHED, child().getState());
+        assertTrue(player.inventory.grants.isEmpty());
+    }
+
+    @Test
+    void failedRequiredSkipEffectDoesNotCommitRewardSelectorOrQuest() {
+        configure("[]", selector("1"), "[]", true);
+        assertThrows(IllegalStateException.class, () -> child().finishForSkip(() -> {}, () -> {
+            assertEquals(0, parent.getRewardIndex());
+            throw new IllegalStateException("required action was refused");
+        }));
+        assertEquals(0, parent.getRewardIndex());
+        assertFalse(parent.isFinished());
+        assertEquals(QuestState.QUEST_STATE_UNFINISHED, child().getState());
+        assertTrue(player.inventory.grants.isEmpty());
+    }
+
+    @Test
+    void normalParentCompletionRetiresSiblingsWithoutInventingCompletions() throws Exception {
+        configure("[]", selector("1"), "[]", true);
+        var other = new GameQuest(parent, gson.fromJson(
+                "{subId:35312,mainId:20039,finishCond:[],failCond:[]}", QuestData.class));
+        other.setState(QuestState.QUEST_STATE_UNFINISHED);
+        parent.getChildQuests().put(35312, other);
+        attachSceneAndActivities();
+        child().finish();
+        assertTrue(parent.isFinished());
+        assertEquals(QuestState.QUEST_STATE_UNFINISHED, other.getState());
+        assertEquals(0, other.getFinishTime());
+        assertFalse(other.finishForSkip(() -> {}, () -> fail("retired sibling ran effects")));
+        assertTrue(player.sent.stream().anyMatch(p -> p instanceof emu.grasscutter.server.packet.send.PacketDelQuestNotify));
+        assertFalse(parent.toProto(true).getChildQuestListList().stream().anyMatch(q -> q.getQuestId() == 35312));
+        var wire = new emu.grasscutter.server.packet.send.PacketQuestListNotify(player);
+        assertFalse(emu.grasscutter.net.proto.QuestListNotifyOuterClass.QuestListNotify.parseFrom(wire.getData())
+                .getQuestListList().stream().anyMatch(q -> q.getQuestId() == 35312));
+        assertEquals(Map.of(ITEM, 2), player.inventory.grants);
     }
 
     @Test

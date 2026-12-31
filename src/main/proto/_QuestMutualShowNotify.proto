@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25378
-message _QuestMutualShowNotify {
-  repeated uint32 _mutual_place_list = 3;
-  uint32 quest_id = 9;
-}

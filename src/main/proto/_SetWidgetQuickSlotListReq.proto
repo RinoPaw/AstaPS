@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3185
-message _SetWidgetQuickSlotListReq {
-  uint32 _current_slot_num = 2;
-  repeated uint32 _material_id_list = 4;
-}

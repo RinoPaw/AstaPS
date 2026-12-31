@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23128
-message _CharMasterStartChallengeReq {
-  bool PJIDNLPMLJH = 3;
-  uint32 level_id = 14;
-}

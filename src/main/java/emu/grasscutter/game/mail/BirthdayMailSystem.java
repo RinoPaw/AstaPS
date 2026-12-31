@@ -18,10 +18,10 @@ import java.util.List;
  * Sends a player a mail with a small gift on their in-game birthday.
  *
  * <p>This is based on Grasscutter PR #2549 ("Added Traveler's birthday gift system"), adapted to
- * LunaGC's own systems:
+ * AstaPS's own systems:
  *
  * <ul>
- *   <li>Uses the {@link emu.grasscutter.game.player.PlayerBirthday} field that LunaGC already
+ *   <li>Uses the {@link emu.grasscutter.game.player.PlayerBirthday} field that AstaPS already
  *       stores on {@link Player}, instead of stuffing the date into player properties.
  *   <li>Uses {@link Language#translate(Player, String, Object...)} so the mail is shown in each
  *       player's own configured language, instead of a hardcoded English string.

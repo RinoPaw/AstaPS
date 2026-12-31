@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23284
-message DungeonCandidateTeamInviteRsp {
-  int32 retcode = 12;
-  repeated uint32 invalid_player_uids = 13;
-}

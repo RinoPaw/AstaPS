@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3516
-message GetReunionPrivilegeInfoReq {
-  uint32 privilege_id = 7;
-}

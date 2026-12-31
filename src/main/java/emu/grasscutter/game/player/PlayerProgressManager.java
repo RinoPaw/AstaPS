@@ -23,7 +23,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
      ******************************************************************************************************************
      *****************************************************************************************************************/
 
-    // Previously blacklisted OPEN_STATE_LIMIT_REGION_GLOBAL (48). Remote LunaGC forces it ON when
+    // Previously blacklisted OPEN_STATE_LIMIT_REGION_GLOBAL (48). AstaPS forces it ON when
     // questing is disabled; keeping it blacklisted prevented default unlock and contributed to
     // region gating. Empty set = match remote unlock behaviour.
     public static final Set<Integer> BLACKLIST_OPEN_STATES = Set.of();
@@ -43,7 +43,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
     /**
      * OPEN_STATE_LIMIT_REGION_GLOBAL waits on unreleased test quest 99902, so the server owns it,
-     * as LunaGC does; without it the 7.0 world region never opens past the starter boundary.
+     * as AstaPS does; without it the 7.0 world region never opens past the starter boundary.
      */
     static final int OPEN_STATE_LIMIT_REGION_GLOBAL = 48;
 
@@ -219,11 +219,13 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (value != previousValue) {
             this.player.getOpenStates().put(openState, value);
 
-            this.player
-                    .getQuestManager()
-                    .queueEvent(QuestCond.QUEST_COND_OPEN_STATE_EQUAL, openState, value);
+            if (this.player.getQuestManager() != null) {
+                this.player
+                        .getQuestManager()
+                        .queueEvent(QuestCond.QUEST_COND_OPEN_STATE_EQUAL, openState, value);
+            }
 
-            if (sendNotify) {
+            if (sendNotify && player.getSession() != null) {
                 player.getSession().send(new PacketOpenStateChangeNotify(openState, value));
             }
             if (openState == 53 && sendNotify) notifyBlossom(3);
@@ -238,14 +240,33 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
      * Condition checking for setting open states.
      **********/
     private boolean isQuestFinished(int questId) {
+        if (this.player.getQuestManager() == null) return false;
         var quest = this.player.getQuestManager().getQuestById(questId);
         return quest != null && quest.getState() == QuestState.QUEST_STATE_FINISHED;
     }
 
+    private boolean isParentQuestForcedFinished(int mainQuestId) {
+        var forced = this.player.getForcedFinishedQuests();
+        return forced != null && forced.contains(mainQuestId);
+    }
+
+    private boolean isSubQuestForcedFinished(int questId) {
+        var forced = this.player.getForcedFinishedQuests();
+        if (forced == null || forced.isEmpty()) return false;
+        var data = GameData.getQuestDataMap().get(questId);
+        if (data != null) {
+            return forced.contains(data.getMainId());
+        }
+        return questId >= 100 && forced.contains(questId / 100);
+    }
+
     private boolean isOpenStateQuestFinished(int questId) {
-        if (this.isQuestFinished(questId)) return true;
+        if (this.isQuestFinished(questId) || this.isSubQuestForcedFinished(questId)) return true;
         int sibling = HIDDEN_QUEST_SIBLINGS.getOrDefault(questId, 0);
-        if (sibling != 0 && this.isQuestFinished(sibling)) return true;
+        if (sibling != 0
+                && (this.isQuestFinished(sibling) || this.isSubQuestForcedFinished(sibling))) {
+            return true;
+        }
         if (questId != 35001 || !this.isQuestFinished(30904)) return false;
 
         // 隐藏任务可能没接到，但解锁所需的丽莎对话已存档。
@@ -273,8 +294,14 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 case OPEN_STATE_COND_PARENT_QUEST -> {
                     // check main quest id for quest finished met requirements
                     // TODO not sure if its having or finished quest
+                    if (this.isParentQuestForcedFinished(condition.getParam())) {
+                        break;
+                    }
+                    var questManager = this.player.getQuestManager();
                     var mainQuest =
-                            this.player.getQuestManager().getMainQuestById(condition.getParam());
+                            questManager == null
+                                    ? null
+                                    : questManager.getMainQuestById(condition.getParam());
                     if (mainQuest == null
                             || mainQuest.getState()
                                     != ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
@@ -1549,5 +1576,170 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         var scenes = player.getSceneTags();
         var tags = scenes == null ? null : scenes.get(sceneId);
         return tags != null && tags.contains(sceneTagId);
+    }
+
+    public boolean isLevelTagActive(int levelTagId) {
+        if (levelTagId <= 0) return false;
+        var active = player.getPlayerProgress().getActiveLevelTagIds();
+        if (active.contains(levelTagId)) return true;
+
+        for (var group : GameData.getLevelTagGroupDataMap().values()) {
+            if (group == null) continue;
+            var members = group.getAllLevelTagIds();
+            if (!members.contains(levelTagId)) continue;
+            boolean groupHasActive = members.stream().anyMatch(active::contains);
+            if (!groupHasActive
+                    && group.getInitialLevelTagIdList() != null
+                    && group.getInitialLevelTagIdList().contains(levelTagId)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean changeSceneLevelTag(int levelTagId) {
+        if (levelTagId <= 0) return false;
+        var data = GameData.getLevelTagDataMap().get(levelTagId);
+        if (data == null) return false;
+
+        var active = player.getPlayerProgress().getActiveLevelTagIds();
+        var groupMembers = new HashSet<Integer>();
+        int previousTagId = 0;
+        for (var group : GameData.getLevelTagGroupDataMap().values()) {
+            if (group == null) continue;
+            var members = group.getAllLevelTagIds();
+            if (!members.contains(levelTagId)) continue;
+            groupMembers.addAll(members);
+            for (int member : members) {
+                if (active.contains(member)) {
+                    previousTagId = member;
+                    break;
+                }
+            }
+            if (previousTagId == 0
+                    && group.getInitialLevelTagIdList() != null
+                    && !group.getInitialLevelTagIdList().isEmpty()) {
+                previousTagId = group.getInitialLevelTagIdList().get(0);
+            }
+        }
+
+        boolean changed =
+                player.getPlayerProgress().updateActiveLevelTags(groupMembers, levelTagId);
+
+        int sceneId = data.getSceneId();
+        boolean sceneTagsChanged = false;
+        if (sceneId > 0) {
+            var removeList = data.getRemoveSceneTagIdList();
+            if (removeList != null && !removeList.isEmpty()) {
+                var existing = player.getSceneTags().get(sceneId);
+                if (existing != null) {
+                    sceneTagsChanged |= existing.removeAll(removeList);
+                }
+            }
+            var addList = data.getAddSceneTagIdList();
+            if (addList != null && !addList.isEmpty()) {
+                var existing =
+                        player.getSceneTags().computeIfAbsent(sceneId, k -> new HashSet<>());
+                sceneTagsChanged |= existing.addAll(addList);
+            }
+        }
+
+        if (changed || sceneTagsChanged) {
+            player.save();
+        }
+        if (sceneTagsChanged && player.getSession() != null) {
+            player.sendPacket(new PacketPlayerWorldSceneInfoListNotify(player));
+        }
+
+        var scene = player.getScene();
+        var world = scene == null ? null : scene.getWorld();
+        if (scene != null
+                && (world == null || world.getHost() == null || world.getHost() == player)
+                && (sceneId <= 0 || scene.getId() == sceneId)) {
+            var dynamicGroups = data.getLoadDynamicGroupList();
+            if (dynamicGroups != null) {
+                for (int groupId : dynamicGroups) {
+                    if (groupId > 0) {
+                        scene.loadDynamicGroup(groupId);
+                    }
+                }
+            }
+            var scriptManager = scene.getScriptManager();
+            if (scriptManager != null) {
+                scriptManager.callEvent(
+                        new emu.grasscutter.scripts.data.ScriptArgs(
+                                0,
+                                emu.grasscutter.scripts.constants.EventType.EVENT_LEVEL_TAG_CHANGE,
+                                levelTagId,
+                                previousTagId));
+            }
+        }
+
+        if (player.getQuestManager() != null) {
+            player.getQuestManager()
+                    .queueEvent(QuestContent.QUEST_CONTENT_SCENE_LEVEL_TAG_EQ, levelTagId);
+        }
+        return true;
+    }
+
+    /**
+     * Replays active scene level-tag dynamic groups for the entered scene using the world host's
+     * progress when in co-op, so guests arriving in a scene before the host still see the host's
+     * active level-tag groups without injecting their own.
+     */
+    public static int loadActiveLevelTagGroupsForEnteredScene(
+            Player enteringPlayer, emu.grasscutter.game.world.Scene scene) {
+        if (scene == null) return 0;
+        var world = scene.getWorld();
+        var sceneOwner =
+                world != null && world.getHost() != null ? world.getHost() : enteringPlayer;
+        if (sceneOwner == null) return 0;
+        var progressManager = sceneOwner.getProgressManager();
+        return progressManager == null
+                ? 0
+                : progressManager.loadActiveLevelTagGroupsForScene(scene);
+    }
+
+    /**
+     * Replays dynamic groups declared by active scene level tags when entering or re-creating a
+     * scene. Kept separate from {@link #changeSceneLevelTag(int)} so scene entry does not re-emit
+     * {@code EVENT_LEVEL_TAG_CHANGE}, and skips groups already loaded in {@code scene} so
+     * same-scene teleports do not re-emit {@code EVENT_GROUP_LOAD}.
+     */
+    public int loadActiveLevelTagGroupsForScene(emu.grasscutter.game.world.Scene scene) {
+        if (scene == null) return 0;
+        var world = scene.getWorld();
+        if (world != null && world.getHost() != null && world.getHost() != player) {
+            return 0;
+        }
+        var active = player.getPlayerProgress().getActiveLevelTagIds();
+        if (active.isEmpty()) return 0;
+
+        int sceneId = scene.getId();
+        var alreadyLoaded = new HashSet<Integer>();
+        var existingGroups = scene.getLoadedGroups();
+        if (existingGroups != null) {
+            for (var group : existingGroups) {
+                if (group != null && group.id > 0) {
+                    alreadyLoaded.add(group.id);
+                }
+            }
+        }
+        int replayed = 0;
+        for (int tagId : active) {
+            var data = GameData.getLevelTagDataMap().get(tagId);
+            if (data == null) continue;
+            if (data.getSceneId() > 0 && data.getSceneId() != sceneId) continue;
+
+            var dynamicGroups = data.getLoadDynamicGroupList();
+            if (dynamicGroups == null) continue;
+            for (int groupId : dynamicGroups) {
+                if (groupId > 0 && alreadyLoaded.add(groupId)) {
+                    scene.loadDynamicGroup(groupId);
+                    replayed++;
+                }
+            }
+        }
+        return replayed;
     }
 }

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalChipTierTrialData.proto";
-
-message _TierData {
-  BeyondLocalChipTierTrialData data = 1;
-}

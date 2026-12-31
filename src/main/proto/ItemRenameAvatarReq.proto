@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 5491
-message ItemRenameAvatarReq {
-  uint32 rename_id = 8;
-  string avatar_name = 15;
-}

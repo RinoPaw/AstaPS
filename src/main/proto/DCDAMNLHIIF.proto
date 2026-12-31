@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message DCDAMNLHIIF {
-  bool is_active = 1;
-  bool is_show = 2;
-  bool hierarchy_collapsed = 3;
-}

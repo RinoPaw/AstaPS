@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondScanEntityConditionCollisionConfig {
-  bool MJBGNDKNCPI = 1;
-  repeated string aim_point_list = 2;
-  bool HEMMMNMCCFJ = 3;
-}

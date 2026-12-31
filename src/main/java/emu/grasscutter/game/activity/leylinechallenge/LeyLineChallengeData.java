@@ -281,17 +281,39 @@ public final class LeyLineChallengeData {
     }
 
     public static Schedule currentSchedule() {
-        long now = System.currentTimeMillis() / 1000;
-        for (var schedule : SCHEDULES) {
-            if (now >= schedule.begin() && now <= schedule.end()) return schedule;
+        return resolveSchedule(SCHEDULES, System.currentTimeMillis() / 1000);
+    }
+
+    static Schedule resolveSchedule(List<Schedule> schedules, long nowSeconds) {
+        if (schedules == null || schedules.isEmpty()) return null;
+        for (var schedule : schedules) {
+            if (nowSeconds >= schedule.begin() && nowSeconds <= schedule.end()) return schedule;
         }
-        return SCHEDULES.isEmpty() ? null : SCHEDULES.get(SCHEDULES.size() - 1);
+        var latest = schedules.get(schedules.size() - 1);
+        if (nowSeconds > latest.end() && latest.end() >= latest.begin()) {
+            // Keep the latest resource schedule playable after its original end date by rolling
+            // its display window forward in fixed cycles of its original duration (typically 42d).
+            long cycleSeconds = Math.max(86400L, (latest.end() - latest.begin()) + 1L);
+            long cyclesAhead = ((nowSeconds - latest.end() - 1L) / cycleSeconds) + 1L;
+            long projectedBegin = latest.begin() + cyclesAhead * cycleSeconds;
+            long projectedEnd = latest.end() + cyclesAhead * cycleSeconds;
+            return new Schedule(
+                    latest.id(),
+                    projectedBegin,
+                    projectedEnd,
+                    latest.levelIds(),
+                    latest.rewardWatcherId());
+        }
+        return latest;
     }
 
     public static boolean isScheduleActive(Schedule schedule) {
+        return isScheduleActive(schedule, System.currentTimeMillis() / 1000);
+    }
+
+    static boolean isScheduleActive(Schedule schedule, long nowSeconds) {
         if (schedule == null) return false;
-        long now = System.currentTimeMillis() / 1000;
-        return now >= schedule.begin() && now <= schedule.end();
+        return nowSeconds >= schedule.begin() && nowSeconds <= schedule.end();
     }
 
     /** Level id for a 1-based difficulty inside the schedule. */

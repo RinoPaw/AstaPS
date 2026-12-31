@@ -13,18 +13,29 @@ public class PacketDungeonPlayerDieNotify extends BasePacket {
             int waitTime,
             int reviveCount,
             boolean isGadget) {
+        this(playerDieType, killerId, killerId, dungeonId, waitTime, reviveCount, isGadget);
+    }
+
+    public PacketDungeonPlayerDieNotify(
+            PlayerDieType playerDieType,
+            int killerEntityId,
+            int killerDefId,
+            int dungeonId,
+            int waitTime,
+            int reviveCount,
+            boolean isGadget) {
         super(PacketOpcodes.DungeonPlayerDieNotify);
 
         DungeonPlayerDieNotify.Builder proto =
                 DungeonPlayerDieNotify.newBuilder()
                         .setDieType(playerDieType)
-                        .setReviveCount(reviveCount)
-                        .setWaitTime(waitTime)
+                        .setReviveCount(Math.max(0, reviveCount))
+                        .setWaitTime(Math.max(0, waitTime))
                         .setDungeonId(dungeonId)
-                        .setMurdererEntityId(killerId);
+                        .setMurdererEntityId(killerEntityId);
 
-        if (isGadget) proto.setGadgetId(killerId);
-        else proto.setMonsterId(killerId);
+        if (isGadget) proto.setGadgetId(killerDefId);
+        else proto.setMonsterId(killerDefId);
 
         this.setData(proto.build());
     }

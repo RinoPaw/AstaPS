@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondCustomAssetConfig.proto";
-
-message GLJIIFBFHEE {
-  repeated BeyondCustomAssetConfig NBGAAMLENNF = 1;
-}

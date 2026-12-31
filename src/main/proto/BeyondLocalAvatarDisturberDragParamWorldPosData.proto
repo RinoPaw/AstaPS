@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondVector3Config.proto";
-
-message BeyondLocalAvatarDisturberDragParamWorldPosData {
-  BeyondVector3Config aim_offset = 1;
-}

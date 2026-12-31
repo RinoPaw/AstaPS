@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3464
-message SetSceneWeatherAreaReq {
-  uint32 weather_gadget_id = 8;
-  map<uint32, string> weather_value_map = 13;
-}

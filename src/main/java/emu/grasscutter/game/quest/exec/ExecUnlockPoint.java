@@ -13,9 +13,16 @@ public class ExecUnlockPoint extends QuestExecHandler {
     @Override
     public boolean execute(
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        int sceneId = Integer.parseInt(paramStr[0]);
-        int pointId = Integer.parseInt(paramStr[1]);
+        var points = ExecLockPoint.parsePoints(paramStr);
+        if (points == null) return false;
+        boolean changed = false;
+        for (int id : points.ids()) {
+            changed |= unlock(quest, points.sceneId(), id);
+        }
+        return changed;
+    }
 
+    private boolean unlock(GameQuest quest, int sceneId, int pointId) {
         if (LiyueActFourEntrySupport.isEntryAction(quest, sceneId, pointId))
             return LiyueActFourEntrySupport.enable(quest);
 

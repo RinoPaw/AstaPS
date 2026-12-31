@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _PacketFragment {
-  bytes _fragment_data = 1;
-}

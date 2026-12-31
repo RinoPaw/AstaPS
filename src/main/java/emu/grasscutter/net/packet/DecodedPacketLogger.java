@@ -3,6 +3,7 @@ package emu.grasscutter.net.packet;
 import static emu.grasscutter.config.Configuration.GAME_INFO;
 import static emu.grasscutter.config.Configuration.SERVER;
 
+import com.google.protobuf.DynamicMessage;
 import com.google.protobuf.InvalidProtocolBufferException;
 import com.google.protobuf.Message;
 import com.google.protobuf.UnknownFieldSet;
@@ -65,6 +66,16 @@ public final class DecodedPacketLogger {
                 }
             } catch (ReflectiveOperationException ignored) {
                 // Preserve the wire bytes if this payload cannot be decoded as its named message.
+            }
+        } else {
+            var descriptor = ProtoFieldNumberOverrides.findMessageDescriptor(
+                    PacketOpcodesUtils.getOpcodeName(opcode));
+            if (descriptor != null) {
+                try {
+                    formatted = DynamicMessage.parseFrom(descriptor, decodedPayload).toString();
+                } catch (InvalidProtocolBufferException ignored) {
+                    // Malformed payloads still use the raw-field fallback below.
+                }
             }
         }
 

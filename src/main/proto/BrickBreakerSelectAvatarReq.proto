@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BrickBreakerSelectAvatarReq {
-  repeated uint32 avatar_id = 1;
-  repeated uint32 DAOEBJPMJCK = 2;
-}

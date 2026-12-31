@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "LEAFALOFAGG.proto";
-
-message _ConfigGeneralSearch {
-  LEAFALOFAGG _detector_level = 1;
-}

@@ -103,15 +103,7 @@ public final class DungeonDropLoader {
 
     private static Path resolveDropPath() {
         Path path = Path.of("", new String[0]).toAbsolutePath();
-        Path path2 = path.resolve("data").resolve("DungeonDrop.json");
-        if (Files.isRegularFile(path2, new LinkOption[0])) {
-            return path2;
-        }
-        Path path3 = Path.of("G:/LunaGC_from_189/LunaGC/data/DungeonDrop.json", new String[0]);
-        if (Files.isRegularFile(path3, new LinkOption[0])) {
-            return path3;
-        }
-        return Path.of("D:/Dev/data/DungeonDrop.json", new String[0]);
+        return path.resolve("data").resolve("DungeonDrop.json");
     }
 
     private static long readFileTime(Path path) {

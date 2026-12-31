@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum MLBCHKMFPDI {
-  MLBCHKMFPDI_UNSPECIFIED = 0;
-  MLBCHKMFPDI_LONG = 1;
-  MLBCHKMFPDI_SHORT = 2;
-}

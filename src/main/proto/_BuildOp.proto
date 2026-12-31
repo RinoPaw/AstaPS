@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _BuildOp {
-  uint32 _tower_gadget_id = 2;
-  uint32 _grid_index = 5;
-  uint32 _tower_mod_id = 15;
-}

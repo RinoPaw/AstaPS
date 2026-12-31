@@ -1,5 +1,16 @@
 See also [the data dump](./data/quests.json).
 
+## Skipping quest steps
+
+Use `/quest skip` to advance the current quest by one round. If several quest lines are active, the command lists them instead of choosing one. A round can finish several active steps in the selected quest line.
+
+- `/quest skip <mainQuestId> 2` advances up to two rounds in that line.
+- `/quest skip <mainQuestId> all` continues that line until it finishes, a prerequisite blocks it, or the round limit is reached. It does not select the next main quest.
+- `/quest skip <subQuestId>` starts with that active step. Use `--tp` to request a safe position for the next step, or `--no-refresh` to suppress the scene refresh.
+
+A mandatory dialogue applies its server-side finish actions and events. A required time window advances the shared world clock, including for teammates. A mandatory dungeon clear uses normal settlement: entering alone does not count, and the command does not claim a resin reward. In a multiplayer session it will not settle a required dungeon for other players.
+The command uses the existing `player.quest` permission (`player.quest.others` when targeting another player).
+
 # Archon quests / Main story quests
 
 Archon Quests tell the main story of the Traveler and Paimon, as they travel the world of Teyvat in search of the Traveler's missing twin sibling by proxy of visiting all of The Seven. They are voiced.

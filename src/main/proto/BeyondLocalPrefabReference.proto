@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalPrefabReference {
-  uint32 prefab_id = 1;
-  bool OGKMAPMLKPF = 2;
-}

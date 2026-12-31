@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27214
-message TakeResinCardDailyRewardReq {
-  uint32 product_config_id = 6;
-}

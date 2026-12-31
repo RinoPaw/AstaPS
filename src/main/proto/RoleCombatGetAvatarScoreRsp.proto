@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25979
-message RoleCombatGetAvatarScoreRsp {
-  int32 retcode = 8;
-  map<uint32, float> avatar_score_map = 13;
-}

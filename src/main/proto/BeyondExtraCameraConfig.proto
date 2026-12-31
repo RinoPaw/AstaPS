@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondExtraCameraConfig {
-  string config_name = 1;
-  string MHFIIAGCOHD = 2;
-  string target_attach_point = 3;
-}

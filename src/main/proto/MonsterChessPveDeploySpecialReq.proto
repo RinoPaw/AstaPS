@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7162
-message MonsterChessPveDeploySpecialReq {
-  uint32 special_unit_id = 8;
-  uint32 _grid_index = 10;
-}

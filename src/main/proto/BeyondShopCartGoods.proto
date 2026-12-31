@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondShopCartGoods {
-  uint32 goods_id = 5;
-  bool is_selected = 10;
-}

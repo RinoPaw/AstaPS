@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondShopTabConfig {
-  uint32 tab_id = 1;
-  string tab_name = 2;
-}

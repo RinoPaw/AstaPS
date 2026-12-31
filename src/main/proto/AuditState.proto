@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum AuditState {
-  AuditState_AUDIT_NONE = 0;
-  AuditState_AUDIT_WAITING = 1;
-  AuditState_AUDIT_FAILED = 2;
-}

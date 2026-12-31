@@ -23,6 +23,26 @@ import javax.crypto.Cipher;
 /** A class containing default authenticators. */
 public final class DefaultAuthenticators {
 
+    /** Populates CN shield account defaults (country/area_code/realname) when hit via /hk4e_cn/. */
+    private static void applyCnShieldAccountDefaults(
+            AuthenticationRequest request, LoginResultJson response, Account account) {
+        if (request == null || response == null || response.data == null || response.data.account == null) {
+            return;
+        }
+        var ctx = request.getContext();
+        String path = ctx == null ? null : ctx.path();
+        if (path != null && path.startsWith("/hk4e_cn/")) {
+            if (account != null && account.getUsername() != null) {
+                response.data.account.name = account.getUsername();
+            }
+            response.data.account.country = "CN";
+            response.data.account.area_code = "+86";
+            response.data.account.realname = "**";
+            response.data.account.identity_card = "110***********0000";
+            response.data.account.is_email_verify = "1";
+        }
+    }
+
     /** Builds formatted ban message for client SDK modal. */
     public static String buildBanMessage(Account account) {
         if (account == null) return "This account is banned.";
@@ -207,6 +227,7 @@ public final class DefaultAuthenticators {
                     response.data.account.uid = account.getId();
                     response.data.account.token = account.generateSessionKey();
                     response.data.account.email = account.getEmail();
+                    applyCnShieldAccountDefaults(request, response, account);
 
                     loggerMessage =
                             translate(
@@ -349,6 +370,7 @@ public final class DefaultAuthenticators {
                     response.data.account.uid = account.getId();
                     response.data.account.token = account.generateSessionKey();
                     response.data.account.email = account.getEmail();
+                    applyCnShieldAccountDefaults(request, response, account);
 
                     loggerMessage =
                             translate(
@@ -383,11 +405,20 @@ public final class DefaultAuthenticators {
             Grasscutter.getLogger()
                     .info(translate("messages.dispatch.account.login_token_attempt", address));
 
+            String resolvedUid =
+                    (requestData.uid != null && !requestData.uid.isEmpty())
+                            ? requestData.uid
+                            : requestData.aid;
+            String resolvedToken =
+                    (requestData.token != null && !requestData.token.isEmpty())
+                            ? requestData.token
+                            : requestData.game_token;
+
             // Get account from database.
-            Account account = DatabaseHelper.getAccountById(requestData.uid);
+            Account account = DatabaseHelper.getAccountById(resolvedUid);
 
             // Check if account exists/token is valid.
-            successfulLogin = account != null && account.matchesSessionKey(requestData.token);
+            successfulLogin = account != null && account.matchesSessionKey(resolvedToken);
 
             // Set response data.
             if (successfulLogin) {
@@ -402,13 +433,14 @@ public final class DefaultAuthenticators {
                     response.data.account.uid = account.getId();
                     response.data.account.token = account.getSessionKey();
                     response.data.account.email = account.getEmail();
+                    applyCnShieldAccountDefaults(request, response, account);
 
                     // Log the login.
                     loggerMessage =
                             translate(
                                     "messages.dispatch.account.login_token_success",
                                     address,
-                                    requestData.uid);
+                                    resolvedUid);
                 }
             } else {
                 response.retcode = -3201;
@@ -449,13 +481,21 @@ public final class DefaultAuthenticators {
 
             // Fail closed: never trust a caller-supplied session token simply because
             // an account with that UID exists.
-            Account account = DatabaseHelper.getAccountById(loginData.uid);
-            successfulLogin = account != null && account.matchesSessionKey(loginData.token);
+            String resolvedUid =
+                    (loginData.uid != null && !loginData.uid.isEmpty())
+                            ? loginData.uid
+                            : loginData.aid;
+            String resolvedToken =
+                    (loginData.token != null && !loginData.token.isEmpty())
+                            ? loginData.token
+                            : loginData.game_token;
+            Account account = DatabaseHelper.getAccountById(resolvedUid);
+            successfulLogin = account != null && account.matchesSessionKey(resolvedToken);
             Grasscutter.getLogger()
                     .info(
                             "[Combo] credential verification={} for uid={}",
                             successfulLogin,
-                            loginData.uid);
+                            resolvedUid);
 
             // Set response data.
             if (successfulLogin) {

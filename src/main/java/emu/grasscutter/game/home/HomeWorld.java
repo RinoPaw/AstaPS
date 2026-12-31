@@ -60,7 +60,7 @@ public class HomeWorld extends World {
         }
 
         if (this.isInHome(this.getHost()) && this.getTickCount() % 60 == 0) {
-            this.getHost().updatePlayerGameTime(this.getCurrentWorldTime());
+            persistWorldClock();
         }
 
         this.tickCount++;

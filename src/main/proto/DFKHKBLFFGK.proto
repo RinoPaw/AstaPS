@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message DFKHKBLFFGK {
-  uint32 _auth_mode = 2;
-  repeated uint32 EKLGEEEBMLN = 13;
-}

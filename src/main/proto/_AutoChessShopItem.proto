@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _AutoChessShopItem {
-  uint32 guid = 2;
-  uint32 _auto_chess_chess_id = 5;
-  bool DNMGNILDDCM = 14;
-}

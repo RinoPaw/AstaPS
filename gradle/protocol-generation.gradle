@@ -122,8 +122,12 @@ allprojects { currentProject ->
             mustRunAfter 'generateProtocolJava'
             options.encoding = 'UTF-8'
             options.release.set(21)
+            // Generated accessors do not need local-variable or line-number debug tables.
+            // Keep the complete protocol API while reducing the executable JAR size.
+            options.debug = false
             options.fork = true
-            options.forkOptions.memoryMaximumSize = '6g'
+            options.forkOptions.memoryMaximumSize =
+                    currentProject.providers.gradleProperty('compilerHeap').orElse('6g').get()
             options.compilerArgs.addAll(['-Xlint:all', '-Werror'])
         }
 

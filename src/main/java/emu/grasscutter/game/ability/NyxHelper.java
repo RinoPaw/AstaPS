@@ -297,7 +297,13 @@ public final class NyxHelper {
         float special = gameEntity instanceof EntityAvatar avatar
                 ? avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY)
                 : 0f;
-        float base = Math.max(current, special);
+        // Mavuika earns Fighting Spirit by spending Nightsoul. Using that separate meter
+        // as a lower bound feeds the spent points back into her next Nightsoul update.
+        boolean isMavuika =
+                gameEntity instanceof EntityAvatar avatar
+                        && avatar.getAvatar() != null
+                        && avatar.getAvatar().getAvatarId() == MavuikaSpiritHelper.MAVUIKA_ID;
+        float base = isMavuika ? current : Math.max(current, special);
         float delta;
         try {
             delta = readNyxDelta(abilityInvokeEntry.getAbilityData());

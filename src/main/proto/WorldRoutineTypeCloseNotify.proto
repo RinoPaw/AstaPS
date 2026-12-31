@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2489
-message WorldRoutineTypeCloseNotify {
-  uint32 routine_type = 2;
-}

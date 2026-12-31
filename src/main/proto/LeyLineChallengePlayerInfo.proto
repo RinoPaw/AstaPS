@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message LeyLineChallengePlayerInfo {
-  uint32 uid = 3;
-  uint32 BJDPDLCHLDF = 7;
-}

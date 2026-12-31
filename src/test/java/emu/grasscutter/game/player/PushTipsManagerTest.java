@@ -16,6 +16,7 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -264,11 +265,27 @@ final class PushTipsManagerTest {
         manager.readFinish(1144);
 
         assertEquals(PushTipsManager.STATE_FINISH, manager.states().get(1144));
+        assertTrue(manager.isCodexViewed(60100010));
         assertEquals(1, sent.size());
         assertEquals(PacketOpcodes.PushTipsReadFinishRsp, sent.get(0).getOpcode());
         var rsp = PushTipsReadFinishRsp.parseFrom(sent.get(0).getData());
         assertEquals(Retcode.RET_SUCC_VALUE, rsp.getRetcode());
         assertEquals(1144, rsp.getPushTipsId());
+    }
+
+    @Test
+    void finishingATipMarksOnlyItsRecordedEntryAndDoesNotAutoClaim() {
+        manager.unlock(1144, "test");
+        manager.unlock(3001, "test");
+        manager.readFinish(1144);
+        manager.readFinish(3001);
+        manager.readFinish(2048); // Locked.
+        assertEquals(Set.of(60100010), codex.getViewedPushTipsCodex());
+        assertTrue(granted.isEmpty());
+        manager.claimRewards(List.of(1144));
+        manager.readFinish(1144);
+        manager.claimRewards(List.of(1144));
+        assertEquals(List.of(300001), granted);
     }
 
     @Test

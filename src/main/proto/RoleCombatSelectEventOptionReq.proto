@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8467
-message RoleCombatSelectEventOptionReq {
-  uint32 LOHKIBHOIBB = 5;
-  uint32 index = 10;
-}

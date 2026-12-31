@@ -5,7 +5,7 @@
       "list": [
         {
           "ann_id": 1,
-          "title": "<strong>Welcome to Grasscutter!</strong>",
+          "title": "<strong>Welcome to AstaPS!</strong>",
           "subtitle": "Welcome!",
           "banner": "{{DISPATCH_PUBLIC}}/hk4e/announcement/assets/banner/1.jpg",
           "tag_icon": "{{DISPATCH_PUBLIC}}/hk4e/announcement/assets/tag_icon.png",

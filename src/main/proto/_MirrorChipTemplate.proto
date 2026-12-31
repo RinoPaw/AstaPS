@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalMirrorChipTemplateData.proto";
-
-message _MirrorChipTemplate {
-  BeyondLocalMirrorChipTemplateData data = 1;
-}

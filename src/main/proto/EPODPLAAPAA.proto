@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message EPODPLAAPAA {
-  uint32 MINEAPAFEFE = 1;
-  repeated int32 GBDDKPPBHEF = 9;
-}

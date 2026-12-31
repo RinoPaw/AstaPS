@@ -1,8 +1,9 @@
 package emu.grasscutter.game.quest.enums;
 
-import emu.grasscutter.Grasscutter;
-import java.util.*;
+import java.util.List;
 import java.util.function.BooleanSupplier;
+import java.util.function.IntPredicate;
+import java.util.stream.IntStream;
 import org.jetbrains.annotations.NotNull;
 
 public enum LogicType {
@@ -31,63 +32,34 @@ public enum LogicType {
             return progress[0] == 1;
         }
 
-        switch (logicType) {
-            case LOGIC_AND -> {
-                return Arrays.stream(progress).allMatch(i -> i == 1);
-            }
-            case LOGIC_OR -> {
-                return Arrays.stream(progress).anyMatch(i -> i == 1);
-            }
-            case LOGIC_NOT -> {
-                return Arrays.stream(progress).noneMatch(i -> i == 1);
-            }
-            case LOGIC_A_AND_ETCOR -> {
-                return progress[0] == 1 && Arrays.stream(progress).skip(1).anyMatch(i -> i == 1);
-            }
-            case LOGIC_A_AND_B_AND_ETCOR -> {
-                return progress[0] == 1
-                        && progress[1] == 1
-                        && Arrays.stream(progress).skip(2).anyMatch(i -> i == 1);
-            }
-            case LOGIC_A_OR_ETCAND -> {
-                return progress[0] == 1 || Arrays.stream(progress).skip(1).allMatch(i -> i == 1);
-            }
-            case LOGIC_A_OR_B_OR_ETCAND -> {
-                return progress[0] == 1
-                        || progress[1] == 1
-                        || Arrays.stream(progress).skip(2).allMatch(i -> i == 1);
-            }
-            case LOGIC_A_AND_B_OR_ETCAND -> {
-                return progress[0] == 1 && progress[1] == 1
-                        || Arrays.stream(progress).skip(2).allMatch(i -> i == 1);
-            }
-            default -> {
-                return Arrays.stream(progress).anyMatch(i -> i == 1);
-            }
-        }
+        return evaluate(logicType, progress.length, i -> progress[i] == 1);
     }
 
-    /**
-     * Apply logic type to all predicates
-     *
-     * @param logicType type of logic that should be applied to predicates
-     * @param predicates list of predicates for which logicType will be applied
-     * @return result of applying logicType to predicates
-     */
     public static boolean calculate(
             @NotNull LogicType logicType, List<BooleanSupplier> predicates) {
-        switch (logicType) {
-            case LOGIC_AND -> {
-                return predicates.stream().allMatch(BooleanSupplier::getAsBoolean);
-            }
-            case LOGIC_OR -> {
-                return predicates.stream().anyMatch(BooleanSupplier::getAsBoolean);
-            }
-            default -> {
-                Grasscutter.getLogger().error("Unimplemented logic operation was called");
-                return false;
-            }
-        }
+        if (logicType == LOGIC_NONE) return false;
+        return evaluate(logicType, predicates.size(), i -> predicates.get(i).getAsBoolean());
+    }
+
+    // Keep the two representations lazy and in sync. A missing tail is not a satisfied AND.
+    private static boolean evaluate(LogicType op, int size, IntPredicate test) {
+        return switch (op) {
+            case LOGIC_AND -> IntStream.range(0, size).allMatch(test);
+            case LOGIC_NONE, LOGIC_OR -> IntStream.range(0, size).anyMatch(test);
+            case LOGIC_NOT -> IntStream.range(0, size).noneMatch(test);
+            case LOGIC_A_AND_ETCOR ->
+                    size > 1 && test.test(0) && IntStream.range(1, size).anyMatch(test);
+            case LOGIC_A_AND_B_AND_ETCOR ->
+                    size > 2 && test.test(0) && test.test(1) && IntStream.range(2, size).anyMatch(test);
+            case LOGIC_A_OR_ETCAND ->
+                    (size > 0 && test.test(0)) || (size > 1 && IntStream.range(1, size).allMatch(test));
+            case LOGIC_A_OR_B_OR_ETCAND ->
+                    (size > 0 && test.test(0)) || (size > 1 && test.test(1))
+                            || (size > 2 && IntStream.range(2, size).allMatch(test));
+            case LOGIC_A_AND_B_OR_ETCAND ->
+                    (size > 1 && test.test(0) && test.test(1))
+                            || (size > 2 && IntStream.range(2, size).allMatch(test));
+        };
     }
 
     public int getValue() {

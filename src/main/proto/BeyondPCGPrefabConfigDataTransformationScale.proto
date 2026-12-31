@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondPCGPrefabConfigDataTransformationScale {
-  float PMPKDKEDJIG = 1;
-  float LHLMJCKMPCM = 2;
-}

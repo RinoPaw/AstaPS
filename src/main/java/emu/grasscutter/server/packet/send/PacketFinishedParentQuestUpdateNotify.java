@@ -42,6 +42,20 @@ public class PacketFinishedParentQuestUpdateNotify extends BasePacket {
                                     emu.grasscutter.game.quest.enums.ParentQuestState
                                             .PARENT_QUEST_STATE_FINISHED
                                             .getValue());
+            var mainData = GameData.getMainQuestDataMap().get(id);
+            if (mainData != null && mainData.getSubQuests() != null) {
+                for (var sub : mainData.getSubQuests()) {
+                    if (sub == null || sub.getSubId() <= 0) continue;
+                    parent.addChildQuestList(
+                            emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.newBuilder()
+                                    .setQuestId(sub.getSubId())
+                                    .setState(
+                                            emu.grasscutter.game.quest.enums.QuestState
+                                                    .QUEST_STATE_FINISHED
+                                                    .getValue())
+                                    .build());
+                }
+            }
             var videoKey = GameData.getParentQuestVideoKeys().get(id);
             if (videoKey != null) videoKey.applyTo(parent);
             proto.addParentQuestList(parent);

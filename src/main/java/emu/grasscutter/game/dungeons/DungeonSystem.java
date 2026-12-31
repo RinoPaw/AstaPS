@@ -151,6 +151,80 @@ public final class DungeonSystem extends BaseGameSystem {
         return true;
     }
 
+    /** Normal scene settlement, never a direct first-pass or statue-reward grant.
+     * Only ordinary plot instances can be opened outside an activity context. */
+    public boolean finishForQuestSkip(Player player, int id, java.util.function.BooleanSupplier stillRequired) {
+        var progress = player.getPlayerProgress();
+        if (progress.hasCompletedDungeon(id)) return true;
+        var world = player.getWorld();
+        var origin = player.getScene();
+        var data = GameData.getDungeonDataMap().get(id);
+        if (world == null || world.isMultiplayer() || world.getHost() != player
+                || world.getPlayers().size() != 1 || origin == null || data == null || !stillRequired.getAsBoolean())
+            return false;
+        var originalRun = origin.getDungeonManager();
+        boolean matching = originalRun != null && originalRun.getDungeonData().getId() == id && !originalRun.isEnded();
+        var returnPos = new Position(player.getPosition());
+        if (!matching) {
+            if (origin.getSceneType() != SceneType.SCENE_WORLD || data.getType() !=
+                    emu.grasscutter.game.dungeons.enums.DungeonType.DUNGEON_PLOT) return false;
+            if (!enterDungeon(player, 0, id, true)) return false; // respects PlayerTeleportEvent veto
+        }
+        var scene = player.getScene();
+        var run = scene == null ? null : scene.getDungeonManager();
+        int token = player.getEnterSceneToken();
+        if (run == null || run.getDungeonData().getId() != id || scene.getWorld() != world
+                || scene.getPlayerCount() != 1 || !scene.getPlayers().contains(player)) return false;
+        boolean succeeded = false;
+        boolean returned = true;
+        try {
+            boolean ready = run.awaitQuestSkipEntry(player, token);
+            if (!progress.hasCompletedDungeon(id) && ready && stillRequired.getAsBoolean()
+                    && player.getWorld() == world && player.getScene() == scene && scene.getDungeonManager() == run
+                    && player.getEnterSceneToken() == token && scene.getPlayerCount() == 1
+                    && scene.getPlayers().contains(player) && !run.isEnded()) run.finishDungeon();
+            succeeded = progress.hasCompletedDungeon(id);
+            if (succeeded) player.save();
+        } finally {
+            if (!matching && player.isOnline() && player.getWorld() == world && player.getScene() == scene
+                    && scene.getDungeonManager() == run && player.getEnterSceneToken() == token
+                    && scene.getPlayerCount() == 1 && scene.getPlayers().contains(player)) {
+                returned = exitAndAwaitWorld(player, scene, origin.getId(), returnPos);
+            }
+        }
+        return succeeded && returned;
+    }
+
+    /** A required run already settled in-place may be left before entering the next required run. */
+    public boolean leaveSettledQuestRun(Player p, java.util.Set<Integer> required) {
+        var scene = p.getScene();
+        var run = scene == null ? null : scene.getDungeonManager();
+        if (run == null || !run.isEnded() || !required.contains(run.getDungeonData().getId())) return true;
+        if (scene.getPlayerCount() != 1 || !scene.getPlayers().contains(p) || scene.getWorld().isMultiplayer())
+            return false;
+        return exitAndAwaitWorld(p, scene, null, null);
+    }
+
+    private boolean exitAndAwaitWorld(Player player, Scene scene, Integer fallbackId, Position fallbackPos) {
+        var world = scene.getWorld();
+        var exit = exitDungeon(player, fallbackId, fallbackPos);
+        if (exit == null) return false;
+        try {
+            exit.get(10, java.util.concurrent.TimeUnit.SECONDS);
+            long deadline = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(45);
+            while (player.isOnline() && player.getWorld() == world && player.getScene() != scene
+                    && System.nanoTime() < deadline) {
+                if (player.getScene() == null || player.getScene().getSceneType() != SceneType.SCENE_WORLD) return false;
+                if (player.hasAcknowledgedPostEntry(player.getScene(), player.getEnterSceneToken())) return true;
+                Thread.sleep(100);
+            }
+            return false;
+        } catch (InterruptedException interrupted) {
+            Thread.currentThread().interrupt(); return false;
+        } catch (java.util.concurrent.ExecutionException | java.util.concurrent.TimeoutException
+                | java.util.concurrent.CancellationException failed) { return false; }
+    }
+
     /** used in tower dungeons handoff */
     public boolean handoffDungeon(
             Player player, int dungeonId, List<DungeonSettleListener> dungeonSettleListeners) {
@@ -221,20 +295,25 @@ public final class DungeonSystem extends BaseGameSystem {
     }
 
     public void exitDungeon(Player player) {
+        exitDungeon(player, null, null);
+    }
+
+    private java.util.concurrent.Future<?> exitDungeon(
+            Player player, Integer entryScene, Position entryPos) {
         Scene scene = player.getScene();
 
         if (scene == null || scene.getSceneType() != SceneType.SCENE_DUNGEON) {
-            return;
+            return null;
         }
 
         // Get previous scene
-        int prevScene = scene.getPrevScene() > 0 ? scene.getPrevScene() : 3;
+        int prevScene = entryScene != null ? entryScene : (scene.getPrevScene() > 0 ? scene.getPrevScene() : 3);
 
         // Get previous position
         DungeonManager dungeonManager = scene.getDungeonManager();
         DungeonData dungeonData = dungeonManager != null ? dungeonManager.getDungeonData() : null;
         boolean guestLeavingSharedRun = scene.getHost() != player && scene.getPlayerCount() > 1;
-        Position prevPos = new Position(GameConstants.START_POSITION);
+        Position prevPos = new Position(entryPos != null ? entryPos : GameConstants.START_POSITION);
         boolean towerDungeon =
                 (dungeonManager != null && dungeonManager.isTowerDungeon())
                         || TowerAbyssFix.isInTowerDungeon(player);
@@ -313,7 +392,7 @@ public final class DungeonSystem extends BaseGameSystem {
         // which specifically happen when player quits a dungeon
         // by teleporting to map waypoints.
         // From testing, 200ms seem reasonable.
-        player.getWorld().queueTransferPlayerToScene(player, prevScene, prevPos, 200);
+        return player.getWorld().queueTransferPlayerToScene(player, prevScene, prevPos, 200);
     }
 
     public boolean restartDungeon(Player player) {

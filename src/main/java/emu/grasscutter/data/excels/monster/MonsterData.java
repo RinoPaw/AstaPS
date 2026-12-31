@@ -121,7 +121,10 @@ public class MonsterData extends GameResource {
 
     @Getter
     public class HpDrops {
-        private int DropId;
-        private int HpPercent;
+        @SerializedName(value = "dropId", alternate = "DropId")
+        private int dropId;
+
+        @SerializedName(value = "hpPercent", alternate = "HpPercent")
+        private int hpPercent;
     }
 }

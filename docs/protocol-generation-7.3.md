@@ -37,25 +37,22 @@ Gradle task and needs no archive, Python, or client installation.
 | Input | Header | SHA-256 |
 | --- | --- | --- |
 | `obfuscated.proto` | 7.3.0 | `31f652f1c80bd20816404b3c6783eff2db659cc9cfb63a50af0a32b0b8a40fd7` |
-| `nameTranslation.txt` | 7.2.50 Windows x64 Beta, 汐月•DeepBule | `1e93041a740e999545e3fee851cbffebf32ace5b3542dbb32c9cae20e433644a` |
+| `nameTranslation.txt` | Windows x64, 汐月•DeepBule | `1e93041a740e999545e3fee851cbffebf32ace5b3542dbb32c9cae20e433644a` |
 
-The NT file is byte-identical to the one in
-[go_proto 7.2.50](https://github.com/MeChen618/go_proto/tree/3fa5cad0ee954f2810c6e36a329b711b1b4c6ea3/7.2.50).
-Its 10,083 keys directly name 6,097 of the 10,238 input declarations, including 1,960 commands.
+The NT file's 10,083 keys directly name 6,097 of the 10,238 input declarations, including 1,960 commands.
 The corresponding scoped table helps distinguish fields with the same raw name in different messages.
 The checked-in [name overrides](../tools/protocol/remap/names-7.3.json) also record names matched to
 existing server types, nested types, enums, and Android command registrations across 7.2 and 7.3.
 All imported field numbers, field types, enum numbers and command IDs come from the 7.3.0 input.
 
 Nine additional commands and the ammunition entry type were identified using
-`Deobfuscated_7.2.54_.proto`. The 7.2.54 command numbers and field layouts were matched to
-the 7.2.50 reference, then the shared raw symbols and 7.3 registrations were checked against
+an auxiliary deobfuscated reference schema. Its command numbers and field layouts were matched to
+the NT reference, then the shared raw symbols and 7.3 registrations were checked against
 the 7.3.0 input. The names are recorded in the overrides, so replay still needs only `0.zip`.
 `WatcherChangeNotify` remains disabled because the two lists in the reference do not establish
 which list, if any, represents removals.
 
-A second pass matched 79 more command names between the 7.2.54 reference and
-[go_proto 7.3.50](https://github.com/MeChen618/go_proto/tree/994e487bd4a23601a675347cb3af0453b26603ea/7.3.50).
+A second pass matched 79 more command names across the reference schemas.
 The comparison ignored capitalization and underscores and checked field types, repetition,
 maps and references against the 7.3.0 schema. It also identified 41 referenced types.
 Registering these names does not implement the associated gameplay.

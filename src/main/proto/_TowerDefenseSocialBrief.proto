@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _TowerDefenseSocialBrief {
-  uint64 _first_pass_time_ms = 6;
-  uint32 _highest_wave = 8;
-}

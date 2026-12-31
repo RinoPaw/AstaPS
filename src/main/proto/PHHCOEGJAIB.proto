@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum PHHCOEGJAIB {
-  PHHCOEGJAIB_NONE = 0;
-  PHHCOEGJAIB_DUNGEON = 1;
-  PHHCOEGJAIB_ROOM = 2;
-}

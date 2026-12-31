@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _UgcTriggerActionChangeGadgetState {
-  uint32 _gadget_guid = 7;
-  uint32 gadget_state = 13;
-}

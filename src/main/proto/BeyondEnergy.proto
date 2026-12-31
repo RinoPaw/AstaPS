@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondEnergy {
-  BeyondEnergy_BEYOND_ENERGY_INCREASE_ANYWAY = 0;
-  BeyondEnergy_BEYOND_ENERGY_HOLD_WHEN_UNUSE = 1;
-  BeyondEnergy_BEYOND_ENERGY_CLEAR_WHEN_UNUSE = 2;
-}

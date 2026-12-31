@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum GCGIntentionChangeType {
-  GCGIntentionChangeType_GCG_INTENTION_CHANGE_NONE = 0;
-  GCGIntentionChangeType_GCG_INTENTION_CHANGE_RM = 1;
-}

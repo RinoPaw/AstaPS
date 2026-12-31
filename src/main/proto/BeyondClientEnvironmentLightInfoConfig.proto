@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondConfigReferenceConfig.proto";
-
-message BeyondClientEnvironmentLightInfoConfig {
-  repeated BeyondConfigReferenceConfig light_template_reference = 1;
-}

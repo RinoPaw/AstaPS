@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 5347
-message PhotoActivityFinishRsp {
-  int32 retcode = 12;
-  uint32 pos_id = 14;
-}

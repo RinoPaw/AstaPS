@@ -33,6 +33,10 @@ public class PlayerProgress {
     @Getter(AccessLevel.NONE)
     private volatile Set<Integer> lockedMapLayerIds = Set.of();
 
+    // Active scene level tags mutated by quest execs and Lua ScriptLib calls.
+    @Getter(AccessLevel.NONE)
+    private volatile Set<Integer> activeLevelTagIds = Set.of();
+
     // keep track of EXEC_ADD_QUEST_PROGRESS count, will be used in CONTENT_ADD_QUEST_PROGRESS
     // not sure where to put this, this should be saved to DB but not to individual quest, since
     // it will be hard to loop and compare
@@ -139,12 +143,16 @@ public class PlayerProgress {
         }
     }
 
+    public synchronized boolean hasCompletedDungeon(int dungeonId) {
+        return completedDungeons != null && completedDungeons.contains(dungeonId);
+    }
+
     /**
      * Marks a dungeon as completed. Triggers the quest event.
      *
      * @param dungeonId The dungeon which was completed.
      */
-    public void markDungeonAsComplete(int dungeonId) {
+    public synchronized void markDungeonAsComplete(int dungeonId) {
         if (this.getCompletedDungeons().contains(dungeonId)) return;
 
         // Mark the dungeon as completed.
@@ -194,6 +202,26 @@ public class PlayerProgress {
         var updated = new HashSet<>(this.getLockedMapLayerIds());
         boolean changed = unlocked ? updated.removeAll(layerIds) : updated.addAll(layerIds);
         if (changed) this.lockedMapLayerIds = Set.copyOf(updated);
+        return changed;
+    }
+
+    public Set<Integer> getActiveLevelTagIds() {
+        var active = this.activeLevelTagIds;
+        return active == null ? Set.of() : Set.copyOf(active);
+    }
+
+    synchronized boolean updateActiveLevelTags(Set<Integer> toRemove, int toAdd) {
+        var updated = new HashSet<>(this.getActiveLevelTagIds());
+        boolean changed = false;
+        if (toRemove != null && !toRemove.isEmpty()) {
+            changed |= updated.removeAll(toRemove);
+        }
+        if (toAdd > 0) {
+            changed |= updated.add(toAdd);
+        }
+        if (changed) {
+            this.activeLevelTagIds = Set.copyOf(updated);
+        }
         return changed;
     }
 

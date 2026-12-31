@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum _QuitFocusReason {
-  _QuitFocusReason_QUIT_FOCUS_DEFAULT = 0;
-  _QuitFocusReason_QUIT_FOCUS_MUTUAL = 1;
-}

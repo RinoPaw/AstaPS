@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 4557
-message IllegalAbilityChangeNotify {
-  uint32 entity_id = 5;
-}

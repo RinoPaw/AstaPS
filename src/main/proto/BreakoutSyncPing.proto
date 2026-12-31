@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BreakoutSyncPing {
-  uint64 server_game_time = 12;
-  uint64 client_game_time = 15;
-}

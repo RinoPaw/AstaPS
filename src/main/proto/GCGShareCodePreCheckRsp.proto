@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9540
-message GCGShareCodePreCheckRsp {
-  int32 retcode = 2;
-  string share_code = 5;
-}

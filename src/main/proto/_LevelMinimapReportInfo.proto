@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _LevelMinimapReportInfo {
-  uint32 ILPOANHGIIO = 4;
-  uint64 dungeon_guid = 9;
-}

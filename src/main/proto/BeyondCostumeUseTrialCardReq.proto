@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7647
-message BeyondCostumeUseTrialCardReq {
-  uint32 JOIGONEHIBK = 2;
-  uint32 HLFIAMIKMPF = 3;
-}

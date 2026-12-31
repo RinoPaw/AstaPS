@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message AbilityMixinUgcTimeControl {
-  uint32 EHJHBCNIHMC = 2;
-  uint64 CKOKOANCHME = 8;
-}

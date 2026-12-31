@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 28854
-message SnowRaceHidePlayerSetAvatarNotify {
-  uint32 avatar_id = 1;
-  int32 retcode = 8;
-}

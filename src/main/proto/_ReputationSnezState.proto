@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum _ReputationSnezState {
-  _ReputationSnezState_NONE = 0;
-  _ReputationSnezState_DAMESELETTE_LEAVE = 1;
-  _ReputationSnezState_NO_AVAILABLE_TASK = 2;
-}

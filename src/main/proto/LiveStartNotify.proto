@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 22023
-message LiveStartNotify {
-  uint32 live_id = 5;
-}

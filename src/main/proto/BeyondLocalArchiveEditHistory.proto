@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "MDFAGGLLHFM.proto";
-
-message BeyondLocalArchiveEditHistory {
-  repeated MDFAGGLLHFM LKBBFMIALCB = 1;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "MKHIBEBGGIL.proto";
-
-message PIPODHNDKEJ {
-  repeated MKHIBEBGGIL item_list = 4;
-}

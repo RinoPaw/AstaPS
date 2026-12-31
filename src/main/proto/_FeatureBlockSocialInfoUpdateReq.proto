@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25837
-message _FeatureBlockSocialInfoUpdateReq {
-  uint32 param = 2;
-  repeated uint32 uid_list = 11;
-}

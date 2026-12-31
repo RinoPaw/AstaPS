@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message COMCDACCIKL {
-  string AMIDALPOPJG = 1;
-  uint64 HPNKEJLPHHE = 2;
-}

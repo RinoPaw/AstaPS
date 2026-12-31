@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _SceneVarInfo {
-  float cur_value = 1;
-  int32 hash_value = 11;
-}

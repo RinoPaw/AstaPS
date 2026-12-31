@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1090
-message _WeekActiveGetRewardReq {
-  uint32 schedule_id = 2;
-  uint32 progress = 13;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_UgcEntityBasicInfo.proto";
-
-message _UgcMonster {
-  _UgcEntityBasicInfo basic_info = 7;
-}

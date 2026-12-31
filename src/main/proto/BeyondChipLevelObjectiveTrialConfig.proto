@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondOneLevelObjectiveTrialConfig.proto";
-
-message BeyondChipLevelObjectiveTrialConfig {
-  repeated BeyondOneLevelObjectiveTrialConfig OLOMMJDKHKP = 1;
-}

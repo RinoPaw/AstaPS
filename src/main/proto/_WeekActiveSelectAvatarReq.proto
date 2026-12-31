@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1449
-message _WeekActiveSelectAvatarReq {
-  uint32 schedule_id = 1;
-  uint32 avatar_id = 9;
-}

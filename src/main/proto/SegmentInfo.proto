@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message SegmentInfo {
-  uint32 OINHFMFIFCM = 6;
-  uint32 APFDMHFKOHO = 9;
-  uint32 offset = 11;
-}

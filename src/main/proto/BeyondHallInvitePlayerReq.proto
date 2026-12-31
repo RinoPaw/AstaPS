@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 28665
-message BeyondHallInvitePlayerReq {
-  uint32 target_uid = 11;
-}

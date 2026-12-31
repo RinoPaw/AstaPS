@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalChipAchievementTrialData.proto";
-
-message _BeyondChipAchievementTrialDataClientProperty {
-  BeyondLocalChipAchievementTrialData AGOAJKPJONO = 1;
-}

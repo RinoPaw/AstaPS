@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalVehicleSkillExtraConfigData {
-  uint32 preview_gadget_id = 1;
-}

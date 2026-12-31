@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "AbilityScalarValueEntry.proto";
-
-message AbilityActionTriggerTargetEventWithParam {
-  repeated AbilityScalarValueEntry DHMPNDBAGAI = 4;
-}

@@ -22,7 +22,6 @@ import emu.grasscutter.utils.Utils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
-import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.stream.*;
 import javax.annotation.Nullable;
 import lombok.*;
@@ -61,11 +60,13 @@ public final class DungeonManager {
 
     private final Set<Integer> activeDungeonWayPoints = new HashSet<>();
     private final CompletableFuture<Void> domainPreparation = new CompletableFuture<>();
-    private final AtomicBoolean ended = new AtomicBoolean();
+    private final java.util.concurrent.atomic.AtomicReference<BaseDungeonResult.DungeonEndReason> endReason =
+            new java.util.concurrent.atomic.AtomicReference<>();
     private volatile int newestWayPoint = 0;
     private volatile int startSceneTime = -1;
     private boolean started;
     private final Map<Integer, Integer> loadedEntryTokens = new HashMap<>();
+    private final Map<Integer, Integer> usedRevives = new java.util.concurrent.ConcurrentHashMap<>();
     @Setter @Getter private boolean towerDungeon = false;
 
     DungeonTrialTeam trialTeam = null;
@@ -158,6 +159,8 @@ public final class DungeonManager {
     }
 
     public boolean isFinishedSuccessfully() {
+        var terminal = endReason.get();
+        if (terminal != null) return terminal.isSuccess();
         // Missing pass conditions mean completion is controlled by quest/script actions.
         // An empty quest-style AND must not settle the dungeon on its first unrelated event.
         if (passConfigData.getConds() == null || passConfigData.getConds().isEmpty()) return false;
@@ -409,6 +412,31 @@ public final class DungeonManager {
         applyTrialTeam(player);
     }
 
+    // A skip-created run must obey the same entry handshake. Signal only after PostEnter replies.
+    private final Map<Integer, Integer> postEntryTokens = new HashMap<>();
+
+    public synchronized void notePostEntry(Player player, int token) {
+        if (player.getScene() == scene && scene.getDungeonManager() == this
+                && player.getEnterSceneToken() == token
+                && Objects.equals(loadedEntryTokens.get(player.getUid()), token)) {
+            postEntryTokens.put(player.getUid(), token);
+            notifyAll();
+        }
+    }
+
+    public synchronized boolean awaitQuestSkipEntry(Player player, int token) {
+        long limit = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(45);
+        while (System.nanoTime() < limit && !isEnded() && player.isOnline()
+                && player.getScene() == scene && scene.getDungeonManager() == this
+                && player.getEnterSceneToken() == token) {
+            if (Objects.equals(postEntryTokens.get(player.getUid()), token)
+                    && (!DomainDungeonHelper.isDomainScene(scene) || isDomainPrepared())) return true;
+            try { wait(150L); }
+            catch (InterruptedException e) { Thread.currentThread().interrupt(); return false; }
+        }
+        return false;
+    }
+
     public int getStartSceneTime() {
         return Math.max(0, startSceneTime);
     }
@@ -438,13 +466,13 @@ public final class DungeonManager {
     }
 
     public boolean isEnded() {
-        return ended.get();
+        return endReason.get() != null;
     }
 
     private boolean settleDungeon(BaseDungeonResult.DungeonEndReason reason) {
         // Settle Lua can call CauseDungeonFail again, and another thread can request settlement
         // while we wait for Lua. Claim the result before either can dispatch another one.
-        if (!ended.compareAndSet(false, true)) return false;
+        if (!endReason.compareAndSet(null, reason)) return false;
         notifyEndDungeon(reason.isSuccess());
         dispatchSettlement(reason);
         return true;
@@ -504,7 +532,7 @@ public final class DungeonManager {
     }
 
     public void endDungeon(BaseDungeonResult.DungeonEndReason endReason) {
-        if (ended.compareAndSet(false, true)) dispatchSettlement(endReason);
+        if (this.endReason.compareAndSet(null, endReason)) dispatchSettlement(endReason);
     }
 
     private void dispatchSettlement(BaseDungeonResult.DungeonEndReason endReason) {
@@ -524,8 +552,61 @@ public final class DungeonManager {
         this.started = false;
         this.startSceneTime = -1;
         this.loadedEntryTokens.clear();
+        this.postEntryTokens.clear();
         this.activeDungeonWayPoints.clear();
-        this.ended.set(false);
+        this.usedRevives.clear();
+        this.endReason.set(null);
+    }
+
+    static int remainingReviveCount(int maxCount, int usedCount) {
+        return Math.max(0, Math.max(0, maxCount) - Math.max(0, usedCount));
+    }
+
+    public int getReviveMaxCount() {
+        return Math.max(0, dungeonData.getReviveMaxCount());
+    }
+
+    public int getRemainingReviveCount(int uid) {
+        return remainingReviveCount(getReviveMaxCount(), usedRevives.getOrDefault(uid, 0));
+    }
+
+    public synchronized boolean tryConsumeRevive(int uid) {
+        int used = usedRevives.getOrDefault(uid, 0);
+        if (remainingReviveCount(getReviveMaxCount(), used) <= 0) {
+            return false;
+        }
+        usedRevives.put(uid, used + 1);
+        return true;
+    }
+
+    public int getFailWaitTimeSeconds() {
+        return dungeonData.getFailSettleCountdownTime() > 0
+                ? dungeonData.getFailSettleCountdownTime()
+                : 10;
+    }
+
+    public void sendPlayerDieNotify(
+            Player player,
+            emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType dieType,
+            int killerEntityId) {
+        var killer = scene.getEntityById(killerEntityId);
+        boolean isGadget = killer instanceof emu.grasscutter.game.entity.EntityGadget;
+        int killerDefId = 0;
+        if (killer instanceof emu.grasscutter.game.entity.EntityMonster monster
+                && monster.getMonsterData() != null) {
+            killerDefId = monster.getMonsterData().getId();
+        } else if (killer instanceof emu.grasscutter.game.entity.EntityGadget gadget) {
+            killerDefId = gadget.getGadgetId();
+        }
+        player.sendPacket(
+                new PacketDungeonPlayerDieNotify(
+                        dieType,
+                        killerEntityId,
+                        killerDefId,
+                        dungeonData.getId(),
+                        getFailWaitTimeSeconds(),
+                        getRemainingReviveCount(player.getUid()),
+                        isGadget));
     }
 
     public void cleanUpScene() {

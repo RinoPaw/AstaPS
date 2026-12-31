@@ -34,6 +34,7 @@ public class QuestData extends GameResource {
 
     @Getter private List<QuestAcceptCondition> acceptCond;
     @Getter private List<QuestContentCondition> finishCond;
+    @Getter(AccessLevel.NONE) private transient boolean hadFinishRows;
     @Getter private List<QuestContentCondition> failCond;
     @Getter private List<QuestExecParam> beginExec;
     @Getter private List<QuestExecParam> finishExec;
@@ -55,6 +56,7 @@ public class QuestData extends GameResource {
 
     public void onLoad() {
         this.acceptCond = acceptCond.stream().filter(p -> p.getType() != null).toList();
+        hadFinishRows |= !finishCond.isEmpty();
         this.finishCond = finishCond.stream().filter(p -> p.getType() != null).toList();
         this.failCond = failCond.stream().filter(p -> p.getType() != null).toList();
 
@@ -86,6 +88,7 @@ public class QuestData extends GameResource {
         this.finishExec = effectiveExecList(this.finishExec, additionalData.getFinishExec());
         this.failExec = effectiveExecList(this.failExec, additionalData.getFailExec());
         this.gainItems = effectiveGainItems(this.gainItems, additionalData.getGainItems());
+        recoverMissingObjective(additionalData);
         this.finishCondComb =
                 effectiveConditionCombinator(
                         this.finishCondComb, additionalData.getFinishCondComb(), this.finishCond);
@@ -127,6 +130,81 @@ public class QuestData extends GameResource {
             return excel;
         }
         return bin;
+    }
+
+    // A missing combinator is ambiguous for a multi-objective step. Do not turn
+    // such steps into single-event completions or discard an alternate failure path.
+    private void recoverMissingObjective(MainQuestData.SubQuestData row) {
+        if (hadFinishRows || finishCond == null || !finishCond.isEmpty()
+                || mainId <= 0 || subId <= 0 || row.getMainId() == null
+                || !row.getMainId().isJsonPrimitive()
+                || !Integer.toString(mainId).equals(row.getMainId().getAsString())
+                || row.getSubId() != subId || row.getOrder() != order
+                || !singleRule(finishCondComb) || !singleRule(row.getFinishCondComb())) return;
+        var failures = row.getFailCond();
+        if (failures != null && !failures.isJsonNull()
+                && (!failures.isJsonArray() || failures.getAsJsonArray().size() != 0)) return;
+        var nativeRows = row.getFinishCond();
+        if (nativeRows == null || !nativeRows.isJsonArray()
+                || nativeRows.getAsJsonArray().size() != 1) return;
+        try {
+            var raw = nativeRows.getAsJsonArray().get(0);
+            if (!raw.isJsonObject()) return;
+            var fields = raw.getAsJsonObject();
+            // Gson can coerce nulls to zero in primitive arrays or truncate numeric JSON.
+            for (String key : List.of("type", "_type")) {
+                if (!fields.has(key)) continue;
+                var type = fields.get(key);
+                if (!type.isJsonPrimitive()) return;
+                if (type.getAsJsonPrimitive().isNumber()) Integer.parseInt(type.getAsString());
+            }
+            for (String key : List.of("param", "_param", "count", "_count")) {
+                if (!fields.has(key)) continue;
+                var value = fields.get(key);
+                if (key.endsWith("param")) {
+                    if (!value.isJsonArray() || value.getAsJsonArray().size() != 2) return;
+                    for (var number : value.getAsJsonArray()) {
+                        if (!number.isJsonPrimitive()) return;
+                        Integer.parseInt(number.getAsString());
+                    }
+                } else {
+                    if (!value.isJsonPrimitive()) return;
+                    Integer.parseInt(value.getAsString());
+                }
+            }
+            var goal = emu.grasscutter.utils.JsonUtils.decode(raw, QuestContentCondition.class);
+            if (supportedObjective(goal)) finishCond = List.of(goal);
+        } catch (com.google.gson.JsonParseException | NumberFormatException ignored) {
+            // Malformed optional data must not prevent other subquests loading.
+        }
+    }
+
+    private static boolean singleRule(LogicType rule) {
+        return rule == null || rule == LogicType.LOGIC_NONE
+                || rule == LogicType.LOGIC_AND || rule == LogicType.LOGIC_OR;
+    }
+
+    private static boolean supportedObjective(QuestContentCondition goal) {
+        if (goal == null || goal.getType() == null || goal.getCount() < 0
+                || goal.getParamStr() == null) return false;
+        int[] p = goal.getParam();
+        if (p == null || p.length != 2) return false;
+        return switch (goal.getType()) {
+            case QUEST_CONTENT_COMPLETE_TALK, QUEST_CONTENT_FINISH_PLOT,
+                    QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE, QUEST_CONTENT_LEAVE_SCENE,
+                    QUEST_CONTENT_QUEST_GLOBAL_VAR_EQUAL, QUEST_CONTENT_FINISH_ITEM_GIVING,
+                    QUEST_CONTENT_ADD_QUEST_PROGRESS -> p[0] > 0;
+            case QUEST_CONTENT_QUEST_STATE_EQUAL -> p[0] > 0 && p[1] >= 1 && p[1] <= 4;
+            case QUEST_CONTENT_LUA_NOTIFY -> !goal.getParamStr().isBlank();
+            case QUEST_CONTENT_GAME_TIME_TICK -> {
+                String[] hours = goal.getParamStr().split(",", -1);
+                if (hours.length != 2 || p[0] < 0) yield false;
+                int from = Integer.parseInt(hours[0]);
+                int to = Integer.parseInt(hours[1]);
+                yield from >= 0 && from < 24 && to >= 0 && to <= 24 && from != to;
+            }
+            default -> false;
+        };
     }
 
     static List<QuestExecParam> effectiveExecList(

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1214
-message _QuestMutualContinueReq {
-  repeated uint32 _continue_quest_id_list = 7;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24776
-message _BeyondHallChangeTagsNotify {
-  repeated uint32 tag_list = 14;
-  uint64 _hall_guid = 15;
-}

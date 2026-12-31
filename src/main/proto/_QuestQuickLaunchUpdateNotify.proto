@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3794
-message _QuestQuickLaunchUpdateNotify {
-  repeated uint32 _quest_id_list = 5;
-}

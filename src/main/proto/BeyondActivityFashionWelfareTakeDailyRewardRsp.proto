@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 39441
-message BeyondActivityFashionWelfareTakeDailyRewardRsp {
-  int32 retcode = 1;
-  uint32 activity_id = 7;
-}

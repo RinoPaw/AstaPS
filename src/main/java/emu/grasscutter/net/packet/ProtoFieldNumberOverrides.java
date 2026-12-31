@@ -45,7 +45,8 @@ public final class ProtoFieldNumberOverrides {
                                                                 .invoke(null);
                                         return Optional.of(loadedDescriptor);
                                     } catch (ReflectiveOperationException exception) {
-                                        return Optional.empty();
+                                        return Optional.ofNullable(
+                                                ProtocolDescriptorArchive.findFile(name + ".proto"));
                                     }
                                 })
                         .orElse(null);
@@ -141,16 +142,19 @@ public final class ProtoFieldNumberOverrides {
     }
 
     public static byte[] rewriteOutgoing(int opcode, byte[] payload) {
+        if (overrides.isEmpty()) return payload;
         return rewrite(payload, rootDescriptor(opcode, null), false);
     }
 
     public static byte[] rewriteIncoming(int opcode, PacketHandler handler, byte[] payload) {
+        if (overrides.isEmpty()) return payload;
         return rewrite(payload, rootDescriptor(opcode, handler), true);
     }
 
     /** Rewrites on-wire fields back to generated field numbers for schema-based logging. */
     public static byte[] toGeneratedFieldNumbers(
             int opcode, PacketHandler handler, byte[] payload) {
+        if (overrides.isEmpty()) return payload;
         return rewrite(payload, rootDescriptor(opcode, handler), true);
     }
 

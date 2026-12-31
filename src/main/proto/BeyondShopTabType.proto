@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondShopTabType {
-  BeyondShopTabType_NORMAL = 0;
-  BeyondShopTabType_DEFAULT = 1;
-  BeyondShopTabType_CUSTOM = 2;
-}

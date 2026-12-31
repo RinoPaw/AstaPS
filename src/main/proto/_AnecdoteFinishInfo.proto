@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _AnecdoteFinishInfo {
-  bool _is_new_anecdote = 1;
-  uint32 _anecdote_id = 6;
-}

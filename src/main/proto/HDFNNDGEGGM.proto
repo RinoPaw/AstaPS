@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message HDFNNDGEGGM {
-  uint32 EKGMEDIOOII = 1;
-  uint32 KMOIMLMPDCK = 2;
-}

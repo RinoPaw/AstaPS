@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum JJICFPBHPEJ {
-  JJICFPBHPEJ_NONE = 0;
-  JJICFPBHPEJ_NODE_CONFIG = 1;
-}

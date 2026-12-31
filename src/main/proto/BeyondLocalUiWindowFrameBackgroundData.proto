@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalUiWindowFrameBackgroundData {
-  bool KFLMAKHACPG = 501;
-  uint32 MOBDFNMJCKD = 502;
-  int32 NIPIOGNCJJI = 503;
-}

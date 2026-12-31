@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7664
-message _GCGServerSettingUpdateRsp {
-  bool MLAOOJPMNKF = 9;
-  int32 retcode = 15;
-}

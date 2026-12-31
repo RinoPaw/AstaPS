@@ -49,17 +49,17 @@
       "router_error": "[Dispatch] Unable to attach router."
     },
     "status": {
-      "free_software": "Grasscutter is FREE software. If you have paid for this, you may have been scammed. Homepage: https://github.com/Grasscutters/Grasscutter",
-      "starting": "Starting Grasscutter...",
+      "free_software": "AstaPS is FREE software. If you have paid for this, you may have been scammed. Homepage: https://github.com/MeChen618/AstaPS",
+      "starting": "Starting AstaPS...",
       "shutdown": "Shutting down...",
       "done": "Done! For help, type \"help\"",
       "error": "An error occurred.",
-      "welcome": "Welcome to Grasscutter!",
+      "welcome": "Welcome to AstaPS!",
       "run_mode_error": "Invalid server run mode: %s.",
-      "run_mode_help": "Server run mode must be 'HYBRID', 'DISPATCH_ONLY', or 'GAME_ONLY'. Unable to start Grasscutter...",
+      "run_mode_help": "Server run mode must be 'HYBRID', 'DISPATCH_ONLY', or 'GAME_ONLY'. Unable to start AstaPS...",
       "create_resources": "Creating resources folder...",
       "resources_error": "Place a copy of 'BinOutput' and 'ExcelBinOutput' in the resources folder.",
-      "version": "Grasscutter version: %s-%s",
+      "version": "AstaPS version: %s-%s",
       "game_version": "Game version: %s",
       "resources": {
         "loading": "Loading resources...",
@@ -267,7 +267,7 @@
       "not_found": "Quest not found.",
       "invalid_id": "Invalid quest ID.",
       "questing_off": "Questing is off, so an added quest would never reach the client. Set both gameOptions.questing.enabled and server.game.enableScriptInBigWorld to true in config.json and restart.",
-      "description": "Add or finish quests",
+      "description": "Add, finish or skip quests",
       "running": "Quest %s is %s (%s).",
       "talking": "Talk %s is %s for main quest %s (%s).",
       "state": {
@@ -279,7 +279,23 @@
         "exists": "found",
         "not_exists": "not found"
       },
-      "enabled": "Questing enabled."
+      "enabled": "Questing enabled.",
+      "skip": {
+        "clock_blocked": "No valid game-time window is available for this step.",
+        "talk_blocked": "Server dialogue cancellation: talk %s was not skipped.",
+        "dungeon_blocked": "Dungeon %s could not settle in the target player’s own run. The quest was not force-completed.",
+        "execution_failed": "Quest skip could not complete. Check the server log.",
+        "busy": "Another skip is running for this player.",
+        "pending": "Quest events are still pending. Check quest progress before skipping again.",
+        "none": "No quest step in progress to skip.",
+        "ambiguous": "Several quests are in progress. Pick one with /quest skip <mainQuestId> [steps|all]:\n%s",
+        "not_running": "Quest %s has no step in progress.",
+        "invalid_steps": "Invalid step count. Use a positive number or 'all'.",
+        "skipped": "Skipped quest %s: finished step(s) %s.",
+        "skipped_next": "Skipped quest %s (%s step(s): %s). Now on: %s.",
+        "skipped_finished": "Skipped quest %s (%s step(s): %s). Main quest finished.",
+        "skipped_blocked": "Skipped quest %s (%s step(s): %s). Next step prerequisites are not met yet."
+      }
     },
     "group": {
       "invalid_groupid": "Invalid group ID.",

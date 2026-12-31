@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message CityReputationHuntInfo {
-  uint32 cur_week_finish_num = 1;
-  bool is_open = 6;
-  bool has_reward = 13;
-}

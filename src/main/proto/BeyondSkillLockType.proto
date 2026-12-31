@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondSkillLockType {
-  BeyondSkillLockType_BY_NONE = 0;
-  BeyondSkillLockType_BY_SECTOR = 1;
-  BeyondSkillLockType_BY_CYLINDER = 2;
-}

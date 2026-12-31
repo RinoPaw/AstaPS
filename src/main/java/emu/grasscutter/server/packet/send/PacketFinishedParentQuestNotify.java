@@ -19,9 +19,16 @@ public class PacketFinishedParentQuestNotify extends BasePacket {
         // prologue is live. A fresh account sends none of this, which is why only old ones broke.
         var questingEnabled = emu.grasscutter.game.quest.QuestManager.isQuestingActive();
 
+        var forcedFinished = player.getForcedFinishedQuests();
+
         for (GameMainQuest mainQuest : player.getQuestManager().getMainQuests().values()) {
             // Canceled Quests do not appear in this packet
             if (mainQuest.getState() == ParentQuestState.PARENT_QUEST_STATE_CANCELED) continue;
+            if (mainQuest.getState() != ParentQuestState.PARENT_QUEST_STATE_FINISHED
+                    && forcedFinished != null
+                    && forcedFinished.contains(mainQuest.getParentQuestId())) {
+                continue;
+            }
             if (!questingEnabled
                     && mainQuest.getState() != ParentQuestState.PARENT_QUEST_STATE_FINISHED
                     && !mainQuest.isAddedByCommand()) continue;

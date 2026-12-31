@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25553
-message RedeemLegendaryKeyRsp {
-  uint32 FIBMGNNKOJO = 5;
-  int32 retcode = 6;
-}

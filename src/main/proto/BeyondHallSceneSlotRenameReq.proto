@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29543
-message BeyondHallSceneSlotRenameReq {
-  uint32 slot_id = 5;
-  string name = 7;
-}

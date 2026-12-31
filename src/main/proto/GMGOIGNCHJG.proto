@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondParamTypeConfig.proto";
-
-message GMGOIGNCHJG {
-  BeyondParamTypeConfig PMHEHOMNGDK = 3;
-}

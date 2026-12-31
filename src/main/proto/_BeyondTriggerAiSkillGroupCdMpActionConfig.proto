@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _BeyondTriggerAiSkillGroupCdMpActionConfig {
-  int32 FMAGGOFBGHH = 1;
-  float cd = 2;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _GCGMsgUseLegend {
-  uint32 controller_id = 10;
-  bool PNDDMELCMDD = 12;
-  uint32 card_guid = 14;
-}

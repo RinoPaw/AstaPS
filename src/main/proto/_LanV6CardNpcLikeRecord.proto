@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_LanV6CardNpcLikeRecordOuterClass";
-
-message _LanV6CardNpcLikeRecord {
-  uint32 npc_id = 6;
-  fixed64 _lan_v6_card_guid = 8;
-}

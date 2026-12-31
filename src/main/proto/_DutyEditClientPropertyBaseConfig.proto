@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalDutyBaseConfigData.proto";
-
-message _DutyEditClientPropertyBaseConfig {
-  BeyondLocalDutyBaseConfigData AGOAJKPJONO = 1;
-}

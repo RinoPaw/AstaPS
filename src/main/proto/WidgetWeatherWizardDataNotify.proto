@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3687
-message WidgetWeatherWizardDataNotify {
-  uint32 shield_value = 8;
-}

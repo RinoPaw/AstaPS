@@ -359,13 +359,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.rotation = new Position(0, 307, 0);
         this.sceneId = 3;
         this.regionId = 1;
-        this.properties = new HashMap<>();
-        for (PlayerProperty prop : PlayerProperty.values()) {
-            if (prop.getId() < 10000) {
-                continue;
-            }
-            this.properties.put(prop.getId(), 0);
-        }
+        ensurePropertyDefaults();
 
         this.gachaInfo = new PlayerGachaInfo();
         this.nameCardList = new HashSet<>();
@@ -496,16 +490,34 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void updatePlayerGameTime(long gameTime) {
-        if (this.playerGameTime == gameTime) return;
-
-        this.playerGameTime = gameTime;
-
-        var world = this.getWorld();
+        var world = getWorld();
         if (world != null && world.getHost() == this) {
-            world.changeTime(gameTime);
+            world.setHostGameTime(gameTime);
+        } else if (recordPlayerGameTime(gameTime)) {
+            save();
         }
+    }
 
-        this.save();
+    /** Copy the authoritative world clock to the save model without writing it back to the world. */
+    public boolean recordPlayerGameTime(long gameTime) {
+        if (playerGameTime == gameTime) return false;
+        playerGameTime = gameTime;
+        return true;
+    }
+
+    private record PostEntry(Scene scene, int token) {}
+    private transient volatile PostEntry lastPostEntry;
+
+    public boolean acknowledgePostEntry(Scene observed, int requestToken) {
+        if (observed == null || observed != getScene() || requestToken != getEnterSceneToken()
+                || getSceneLoadState() != SceneLoadState.LOADED) return false;
+        lastPostEntry = new PostEntry(observed, requestToken);
+        return true;
+    }
+
+    public boolean hasAcknowledgedPostEntry(Scene observed, int token) {
+        var ack = lastPostEntry;
+        return ack != null && ack.scene() == observed && ack.token() == token;
     }
 
     public int getUid() {
@@ -1735,11 +1747,25 @@ public class Player implements PlayerHook, FieldFetch {
         this.nextSendPlayerLocTime = System.currentTimeMillis() + 5000;
     }
 
+    // Morphia can replace the map initialized by the constructor with an older, partial map.
+    private void ensurePropertyDefaults() {
+        if (properties == null) properties = new HashMap<>();
+        for (PlayerProperty prop : PlayerProperty.values()) {
+            if (prop.getId() >= 10000) properties.putIfAbsent(prop.getId(), 0);
+        }
+    }
+
     @PostLoad
     private void onLoad() {
-        this.getCodex().setPlayer(this);
-        this.getProgressManager().setPlayer(this);
-        this.getTeamManager().setPlayer(this);
+        ensurePropertyDefaults();
+        if (teamManager == null) teamManager = new TeamManager(this);
+        else teamManager.setPlayer(this);
+        if (progressManager == null) progressManager = new PlayerProgressManager(this);
+        else progressManager.setPlayer(this);
+
+        // Attaching the codex can persist a legacy migration. Finish restoring the player first.
+        if (codex == null) codex = new PlayerCodex(this);
+        else codex.setPlayer(this);
     }
 
     public List<Integer> getTpsLoadout() {
@@ -2099,6 +2125,9 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketPlayerLevelRewardUpdateNotify(rewardedLevels));
 
         this.hasSentLoginPackets = true;
+        if (this.teamManager != null) {
+            this.teamManager.flushPendingQuestTeamLocksAfterLogin();
+        }
 
         session.setState(SessionState.ACTIVE);
 

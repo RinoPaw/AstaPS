@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 922
-message BeyondSetDisplayPlatinumRsp {
-  repeated uint64 NEJAEJPKDEP = 10;
-  int32 retcode = 14;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25059
-message HomeBlueprintInfoNotify {
-  bool is_copy_need_owner_approval = 11;
-  bool is_allow_friend_copy = 12;
-}

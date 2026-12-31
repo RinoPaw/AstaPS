@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message AbilityMixinDamageShieldBar {
-  float shield = 6;
-  float max_shield = 7;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondGuidReferenceExportType {
-  BeyondGuidReferenceExportType_NONE = 0;
-  BeyondGuidReferenceExportType_IGAI_STATE = 1;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 28580
-message RoleCombatRefreshEventReq {
-  bool OAJAIDDDLGH = 4;
-}

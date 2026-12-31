@@ -1,6 +1,7 @@
 package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.props.ItemUseAction.ItemUseSelectItems;
 import emu.grasscutter.game.systems.ArtifactTransmuterSystem;
 import emu.grasscutter.game.systems.MusicGameBookSystem;
 import emu.grasscutter.net.packet.*;
@@ -33,6 +34,23 @@ public class HandlerUseItemReq extends PacketHandler {
             return;
         }
 
+        int option = req.getOptionIdx();
+        if (req.getOptionIdxListCount() > 0 && item != null && item.getItemData() != null) {
+            var actions = item.getItemData().getItemUseActions();
+            if (actions != null && actions.stream().anyMatch(ItemUseSelectItems.class::isInstance)) {
+                // The inventory applies one choice to the entire stack. Never silently pick
+                // the first entry of a multi-choice request or override a conflicting index.
+                int listed = req.getOptionIdxList(0);
+                if (req.getOptionIdxListCount() != 1
+                        || listed <= 0
+                        || (option != 0 && option != listed)) {
+                    session.send(new PacketUseItemRsp());
+                    return;
+                }
+                option = listed;
+            }
+        }
+
         GameItem useItem =
                 session.getServer()
                         .getInventorySystem()
@@ -41,7 +59,7 @@ public class HandlerUseItemReq extends PacketHandler {
                                 req.getTargetGuid(),
                                 req.getGuid(),
                                 req.getCount(),
-                                req.getOptionIdx(),
+                                option,
                                 req.getIsEnterMpDungeonTeam());
         if (useItem != null) {
             session.send(new PacketUseItemRsp(req.getTargetGuid(), useItem));

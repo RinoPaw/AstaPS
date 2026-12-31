@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8569
-message _ExecuteGroupInterActionRsp {
-  uint32 token = 10;
-  int32 retcode = 13;
-}

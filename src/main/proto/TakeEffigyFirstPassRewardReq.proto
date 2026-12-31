@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message TakeEffigyFirstPassRewardReq {
-  uint32 challenge_id = 1;
-}

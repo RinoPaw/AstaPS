@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalEquipStuffAffixConfigTemplateData.proto";
-
-message _BeyondEquipAffixProperty {
-  BeyondLocalEquipStuffAffixConfigTemplateData AGOAJKPJONO = 1;
-}

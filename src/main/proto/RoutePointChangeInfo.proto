@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message RoutePointChangeInfo {
-  float wait_time = 2;
-  float target_velocity = 5;
-  uint32 point_index = 10;
-}

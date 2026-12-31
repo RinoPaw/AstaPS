@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23325
-message MpPlayPrepareNotify {
-  uint32 mp_play_id = 5;
-  uint32 prepare_end_time = 15;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message OPJLMGCHOKP {
-  int32 variable_type = 1;
-  string name = 2;
-  uint32 variable_id = 3;
-}

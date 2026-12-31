@@ -53,7 +53,7 @@ compileJava {
 	options.fork = 'true'
 	options.forkOptions.with {
 		// Protocol Java is generated at build time; keep enough heap for a full clean compile.
-		memoryMaximumSize = "6g"
+		memoryMaximumSize = providers.gradleProperty('compilerHeap').orElse('6g').get()
 	}
 	// Lombok reads these while compiling, so a change to one must not reuse cached classes.
 	inputs.files(fileTree('src/main/java') { include '**/lombok.config' }, 'lombok.config')
@@ -251,8 +251,8 @@ publishing {
                 url = 'https://github.com/Grasscutters/Grasscutter'
                 licenses {
                     license {
-                        name = 'The Apache License, Version 2.0'
-                        url = 'http://www.apache.org/licenses/LICENSE-2.0.txt'
+                        name = 'GNU General Public License v3.0'
+                        url = 'https://www.gnu.org/licenses/gpl-3.0.txt'
                     }
                 }
                 developers {

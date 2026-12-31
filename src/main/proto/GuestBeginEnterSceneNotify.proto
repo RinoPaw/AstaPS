@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25323
-message GuestBeginEnterSceneNotify {
-  uint32 uid = 3;
-  uint32 scene_id = 11;
-}

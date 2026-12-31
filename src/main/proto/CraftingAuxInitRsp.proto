@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1051
-message CraftingAuxInitRsp {
-  int32 retcode = 4;
-  string client_params = 5;
-}

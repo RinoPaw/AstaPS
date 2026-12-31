@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalTimelineData.proto";
-
-message BeyondLocalArchiveTimelineCollection {
-  repeated BeyondLocalTimelineData timeline_list = 1;
-}

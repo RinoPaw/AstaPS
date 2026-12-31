@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalCustomAssetMapImageData.proto";
-
-message _BeyondCustomAssetMapImageConfigProperty {
-  BeyondLocalCustomAssetMapImageData AGOAJKPJONO = 1;
-}

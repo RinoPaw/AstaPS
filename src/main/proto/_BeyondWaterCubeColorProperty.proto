@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalComponentConfig.proto";
-
-message _BeyondWaterCubeColorProperty {
-  BeyondLocalComponentConfig AGOAJKPJONO = 1;
-}

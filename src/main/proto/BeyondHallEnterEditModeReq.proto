@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 9654
-message BeyondHallEnterEditModeReq {
-  uint32 slot_id = 1;
-}

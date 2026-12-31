@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message AbilityMixinModifyBeHitNewElementReactionDamageCount {
-  uint32 entity_id = 6;
-  uint32 IMOEHOELMDJ = 15;
-}

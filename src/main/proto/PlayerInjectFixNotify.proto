@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26629
-message PlayerInjectFixNotify {
-  uint32 id = 9;
-  bytes inject_fix = 15;
-}

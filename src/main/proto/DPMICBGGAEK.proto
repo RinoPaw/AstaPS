@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message DPMICBGGAEK {
-  uint32 widget_id = 1;
-}

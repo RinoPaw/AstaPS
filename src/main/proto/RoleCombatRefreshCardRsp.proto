@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7670
-message RoleCombatRefreshCardRsp {
-  int32 retcode = 7;
-}

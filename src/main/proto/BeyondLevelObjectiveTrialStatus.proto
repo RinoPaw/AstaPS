@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondLevelObjectiveTrialStatus {
-  BeyondLevelObjectiveTrialStatus_NONE = 0;
-  BeyondLevelObjectiveTrialStatus_COMPLETE_NOT_FETCH_REWARD = 1;
-  BeyondLevelObjectiveTrialStatus_COMPLETE_AND_FETCH_REWARD = 2;
-}

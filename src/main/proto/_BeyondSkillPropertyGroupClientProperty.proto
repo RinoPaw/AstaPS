@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalSkillPropertyGroupData.proto";
-
-message _BeyondSkillPropertyGroupClientProperty {
-  BeyondLocalSkillPropertyGroupData AGOAJKPJONO = 1;
-}

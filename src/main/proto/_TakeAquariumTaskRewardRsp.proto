@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29330
-message _TakeAquariumTaskRewardRsp {
-  int32 retcode = 1;
-  uint32 _aquarium_diving_task_id = 6;
-}

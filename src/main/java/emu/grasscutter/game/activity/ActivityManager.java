@@ -63,6 +63,27 @@ public class ActivityManager extends BasePlayerManager {
                         } else {
                             activityHandler = new DefaultActivityHandler();
                         }
+                        if (activityHandler
+                                instanceof
+                                emu.grasscutter.game.activity.leylinechallenge
+                                        .LeyLineChallengeActivityHandler) {
+                            var schedule =
+                                    emu.grasscutter.game.activity.leylinechallenge
+                                            .LeyLineChallengeData.currentSchedule();
+                            if (schedule != null
+                                    && emu.grasscutter.game.activity.leylinechallenge
+                                            .LeyLineChallengeData.isScheduleActive(schedule)) {
+                                Date activeEnd = new Date(schedule.end() * 1000L);
+                                if (item.getEndTime() == null
+                                        || item.getEndTime().before(new Date())) {
+                                    item.setScheduleId(schedule.id());
+                                    item.setBeginTime(new Date(schedule.begin() * 1000L));
+                                    item.setOpenTime(new Date(schedule.begin() * 1000L));
+                                    item.setEndTime(activeEnd);
+                                    item.setCloseTime(activeEnd);
+                                }
+                            }
+                        }
                         activityHandler.setActivityConfigItem(item);
                         activityHandler.initWatchers(activityWatcherTypeMap);
                         item.setActivityHandler(activityHandler);

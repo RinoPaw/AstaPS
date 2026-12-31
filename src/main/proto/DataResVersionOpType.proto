@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum DataResVersionOpType {
-  DataResVersionOpType_OP_TYPE_NONE = 0;
-  DataResVersionOpType_OP_TYPE_RELOGIN = 1;
-  DataResVersionOpType_OP_TYPE_MP_RELOGIN = 2;
-}

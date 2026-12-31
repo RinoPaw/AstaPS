@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 22054
-message RoleCombatViewAvatarRsp {
-  int32 retcode = 9;
-  uint64 MDBFIPGKIIA = 14;
-}

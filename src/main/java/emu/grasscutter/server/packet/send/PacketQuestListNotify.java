@@ -17,11 +17,17 @@ public class PacketQuestListNotify extends BasePacket {
         // - no cutscene setting reaches that, because the client decides it from quest state. New
         // accounts have nothing saved, which is why only old ones were affected.
         var questingEnabled = emu.grasscutter.game.quest.QuestManager.isQuestingActive();
+        var forcedFinished = player.getForcedFinishedQuests();
 
         player.getQuestManager()
                 .forEachQuest(quest -> {
                     var state = quest.getState();
-                    if (state == QuestState.QUEST_STATE_UNSTARTED) return;
+                    if (state == QuestState.QUEST_STATE_UNSTARTED || quest.isRetiredWithParent()) return;
+                    if (state != QuestState.QUEST_STATE_FINISHED
+                            && forcedFinished != null
+                            && forcedFinished.contains(quest.getMainQuestId())) {
+                        return;
+                    }
                     // Statue activation (main quest 303) must remain visible even with questing
                     // off.
                     if (!questingEnabled

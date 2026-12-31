@@ -15,7 +15,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * After trounce-flower claim: remove flower cleanly (VISION_REMOVE, not DIE), clear corpses,
- * immediately respawn world boss - matching live LunaGC.
+ * immediately respawn world boss - AstaPS behavior.
  */
 public final class WorldBossClaimHelper {
     private static final ConcurrentHashMap<Integer, Long> CLAIM_COOLDOWN_UNTIL =

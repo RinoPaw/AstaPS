@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondPCGPrefabConfigDataModel {
-  uint32 prefab_id = 1;
-  float weight = 2;
-  float check_distance = 3;
-}

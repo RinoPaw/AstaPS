@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message GachaActivityTakeRewardReq {
-  map<uint32, uint32> robot_num_map = 1;
-}

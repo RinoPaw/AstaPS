@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum LJBAKLJIKEO {
-  LJBAKLJIKEO_NONE = 0;
-  LJBAKLJIKEO_NODE_CONFIG = 1;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 5935
-message GalleryCrystalLinkBuffInfoNotify {
-  bool is_buff_valid = 5;
-  uint32 gallery_id = 14;
-}

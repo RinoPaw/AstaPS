@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2039
-message HomeUpdateScenePointFishFarmingInfoRsp {
-  int32 retcode = 13;
-}

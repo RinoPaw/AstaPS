@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7245
-message MonsterChessPveMoveUnitReq {
-  uint32 target_grid_index = 13;
-  uint32 guid = 14;
-}

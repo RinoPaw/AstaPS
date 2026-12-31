@@ -49,17 +49,17 @@
       "router_error": "[Dispatch] 无法连接路由"
     },
     "status": {
-      "free_software": "Grasscutter 是免费开源软件，遵循 AGPL-3.0 license。\n\t如果你是付费购买的，那你已经被骗了。\n\t项目地址：https://github.com/Grasscutters/Grasscutter",
-      "starting": "正在启动 Grasscutter...",
+      "free_software": "AstaPS 是免费开源软件，遵循 GPL-3.0 license。\n\t如果你是付费购买的，那你已经被骗了。\n\t项目地址：https://github.com/MeChen618/AstaPS",
+      "starting": "正在启动 AstaPS...",
       "shutdown": "正在关闭...",
       "done": "加载完成！输入 \"help\" 查看命令列表",
       "error": "发生了一个错误",
-      "welcome": "欢迎使用 Grasscutter！",
+      "welcome": "欢迎使用 AstaPS！",
       "run_mode_error": "无效的服务器运行模式：%s",
-      "run_mode_help": "服务器运行模式必须为 'HYBRID'(混合)、'DISPATCH_ONLY'(仅 Dispatch) 或 'GAME_ONLY'(仅游戏)。Grasscutter 启动失败...",
+      "run_mode_help": "服务器运行模式必须为 'HYBRID'(混合)、'DISPATCH_ONLY'(仅 Dispatch) 或 'GAME_ONLY'(仅游戏)。AstaPS 启动失败...",
       "create_resources": "正在创建 resources 目录...",
       "resources_error": "请将 BinOutput 和 ExcelBinOutput 复制到 resources 目录",
-      "version": "Grasscutter 版本：%s-%s",
+      "version": "AstaPS 版本：%s-%s",
       "game_version": "游戏版本：%s",
       "resources": {
         "loading": "正在加载 resources...",
@@ -267,7 +267,7 @@
       "not_found": "任务不存在。",
       "invalid_id": "无效的任务 ID。",
       "questing_off": "任务系统没有开启，添加的任务不会显示。请在 config.json 里同时把 gameOptions.questing.enabled 和 server.game.enableScriptInBigWorld 设为 true 并重启。",
-      "description": "添加或完成任务",
+      "description": "添加、完成或跳过任务",
       "running": "任务 %s 的状态为 %s (%s)。",
       "talking": "对话 %s 的状态为 %s [主要任务 %s] (%s)。",
       "state": {
@@ -279,7 +279,23 @@
         "exists": "存在",
         "not_exists": "未找到"
       },
-      "enabled": "任务已启用。"
+      "enabled": "任务已启用。",
+      "skip": {
+        "clock_blocked": "该步骤没有可用的世界时间窗口。",
+        "talk_blocked": "服务器取消了对话 %s，任务未强制完成。",
+        "dungeon_blocked": "无法在目标玩家自己的实例中结算副本 %s，任务未强制完成。",
+        "execution_failed": "跳过任务未完成，请查看服务器日志。",
+        "busy": "该玩家正在执行其他任务跳过操作。",
+        "pending": "任务事件尚未处理完，请先查看任务进度再跳过。",
+        "none": "没有可以跳过的进行中任务。",
+        "ambiguous": "有多个任务正在进行，请用 /quest skip <主任务ID> [步数|all] 指定一个：\n%s",
+        "not_running": "任务 %s 没有正在进行的步骤。",
+        "invalid_steps": "无效的跳过步数，请输入正整数或 all。",
+        "skipped": "已跳过任务 %s：完成了步骤 %s。",
+        "skipped_next": "已跳过任务 %s（共 %s 步：%s），当前步骤：%s。",
+        "skipped_finished": "已跳过任务 %s（共 %s 步：%s），该主任务已完成。",
+        "skipped_blocked": "已跳过任务 %s（共 %s 步：%s），下一步暂未满足接取条件。"
+      }
     },
     "group": {
       "invalid_groupid": "无效的 group ID。",

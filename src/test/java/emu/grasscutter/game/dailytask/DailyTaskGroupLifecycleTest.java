@@ -938,8 +938,8 @@ public final class DailyTaskGroupLifecycleTest {
         }
 
         @Override
-        public int getTriggerInvocationCount(String name) {
-            return counts.getOrDefault(name, 0);
+        public int getTriggerInvocationCount(SceneTrigger trigger) {
+            return counts.getOrDefault(trigger.getName(), 0);
         }
 
         @Override

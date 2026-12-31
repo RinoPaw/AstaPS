@@ -26,6 +26,8 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
 
         var player = session.getPlayer();
         var scene = player.getScene();
+        int entryToken = req.getEnterSceneToken();
+        var entryRun = scene.getDungeonManager();
         var questManager = player.getQuestManager();
         boolean freshPlayerBootstrap = BornIntroGate.isFreshPlayerBootstrap(session);
 
@@ -64,6 +66,7 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
         // Fresh 7.1 starts the opening from AQ351/35104. Do not add the independent legacy
         // first-login cutscene on top of that bootstrap.
         if (!freshPlayerBootstrap) this.playOpeningCutscene(player);
+        if (player.acknowledgePostEntry(scene, entryToken) && entryRun != null) entryRun.notePostEntry(player, entryToken);
     }
 
     static void queueOwnWorldSceneEntryQuestEvent(Player player, Scene scene) {

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message CELPGPNDHMD {
-  uint64 POEADPNJCHF = 1;
-  uint64 time_stamp = 2;
-}

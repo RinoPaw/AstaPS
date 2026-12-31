@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 5770
-message VennessaEventUndercoverPlayerSelectAvatarNotify {
-  int32 retcode = 5;
-  uint32 avatar_id = 6;
-}

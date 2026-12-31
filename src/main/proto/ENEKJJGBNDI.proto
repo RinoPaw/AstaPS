@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum ENEKJJGBNDI {
-  ENEKJJGBNDI_NONE = 0;
-  ENEKJJGBNDI_CHANGING = 1;
-  ENEKJJGBNDI_READY = 2;
-}

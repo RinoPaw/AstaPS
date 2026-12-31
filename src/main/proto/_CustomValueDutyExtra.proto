@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondEntityCustomValueConfig.proto";
-
-message _CustomValueDutyExtra {
-  repeated BeyondEntityCustomValueConfig MDIGKJJAEAB = 1;
-}

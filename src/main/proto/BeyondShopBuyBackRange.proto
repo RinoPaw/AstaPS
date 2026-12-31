@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondShopBuyBackRange {
-  BeyondShopBuyBackRange_NONE = 0;
-  BeyondShopBuyBackRange_ALL = 1;
-  BeyondShopBuyBackRange_SPECIFIC = 2;
-}

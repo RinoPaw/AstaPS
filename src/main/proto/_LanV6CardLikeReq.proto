@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_LanV6CardLikeReqOuterClass";
-
-// CmdId: 7157
-message _LanV6CardLikeReq {
-  fixed64 _lan_v6_card_guid = 12;
-}

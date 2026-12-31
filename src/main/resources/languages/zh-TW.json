@@ -49,17 +49,17 @@
       "router_error": "[Dispatch] 無法附加路由。"
     },
     "status": {
-      "free_software": "Grasscutter 是免費開源軟體。如果你已經付錢了，那你可能被騙了。主頁：https://github.com/Grasscutters/Grasscutter",
-      "starting": "正在啟動 Grasscutter...",
+      "free_software": "AstaPS 是免費開源軟體。如果你已經付錢了，那你可能被騙了。主頁：https://github.com/MeChen618/AstaPS",
+      "starting": "正在啟動 AstaPS...",
       "shutdown": "正在關閉...",
       "done": "載入完成！需要指令幫助請輸入 \"help\"",
       "error": "發生了一個錯誤。",
-      "welcome": "歡迎使用 Grasscutter！",
+      "welcome": "歡迎使用 AstaPS！",
       "run_mode_error": "無效的伺服器運行模式：%s。",
-      "run_mode_help": "伺服器運行模式必須為 HYBRID 或者 DISPATCH_ONLY 或者 GAME_ONLY。Grasscutter 啟動失敗...",
+      "run_mode_help": "伺服器運行模式必須為 HYBRID 或者 DISPATCH_ONLY 或者 GAME_ONLY。AstaPS 啟動失敗...",
       "create_resources": "正在建立 resources 資料夾...",
       "resources_error": "請將 BinOutput 和 ExcelBinOutput 複製到 resources 資料夾。",
-      "version": "Grasscutter 版本： %s-%s",
+      "version": "AstaPS 版本： %s-%s",
       "game_version": "遊戲版本：%s",
       "resources": {
         "loading": "載入資源中...",
@@ -267,7 +267,7 @@
       "not_found": "未找到任務",
       "invalid_id": "無效的任務ID",
       "questing_off": "任務系統沒有開啟，添加的任務不會顯示。請在 config.json 裡同時把 gameOptions.questing.enabled 和 server.game.enableScriptInBigWorld 設為 true 並重啟。",
-      "description": "添加或完成任務",
+      "description": "添加、完成或跳過任務",
       "running": "任務 %s 的狀態為 %s (%s)。",
       "talking": "對話 %s 的狀態為 %s，主任務為 %s (%s)。",
       "state": {
@@ -279,7 +279,23 @@
         "exists": "存在",
         "not_exists": "找不到"
       },
-      "enabled": "已啟用任務。"
+      "enabled": "已啟用任務。",
+      "skip": {
+        "clock_blocked": "此步驟沒有可用的世界時間區間。",
+        "talk_blocked": "伺服器取消了對話 %s，任務未強制完成。",
+        "dungeon_blocked": "無法在目標玩家自己的實例中結算副本 %s，任務未強制完成。",
+        "execution_failed": "跳過任務未完成，請查看伺服器紀錄。",
+        "busy": "該玩家正在執行其他任務跳過操作。",
+        "pending": "任務事件尚未處理完，請先查看任務進度再跳過。",
+        "none": "沒有可以跳過的進行中任務。",
+        "ambiguous": "有多個任務正在進行，請用 /quest skip <主任務ID> [步數|all] 指定一個：\n%s",
+        "not_running": "任務 %s 沒有正在進行的步驟。",
+        "invalid_steps": "無效的跳過步數，請輸入正整數或 all。",
+        "skipped": "已跳過任務 %s：完成了步驟 %s。",
+        "skipped_next": "已跳過任務 %s（共 %s 步：%s），當前步驟：%s。",
+        "skipped_finished": "已跳過任務 %s（共 %s 步：%s），該主任務已完成。",
+        "skipped_blocked": "已跳過任務 %s（共 %s 步：%s），下一步暫未滿足接取條件。"
+      }
     },
     "group": {
       "invalid_groupid": "群組 ID 無效。",

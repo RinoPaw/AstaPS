@@ -36,6 +36,14 @@ public final class QuestManager extends BasePlayerManager {
     private long lastGameTimeWindowHour = Long.MIN_VALUE;
     private transient long nextRangeCheckTime;
     private int lastReadySceneId;
+    private final transient Object deferredQuestLock = new Object();
+    // Serializes skip ownership without blocking the event worker's packet buffer.
+    private final transient java.util.concurrent.locks.ReentrantLock skipOwner =
+            new java.util.concurrent.locks.ReentrantLock();
+    private transient LinkedHashMap<Integer, GameQuest> deferredQuestUpdates;
+    private transient LinkedHashMap<Integer, GameQuest> deferredProgressUpdates;
+
+    private static volatile Thread eventExecutorThread;
 
     // One thread, not four: quest events mutate shared quest state and racing them corrupted it.
     public static final ExecutorService eventExecutor =
@@ -45,7 +53,11 @@ public final class QuestManager extends BasePlayerManager {
                     60,
                     TimeUnit.SECONDS,
                     new LinkedBlockingDeque<>(1000),
-                    FastThreadLocalThread::new,
+                    runnable -> {
+                        var thread = new FastThreadLocalThread(runnable);
+                        eventExecutorThread = thread;
+                        return thread;
+                    },
                     new ThreadPoolExecutor.CallerRunsPolicy());
 
     public static long getQuestKey(int mainQuestId) {
@@ -796,6 +808,131 @@ public final class QuestManager extends BasePlayerManager {
         });
     }
 
+    /**
+     * Drains queued quest events and any follow-up events they enqueue so multi-step callers see
+     * newly accepted subquests synchronously. Never report success without a confirmed barrier.
+     */
+    public void flushPendingEvents() {
+        if (Thread.currentThread() == eventExecutorThread) throw new QuestEventsPendingException();
+        var pool = (ThreadPoolExecutor) eventExecutor;
+        for (int round = 0; round < 32; round++) {
+            try {
+                boolean drained = pool.submit(() -> Thread.currentThread() == eventExecutorThread
+                        && pool.getQueue().isEmpty()).get(5, TimeUnit.SECONDS);
+                if (drained) return;
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                throw new QuestEventsPendingException(e);
+            } catch (ExecutionException | TimeoutException e) {
+                throw new QuestEventsPendingException(e);
+            }
+        }
+        throw new QuestEventsPendingException();
+    }
+
+    public static final class QuestEventsPendingException extends IllegalStateException {
+        QuestEventsPendingException() {}
+        QuestEventsPendingException(Exception cause) { super(cause); }
+    }
+
+    public void sendQuestUpdate(GameQuest quest) {
+        synchronized (deferredQuestLock) {
+            if (deferredQuestUpdates != null) {
+                deferredQuestUpdates.remove(quest.getSubQuestId());
+                deferredQuestUpdates.put(quest.getSubQuestId(), quest);
+                return;
+            }
+        }
+        this.player.sendPacket(new PacketQuestListUpdateNotify(quest));
+    }
+
+    public void sendQuestProgressUpdate(GameQuest quest) {
+        if (quest.isRetiredWithParent()) return;
+        synchronized (deferredQuestLock) {
+            if (deferredProgressUpdates != null) {
+                deferredProgressUpdates.put(quest.getSubQuestId(), quest);
+                return;
+            }
+        }
+        this.player.sendPacket(new PacketQuestProgressUpdateNotify(quest));
+    }
+
+    /**
+     * Flushes any buffered {@code FINISHED} child updates before a parent-finished notify so wire
+     * ordering stays causal without leaking intermediate {@code UNFINISHED} steps.
+     */
+    public void flushFinishedQuestUpdates() {
+        List<GameQuest> finished = List.of();
+        synchronized (deferredQuestLock) {
+            if (deferredQuestUpdates == null || deferredQuestUpdates.isEmpty()) return;
+            var picked = new ArrayList<GameQuest>();
+            var iterator = deferredQuestUpdates.entrySet().iterator();
+            while (iterator.hasNext()) {
+                var quest = iterator.next().getValue();
+                if (quest.getState() == QuestState.QUEST_STATE_FINISHED) {
+                    picked.add(quest);
+                    iterator.remove();
+                    if (deferredProgressUpdates != null) {
+                        deferredProgressUpdates.remove(quest.getSubQuestId());
+                    }
+                }
+            }
+            finished = picked;
+        }
+        if (!finished.isEmpty()) {
+            this.player.sendPacket(new PacketQuestListUpdateNotify(finished));
+        }
+    }
+
+    /**
+     * Coalesces subquest list/progress packets across a multi-step skip so intermediate steps that
+     * start and immediately finish are never sent as {@code UNFINISHED} (which would trigger
+     * client-side auto-dialogues and cutscenes).
+     */
+    public boolean runWithDeferredQuestUpdates(Runnable action) {
+        if (!skipOwner.tryLock()) return false;
+        try {
+            if (skipOwner.getHoldCount() > 1) {
+                action.run();
+                return true;
+            }
+            synchronized (deferredQuestLock) {
+                deferredQuestUpdates = new LinkedHashMap<>();
+                deferredProgressUpdates = new LinkedHashMap<>();
+            }
+            // AutoCloseable gives both normal and exceptional exits the same flush; any close
+            // failure is suppressed onto the original action failure instead of replacing it.
+            try (BatchClose send = this::sendDeferredQuestUpdates) {
+                try (BatchClose drain = this::flushPendingEvents) {
+                    action.run();
+                }
+            }
+            return true;
+        } finally {
+            skipOwner.unlock();
+        }
+    }
+
+    @FunctionalInterface
+    private interface BatchClose extends AutoCloseable {
+        @Override void close();
+    }
+
+    private void sendDeferredQuestUpdates() {
+        List<GameQuest> finalUpdates;
+        List<GameQuest> finalProgress;
+        synchronized (deferredQuestLock) {
+            finalUpdates = new ArrayList<>(deferredQuestUpdates.values());
+            finalProgress = deferredProgressUpdates.values().stream()
+                    .filter(q -> q.getState() == QuestState.QUEST_STATE_UNFINISHED && !q.isRetiredWithParent())
+                    .toList();
+            deferredQuestUpdates = null;
+            deferredProgressUpdates = null;
+        }
+        if (!finalUpdates.isEmpty()) this.player.sendPacket(new PacketQuestListUpdateNotify(finalUpdates));
+        for (var quest : finalProgress) this.player.sendPacket(new PacketQuestProgressUpdateNotify(quest));
+    }
+
     public void triggerEvent(QuestCond condType, String paramStr, int... params) {
         Grasscutter.getLogger().trace("Trigger Event {}, {}, {}", condType, paramStr, params);
         MondstadtStoryQuestSupport.onConditionEvent(this, condType, params);
@@ -805,6 +942,7 @@ public final class QuestManager extends BasePlayerManager {
                         ? questsAtOrBelowAdventureRank(player.getLevel())
                         : GameData.getQuestDataByConditions(condType, params[0], paramStr);
         if (potentialQuests == null || potentialQuests.isEmpty()) {
+            WorldQuestContinuations.afterEvent(this, condType, params);
             return;
         }
 
@@ -874,6 +1012,7 @@ public final class QuestManager extends BasePlayerManager {
             }
         });
         LiyueDainsleifEntrySupport.onConditionEvent(this, condType, params);
+        WorldQuestContinuations.afterEvent(this, condType, params);
     }
 
     public boolean wasSubQuestStarted(QuestData questData) {

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message GCGWaitingCharacter {
-  uint32 cond_count = 10;
-  uint32 card_id = 11;
-}

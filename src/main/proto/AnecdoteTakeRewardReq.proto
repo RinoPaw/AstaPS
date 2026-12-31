@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7284
-message AnecdoteTakeRewardReq {
-  uint32 reward_index = 2;
-}

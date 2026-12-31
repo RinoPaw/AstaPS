@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26853
-message _PuzzleFighterRestartReq {
-  bool _is_restart = 5;
-  uint32 level_id = 12;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondLevelPerformanceType {
-  BeyondLevelPerformanceType_HIGH = 0;
-  BeyondLevelPerformanceType_MIDDLE = 1;
-  BeyondLevelPerformanceType_LOW = 2;
-}

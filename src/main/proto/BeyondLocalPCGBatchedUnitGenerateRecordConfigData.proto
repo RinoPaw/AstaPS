@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalPCGBatchedUnitGenerateRecordConfigData {
-  uint32 prefab_id = 1;
-  uint32 count = 2;
-}

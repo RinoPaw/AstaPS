@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondVector3Config.proto";
-
-message BeyondLocalAttackShapeBoxConfigData {
-  BeyondVector3Config size = 1;
-}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23726
-message UnmarkEntityInMinMapNotify {
-  uint32 entity_id = 2;
-}

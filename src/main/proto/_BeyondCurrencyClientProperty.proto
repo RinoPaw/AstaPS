@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalCurrencyConfigTemplateData.proto";
-
-message _BeyondCurrencyClientProperty {
-  BeyondLocalCurrencyConfigTemplateData AGOAJKPJONO = 1;
-}

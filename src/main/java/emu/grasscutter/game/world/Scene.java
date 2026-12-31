@@ -1027,8 +1027,13 @@ public class Scene {
     }
 
     public boolean respawnPlayer(Player player) {
+        return respawnPlayer(player, true);
+    }
 
-        player.getTeamManager().applyVoidDamage();
+    public boolean respawnPlayer(Player player, boolean applyVoidDamage) {
+        if (applyVoidDamage) {
+            player.getTeamManager().applyVoidDamage();
+        }
 
         var targetPos = getRespawnLocation(player);
         var targetRot = getRespawnRotation(player);
@@ -1514,17 +1519,22 @@ public class Scene {
             return;
         }
 
+        // Resolving a dynamic group can itself load it before the registration call.
+        // Only groups entering this scene should run the load actions.
+        var known = new HashSet<Integer>();
+        for (var group : loadedGroups) known.add(group.id);
+        var pending = new ArrayList<SceneGroup>();
         for (var group : groups) {
-            if (this.loadedGroups.contains(group)) continue;
-
+            if (group == null || !known.add(group.id)) continue;
+            pending.add(group);
             this.getScriptManager().loadGroupFromScript(group);
             if (!this.scriptManager.getLoadedGroupSetPerBlock().containsKey(group.block_id))
                 this.onLoadBlock(scriptManager.getBlocks().get(group.block_id), players);
             this.scriptManager.getLoadedGroupSetPerBlock().get(group.block_id).add(group);
         }
 
-        var entities = new ArrayList<GameEntity>();
-        for (var group : groups) {
+        var activated = new ArrayList<SceneGroup>();
+        for (var group : pending) {
             if (this.loadedGroups.contains(group)) continue;
 
             if (group.init_config == null) {
@@ -1544,15 +1554,14 @@ public class Scene {
                     emu.grasscutter.game.quest.LiyueSceneGroupRecovery.selectSuite(
                             this, groupInstance));
 
-            this.loadedGroups.add(group);
+            if (this.loadedGroups.add(group)) activated.add(group);
         }
 
-        this.scriptManager.meetEntities(entities);
-        groups.forEach(g ->
+        activated.forEach(g ->
                 emu.grasscutter.game.dailytask.DailyTaskGroupLifecycle.groupLoad(
                         scriptManager, new ScriptArgs(g.id, EventType.EVENT_GROUP_LOAD, g.id)));
 
-        Grasscutter.getLogger().trace("Scene {} loaded {} group(s)", this.getId(), groups.size());
+        Grasscutter.getLogger().trace("Scene {} loaded {} group(s)", this.getId(), activated.size());
     }
 
     public void unloadGroup(SceneBlock block, int group_id) {

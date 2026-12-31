@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalSkillEnergyData.proto";
-
-message _BeyondSkillEnergyClientProperty {
-  BeyondLocalSkillEnergyData AGOAJKPJONO = 1;
-}

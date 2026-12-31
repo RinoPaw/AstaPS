@@ -1,10 +1,13 @@
-This page provides a live overview of the current implementation status of AstaPS features and game systems.
+# Feature status
 
-It is intended to help contributors and users quickly understand what is already supported, what is being investigated, and what remains incomplete or unverified. Each area is tracked independently so the project can reflect both broad coverage and incremental progress as work continues.
+Use this list to check what works, what has been tested and what still needs a playthrough.
+**Blank entries mean unknown.** Check the notes for the version, test scope and remaining gaps.
 
-Many sections are still empty because the project is actively being expanded and documented. Contributions are welcome from developers, players, and anyone with relevant knowledge, whether that means helping verify a feature, highlighting a missing or broken feature, filling in missing data, or improving the documentation.
-
-For more detailed information, follow the links in each section to the dedicated feature documentation. The status list is meant to be a practical reference for the current state of the project and should be updated as new features are implemented, corrected, or re-evaluated.
+The notes below on quests, Ley Line Outcrops and Miliastra Wonderland refer to
+[AstaPS 7.3.215](https://github.com/MeChen618/AstaPS/releases/tag/7.3.215) and the
+[recommended resource revision](../../README.md#requirements) (`228a5c3`). Earlier test results are labeled by version.
+When updating a status, record the server build, resource revision, steps tested, observed result and any remaining gaps.
+Link the relevant issue, test or PR so others can repeat the check.
 
 Each feature can have the following statuses:
 
@@ -72,7 +75,10 @@ See [Progression documentation](./progression.md) for more information.
 
 ## Quests
 
-See [Quests documentation](./quests.md) for more information.
+**How many quests can players finish?** The overall rate is unknown ([#334](https://github.com/MeChen618/AstaPS/issues/334)).
+[PR #342](https://github.com/MeChen618/AstaPS/pull/342) found registered handlers for 25,822 of 26,401 quest execution entries in the 7.3 data.
+The [coverage tool](../../tools/quest-coverage.py) counts each action at quest start, completion or failure. One quest can contribute many entries.
+To verify a [quest](./quests.md), follow its prerequisites through normal play, complete its objectives and check the reward and saved progress after reconnecting.
 
 | Feature                           | Status | Notes |
 | --------------------------------- | ------ | ----- |
@@ -95,13 +101,13 @@ See [Activities documentation](./activities.md) for more information.
 | Fishing                       |                                                    |                                                                   |
 | Genius Invocation TCG         |                                                    |                                                                   |
 | Imaginarium Theater           |                                                    |                                                                   |
-| Ley Line Outcrop              | ![broken](https://img.shields.io/badge/broken-red) | #174 gadgets spawned manually, but they cannot be interacted with |
+| Ley Line Outcrops | ![implemented](https://img.shields.io/badge/implemented-yellow) | 7.1 fixed [manual interaction](https://github.com/MeChen618/AstaPS/pull/209) and [camp progression](https://github.com/MeChen618/AstaPS/pull/216). [In-game tests](https://github.com/MeChen618/AstaPS/issues/174#issuecomment-6360065317) covered Revelation rewards with resin spending disabled. [PR #300](https://github.com/MeChen618/AstaPS/pull/300) fixed and tested the 40-resin double claim in 7.2. **Unknown on 7.3**. With `resinUsage=true`, check both Wealth and Revelation in game for a 40-resin deduction, two reward rolls and progression to the next camp. |
 | Repertoire of Myriad Melodies |                                                    |                                                                   |
 | Spiral Abyss                  |                                                    |                                                                   |
 | Stygian Onslaught             |                                                    |                                                                   |
 | Travelers' Tales              |                                                    |                                                                   |
 | Valiant Chronicles            |                                                    |                                                                   |
-| Miliastra Wonderland          |                                                    |                                                                   |
+| Miliastra Wonderland | ![implemented](https://img.shields.io/badge/implemented-yellow) | Basic [local hall, profile and avatar support](../beyond-services-7.2.md) is present in the [server code](../../src/main/java/emu/grasscutter/game/beyond). Full 7.3 gameplay coverage is **unknown**. [#338](https://github.com/MeChen618/AstaPS/issues/338) has no confirmed roadmap. |
 | Edge of Survival              |                                                    |                                                                   |
 | Reset                         |                                                    |                                                                   |
 

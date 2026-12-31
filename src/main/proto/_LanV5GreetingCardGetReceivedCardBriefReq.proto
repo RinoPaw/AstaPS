@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_LanV5GreetingCardGetReceivedCardBriefReqOuterClass";
-
-// CmdId: 9401
-message _LanV5GreetingCardGetReceivedCardBriefReq {
-  repeated uint32 POBEEDJMNOH = 6;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _StrangerChatSession {
-  bool _is_unread = 4;
-  uint32 target_uid = 5;
-  uint32 LLAGEBEGLOH = 10;
-}

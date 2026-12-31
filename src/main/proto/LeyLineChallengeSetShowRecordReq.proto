@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 22462
-message LeyLineChallengeSetShowRecordReq {
-  bool is_show_record = 2;
-}

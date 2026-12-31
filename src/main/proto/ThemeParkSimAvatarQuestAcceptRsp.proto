@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24722
-message ThemeParkSimAvatarQuestAcceptRsp {
-  int32 retcode = 1;
-  uint32 OPLLEOOIKKP = 4;
-}

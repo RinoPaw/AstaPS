@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _ResetParamData {
-  uint32 FHANOAEFEKB = 1;
-  repeated int32 param_index = 2;
-}

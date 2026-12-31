@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23557
-message GalleryPreStartEndTimeChangeNotify {
-  uint32 end_time = 3;
-  uint32 gallery_id = 5;
-}

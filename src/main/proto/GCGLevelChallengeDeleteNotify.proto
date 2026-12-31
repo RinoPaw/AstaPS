@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 21211
-message GCGLevelChallengeDeleteNotify {
-  repeated uint32 level_id_list = 3;
-}

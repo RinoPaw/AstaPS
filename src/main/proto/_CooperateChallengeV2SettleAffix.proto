@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_CooperateChallengeV2SettleAffixOuterClass";
-
-message _CooperateChallengeV2SettleAffix {
-  int32 DGOJLBPIPAE = 6;
-  uint32 affix_id = 13;
-}

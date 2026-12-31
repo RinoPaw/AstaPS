@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8314
-message BeyondPlayerMirrorChipDungeonNotify {
-  repeated uint64 EHLIGKLLPDD = 4;
-}

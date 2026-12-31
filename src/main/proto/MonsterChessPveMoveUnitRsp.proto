@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 4113
-message MonsterChessPveMoveUnitRsp {
-  int32 retcode = 4;
-}

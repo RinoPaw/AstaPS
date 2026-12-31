@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalPCGGeneratorSeedPresetConfigData {
-  string preset_name = 1;
-  uint32 seed = 2;
-}

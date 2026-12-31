@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalUiButtonHintData {
-  int32 LBPGNJDOLDK = 501;
-  int32 joystick_event = 502;
-}

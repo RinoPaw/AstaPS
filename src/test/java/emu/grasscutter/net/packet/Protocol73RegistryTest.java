@@ -35,7 +35,7 @@ final class Protocol73RegistryTest {
     }
 
     @Test
-    void allBindingsMatchTheSchemasAndLoadTheirGeneratedMessage() throws Exception {
+    void retainedSchemasMatchBindingsAndLoadTheirGeneratedMessage() throws Exception {
         var expected = commandsInSchemas();
         var bound = new HashMap<String, Integer>();
         var ids = new HashSet<Integer>();
@@ -51,6 +51,10 @@ final class Protocol73RegistryTest {
             assertTrue(ids.add(id), name + " duplicated CmdId " + id);
             assertEquals(name, PacketOpcodesUtils.getOpcodeName(id));
             assertEquals(id, PacketOpcodesUtils.getOpcode(name), name);
+            assertNotNull(ProtoFieldNumberOverrides.findMessageDescriptor(name), name);
+            // Keep the complete CmdId/name registry for diagnostics, including packets
+            // the server does not implement. Only retained schemas have generated classes.
+            if (!expected.containsKey(name)) continue;
             assertTrue(MessageLite.class.isAssignableFrom(
                     PacketOpcodesUtils.loadProtocolClass(name, true)), name);
             bound.put(name, id);

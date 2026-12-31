@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25656
-message StopTemplateReminderNotify {
-  repeated int64 param_list = 1;
-  uint32 template_reminder_id = 3;
-}

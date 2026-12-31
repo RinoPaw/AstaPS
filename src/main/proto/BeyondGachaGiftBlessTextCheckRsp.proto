@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1592
-message BeyondGachaGiftBlessTextCheckRsp {
-  int32 retcode = 6;
-  string bless_text = 8;
-}

@@ -41,6 +41,9 @@ public class TestWorld extends World {
             Field field = Unsafe.class.getDeclaredField("theUnsafe");
             field.setAccessible(true);
             var world = (TestWorld) ((Unsafe) field.get(null)).allocateInstance(TestWorld.class);
+            var clockState = World.class.getDeclaredField("clockState");
+            clockState.setAccessible(true);
+            clockState.set(world, new Object());
             world.testHost = host;
             world.testPlayers = new ArrayList<>(List.of(host));
             world.transfers = new ArrayList<>();

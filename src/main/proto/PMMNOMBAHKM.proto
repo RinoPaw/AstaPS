@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message PMMNOMBAHKM {
-  uint32 GBCIEEIFMAJ = 1;
-  uint32 item_guid = 2;
-  bool NKFMPDGHNEL = 3;
-}

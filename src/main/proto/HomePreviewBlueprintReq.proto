@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 4937
-message HomePreviewBlueprintReq {
-  string share_code = 8;
-  uint32 slot_id = 13;
-}

@@ -3,6 +3,7 @@ package emu.grasscutter.game.props.ItemUseAction;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
+import com.google.gson.JsonParser;
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
@@ -12,6 +13,8 @@ import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.InventoryAddResult;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.Collection;
 import java.util.List;
 import org.junit.jupiter.api.Test;
@@ -51,6 +54,46 @@ class ItemUseOpenRandomChestTest {
                     List.of(6, 1, 1, 1), inventory.batch.stream().map(GameItem::getCount).toList());
             assertNotSame(inventory.batch.get(1), inventory.batch.get(2));
         });
+    }
+
+    @Test
+    void bundledTableIncludesFixedCakeAndConcertRewards() throws Exception {
+        try (var stream = getClass().getResourceAsStream("/defaults/data/ShopChest.v2.json")) {
+            assertNotNull(stream);
+            var reader = new InputStreamReader(stream, StandardCharsets.UTF_8);
+            var table = JsonParser.parseReader(reader).getAsJsonObject();
+            assertEquals("107009:1,118002:1", table.get("23001000").getAsString());
+            assertEquals("107009:1,118004:1", table.get("23001001").getAsString());
+            assertEquals("107009:1,118006:1", table.get("23001002").getAsString());
+            assertEquals("201:1000,140009:1,210099:1,373314:1", table.get("23010108").getAsString());
+        }
+    }
+
+    @Test
+    void missingGliderStopsTheWholeBundleBeforeDelivery() {
+        var items = GameData.getItemDataMap();
+        var card = new Gson().fromJson(
+                """
+                {"id":140009,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_FLYCLOAK",
+                 "useOnGain":true,"itemUse":[{"useOp":"ITEM_USE_GAIN_FLYCLOAK","useParam":["140009"]}]}
+                """,
+                ItemData.class);
+        card.onLoad();
+        var previousCard = items.put(140009, card);
+        var previousGlider = GameData.getAvatarFlycloakDataMap().remove(140009);
+        try {
+            withRewards(() -> {
+                var inventory = new RecordingInventory();
+                inventory.accepts = true;
+                var bundle = List.of(new ItemParamData(MATERIAL, 1), new ItemParamData(140009, 1));
+                assertFalse(ItemUseOpenRandomChest.open(inventory, bundle, 1));
+                assertEquals(0, inventory.calls);
+            });
+        } finally {
+            if (previousCard == null) items.remove(140009);
+            else items.put(140009, previousCard);
+            if (previousGlider != null) GameData.getAvatarFlycloakDataMap().put(140009, previousGlider);
+        }
     }
 
     private static void withRewards(Runnable test) {

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message JFCCOAGBPCA {
-  bool DHMPFMGPFAG = 11;
-  sfixed64 LKOOJNKFDEM = 12;
-  int32 score = 14;
-}

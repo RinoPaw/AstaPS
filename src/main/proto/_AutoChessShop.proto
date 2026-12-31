@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_AutoChessShopItem.proto";
-
-message _AutoChessShop {
-  repeated _AutoChessShopItem item_list = 13;
-}

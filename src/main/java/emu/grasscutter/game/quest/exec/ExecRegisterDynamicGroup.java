@@ -1,44 +1,57 @@
 package emu.grasscutter.game.quest.exec;
 
-import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.quest.*;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
+import java.util.LinkedHashSet;
 
 @QuestValueExec(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP)
 public class ExecRegisterDynamicGroup extends QuestExecHandler {
 
+    private record Registration(int scene, int group) {}
+
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        var sceneId = Integer.parseInt(paramStr[0]);
-        var groupId = Integer.parseInt(paramStr[1]);
+            GameQuest quest, QuestData.QuestExecParam condition, String... params) {
+        if (quest == null || quest.getOwner() == null || params == null || params.length < 2
+                || params[0] == null || params[1] == null) return false;
+        var scenes = params[0].split(",", -1);
+        var groups = params[1].split(",", -1);
+        if (scenes.length != groups.length) return false;
 
-        if (AmberFlightExamSupport.ownsGroup(quest, sceneId, groupId)) {
-            AmberFlightExamSupport.ensure(quest);
-            return true;
+        // Pair by position before deduplicating. Several groups can share one scene.
+        var registrations = new LinkedHashSet<Registration>();
+        try {
+            for (int i = 0; i < scenes.length; i++) {
+                int scene = Integer.parseInt(scenes[i].trim());
+                int group = Integer.parseInt(groups[i].trim());
+                if (scene <= 0 || group <= 0) return false;
+                registrations.add(new Registration(scene, group));
+            }
+        } catch (NumberFormatException e) {
+            return false;
         }
 
-        Grasscutter.getLogger().debug("Registering group {}", groupId);
-
-        var scene = quest.getOwner().getWorld().getSceneById(sceneId);
-        if (scene == null) return false;
-
-        int suiteId = scene.loadDynamicGroup(groupId);
-        if (suiteId == -1) return false;
-
-        quest.getMainQuest()
-                .getQuestGroupSuites()
-                .add(QuestGroupSuite.of().scene(sceneId).group(groupId).suite(suiteId).build());
-
-        Grasscutter.getLogger()
-                .debug(
-                        "Registered group {}, suite {} in scene {}",
-                        groupId,
-                        suiteId,
-                        scene.getId());
-
-        return true;
+        var parent = quest.getMainQuest();
+        boolean success = true;
+        boolean changed = false;
+        for (var entry : registrations) {
+            if (AmberFlightExamSupport.ownsGroup(quest, entry.scene(), entry.group())) {
+                AmberFlightExamSupport.ensure(quest);
+                continue;
+            }
+            var world = quest.getOwner().getWorld();
+            var scene = world == null ? null : world.getSceneById(entry.scene());
+            int suite = scene == null ? -1 : scene.loadDynamicGroup(entry.group());
+            if (suite < 0) {
+                success = false;
+                continue;
+            }
+            changed |= parent.rememberRegisteredGroup(QuestGroupSuite.of()
+                    .scene(entry.scene()).group(entry.group()).suite(suite).build());
+        }
+        if (changed) parent.save();
+        return success;
     }
 }

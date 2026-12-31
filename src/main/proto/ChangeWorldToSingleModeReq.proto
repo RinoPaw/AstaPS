@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8236
-message ChangeWorldToSingleModeReq {
-  uint32 scene_id = 6;
-  uint32 point_id = 12;
-}

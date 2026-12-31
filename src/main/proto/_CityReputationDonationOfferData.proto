@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _CityReputationDonationOfferData {
-  uint32 _tribal_reputation_id = 3;
-  bool is_finished = 8;
-  uint32 _donation_id = 9;
-}

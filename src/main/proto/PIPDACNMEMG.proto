@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLevelPerformanceType.proto";
-
-message PIPDACNMEMG {
-  BeyondLevelPerformanceType JOAHNBGCCEC = 1;
-}

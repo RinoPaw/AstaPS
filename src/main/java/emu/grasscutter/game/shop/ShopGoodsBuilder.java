@@ -50,6 +50,7 @@ public final class ShopGoodsBuilder {
         if (info.getCostItemList() != null) {
             goods.addAllCostItemList(
                     info.getCostItemList().stream()
+                            .filter(x -> x != null && x.getId() > 0 && x.getCount() > 0)
                             .map(x ->
                                     ItemParam.newBuilder()
                                             .setItemId(x.getId())
@@ -58,21 +59,10 @@ public final class ShopGoodsBuilder {
                             .collect(Collectors.toList()));
         }
 
-        // Mora, Primogems and Genesis Crystals as cost items: the currency fields are not placed in
-        // 7.1, cost_item_list is (idea from LunaGC_7.1.0).
-        addCurrencyCost(goods, 202, info.getScoin());
-        addCurrencyCost(goods, 201, info.getHcoin());
-        addCurrencyCost(goods, 203, info.getMcoin());
-        // pre_goods_id_list is unnamed (PreGoodsIdList) and unplaced in 7.1.
         if (info.getPreGoodsIdList() != null && !info.getPreGoodsIdList().isEmpty()) {
             goods.addAllPreGoodsIdList(info.getPreGoodsIdList());
         }
 
         return goods;
-    }
-
-    private static void addCurrencyCost(ShopGoods.Builder goods, int itemId, int count) {
-        if (count <= 0) return;
-        goods.addCostItemList(ItemParam.newBuilder().setItemId(itemId).setCount(count).build());
     }
 }

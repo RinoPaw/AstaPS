@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 2792
-message _GCGCharacterCardNotify {
-  repeated uint32 character_card_list = 13;
-}

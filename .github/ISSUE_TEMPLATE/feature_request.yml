@@ -1,0 +1,26 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature, command, or improvement / 提出新功能、指令或优化建议
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary / 功能概述
+      description: Clearly and concisely describe the feature or improvement you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation & Use Case / 使用场景与原因
+      description: Explain what problem this solves or what workflow it improves.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior / 期望实现方式
+      description: Optional details on expected commands, config options, or game behavior.

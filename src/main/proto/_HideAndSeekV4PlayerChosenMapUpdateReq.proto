@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "_HideAndSeekV4PlayerChosenMapUpdateReqOuterClass";
-
-// CmdId: 23680
-message _HideAndSeekV4PlayerChosenMapUpdateReq {
-  repeated uint32 custom_map_list = 13;
-}

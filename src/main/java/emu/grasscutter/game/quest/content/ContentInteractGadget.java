@@ -14,6 +14,8 @@ public class ContentInteractGadget extends BaseContent {
             QuestData.QuestContentCondition condition,
             String paramStr,
             int... params) {
-        return params[0] == condition.getParam()[0];
+        return params != null && params.length > 0 && condition != null
+                && condition.getParam() != null && condition.getParam().length > 0
+                && params[0] == condition.getParam()[0];
     }
 }

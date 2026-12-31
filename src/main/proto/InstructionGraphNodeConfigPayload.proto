@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "InstructionGraphNodeConfig.proto";
-
-message InstructionGraphNodeConfigPayload {
-  InstructionGraphNodeConfig data = 1;
-}

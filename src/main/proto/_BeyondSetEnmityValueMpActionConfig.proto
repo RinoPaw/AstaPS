@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _BeyondSetEnmityValueMpActionConfig {
-  int32 COJIEKEMBHA = 1;
-  int32 EILGIDAOPJI = 2;
-}

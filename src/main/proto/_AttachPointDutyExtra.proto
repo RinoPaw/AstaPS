@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondServerAttachPointConfig.proto";
-
-message _AttachPointDutyExtra {
-  repeated BeyondServerAttachPointConfig APNIMNCAGML = 1;
-}

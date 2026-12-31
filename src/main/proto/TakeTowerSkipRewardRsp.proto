@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25865
-message TakeTowerSkipRewardRsp {
-  bool is_bag_full = 8;
-  int32 retcode = 15;
-}

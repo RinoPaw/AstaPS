@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalUiWidgetVisibilityEditData.proto";
-
-message BeyondLocalUiWindowFrameSpecialWidgetVisibilityData {
-  BeyondLocalUiWidgetVisibilityEditData widget_visibility_edit_data = 501;
-}

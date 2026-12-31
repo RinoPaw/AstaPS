@@ -1,0 +1,74 @@
+name: Bug Report / 问题反馈
+description: Report a server bug, crash, quest/gameplay issue, or build failure / 反馈服务端 Bug、崩溃、任务或编译错误
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue! Please fill out the details below so we can reproduce and fix it quickly.
+        感谢反馈！请尽量补全以下环境与日志信息，以便快速定位问题。如果问题属于 **AstaLauncher 启动器**，请提交至 [AstaLauncher Issues](https://github.com/MeChen618/AstaLauncher/issues)。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 问题分类
+      options:
+        - Server Runtime & Startup / 服务端运行与启动
+        - Quests, Scripts & World / 任务、脚本与大世界
+        - Combat, Characters & Items / 战斗、角色与道具
+        - Shop, Gacha & Inventory / 商店、祈愿与背包
+        - Multiplayer / 多人联机
+        - Build & Packaging / 编译与打包
+        - Docker / 容器部署
+        - Other / 其他
+    validations:
+      required: true
+
+  - type: input
+    id: server_version
+    attributes:
+      label: AstaPS Version / Commit（服务端版本或提交号）
+      placeholder: e.g. latest release / commit ae73cb40
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / 运行环境
+      description: OS, Java version (`java -version`), MongoDB version, and game client (`OS 7.3.0` / `CN 7.3.0`)
+      placeholder: e.g. Windows 10 22H2, JDK 21, MongoDB 7.0.x, CN 7.3.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Steps to Reproduce / 问题描述与复现步骤
+      description: Describe what happened, what you expected, and how to reproduce it.
+      placeholder: |
+        1. Start server and log in with ...
+        2. Run command / enter quest ...
+        3. Observed behavior vs expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Error Output / 日志或报错输出
+      description: |
+        Paste relevant server logs or stack traces (redacting any private tokens/passwords).
+        For Gradle build failures, include output from `FAILURE: Build failed with an exception` through the first `error:` / `Caused by:` line (`.\gradlew.bat jar -PskipHandbook=1 --stacktrace`); `problems-report.html` alone is not enough.
+      render: text
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-submission Checklist / 提交前确认
+      options:
+        - label: I have searched existing open/closed issues to avoid duplicates / 我已搜索过现有 Issue 确认未重复
+          required: true
+        - label: This is not a security vulnerability (security issues belong in Security Advisories) / 这不是安全漏洞（安全问题请通过 Security Advisories 私密提交）
+          required: true

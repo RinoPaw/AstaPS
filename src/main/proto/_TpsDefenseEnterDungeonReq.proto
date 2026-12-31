@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 437
-message _TpsDefenseEnterDungeonReq {
-  repeated uint32 _trap_id_list = 2;
-  uint32 level_id = 12;
-}

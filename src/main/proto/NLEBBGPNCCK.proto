@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message NLEBBGPNCCK {
-  sfixed64 JNEFLCMKNFF = 14;
-  int32 BGEMFIFGHLF = 15;
-}

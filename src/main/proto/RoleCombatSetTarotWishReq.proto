@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 4668
-message RoleCombatSetTarotWishReq {
-  repeated uint32 wish_tarot_id_list = 11;
-}

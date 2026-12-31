@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _TribalReputationDonationInfo {
-  bool is_open = 12;
-  uint32 _transform_level_reward_list = 13;
-}

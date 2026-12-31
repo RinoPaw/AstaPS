@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 25615
-message AutoChessInLevelArtifactSelectRsp {
-  int32 retcode = 8;
-}

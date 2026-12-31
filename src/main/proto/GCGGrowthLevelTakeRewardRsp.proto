@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 21638
-message GCGGrowthLevelTakeRewardRsp {
-  uint32 level = 3;
-  int32 retcode = 6;
-}

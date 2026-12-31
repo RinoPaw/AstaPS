@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _CreateLocalGadgetFailInfo {
-  uint32 BKGNOBDKJAE = 15;
-}

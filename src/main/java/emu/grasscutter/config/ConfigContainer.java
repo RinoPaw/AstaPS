@@ -356,7 +356,7 @@ public class ConfigContainer {
         /* A unique key used for authentication. */
         public String dispatchKey = Utils.base64Encode(Crypto.createSessionKey(32));
 
-        public String defaultName = "Grasscutter";
+        public String defaultName = "AstaPS";
 
         /* Controls whether http requests should be logged in console or not */
         public ServerDebugMode logRequests = ServerDebugMode.NONE;
@@ -423,7 +423,7 @@ public class ConfigContainer {
         public boolean isPreventEntityError = true;
 
         public boolean watchGachaConfig = false;
-        public boolean enableShopItems = false;
+        public boolean enableShopItems = true;
 
         /** Sandbox-only: unlock all supported OpenStates on login. Disabled by default. */
         public boolean unlockAllOpenStatesOnLogin = false;
@@ -512,8 +512,8 @@ public class ConfigContainer {
          * fight, and the choice of Traveler - instead of silently making one Lumine.
          *
          * <p>Enabled by default for accounts without avatars. Existing accounts keep their chosen
-         * Traveler. Zero CmdId overrides use the current protocol IDs; setting enabled to
-         * false retains automatic Traveler creation.
+         * Traveler. Zero CmdId overrides use the current protocol IDs; setting enabled to false
+         * retains automatic Traveler creation.
          */
         public static class NewAccountIntro {
             public boolean enabled = true;
@@ -704,16 +704,16 @@ public class ConfigContainer {
 
     public static class JoinOptions {
         public int[] welcomeEmotes = {2007, 1002, 4010};
-        public String welcomeMessage = "Welcome to the Chiori test server";
+        public String welcomeMessage = "Welcome to AstaPS";
         public JoinOptions.Mail welcomeMail = new JoinOptions.Mail();
 
         public static class Mail {
-            public String title = "Welcome to LunaGC 6.6.0";
+            public String title = "Welcome to AstaPS 7.3.0";
             public String content =
                     """
-                    Hi there!\r\nWelcome to LunaGC!
+                    Hi there!\r\nWelcome to AstaPS!
                     """;
-            public String sender = "Kei-Luna and pmagixc";
+            public String sender = "AstaPS";
             public emu.grasscutter.game.mail.Mail.MailItem[] items = {};
         }
     }
@@ -724,8 +724,8 @@ public class ConfigContainer {
         public int adventureRank = 1;
         public int worldLevel = 0;
 
-        public String nickName = "LunaGC";
-        public String signature = "Welcome to LunaGC";
+        public String nickName = "AstaPS";
+        public String signature = "Welcome to AstaPS";
     }
 
     private static ConsoleAccount defaultDpsAccount() {
@@ -745,7 +745,7 @@ public class ConfigContainer {
     @NoArgsConstructor
     public static class Region {
         public String Name = "os_usa";
-        public String Title = "Grasscutter";
+        public String Title = "AstaPS";
         public String Ip = "127.0.0.1";
         public int Port = 22102;
 

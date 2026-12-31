@@ -8,7 +8,6 @@ import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.server.packet.send.PacketAvatarDieAnimationEndRsp;
-import emu.grasscutter.server.packet.send.PacketWorldPlayerDieNotify;
 
 public final class DelayedAvatarSwap implements Runnable {
     private final Scene scene;
@@ -44,9 +43,8 @@ public final class DelayedAvatarSwap implements Runnable {
                 this.scene.replaceEntity(this.dead, entityAvatar2);
             } else {
                 this.scene.removeEntity(this.dead);
-                player.sendPacket(
-                        new PacketWorldPlayerDieNotify(
-                                this.dead.getKilledType(), this.dead.getKilledBy()));
+                TeamManager.sendPlayerDieNotify(
+                        this.scene, player, this.dead.getKilledType(), this.dead.getKilledBy());
             }
             try {
                 player.sendPacket(new PacketAvatarDieAnimationEndRsp((long) this.dead.getId(), 0));

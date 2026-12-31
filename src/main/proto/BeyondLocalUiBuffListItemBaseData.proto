@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalUiBuffListItemBaseData {
-  string name = 501;
-  uint32 style_id = 502;
-  bool JCAHMHDPHGD = 503;
-}

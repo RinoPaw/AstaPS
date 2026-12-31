@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8722
-message VennessaEventUndercoverVoteRsp {
-  int32 retcode = 12;
-}

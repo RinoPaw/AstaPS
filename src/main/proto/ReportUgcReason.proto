@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum ReportUgcReason {
-  ReportUgcReason_REPORT_UGC_REASON_NONE = 0;
-  ReportUgcReason_REPORT_UGC_REASON_INVALID_NICKNAME = 1;
-  ReportUgcReason_REPORT_UGC_REASON_INVALID_BEATMAP = 2;
-}

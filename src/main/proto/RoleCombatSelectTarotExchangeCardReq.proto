@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23438
-message RoleCombatSelectTarotExchangeCardReq {
-  uint32 tarot_card_id = 13;
-}

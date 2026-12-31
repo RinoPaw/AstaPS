@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message GravenInnocencePhotoFinishRsp {
-  uint32 object_id = 1;
-}

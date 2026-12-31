@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26236
-message GetSignInRewardReq {
-  uint32 reward_day = 7;
-  uint32 schedule_id = 14;
-}

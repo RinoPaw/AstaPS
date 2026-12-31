@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 23356
-message FishCastRodRsp {
-  int32 retcode = 8;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _AnecdoteConflictQuest {
-  repeated uint32 KEDLFPCHBHA = 5;
-  uint32 quest_id = 7;
-  repeated uint32 CFNNADGDOHH = 15;
-}

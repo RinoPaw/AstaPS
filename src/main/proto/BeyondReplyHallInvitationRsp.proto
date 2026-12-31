@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 22586
-message BeyondReplyHallInvitationRsp {
-  int32 retcode = 7;
-}

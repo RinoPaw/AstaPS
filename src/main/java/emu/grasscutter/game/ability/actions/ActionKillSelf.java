@@ -4,11 +4,16 @@ import com.google.protobuf.ByteString;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
+import emu.grasscutter.game.ability.AbilityTargetSelector;
 import emu.grasscutter.game.entity.EntityAvatar;
+import emu.grasscutter.game.entity.EntityClientGadget;
+import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.entity.EntityBaseGadget;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import java.util.Arrays;
+import java.util.HashMap;
+import java.util.HashSet;
 
 @AbilityAction(AbilityModifierAction.Type.KillSelf)
 public final class ActionKillSelf extends AbilityActionHandler {
@@ -23,6 +28,48 @@ public final class ActionKillSelf extends AbilityActionHandler {
             return false;
         }
 
+        if (action.otherTargets == null) return apply(action, target);
+
+        // Explicit selection must never fall back to killing the caster. Limit destructive
+        // actions to directly owned children, even if the general selector finds player peers.
+        var selector = action.otherTargets;
+        if (!"SelectTargetsByChildren".equals(selector.get("$type"))
+                || !(selector.get("configID") instanceof Number id)
+                || id.intValue() <= 0 || id.doubleValue() != id.intValue()) return false;
+        var owner = ability != null ? ability.getOwner() : target;
+        if (owner == null || owner.getScene() == null) return false;
+        // Client invokes may already name the resolved child. Never use an unrelated
+        // target as an alternative root or expand a single child to all its siblings.
+        if (target != owner) {
+            return isLiveChild(owner, target, id.intValue()) && apply(action, target);
+        }
+
+        // The general selector can include stale children or other gadgets of the same
+        // player. Apply the limit only after validating the actual destructive targets.
+        var query = new HashMap<>(selector);
+        int limit = query.remove("topLimit") instanceof Number n ? n.intValue() : 0;
+        var children = AbilityTargetSelector.select(query, ability, owner);
+        if (children == null) return false;
+        var selected = new HashSet<Integer>();
+        for (var child : children) {
+            if (!isLiveChild(owner, child, id.intValue()) || !selected.add(child.getId())) continue;
+            apply(action, child);
+            if (limit > 0 && selected.size() >= limit) break;
+        }
+        return true;
+    }
+
+    private boolean isLiveChild(GameEntity owner, GameEntity child, int configId) {
+        if (child == owner || !child.isAlive() || child.getEntityTypeId() != configId
+                || child.getScene() != owner.getScene()
+                || owner.getScene().getEntities().get(child.getId()) != child) return false;
+        return (child instanceof EntityGadget gadget && gadget.getOwner() == owner)
+                || (child instanceof EntityClientGadget client
+                        && (client.getOwnerEntityId() == owner.getId()
+                                || client.getOriginalOwnerEntityId() == owner.getId()));
+    }
+
+    private boolean apply(AbilityModifierAction action, GameEntity target) {
         if (target instanceof EntityAvatar) {
             return true;
         }

@@ -23,8 +23,8 @@ import java.util.List;
 public final class ForcedQuests {
     private ForcedQuests() {}
 
-    /** Sent in batches - one notify carrying four thousand quests is a needlessly large packet. */
-    private static final int BATCH = 512;
+    /** Sent in batches - keep each notify compact even when child quests are populated. */
+    private static final int BATCH = 128;
 
     private static List<Integer> allMainQuests;
 
@@ -71,6 +71,9 @@ public final class ForcedQuests {
         forced.addAll(questIds);
         player.save();
         notify(player, questIds);
+        if (player.getProgressManager() != null) {
+            player.getProgressManager().tryUnlockOpenStates(true);
+        }
         return forced.size() - before;
     }
 

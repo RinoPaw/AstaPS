@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum RegionEvent {
-  RegionEvent_NONE = 0;
-  RegionEvent_ENTER = 1;
-  RegionEvent_LEAVE = 2;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29418
-message _WeaponAwakenPointReq {
-  uint64 target_weapon_guid = 11;
-  uint32 _awaken_point_id = 14;
-}

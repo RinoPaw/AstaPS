@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum CustomDungeonState {
-  CustomDungeonState_EDIT = 0;
-  CustomDungeonState_SELF_PASS = 1;
-  CustomDungeonState_PUBLISHED = 2;
-}

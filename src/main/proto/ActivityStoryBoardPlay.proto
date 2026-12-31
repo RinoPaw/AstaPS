@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum ActivityStoryBoardPlay {
-  ActivityStoryBoardPlay_ACTIVITY_STORY_BOARD_PLAY_NONE = 0;
-  ActivityStoryBoardPlay_ACTIVITY_STORY_BOARD_PLAY_CLOSE = 1;
-  ActivityStoryBoardPlay_ACTIVITY_STORY_BOARD_PLAY_OPEN = 2;
-}

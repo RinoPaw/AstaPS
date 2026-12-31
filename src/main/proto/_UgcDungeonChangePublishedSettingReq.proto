@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1966
-message _UgcDungeonChangePublishedSettingReq {
-  bool _is_allow_import = 2;
-  uint64 guid = 10;
-}

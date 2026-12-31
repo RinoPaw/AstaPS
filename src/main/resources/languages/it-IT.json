@@ -279,7 +279,23 @@
         "exists": "Missione esistente",
         "not_exists": "Missione non esistente."
       },
-      "enabled": "Questing abilitato."
+      "enabled": "Questing abilitato.",
+      "skip": {
+        "clock_blocked": "🇺🇸No valid game-time window is available for this step.",
+        "talk_blocked": "🇺🇸Server dialogue cancellation: talk %s was not skipped.",
+        "dungeon_blocked": "🇺🇸Dungeon %s could not settle in the target player’s own run. The quest was not force-completed.",
+        "execution_failed": "🇺🇸Quest skip could not complete. Check the server log.",
+        "busy": "🇺🇸Another skip is running for this player.",
+        "pending": "🇺🇸Quest events are still pending. Check quest progress before skipping again.",
+        "none": "🇺🇸No quest step in progress to skip.",
+        "ambiguous": "🇺🇸Several quests are in progress. Pick one with /quest skip <mainQuestId> [steps|all]:\n%s",
+        "not_running": "🇺🇸Quest %s has no step in progress.",
+        "invalid_steps": "🇺🇸Invalid step count. Use a positive number or 'all'.",
+        "skipped": "🇺🇸Skipped quest %s: finished step(s) %s.",
+        "skipped_next": "🇺🇸Skipped quest %s (%s step(s): %s). Now on: %s.",
+        "skipped_finished": "🇺🇸Skipped quest %s (%s step(s): %s). Main quest finished.",
+        "skipped_blocked": "🇺🇸Skipped quest %s (%s step(s): %s). Next step prerequisites are not met yet."
+      }
     },
     "group": {
       "invalid_groupid": "group ID non valido.",

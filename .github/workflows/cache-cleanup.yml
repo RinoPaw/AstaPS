@@ -1,0 +1,60 @@
+name: Clean Actions caches
+
+on:
+  schedule:
+    # Daily at 04:00 Beijing time.
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - feat/update-prep
+    paths:
+      - .github/workflows/cache-cleanup.yml
+
+concurrency:
+  group: actions-cache-cleanup
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Keep the most recently used cache
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const caches = await github.paginate(github.rest.actions.getActionsCacheList, {
+              owner, repo, per_page: 100,
+              sort: 'last_accessed_at', direction: 'desc'
+            });
+            caches.sort((a, b) =>
+              (b.last_accessed_at || b.created_at).localeCompare(a.last_accessed_at || a.created_at)
+              || b.id - a.id
+            );
+            const [keep, ...obsolete] = caches;
+            if (!keep) {
+              core.info('No Actions caches to clean.');
+              return;
+            }
+            core.info(`Keeping cache ${keep.id} (${keep.key}) last used ${keep.last_accessed_at}`);
+            let deleted = 0;
+            for (const cache of obsolete) {
+              try {
+                await github.rest.actions.deleteActionsCacheById({ owner, repo, cache_id: cache.id });
+                core.info(`Deleted cache ${cache.id} (${cache.key})`);
+                deleted++;
+              } catch (error) {
+                if (error.status !== 404) throw error;
+                core.info(`Cache ${cache.id} was already removed.`);
+              }
+            }
+            await core.summary
+              .addHeading('Actions cache cleanup')
+              .addRaw(`Kept the most recently used cache ${keep.id}. Deleted ${deleted} older caches.`)
+              .write();

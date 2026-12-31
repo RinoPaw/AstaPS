@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum LEAFALOFAGG {
-  LEAFALOFAGG_NONE = 0;
-  LEAFALOFAGG_CUSTOM_MAP = 1;
-  LEAFALOFAGG_ASYNC_MSG_TEMPLATE = 2;
-}

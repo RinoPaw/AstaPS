@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_FilmfestBallGameAction.proto";
-
-message _FilmfestBallGameSyncAction {
-  _FilmfestBallGameAction action = 9;
-}

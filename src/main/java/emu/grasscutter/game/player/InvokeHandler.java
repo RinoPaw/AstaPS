@@ -37,32 +37,33 @@ public class InvokeHandler<T> {
         }
 
         try {
-            if (entryListForwardAll.size() > 0) {
+            if (!entryListForwardAll.isEmpty()) {
                 BasePacket packet =
                         packetClass
                                 .getDeclaredConstructor(List.class)
                                 .newInstance(this.entryListForwardAll);
                 player.getScene().broadcastPacket(packet);
-                this.entryListForwardAll.clear();
             }
-            if (entryListForwardAllExceptCur.size() > 0) {
+            if (!entryListForwardAllExceptCur.isEmpty() && player.getScene().getPlayerCount() > 1) {
                 BasePacket packet =
                         packetClass
                                 .getDeclaredConstructor(List.class)
                                 .newInstance(this.entryListForwardAllExceptCur);
                 player.getScene().broadcastPacketToOthers(player, packet);
-                this.entryListForwardAllExceptCur.clear();
             }
-            if (entryListForwardHost.size() > 0) {
+            if (!entryListForwardHost.isEmpty() && player.getWorld().getHost() != null) {
                 BasePacket packet =
                         packetClass
                                 .getDeclaredConstructor(List.class)
                                 .newInstance(this.entryListForwardHost);
                 player.getWorld().getHost().sendPacket(packet);
-                this.entryListForwardHost.clear();
             }
         } catch (Exception e) {
             e.printStackTrace();
+        } finally {
+            this.entryListForwardAll.clear();
+            this.entryListForwardAllExceptCur.clear();
+            this.entryListForwardHost.clear();
         }
     }
 }

@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _TagComp {
-  repeated int32 DMGDKFJLBLI = 1;
-}

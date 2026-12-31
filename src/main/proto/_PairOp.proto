@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _PairOp {
-  uint32 KBPJHGKOIGH = 4;
-  uint32 BOMGGAEAAAI = 12;
-  int32 FLHPFEPCKEN = 14;
-}

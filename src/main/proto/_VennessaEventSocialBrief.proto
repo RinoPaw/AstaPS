@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _VennessaEventSocialBrief {
-  uint32 total_assist_damage = 8;
-  uint32 undercover_rank_points = 11;
-}

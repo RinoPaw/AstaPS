@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message OptionSelectorUnknownItem {
-  bool LPNKPPEKCFL = 502;
-  uint32 NCJIJOPKENP = 503;
-  uint32 EBHNPACDJHO = 504;
-}

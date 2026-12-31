@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29001
-message _TakeTribalReputationParentQuestReq {
-  repeated uint32 parent_quest_list = 3;
-  uint32 _tribal_reputation_id = 10;
-}

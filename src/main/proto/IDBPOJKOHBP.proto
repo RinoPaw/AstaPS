@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message IDBPOJKOHBP {
-  int32 ADBNDDEDFLM = 1;
-  string custom_value_key = 2;
-  int32 property_type = 3;
-}

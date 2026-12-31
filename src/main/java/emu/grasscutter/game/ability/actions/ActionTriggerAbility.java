@@ -27,6 +27,10 @@ public final class ActionTriggerAbility extends AbilityActionHandler {
             return false;
         }
 
+        if (OdettePartner.handles(action.abilityName)) {
+            return OdettePartner.trigger(ability, action, target);
+        }
+
         var world = player.getWorld();
         if (world == null || world.getHost() == null) return false;
         AbilityManager manager = world.getHost().getAbilityManager();

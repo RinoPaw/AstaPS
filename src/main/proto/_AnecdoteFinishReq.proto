@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 29134
-message _AnecdoteFinishReq {
-  uint32 _anecdote_id = 5;
-}

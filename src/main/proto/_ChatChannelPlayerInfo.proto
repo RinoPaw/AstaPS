@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _ChatChannelPlayerInfo {
-  repeated uint32 uid_list = 4;
-  uint32 channel_id = 9;
-}

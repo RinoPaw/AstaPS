@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalConfigPrefabInstanceData.proto";
-
-message _ConfigPrefabInstance {
-  BeyondLocalConfigPrefabInstanceData data = 1;
-}

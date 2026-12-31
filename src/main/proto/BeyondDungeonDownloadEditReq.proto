@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8878
-message BeyondDungeonDownloadEditReq {
-  uint64 guid = 11;
-  bool IJBHNPMHLLA = 12;
-}

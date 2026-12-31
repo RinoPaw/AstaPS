@@ -14,22 +14,42 @@ import java.util.*;
 
 public class PacketGetShopRsp extends BasePacket {
     public PacketGetShopRsp(Player player, int shopType) {
+        this(player, Grasscutter.getGameServer().getShopSystem(), shopType);
+    }
+
+    public PacketGetShopRsp(Player player, ShopSystem manager, int shopType) {
         super(PacketOpcodes.GetShopRsp);
 
+        Shop shop = buildShop(player, manager, shopType);
+        player.save();
+        this.setData(
+                GetShopRspOuterClass.GetShopRsp.newBuilder()
+                        .setShopType(shopType)
+                        .setShop(shop)
+                        .build());
+    }
+
+    public static Shop buildShop(Player player, ShopSystem manager, int shopType) {
         Shop.Builder shop =
                 Shop.newBuilder()
                         .setShopType(shopType)
                         .setCityId(1) // mock
                         .setCityReputationLevel(10); // mock
 
-        ShopSystem manager = Grasscutter.getGameServer().getShopSystem();
-        if (manager.getShopData().get(shopType) != null) {
+        if (manager != null && manager.getShopData().get(shopType) != null) {
             List<ShopInfo> list = manager.getShopData().get(shopType);
             List<ShopGoods> goodsList = new ArrayList<>();
             int shopNextRefreshTime = 0;
             int currentTs = Utils.getCurrentSeconds();
 
             for (ShopInfo info : list) {
+                if (info == null
+                        || info.getGoodsItem() == null
+                        || info.getGoodsItem().getId() <= 0
+                        || info.getGoodsItem().getCount() <= 0) {
+                    continue;
+                }
+
                 boolean refreshes = info.getShopRefreshType() != ShopInfo.ShopRefreshType.NONE;
                 int nextRefreshTime = ShopSystem.getShopNextRefreshTime(info);
                 // Only invent a countdown for goods that actually refresh.
@@ -93,8 +113,7 @@ public class PacketGetShopRsp extends BasePacket {
             }
         }
 
-        player.save();
-        this.setData(GetShopRspOuterClass.GetShopRsp.newBuilder().setShop(shop).build());
+        return shop.build();
     }
 
     /** Returns buyLimit when the player already owns this costume item; otherwise 0. */

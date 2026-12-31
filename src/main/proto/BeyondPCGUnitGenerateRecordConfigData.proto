@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondAssetGuid.proto";
-
-message BeyondPCGUnitGenerateRecordConfigData {
-  BeyondAssetGuid GOILBIMAEEC = 1;
-}

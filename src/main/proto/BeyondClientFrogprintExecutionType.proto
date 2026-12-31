@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondClientFrogprintExecutionType {
-  BeyondClientFrogprintExecutionType_DEFAULT = 0;
-  BeyondClientFrogprintExecutionType_MUTI_THREAD = 1;
-}

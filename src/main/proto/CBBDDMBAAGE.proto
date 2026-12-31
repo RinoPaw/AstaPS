@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum CBBDDMBAAGE {
-  CBBDDMBAAGE_NONE = 0;
-  CBBDDMBAAGE_VALUE_STRUCTURE = 1;
-}

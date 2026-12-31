@@ -161,14 +161,22 @@ public class PlayerCodex {
     @Deprecated // Maybe remove this if we ever stop caring about older dbs
     private void fixReliquaries() {
         // Migrate older database entries which were using non-canonical forms of itemIds
-        val newReliquaries = new HashSet<Integer>();
-        this.unlockedReliquary.forEach(i -> newReliquaries.add((i / 10) * 10));
-        this.unlockedReliquary = newReliquaries;
-
-        GameData.getCodexReliquaryArrayList().stream()
-                .filter(x -> !this.getUnlockedReliquarySuitCodex().contains(x.getId()))
-                .filter(x -> this.getUnlockedReliquary().containsAll(x.getIds()))
-                .forEach(x -> this.getUnlockedReliquarySuitCodex().add(x.getId()));
-        this.player.save();
+        if (unlockedReliquary == null) unlockedReliquary = new HashSet<>();
+        if (unlockedReliquarySuitCodex == null) unlockedReliquarySuitCodex = new HashSet<>();
+        var normalized = new HashSet<Integer>();
+        for (Integer id : unlockedReliquary) {
+            if (id != null) normalized.add((id / 10) * 10);
+        }
+        boolean changed = !normalized.equals(unlockedReliquary);
+        if (changed) unlockedReliquary = normalized;
+        for (var suit : GameData.getCodexReliquaryArrayList()) {
+            if (!unlockedReliquarySuitCodex.contains(suit.getId())
+                    && unlockedReliquary.containsAll(suit.getIds())) {
+                unlockedReliquarySuitCodex.add(suit.getId());
+                changed = true;
+            }
+        }
+        // Decoding an unchanged document (including offline lookups) must not enqueue a write.
+        if (changed) player.save();
     }
 }

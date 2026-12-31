@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _TribalReputationExploreInfo {
-  repeated uint32 taken_explore_reward_list = 4;
-  uint32 explore_percent = 6;
-  bool is_open = 12;
-}

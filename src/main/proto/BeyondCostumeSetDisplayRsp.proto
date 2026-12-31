@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27780
-message BeyondCostumeSetDisplayRsp {
-  int32 retcode = 12;
-}

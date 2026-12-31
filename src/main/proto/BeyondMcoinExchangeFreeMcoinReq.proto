@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 6273
-message BeyondMcoinExchangeFreeMcoinReq {
-  uint32 free_mcoin = 7;
-}

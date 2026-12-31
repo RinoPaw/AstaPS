@@ -35,6 +35,10 @@ docker compose up --build
 
 The server's working files, including `config.json`, are stored in `docker_volumes/astaps-run/`. The `resources/` (read-only) and writable `data/` directories are mounted from the checkout. Protocol definitions and generated files remain in the repository.
 
+On first start, `astaps-run` uses `ASTAPS_DEFAULT_MONGO_HOST` from Compose to generate both MongoDB addresses as `mongodb://mongodb-run:27017`. Changing the published host port does not change this internal address.
+
+If an earlier start generated `mongodb://localhost:27017` and you use the bundled MongoDB, stop `astaps-run` and edit `docker_volumes/astaps-run/config.json`. Change the loopback values in `databaseInfo.server.connectionUri` and `databaseInfo.game.connectionUri` to `mongodb://mongodb-run:27017`, then start `astaps-run` again. Keep any custom database addresses. Existing files are not updated automatically.
+
 To start the run deployment without rebuilding:
 
 ```sh

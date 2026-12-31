@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 20631
-message RoguelikeRefreshCardCostUpdateNotify {
-  uint32 item_id = 11;
-}

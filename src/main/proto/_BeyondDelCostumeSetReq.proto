@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 8170
-message _BeyondDelCostumeSetReq {
-  uint32 _costume_set_index = 6;
-  uint64 avatar_guid = 8;
-}

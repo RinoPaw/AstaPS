@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "HomeSeekFurnitureOneRecord.proto";
-
-message HomeSeekFurnitureAllRecord {
-  repeated HomeSeekFurnitureOneRecord record_list = 1;
-}

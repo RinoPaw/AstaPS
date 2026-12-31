@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _GCGMsgDiscoverRefresh {
-  uint32 controller_id = 4;
-  repeated uint32 guid_list = 11;
-  uint32 DECAHHHKBKE = 15;
-}

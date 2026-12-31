@@ -5,6 +5,7 @@ import static emu.grasscutter.utils.lang.Language.translate;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerDebugMode;
+import emu.grasscutter.server.http.handlers.LogHandler;
 import emu.grasscutter.utils.Utils;
 import io.javalin.http.*;
 import java.util.*;
@@ -50,6 +51,13 @@ public final class HttpJsonResponse implements Handler {
                                             ? "(MISSING)"
                                             : ""));
         }
-        ctx.result(response);
+        // Drain any unread request body on write methods so Jetty 12 keeps HTTP/1.1 connections
+        // reusable instead of forcing Connection: close / TCP RSTs during upload bursts.
+        if (ctx.method() == HandlerType.POST
+                || ctx.method() == HandlerType.PUT
+                || ctx.method() == HandlerType.PATCH) {
+            LogHandler.drainRequestBody(ctx);
+        }
+        ctx.contentType(ContentType.APPLICATION_JSON).result(response);
     }
 }

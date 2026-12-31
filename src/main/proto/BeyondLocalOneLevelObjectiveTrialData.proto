@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message BeyondLocalOneLevelObjectiveTrialData {
-  uint32 JEDKLICKBCC = 1;
-  uint32 progress = 2;
-  int32 status = 3;
-}

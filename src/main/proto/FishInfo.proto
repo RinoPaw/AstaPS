@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message FishInfo {
-  uint32 OLLILKBDJFN = 1;
-  uint32 BDIABFBDDKO = 2;
-}

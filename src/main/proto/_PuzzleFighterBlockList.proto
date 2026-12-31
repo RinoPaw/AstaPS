@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "_PuzzleFighterBlock.proto";
-
-message _PuzzleFighterBlockList {
-  repeated _PuzzleFighterBlock block_list = 2;
-}

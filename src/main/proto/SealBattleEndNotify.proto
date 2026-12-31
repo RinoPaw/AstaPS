@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 21226
-message SealBattleEndNotify {
-  uint32 seal_entity_id = 3;
-  bool is_win = 12;
-}

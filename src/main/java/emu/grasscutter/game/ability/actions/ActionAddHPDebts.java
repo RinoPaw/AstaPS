@@ -16,7 +16,7 @@ import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import it.unimi.dsi.fastutil.objects.Object2FloatOpenHashMap;
 
 /**
- * ys7.0 AddHPDebts logic adapted to Chiori: JSON {@code value}/{@code ratio} share one field
+ * ys7.0 AddHPDebts logic adapted to AstaPS: JSON {@code value}/{@code ratio} share one field
  * ({@link AbilityModifier.AbilityModifierAction#ratio}). Stack ops like {@code [FIGHT_PROP_MAX_HP,
  * Burst_Cast_BoL_Ratio, MUL]} need fight props in the lookup map.
  */

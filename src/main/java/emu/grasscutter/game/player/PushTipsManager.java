@@ -305,7 +305,12 @@ public final class PushTipsManager {
         synchronized (this.codex()) {
             var state = this.codex().getPushTipsState();
             known = state.containsKey(tipId);
-            if (known) state.put(tipId, STATE_FINISH);
+            if (known) {
+                state.put(tipId, STATE_FINISH);
+                // The full codex snapshot reads the codex ID, not the push tip ID.
+                int codexId = this.recordedCodexId(this.catalog.tip(tipId));
+                if (codexId > 0) this.codex().getViewedPushTipsCodex().add(codexId);
+            }
         }
         if (!known) {
             Grasscutter.getLogger()

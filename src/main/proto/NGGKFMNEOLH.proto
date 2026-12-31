@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message NGGKFMNEOLH {
-  uint32 save_time = 1;
-  bytes JODICJJNHIM = 2;
-}

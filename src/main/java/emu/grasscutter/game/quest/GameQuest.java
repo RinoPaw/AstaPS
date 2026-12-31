@@ -31,6 +31,7 @@ public class GameQuest {
     @Getter private int mainQuestId;
     @Getter @Setter public QuestState state;
 
+    @Transient @Getter private volatile long activationSerial;
     @Getter @Setter private int startTime;
     @Getter @Setter private int acceptTime;
     @Getter @Setter private int finishTime;
@@ -39,6 +40,8 @@ public class GameQuest {
 
     @Getter private int[] finishProgressList;
     @Getter private int[] failProgressList;
+    // Optional on older saves. The progress arrays must remain binary for LogicType.
+    private Map<String, Integer> gadgetInteractions;
     @Transient @Getter private Map<String, TriggerExcelConfigData> triggerData;
     @Getter private Map<String, Boolean> triggers;
     private transient Bindings bindings;
@@ -61,6 +64,8 @@ public class GameQuest {
 
     public void start() {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getBeginExec())) return;
+        boolean firstStart = state == QuestState.QUEST_STATE_UNSTARTED;
+        if (firstStart) activationSerial++;
         this.acceptTime = Utils.getCurrentSeconds();
         this.startTime = this.acceptTime;
         var world = getOwner() == null ? null : getOwner().getWorld();
@@ -101,7 +106,7 @@ public class GameQuest {
             }
         }
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         if (ChapterData.getBeginQuestChapterMap().containsKey(subQuestId)) {
             this.getOwner()
@@ -117,10 +122,12 @@ public class GameQuest {
         this.triggerStateEvents();
 
         this.executeActions(this.questData.getBeginExec());
+        if (firstStart) emu.grasscutter.scripts.ReviewedQuestEvent.onStart(this);
         this.getOwner().getQuestManager().checkQuestAlreadyFulfilled(this);
         MondstadtStoryQuestSupport.enableDungeonEntry(this);
         AmberFlightExamSupport.ensure(this);
         RazorWolfQuestSupport.ensure(this);
+        WorldQuestGroups.onStart(this);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
 
@@ -168,6 +175,12 @@ public class GameQuest {
 
         // An older save may have a different number of condition slots.
         // Positional flags cannot be safely mapped when the 7.1 definition changed.
+        if (gadgetInteractions != null) {
+            if (finishProgressList == null || finishProgressList.length != config.getFinishCond().size())
+                gadgetInteractions.keySet().removeIf(key -> key.startsWith("finish:"));
+            if (failProgressList == null || failProgressList.length != config.getFailCond().size())
+                gadgetInteractions.keySet().removeIf(key -> key.startsWith("fail:"));
+        }
         this.finishProgressList =
                 reconcileProgress(this.finishProgressList, config.getFinishCond().size());
         this.failProgressList =
@@ -187,7 +200,18 @@ public class GameQuest {
         failProgressList[index] = value;
     }
 
+    boolean recordGadgetInteraction(int[] progress, int slot, QuestData.QuestContentCondition condition) {
+        if (gadgetInteractions == null) gadgetInteractions = new HashMap<>();
+        String key = (progress == failProgressList ? "fail:" : "finish:")
+                + slot + ":" + condition.getParam()[0] + ":" + condition.getCount();
+        int count = gadgetInteractions.merge(key, 1, Integer::sum);
+        if (count < condition.getCount()) return false;
+        gadgetInteractions.remove(key);
+        return true;
+    }
+
     public boolean clearProgress(boolean notifyDelete) {
+        gadgetInteractions = null;
         LiyueRescuePlotRecovery.clearReportForRollback(this);
         if (getMainQuestId() == 1008 && getSubQuestId() == 100808)
             getMainQuest().setLiyueAmberSuite(0);
@@ -243,29 +267,63 @@ public class GameQuest {
         }
     }
 
+    public boolean isRetiredWithParent() {
+        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null && mainQuest.isFinished();
+    }
+
     public void finish() {
-        // Call PlayerCompleteQuestEvent.
-        var event = new PlayerCompleteQuestEvent(this.getOwner(), this);
-        if (!event.call()) return;
+        finish(null, null);
+    }
 
-        // Check if the quest has been finished.
+    /** Run skip effects only for the invocation that actually wins the completion guards. */
+    public boolean finishForSkip(Runnable preflight, Runnable acceptedEffects) {
+        return finish(Objects.requireNonNull(preflight), Objects.requireNonNull(acceptedEffects));
+    }
+
+    // A progress event raised by this skip cannot complete/pay the same child twice.
+    private transient boolean finishing;
+
+    private boolean finish(Runnable preflight, Runnable acceptedEffects) {
         synchronized (this) {
-            if (this.state == QuestState.QUEST_STATE_FINISHED) {
-                Grasscutter.getLogger()
-                        .debug("Quest {} was already finished.", this.getSubQuestId());
-                return;
-            }
-
-            if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFinishExec()))
-                return;
-
-            this.state = QuestState.QUEST_STATE_FINISHED;
+            if (finishing || state == QuestState.QUEST_STATE_FINISHED
+                    || (acceptedEffects != null && !maySkip())) return false;
+            finishing = true;
         }
+        try {
+            if (!allowCompletion()) return false;
+            if (preflight != null) preflight.run();
+            if (acceptedEffects != null && !maySkip()) return false;
+            if (acceptedEffects != null && !getMainQuest().canPrepareRewardIndexActions(questData.getFinishExec())) return false;
+            // Publish completion only after required server-side actions actually succeeded.
+            if (acceptedEffects != null) acceptedEffects.run();
+            synchronized (this) {
+                if (acceptedEffects != null && !maySkip()) return false;
+                if (!getMainQuest().prepareRewardIndexActions(questData.getFinishExec())) return false;
+                state = QuestState.QUEST_STATE_FINISHED;
+            }
+            completeAcceptedQuest();
+            return true;
+        } finally {
+            synchronized (this) { finishing = false; }
+        }
+    }
+
+    private boolean maySkip() {
+        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null && !mainQuest.isFinished();
+    }
+
+    boolean allowCompletion() {
+        return new PlayerCompleteQuestEvent(this.getOwner(), this).call();
+    }
+
+    private void completeAcceptedQuest() {
         this.finishTime = Utils.getCurrentSeconds();
         AmberFlightExamSupport.stopWithQuest(this);
         RazorWolfQuestSupport.onQuestFinished(this);
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         if (this.getQuestData().isFinishParent()) {
             // This quest finishes the questline - the main quest will also save the quest to db, so
@@ -275,6 +333,7 @@ public class GameQuest {
         }
 
         this.executeActions(this.questData.getFinishExec());
+        emu.grasscutter.scripts.ReviewedQuestEvent.onFinish(this);
         // Some subQuests have conditions that subQuests are finished (even from different
         // MainQuests)
         this.getOwner()
@@ -337,12 +396,16 @@ public class GameQuest {
 
     // TODO
     public void fail() {
-        if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFailExec())) return;
-        this.state = QuestState.QUEST_STATE_FAILED;
-        this.finishTime = Utils.getCurrentSeconds();
+        synchronized (this) {
+            if (finishing || state == QuestState.QUEST_STATE_FINISHED
+                    || state == QuestState.QUEST_STATE_FAILED) return;
+            if (!getMainQuest().prepareRewardIndexActions(questData.getFailExec())) return;
+            state = QuestState.QUEST_STATE_FAILED;
+            finishTime = Utils.getCurrentSeconds();
+        }
         AmberFlightExamSupport.stopWithQuest(this);
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         // Some subQuests have conditions that subQuests fail (even from different MainQuests)
         this.triggerStateEvents();
@@ -391,6 +454,16 @@ public class GameQuest {
                     return new IntIntImmutablePair(params[0], params[1]);
                 })
                 .toList();
+    }
+
+    private void notifyQuestListUpdate() {
+        var owner = this.getOwner();
+        var questManager = owner.getQuestManager();
+        if (questManager != null) {
+            questManager.sendQuestUpdate(this);
+        } else {
+            owner.sendPacket(new PacketQuestListUpdateNotify(this));
+        }
     }
 
     public void save() {

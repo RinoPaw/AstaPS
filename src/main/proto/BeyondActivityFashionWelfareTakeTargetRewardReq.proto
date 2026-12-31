@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 34903
-message BeyondActivityFashionWelfareTakeTargetRewardReq {
-  uint32 EKBKOCDJHBC = 3;
-  uint32 activity_id = 11;
-}

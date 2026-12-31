@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 26374
-message LeyLineChallengeSetFavoriteReliquaryReq {
-  repeated uint32 reliquary_id_list = 11;
-}

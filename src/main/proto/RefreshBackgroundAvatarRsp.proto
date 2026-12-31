@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 3953
-message RefreshBackgroundAvatarRsp {
-  int32 retcode = 3;
-  map<uint64, uint32> hp_full_time_map = 12;
-}

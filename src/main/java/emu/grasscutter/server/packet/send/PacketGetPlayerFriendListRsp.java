@@ -19,7 +19,7 @@ public class PacketGetPlayerFriendListRsp extends BasePacket {
         super(PacketOpcodes.GetPlayerFriendListRsp);
 
         GetPlayerFriendListRsp.Builder proto = GetPlayerFriendListRsp.newBuilder();
-        // Both are added, neither replaces the other: Chiori and DPS.
+        // Both are added, neither replaces the other: AstaPS and DPS.
         proto.addFriendList(
                 buildBotFriend(GameConstants.SERVER_CONSOLE_UID, GAME_INFO.serverAccount));
         proto.addFriendList(buildBotFriend(GameConstants.SERVER_DPS_UID, resolveDpsAccount()));

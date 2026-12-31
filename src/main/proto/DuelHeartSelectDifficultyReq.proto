@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 24928
-message DuelHeartSelectDifficultyReq {
-  uint32 difficulty = 10;
-}

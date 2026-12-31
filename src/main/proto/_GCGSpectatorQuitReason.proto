@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum _GCGSpectatorQuitReason {
-  _GCGSpectatorQuitReason_NONE = 0;
-  _GCGSpectatorQuitReason_BY_KICK = 1;
-  _GCGSpectatorQuitReason_QUIT = 2;
-}

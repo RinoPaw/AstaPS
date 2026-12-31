@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 925
-message BeyondEnterHallByPlayerReq {
-  uint32 target_uid = 2;
-  uint64 ADJABMDDEAF = 7;
-}

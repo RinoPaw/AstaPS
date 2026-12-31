@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-enum BeyondLevelSettleQuickLike {
-  BeyondLevelSettleQuickLike_BEYOND_LEVEL_SETTLE_QUICK_LIKE_NONE = 0;
-  BeyondLevelSettleQuickLike_BEYOND_LEVEL_SETTLE_QUICK_LIKE_ALL = 1;
-  BeyondLevelSettleQuickLike_BEYOND_LEVEL_SETTLE_QUICK_LIKE_SAME_CAMP = 2;
-}

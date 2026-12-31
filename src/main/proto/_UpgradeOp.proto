@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _UpgradeOp {
-  bool _is_add_mod = 8;
-  uint32 entity_id = 11;
-  repeated uint32 _tower_mod_id_list = 13;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _QuestEventsGiving {
-  uint32 _quest_events_giving_id = 4;
-  repeated uint32 HDOKAEBFFDA = 6;
-  bool HCHABGGGDLC = 8;
-}

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 7643
-message TowerFinishLevelSettleReq {
-  bool _is_restart_floor = 8;
-  bool OAEPGPJIMNF = 13;
-}

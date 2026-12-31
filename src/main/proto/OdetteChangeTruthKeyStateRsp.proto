@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 20736
-message OdetteChangeTruthKeyStateRsp {
-  int32 retcode = 3;
-  bool is_open = 4;
-}

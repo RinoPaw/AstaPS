@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "BeyondLocalAsyncMsgTemplateData.proto";
-
-message BeyondLocalArchiveAsyncMsgCollection {
-  repeated BeyondLocalAsyncMsgTemplateData template_list = 1;
-}

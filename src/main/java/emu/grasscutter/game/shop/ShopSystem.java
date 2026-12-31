@@ -54,10 +54,22 @@ public class ShopSystem extends BaseGameSystem {
         getShopData().clear();
         try {
             List<ShopTable> banners = DataLoader.loadList("Shop.json", ShopTable.class);
-            if (banners.size() > 0) {
+            if (banners != null && !banners.isEmpty()) {
                 for (ShopTable shopTable : banners) {
-                    shopTable.getItems().forEach(ShopInfo::removeVirtualCosts);
-                    getShopData().put(shopTable.getShopId(), shopTable.getItems());
+                    if (shopTable == null || shopTable.getItems() == null) continue;
+                    var items = new ArrayList<ShopInfo>(shopTable.getItems().size());
+                    for (ShopInfo info : shopTable.getItems()) {
+                        if (info == null
+                                || info.getGoodsId() <= 0
+                                || info.getGoodsItem() == null
+                                || info.getGoodsItem().getId() <= 0
+                                || info.getGoodsItem().getCount() <= 0) {
+                            continue;
+                        }
+                        info.removeVirtualCosts();
+                        items.add(info);
+                    }
+                    getShopData().put(shopTable.getShopId(), items);
                 }
                 Grasscutter.getLogger().debug("Shop data successfully loaded.");
             } else {
@@ -65,24 +77,57 @@ public class ShopSystem extends BaseGameSystem {
             }
 
             if (GAME_OPTIONS.enableShopItems) {
-                // Shop.json is the curated source and every one of its shops also exists in the
-                // excel data, so appending there would list those items twice. Fill only the
-                // shops it does not define.
-                GameData.getShopGoodsDataEntries()
-                        .forEach((k, v) -> {
-                            int shopId = k.intValue();
-                            if (getShopData().containsKey(shopId)) return;
-
-                            var items = new ArrayList<ShopInfo>(v.size());
-                            for (ShopGoodsData sgd : v) {
-                                items.add(new ShopInfo(sgd));
-                            }
-                            getShopData().put(shopId, items);
-                        });
+                mergeExcelShopGoods(getShopData(), GameData.getShopGoodsDataEntries());
+            } else {
+                Grasscutter.getLogger()
+                        .info(
+                                "Excel shop catalog merging is disabled because"
+                                        + " server.game.gameOptions.enableShopItems is false in"
+                                        + " config.json. Set it to true to enable Paimon's Bargains,"
+                                        + " Gift Shop, and Character Outfit catalogs.");
             }
         } catch (Exception e) {
             Grasscutter.getLogger().error("Unable to load shop data.", e);
         }
+    }
+
+    /**
+     * Merges valid Excel shop goods into {@code shopData} while keeping any curated {@code
+     * Shop.json} override for the same {@code goodsId} and skipping rotating placeholder rows that
+     * carry no concrete {@code itemId}.
+     */
+    static void mergeExcelShopGoods(
+            Int2ObjectMap<List<ShopInfo>> shopData,
+            Map<Integer, List<ShopGoodsData>> excelEntries) {
+        if (shopData == null || excelEntries == null || excelEntries.isEmpty()) return;
+
+        excelEntries.forEach((k, v) -> {
+            if (k == null || v == null || v.isEmpty()) return;
+            int shopId = k.intValue();
+            List<ShopInfo> existing = shopData.get(shopId);
+            List<ShopInfo> items =
+                    existing == null ? new ArrayList<>(v.size()) : new ArrayList<>(existing);
+            Set<Integer> seenGoodsIds = new HashSet<>(items.size() + v.size());
+            for (ShopInfo info : items) {
+                if (info != null) seenGoodsIds.add(info.getGoodsId());
+            }
+
+            for (ShopGoodsData sgd : v) {
+                if (sgd == null
+                        || sgd.getGoodsId() <= 0
+                        || sgd.getItemId() <= 0
+                        || sgd.getItemCount() <= 0) {
+                    continue;
+                }
+                if (seenGoodsIds.add(sgd.getGoodsId())) {
+                    items.add(new ShopInfo(sgd));
+                }
+            }
+
+            if (!items.isEmpty()) {
+                shopData.put(shopId, items);
+            }
+        });
     }
 
     private void loadShopChest() {

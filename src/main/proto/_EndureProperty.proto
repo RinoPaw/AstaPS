@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message _EndureProperty {
-  float BJOEEBCGLIC = 1;
-  float PAJKGFBKEDH = 2;
-  float MPMEGBJNCIF = 3;
-}

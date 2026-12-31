@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 27664
-message RoleCombatTarotExchangeInviteReplyReq {
-  bool is_agree = 11;
-}

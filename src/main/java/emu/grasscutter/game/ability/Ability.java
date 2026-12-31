@@ -3,6 +3,7 @@ package emu.grasscutter.game.ability;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
+import emu.grasscutter.data.binout.OpenConfigEntry;
 import emu.grasscutter.data.binout.OpenConfigEntry.AbilityVarSetter;
 import emu.grasscutter.data.excels.ProudSkillData;
 import emu.grasscutter.game.avatar.Avatar;
@@ -120,15 +121,30 @@ public class Ability {
             var talentData = GameData.getAvatarTalentDataMap().get(talentId);
             if (talentData == null || talentData.getOpenConfig() == null) continue;
             var entry = GameData.getOpenConfigEntries().get(talentData.getOpenConfig());
-            if (entry == null || entry.getAbilityVarSetters() == null) continue;
-            float[] params = talentData.getParamList();
-            if (params == null) continue;
-            for (AbilityVarSetter setter : entry.getAbilityVarSetters()) {
-                if (!data.abilityName.equals(setter.getAbilityName())) continue;
-                int idx = setter.getParamIndex();
-                if (idx >= params.length) continue;
-                abilitySpecials.put(setter.getVarName(), params[idx]);
+            applyConstellationParams(data, abilitySpecials, entry, talentData.getParamList());
+        }
+    }
+
+    static void applyConstellationParams(
+            AbilityData data,
+            Object2FloatMap<String> specials,
+            OpenConfigEntry entry,
+            float[] params) {
+        if (entry == null || entry.getAbilityVarSetters() == null || params == null) return;
+        for (AbilityVarSetter setter : entry.getAbilityVarSetters()) {
+            if (!data.abilityName.equals(setter.getAbilityName())) continue;
+            int idx = setter.getParamIndex();
+            if (idx >= params.length) continue;
+            String key = setter.getVarName();
+            float value = params[idx];
+            // Yanfei C6 adds one seal to the configured cap. Read the base so reapplying
+            // the same talent cannot stack the bonus.
+            if ("Feiyan_Constellation_6".equals(entry.getName())
+                    && "Feiyan_ExtraAttack_MaxCount".equals(key)
+                    && data.abilitySpecials != null) {
+                value += data.abilitySpecials.getOrDefault(key, 0f);
             }
+            specials.put(key, value);
         }
     }
 

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-// CmdId: 1904
-message GCGHeartBeatNotify {
-  uint32 server_seq = 6;
-}
